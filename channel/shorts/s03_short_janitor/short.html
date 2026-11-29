@@ -1,0 +1,93 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Daily Short Nov 29 (from story #3): "The janitor's last decade". Penny Storybook, 1080x1920. Device: Timeline Tower
+     (one coin tower per decade; the last one shoots off the chart) + a mop bucket. Data: channel/stories/s03_numbers.py. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6E2"/><stop offset=".6" stop-color="#FFE3B8"/><stop offset="1" stop-color="#FFC98A"/></linearGradient>
+ <radialGradient id="coin" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFF4B8"/><stop offset=".35" stop-color="#FFD54A"/><stop offset=".8" stop-color="#F2A81D"/><stop offset="1" stop-color="#D98C0C"/></radialGradient>
+ <radialGradient id="nv" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#D9FFB0"/><stop offset=".4" stop-color="#76B900"/><stop offset="1" stop-color="#3E6B00"/></radialGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#5a2a0a" flood-opacity=".28"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="#fff" stroke-width="${size*.14}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?'#FFD21F':'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1420" text-anchor="middle" font-size="${fs}" stroke="#2a1608" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+
+
+const fmt=v=>'$'+Math.round(v).toLocaleString('en-US');
+function mop(x,y,s,t){ const sw=Math.sin(t*2.2)*8; return `<g transform="translate(${x} ${y}) scale(${s})" filter="url(#sh)">
+  <g transform="rotate(${f(sw)} 0 60)"><rect x="-8" y="-260" width="16" height="320" rx="8" fill="#B07A3E"/><path d="M-60 60 Q0 40 60 60 L70 110 Q0 125 -70 110Z" fill="#EDE6D6" stroke="#9c927f" stroke-width="5"/></g>
+  <path d="M-120 90 L120 90 L100 230 L-100 230Z" fill="#3D7FD6" stroke="#245a9e" stroke-width="8"/><rect x="-130" y="80" width="260" height="22" rx="10" fill="#245a9e"/></g>`; }
+const YRS=[[1996,66440],[2006,209040],[2016,479188],[2026,2032554]];
+function towers(t,L,n,grow){ // n towers visible; grow = 0..1 for the last one
+  let g=`<line x1="120" y1="1250" x2="960" y2="1250" stroke="#5a2f12" stroke-width="6"/>`;
+  const H=820/2032554;
+  for(let i=0;i<n;i++){ const [yr,v]=YRS[i], k=i===n-1?grow:1, h=Math.max(6,v*H*k), x=210+i*220;
+    const last=i===3; g+=`<rect x="${x-70}" y="${f(1250-h)}" width="140" height="${f(h)}" rx="14" fill="${last?'#11885A':'#F2A81D'}" stroke="${last?'#0b5e3e':'#B87F0E'}" stroke-width="5"/>`;
+    g+=`<text x="${x}" y="1305" text-anchor="middle" font-size="40" fill="#5a2f12">${yr}</text>`;
+    if(!last||k>.15) g+=big(x,f(1250-h-28),last?fmt(v*k):fmt(v).replace(',000','k'),last?62:44,last?'#11885A':'#2b1a0e',clamp(k*3)); }
+  return g;
+}
+function frame(t){
+  const L=TL.lines.map(l=>l.start);
+  let g=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+  if(t<L[1]-.1){ // hook
+    g+=mop(540,820,1.5,t);
+    g+=label(540,250,'39 YEARS OF MOPPING',62,'#fff','#2b1a0e',clamp(pop(t,.1)));
+    g+=big(540,470,fmt(2032554*eout(seg(t,1.6,3.6))),130,'#11885A',clamp(pop(t,1.5)));
+  } else if(t<L[2]-.1){ // $300 a month
+    const months=Math.floor(seg(t,L[1]+1,L[2]-.4)*12);
+    g+=label(540,250,'$300 EVERY MONTH',70,'#fff','#2b1a0e',1);
+    g+=`<g filter="url(#sh)"><rect x="290" y="420" width="500" height="460" rx="30" fill="#fff" stroke="#2b1a0e" stroke-width="8"/><rect x="290" y="420" width="500" height="110" rx="30" fill="#D7261E"/><text x="540" y="500" text-anchor="middle" font-size="64" fill="#fff">1988</text>`;
+    for(let i=0;i<12;i++){ const x=345+(i%4)*130, y=600+Math.floor(i/4)*95; g+=`<circle cx="${x}" cy="${y}" r="34" fill="${i<months?'url(#coin)':'#eee'}" stroke="${i<months?'#B87F0E':'#ccc'}" stroke-width="4"/>`; }
+    g+=`</g>`+big(540,1060,'S&P 500 INDEX FUND',64,'#2b1a0e',clamp(pop(t,L[1]+3.5)));
+  } else if(t<L[4]-.1){ // decades 1-3
+    const n=t<L[3]-.1?1:(t<L[3]+3.2?2:3); const a=n===1?L[2]:(n===2?L[3]:L[3]+3.2);
+    g+=label(540,250,'WALTER\'S BALANCE',70,'#fff','#2b1a0e',1);
+    g+=towers(t,L,n,eout(seg(t,a+.2,a+1.2)));
+  } else if(t<L[5]-.1){ // the last decade
+    g+=label(540,250,'THE LAST 10 YEARS',70,'#fff','#11885A',1);
+    g+=towers(t,L,4,eout(seg(t,L[4]+.6,L[4]+3.6)));
+  } else if(t<L[6]-.1){ // 76%
+    const k=eout(seg(t,L[5]+3,L[5]+4.5));
+    g+=label(540,250,'WHERE THE $2M CAME FROM',56,'#fff','#2b1a0e',1);
+    g+=big(540,470,'PUT IN: $155,100',70,'#2b1a0e',clamp(pop(t,L[5]+.3)));
+    g+=`<rect x="140" y="600" width="800" height="150" rx="24" fill="#E8D7B8"/><rect x="140" y="600" width="${f(800*.24)}" height="150" rx="24" fill="#F2A81D"/><rect x="${f(140+800*.24)}" y="600" width="${f(800*.76*k)}" height="150" rx="0" fill="#11885A"/>`;
+    g+=`<text x="${f(140+800*.12)}" y="700" text-anchor="middle" font-size="54" fill="#2b1a0e">24%</text>`;
+    if(k>.3) g+=`<text x="${f(140+800*.62)}" y="700" text-anchor="middle" font-size="70" fill="#fff">76%</text>`;
+    g+=`<text x="${f(140+800*.12)}" y="810" text-anchor="middle" font-size="36" fill="#5a2f12">first 29 years</text><text x="${f(140+800*.62)}" y="810" text-anchor="middle" font-size="36" fill="#11885A" opacity="${f(k)}">last 10 years</text>`;
+  } else { // end card
+    const k=clamp(pop(t,L[6]));
+    g+=mop(540,1130,.9,t);
+    g+=label(540,300,'COULD YOU WAIT 39 YEARS?',62,'#fff','#2b1a0e',k);
+    g+=label(330,560,'YES',100,'#fff','#11885A',clamp(pop(t,L[6]+.4)))+label(750,560,'NO',100,'#fff','#D7261E',clamp(pop(t,L[6]+.6)));
+    g+=`<text x="540" y="740" text-anchor="middle" font-size="48" fill="#5a2f12" opacity="${f(k)}">Full story on Coin Theory</text>`;
+  }
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:'happy',mouth:TL.mouth[fr],blink:(t%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=captions(t);
+  g+=`<text x="540" y="1890" text-anchor="middle" font-size="22" fill="#7a6650">Walter is made up · S&P 500 total return, Yahoo Finance · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

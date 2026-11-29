@@ -55,5 +55,8 @@ fi
 echo "== speech recognition model"
 python3 -c "from faster_whisper import WhisperModel; WhisperModel('base.en', device='cpu', compute_type='int8', download_root='$MODELS/whisper')" 2>&1 | grep -v HF_TOKEN || true
 
+echo "== fonts for HTML pages (story/short pages load file:///root/.fonts/...)"
+mkdir -p "$HOME/.fonts" && cp "$(dirname "$0")"/assets/fonts/*.ttf "$HOME/.fonts/" && (fc-cache -f >/dev/null 2>&1 || true)
+
 echo "== check"
 python3 check.py
