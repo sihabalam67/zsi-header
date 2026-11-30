@@ -1,0 +1,51 @@
+name: DashCam
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  DashCam:
+    type: application
+    platform: iOS
+    sources:
+      - path: DashCam
+    scheme: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.dashcam
+        PRODUCT_NAME: DashCam
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: DashCam/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: NO
+    info:
+      path: DashCam/Info.plist
+      properties:
+        CFBundleDisplayName: DashCam
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIApplicationSupportsIndirectInputEvents: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIBackgroundModes:
+          - audio
+          - location
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        NSCameraUsageDescription: DashCam records the road and the cabin with your cameras.
+        NSMicrophoneUsageDescription: DashCam records sound with your videos, and keeps recording sound when you switch to other apps.
+        NSLocationWhenInUseUsageDescription: DashCam stamps your speed and location on recordings and logs your route.
+        NSLocationAlwaysAndWhenInUseUsageDescription: DashCam keeps logging your route and speed while you use other apps.
+        NSMotionUsageDescription: DashCam uses motion sensors to detect crashes and hard braking and save that clip.
+        NSPhotoLibraryAddUsageDescription: DashCam saves clips you choose to your Photos.

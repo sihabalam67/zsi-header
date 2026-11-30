@@ -1,0 +1,56 @@
+name: DashCam iOS build
+
+on:
+  push:
+    paths:
+      - "DashCamApp/**"
+      - ".github/workflows/dashcam-ios.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: DashCamApp
+        run: xcodegen generate
+
+      - name: Build (unsigned, for iPhone)
+        working-directory: DashCamApp
+        run: |
+          set -o pipefail
+          xcodebuild -project DashCam.xcodeproj -scheme DashCam -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build 2>&1 | tee build.log
+
+      - name: Report compile errors
+        if: failure()
+        working-directory: DashCamApp
+        run: |
+          grep -E "error:" build.log | sort -u | head -40 | while IFS= read -r line; do
+            if [[ "$line" =~ ^(/[^:]+):([0-9]+):([0-9]+):\ error:\ (.*)$ ]]; then
+              file="${BASH_REMATCH[1]#$GITHUB_WORKSPACE/}"
+              echo "::error file=$file,line=${BASH_REMATCH[2]},col=${BASH_REMATCH[3]}::${BASH_REMATCH[4]}"
+            else
+              echo "::error::${line:0:900}"
+            fi
+          done
+
+      - name: Package unsigned IPA (for Sideloadly / AltStore)
+        working-directory: DashCamApp
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/DashCam.app Payload/
+          zip -qr DashCam-unsigned.ipa Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DashCam-unsigned-ipa
+          path: DashCamApp/DashCam-unsigned.ipa
