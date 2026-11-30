@@ -150,3 +150,9 @@ Long-video watch hours, all time: ~59 of 4,000 (Nov 23).
 - Shorts still travel: cookie-jar 134, Thanksgiving 52, own-Nvidia 22 in its first 18 h.
 - Decision: Saturday = Short-only day ("Lose 50%? You Need 100% to Get Back", from ep14's comeback-math fact). Long videos: keep the scheduled ones (s03 Sun), but stop producing a new long video every day until one gets a burst again. Spend the effort on 1-2 Shorts per day that point at the long videos, and on search-phrased titles for long videos (ep13 retitled to a question people type).
 - Watch: does ep13's search title pick up YT_SEARCH views within 7 days? Does s03 (Sun) get any browse burst?
+
+### Nov 30: what actually got views (Nov 5-29 traffic by source) — RULE 0d
+- Long-video views came ONLY in bursts right after fast videos on a big, fresh market move: gold crash (ep09, 1,657), Nasdaq worst week (ep12, 309), 6 down days (ep10, 223). Bursts were SUBSCRIBER/home-feed + RELATED_VIDEO on day 1-2.
+- Everything evergreen got ~0 in its first week: Groceries 1, Grandpa 12, story #3 2, and Nvidia 14 (published on Black Friday about a 7-week-old drop: not fresh).
+- Shorts: one history-number Short hit 1,204 ("$100 in 1962 = $1,112 Today"); most get 30-250. The story Short (cookie jar) has the best rewatch (152% average view) but few views.
+- RULE 0d: the daily long video is a FAST money-news video on a move that happened in the last 1-3 days (same day if possible), framed for 401(k)/everyday owners. Evergreen and story long videos only once a week at most until the channel has a bigger audience; their job is search, judged after 4 weeks. Shorts: copy the "$X in YEAR = $Y today" history-number format more often.
