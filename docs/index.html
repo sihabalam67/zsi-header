@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>DashCam</title>
+<meta name="description" content="Phone dashcam: loop recording, crash detection, speed and GPS stamp.">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="DashCam">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<style>
+  :root {
+    --bg: #000; --panel: #16181d; --panel2: #22252c; --text: #f4f5f7; --muted: #9aa0aa;
+    --red: #ff3b30; --orange: #ff9f0a; --green: #30d158; --blue: #0a84ff; --glass: rgba(0,0,0,.55);
+    --safe-t: env(safe-area-inset-top); --safe-b: env(safe-area-inset-bottom);
+    --safe-l: env(safe-area-inset-left); --safe-r: env(safe-area-inset-right);
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
+    font: 16px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", Helvetica, Arial, sans-serif; overflow: hidden;
+    -webkit-user-select: none; user-select: none; overscroll-behavior: none; }
+  button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+  #preview { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #000; }
+  #preview.mirror { transform: scaleX(-1); }
+  canvas#rec { display: none; }
+
+  .hud { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: space-between;
+    padding: calc(var(--safe-t) + 10px) calc(var(--safe-r) + 16px) calc(var(--safe-b) + 14px) calc(var(--safe-l) + 16px);
+    pointer-events: none; }
+  .hud > * { pointer-events: auto; }
+  .row { display: flex; align-items: center; gap: 10px; }
+  .pill { background: var(--glass); border-radius: 999px; padding: 6px 12px; font-weight: 600; font-size: 14px;
+    display: inline-flex; align-items: center; gap: 7px; font-variant-numeric: tabular-nums; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #777; }
+  .dot.rec { background: var(--red); animation: blink 1.2s infinite; }
+  .dot.paused { background: #ffd60a; }
+  @keyframes blink { 50% { opacity: .35; } }
+  .spacer { flex: 1; }
+  .banners { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 10px; }
+  .banner { background: rgba(10,132,255,.9); padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 600;
+    text-align: center; max-width: 92vw; }
+  .banner.warn { background: rgba(255,159,10,.92); color: #111; }
+  .bottom { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; }
+  .speed { background: var(--glass); border-radius: 16px; padding: 8px 14px; min-width: 86px; }
+  .speed b { display: block; font: 700 44px/1 -apple-system, "SF Pro Rounded", sans-serif; font-variant-numeric: tabular-nums; }
+  .speed small { color: #ddd; font-weight: 600; }
+  .center { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .side { display: flex; flex-direction: column; gap: 12px; }
+  .circle { width: 48px; height: 48px; border-radius: 50%; background: var(--glass); display: grid; place-items: center; }
+  .circle svg { width: 22px; height: 22px; fill: currentColor; }
+  .circle.orange { color: var(--orange); } .circle.green { color: var(--green); }
+  .recbtn { width: 82px; height: 82px; border-radius: 50%; border: 4px solid #fff; display: grid; place-items: center; }
+  .recbtn i { width: 64px; height: 64px; border-radius: 50%; background: var(--red); transition: all .2s; }
+  .recbtn.on i { width: 30px; height: 30px; border-radius: 7px; }
+  .hidden { display: none !important; }
+
+  /* Sheets */
+  .sheet { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: flex; align-items: flex-end; z-index: 10; }
+  .sheet .card { background: var(--panel); width: 100%; max-height: 92%; border-radius: 18px 18px 0 0; display: flex; flex-direction: column;
+    padding-bottom: var(--safe-b); -webkit-user-select: text; user-select: text; }
+  .sheet header { display: flex; align-items: center; padding: 14px 16px; border-bottom: 1px solid #2a2d34; }
+  .sheet header h2 { margin: 0; font-size: 18px; flex: 1; }
+  .sheet header button { color: var(--blue); font-weight: 600; }
+  .sheet .body { overflow-y: auto; padding: 8px 16px 20px; -webkit-overflow-scrolling: touch; }
+  .group { background: var(--panel2); border-radius: 12px; margin: 14px 0 6px; overflow: hidden; }
+  .group > * { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border-top: 1px solid #30333b; }
+  .group > *:first-child { border-top: 0; }
+  .group label { flex: 1; }
+  .gtitle { color: var(--muted); font-size: 13px; text-transform: uppercase; margin: 18px 4px 0; }
+  .note { color: var(--muted); font-size: 13px; margin: 6px 4px; }
+  select, input[type=text], input[type=tel], input[type=number] { background: #2f333b; color: var(--text); border: 0; border-radius: 8px;
+    padding: 7px 9px; font: inherit; max-width: 55%; }
+  input[type=checkbox] { width: 22px; height: 22px; accent-color: var(--green); }
+  .seg { display: flex; background: #2f333b; border-radius: 9px; padding: 2px; margin: 12px 0; }
+  .seg button { flex: 1; padding: 6px; border-radius: 7px; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .seg button.on { background: #50555f; color: #fff; }
+  .clip { display: flex; align-items: center; gap: 12px; padding: 11px 14px; }
+  .clip .ico { width: 36px; height: 36px; border-radius: 9px; background: #2f3a52; display: grid; place-items: center; font-size: 18px; }
+  .clip .meta { flex: 1; min-width: 0; }
+  .clip .meta div:last-child { color: var(--muted); font-size: 13px; }
+  .tag { font-size: 16px; }
+  .btn { display: block; width: 100%; text-align: center; padding: 13px; border-radius: 12px; background: var(--panel2); font-weight: 600; margin-top: 10px; }
+  .btn.blue { background: var(--blue); } .btn.red { background: var(--red); } .btn.green { background: var(--green); color: #000; }
+  .btn.outline { background: none; border: 1.5px solid var(--red); color: var(--red); }
+  video.player { width: 100%; max-height: 45vh; background: #000; border-radius: 12px; margin-top: 12px; }
+
+  /* Overlays */
+  .full { position: fixed; inset: 0; z-index: 20; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: calc(var(--safe-t) + 20px) 24px calc(var(--safe-b) + 20px); background: #000; }
+  .full h1 { font-size: 26px; margin: 12px 0 6px; }
+  .full p { color: var(--muted); margin: 6px 0 18px; max-width: 520px; }
+  .full .btns { width: 100%; max-width: 420px; }
+  #dim { background: #000; z-index: 15; color: #555; }
+  #install ol { text-align: left; max-width: 420px; color: #ddd; padding-left: 22px; }
+  #install li { margin: 10px 0; }
+  .share-ico { display: inline-block; width: 18px; height: 18px; vertical-align: -3px; fill: var(--blue); }
+</style>
+</head>
+<body>
+<video id="preview" playsinline muted autoplay></video>
+<canvas id="rec"></canvas>
+
+<div class="hud" id="hud">
+  <div>
+    <div class="row">
+      <span class="pill"><span class="dot" id="dot"></span><span id="status">READY</span></span>
+      <span class="pill" id="camLabel" style="font-size:11px">ROAD CAM</span>
+      <span class="spacer"></span>
+      <span class="pill hidden" id="gpsPill" style="font-size:11px">GPS</span>
+    </div>
+    <div class="banners" id="banners"></div>
+  </div>
+  <div class="bottom">
+    <div class="speed"><b id="speed">--</b><small id="unit">mph</small></div>
+    <div class="center">
+      <div class="row">
+        <button class="circle orange hidden" id="saveBtn" aria-label="Save clip"><svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 1 1 6 0v3H9z"/></svg></button>
+        <button class="circle hidden" id="pauseBtn" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+        <button class="circle green hidden" id="resumeBtn" aria-label="Resume"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></button>
+      </div>
+      <button class="recbtn" id="recBtn" aria-label="Start recording"><i></i></button>
+    </div>
+    <div class="side">
+      <button class="circle" id="flipBtn" aria-label="Switch camera"><svg viewBox="0 0 24 24"><path d="M9 4 7.2 6H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3.2L15 4H9zm3 4a5 5 0 0 1 4.9 4H19l-3 3-3-3h1.8A3 3 0 0 0 9.4 10.6L8 9.2A5 5 0 0 1 12 8zm-4 3 3 3H9.2a3 3 0 0 0 5.4 1.4l1.4 1.4A5 5 0 0 1 7.1 14H5l3-3z"/></svg></button>
+      <button class="circle" id="dimBtn" aria-label="Dim screen"><svg viewBox="0 0 24 24"><path d="M21 14.5A9 9 0 0 1 9.5 3a9 9 0 1 0 11.5 11.5z"/></svg></button>
+      <button class="circle" id="clipsBtn" aria-label="Recordings"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM2 8v12h16v-2H4V8zM10 9v6l5-3z"/></svg></button>
+      <button class="circle" id="setBtn" aria-label="Settings"><svg viewBox="0 0 24 24"><path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3h-4l-.4 2.9a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1L11 21h4l.4-2.9a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<!-- Recordings -->
+<div class="sheet hidden" id="clipsSheet">
+  <div class="card">
+    <header><h2>Recordings</h2><button data-close>Done</button></header>
+    <div class="body">
+      <div class="group" id="storageInfo"></div>
+      <div class="seg" id="filter">
+        <button data-f="all" class="on">All</button><button data-f="saved">Saved</button><button data-f="trip">Routes</button>
+      </div>
+      <button class="btn blue" id="backupBtn">Back up saved clips to Google Drive / OneDrive…</button>
+      <p class="note">Opens the share sheet. Pick “Drive” or “OneDrive” (their apps must be installed), or “Save to Files”.</p>
+      <div id="clipList"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Clip detail -->
+<div class="sheet hidden" id="clipSheet">
+  <div class="card">
+    <header><h2 id="clipTitle">Clip</h2><button data-close>Close</button></header>
+    <div class="body" id="clipBody"></div>
+  </div>
+</div>
+
+<!-- Settings -->
+<div class="sheet hidden" id="setSheet">
+  <div class="card">
+    <header><h2>Settings</h2><button data-close>Done</button></header>
+    <div class="body">
+      <div class="gtitle">Recording</div>
+      <div class="group">
+        <div><label for="s_quality">Quality</label><select id="s_quality"><option value="1080">1080p</option><option value="720">720p</option></select></div>
+        <div><label for="s_segment">Clip length</label><select id="s_segment"><option value="1">1 min</option><option value="3">3 min</option><option value="5">5 min</option><option value="10">10 min</option></select></div>
+        <div><label for="s_audio">Record sound</label><input type="checkbox" id="s_audio"></div>
+        <div><label for="s_overlay">Stamp date, speed &amp; GPS on video</label><input type="checkbox" id="s_overlay"></div>
+        <div><label for="s_label">Text on video</label><input type="text" id="s_label" placeholder="e.g. plate no."></div>
+        <div><label for="s_resume">Resume when I come back to the app</label><input type="checkbox" id="s_resume"></div>
+      </div>
+      <div class="gtitle">Storage</div>
+      <div class="group">
+        <div><label for="s_limit">Loop limit</label><select id="s_limit"><option value="1">1 GB</option><option value="2">2 GB</option><option value="5">5 GB</option><option value="10">10 GB</option><option value="20">20 GB</option></select></div>
+      </div>
+      <p class="note">Oldest clips are deleted when the limit is reached. Saved and crash clips are kept.</p>
+      <div class="gtitle">Safety</div>
+      <div class="group">
+        <div><label for="s_crash">Crash detection</label><select id="s_crash"><option value="off">Off</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></div>
+        <div><label for="s_unit">Speed unit</label><select id="s_unit"><option value="mph">mph</option><option value="kmh">km/h</option></select></div>
+        <div><label for="s_limitSpeed">Warn above (0 = off)</label><input type="number" id="s_limitSpeed" min="0" max="200" step="5" style="width:80px"></div>
+        <div><label for="s_sos">Emergency contact</label><input type="tel" id="s_sos" placeholder="phone number"></div>
+      </div>
+      <div class="gtitle">Good to know</div>
+      <p class="note">• Set iPhone Settings › Display &amp; Brightness › Auto-Lock to <b>Never</b> while driving, and keep the phone charging.</p>
+      <p class="note">• iPhone stops the camera for web apps when you switch to another app or lock the screen. DashCam saves what it recorded, and restarts recording when you return.</p>
+      <p class="note">• Web apps can use one camera at a time (road or cabin). The installable iPhone app in DashCamApp/ can record both and keep sound + GPS going in other apps.</p>
+      <p class="note">• Many places require telling passengers they are being recorded.</p>
+      <p class="note" id="version"></p>
+    </div>
+  </div>
+</div>
+
+<!-- Crash -->
+<div class="full hidden" id="crash">
+  <div style="font-size:64px">💥</div>
+  <h1>Possible crash detected</h1>
+  <p id="crashText">The recording has been saved.</p>
+  <p id="crashCount" style="color:#fff;font-weight:600"></p>
+  <div class="btns">
+    <button class="btn green" id="okBtn">I'm OK</button>
+    <button class="btn red" id="sosBtn">Send SOS text now</button>
+    <a class="btn outline" href="tel:911" style="text-decoration:none">Call emergency services</a>
+  </div>
+</div>
+
+<!-- Start / install screen -->
+<div class="full hidden" id="install">
+  <div style="font-size:56px">📹</div>
+  <h1>DashCam</h1>
+  <p>Turn this phone into a dashcam: loop recording, crash detection, speed &amp; GPS on video.</p>
+  <div id="installSteps">
+    <ol>
+      <li>Tap the <b>Share</b> button <svg class="share-ico" viewBox="0 0 24 24"><path d="M12 2 7.5 6.5l1.4 1.4L11 5.8V15h2V5.8l2.1 2.1 1.4-1.4zM5 10v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V10h-3v2h1v8H7v-8h1v-2z"/></svg> at the bottom of Safari.</li>
+      <li>Scroll and tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+      <li>Open <b>DashCam</b> from your home screen.</li>
+    </ol>
+  </div>
+  <div class="btns">
+    <button class="btn blue" id="enterBtn">Open DashCam</button>
+  </div>
+  <p class="note" id="permNote"></p>
+</div>
+
+<div class="full hidden" id="dim"><div class="dot rec" style="width:14px;height:14px"></div><p>Recording · tap to wake</p></div>
+
+<script src="app.js"></script>
+</body>
+</html>
