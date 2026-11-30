@@ -1,35 +1,38 @@
-# Weekly brief: Monday 2026-11-16
+# Weekly brief: Monday 2026-11-30
 
 ## The week in 3 lines
-1. Scanned 25 businesses; all pages opened. **6 new businesses** passed the filter, and 2 are STEAL-READY.
-2. Your earlier pick **lumabar** exploded: **$12,015** in 30 days (from $4,506 last week). Scalereach.ai is at $6,585.
-3. Steal sheet: `sheets/2026-11-16-chart-scanner-ai.md`
+1. **Last Monday's run (Nov 23) didn't happen on time.** It reached this session 7 days late, so I folded it into today's run.
+2. Scanned 25 businesses; almost all are new this week. **9 new businesses** passed the filter, and **3 are STEAL-READY**: Tangible, LEELO and Antwork.
+3. Steal sheet: `sheets/2026-11-30-tangible.md`
 
 ## New winners
-**1. Chart Scanner AI: 20/25 STEAL-READY**: $3,588 in 30 days, paid on **30/30** days (RevenueCat). 114 subscribers. An iPhone app: screenshot a chart, AI says Long/Hold/Short.
-WHY THIS COULD FAIL: it's close to "financial advice" (App Store or regulator risk), the category is flooded with copycats, weekly subscriptions churn, and it has only 1 public rating.
+**1. Tangible: 22/25 STEAL-READY**: $5,833 in 30 days, paid on 26/30 days (Stripe). Turns phone photos into a printed photo book with AI layout, from €14.99. Climbing 4 months in a row.
+WHY THIS COULD FAIL: physical printing and shipping eat margin, big rivals (Popsa, Chatbooks), November may be a holiday spike, and it's Spain-only so far.
 
-**2. TapNoise: 20/25 STEAL-READY**: $1,330 in 30 days, paid on 29/30 days (Dodo Payments). A Mac app for keyboard sounds plus chimes when Claude Code or Codex finishes.
-WHY THIS COULD FAIL: sales already halved (Oct $998, Nov $337 so far). Free rivals exist, and novelty apps fade.
-*(Tied at 20. Chart Scanner ranks first because it's steady and climbing; TapNoise is steady but fading.)*
+**2. LEELO LTD: 19/25 STEAL-READY**: $3,367 in 30 days, paid on 26/30 days (Stripe). Text-to-speech SaaS, $19–$299/mo.
+WHY THIS COULD FAIL: a crowded text-to-speech market with giants, and only one strong month so far.
 
-**3. Reception: 14/25**: $2,895, paid on 14/30 days (Stripe). An in-app review and upsell kit for app makers, $25/mo.
-WHY THIS COULD FAIL: the founder has 19k X followers, so sales likely ride that audience. November has been slow ($204).
+**3. Antwork: 18/25 STEAL-READY**: $1,923 in 30 days, paid on 19/30 days (Stripe). Your AI writes posts; Antwork publishes to 12 social networks. $19–$89/mo.
+WHY THIS COULD FAIL: crowded scheduler market, and social-network API changes can break it.
 
-**4–6.** Mafia IA Premium 13 ($8,529, a Spanish prompt pack, fading after launch), pawr 12 (97% from one $2,400 day), TrustQR 8 (physical B2B tags, sales-led).
+**4–6. Woday 17, Lowdeo 17, Mirage 17.**
+- **Woday** made $16,134, but the founder has 26.7k X followers, so it's audience-driven.
+- **Lowdeo** is AI video clipping, like Scalereach.
+- **Mirage** turns your app into a landing-page demo.
 
 **Fake numbers caught:**
-- An anonymous business showed $4,654 with 27 paid days; it's excluded because it's anonymous.
-- Qoest still has an expired key.
+- **Wysera** shows $18,250, but $18,000 of it is a single payment.
+- **posts.design** got $2,400 on Nov 13, the same amount on the same day as pawr last week, so it's possibly one buyer.
+- **Reelpay** has only 3 payments.
 
 ## Steal sheet in 5 lines
-- Chart Scanner AI: a $7.99 / $49.99 iPhone subscription; photo of a chart → AI reading.
-- Proof: paid every day for 30 days, 114 subscribers, and the founder has 0 followers.
-- Demand is proven by the category (dozens of copycats), not by reviews (only 1 rating).
-- Your twist: same "photo → instant AI answer" idea for a **safer niche**, plus fairer pricing and TikTok demos.
-- Biggest risk: financial-advice territory and a crowded app store.
+- Tangible: AI phone-photo → printed book, €14.99–€39.99, paid via Stripe, delivered in 7–10 days.
+- Proof: paid on 26/30 days, climbing 4 months, founder has 230 followers.
+- Demand is proven by a big existing market (Popsa, Chatbooks, Journi).
+- Your twist: one-moment books (baby, pet, trip), short-video demos, digital-first with print upsell.
+- Biggest risk: physical product costs, and a possible holiday spike.
 
 ## Waiting for your answer
-- **lumabar is now $12k a month.** That's a strong signal for **OnAir Dock**. Have you tested it on Windows yet?
-- Chart Scanner touches trading. Do you want **trading/finance apps on the no-list**? Say "no to trading because …" and I'll add it.
-- Anything else for the no-list?
+- **OnAir Dock:** still waiting on your Windows test screenshot.
+- Tangible is a **physical** product (printing and shipping). Should physical products go on the no-list?
+- Last week's Chart Scanner question: trading apps on the no-list, yes or no?

@@ -3,6 +3,17 @@
 One line each: name | site | TrustMRR link | 30-day revenue | checked via | channels or "empty" | date | score/25 | paid days
 Newest date on top.
 
+## 2026-11-30 (weekly; covers the missed 2026-11-23 run too)
+Tangible | https://tangible.pics/ | https://trustmrr.com/startup/tangible | $5,833 | checked via Stripe (https://trustmrr.com/startup/tangible.md) | App store optimization, SEO, Blog, Email marketing, Referral program (TrustMRR) | 2026-11-30 | 22/25 STEAL-READY | paid days 26/30
+LEELO LTD | https://www.leelo-ai.com/ | https://trustmrr.com/startup/leelo-ltd | $3,367 | checked via Stripe (https://trustmrr.com/startup/leelo-ltd.md) | empty | 2026-11-30 | 19/25 STEAL-READY | paid days 26/30
+Antwork | https://antwork.io/ | https://trustmrr.com/startup/antwork | $1,923 | checked via Stripe (https://trustmrr.com/startup/antwork.md) | empty | 2026-11-30 | 18/25 STEAL-READY | paid days 19/30
+Woday | https://woday.app/ | https://trustmrr.com/startup/woday | $16,134 | checked via Polar (https://trustmrr.com/startup/woday.md) | Content marketing, SEO, X / Twitter, Threads (TrustMRR) | 2026-11-30 | 17/25 | paid days 29/30
+Lowdeo | https://lowdeo.com/ | https://trustmrr.com/startup/lowdeo | $1,732 | checked via Stripe (https://trustmrr.com/startup/lowdeo.md) | Instagram (TrustMRR) | 2026-11-30 | 17/25 | paid days 17/30
+Mirage | https://usemirage.io/ | https://trustmrr.com/startup/mirage | $2,728 | checked via Dodo Payments (https://trustmrr.com/startup/mirage.md) | Reddit, Pinterest, X / Twitter, Product Hunt (TrustMRR) | 2026-11-30 | 17/25 | paid days 11/30
+posts.design | https://posts.design/ | https://trustmrr.com/startup/posts | $3,794 | checked via Stripe (https://trustmrr.com/startup/posts.md) | empty | 2026-11-30 | 14/25 | paid days 11/30
+Reelpay | https://whop.com/reelpay-inc | https://trustmrr.com/startup/reelpay-where-brands-meet-creators | $6,350 | checked via Whop (https://trustmrr.com/startup/reelpay-where-brands-meet-creators.md) | empty | 2026-11-30 | 8/25 | paid days 3/30
+Wysera | https://wysera.ai/ | https://trustmrr.com/startup/wysera | $18,250 | checked via Stripe (https://trustmrr.com/startup/wysera.md) | Blog, SEO, LinkedIn, +7 more (TrustMRR) | 2026-11-30 | 7/25 | paid days 2/30
+
 ## 2026-11-16 (weekly)
 Chart Scanner AI | https://chartscannerai.com/ | https://trustmrr.com/startup/chart-scanner-ai | $3,588 | checked via RevenueCat (https://trustmrr.com/startup/chart-scanner-ai.md) | TikTok (TrustMRR) | 2026-11-16 | 20/25 STEAL-READY | paid days 30/30
 TapNoise | https://tapnoise.com/ | https://trustmrr.com/startup/tapnoise | $1,330 | checked via Dodo Payments (https://trustmrr.com/startup/tapnoise.md) | Blog, SEO, X / Twitter (TrustMRR) | 2026-11-16 | 20/25 STEAL-READY | paid days 29/30
