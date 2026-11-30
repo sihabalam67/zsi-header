@@ -1,0 +1,94 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Cyber Monday Short (Nov 30, 2026). Penny Storybook, 1080x1920. Device: the Price Tag That Grows (a $1,000 cart
+     whose tag keeps rising with interest) + a payoff race. Data: Federal Reserve G.19 via FRED (TERMCBCCINTNS). -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6E2"/><stop offset=".6" stop-color="#FFE3B8"/><stop offset="1" stop-color="#FFC98A"/></linearGradient>
+ <radialGradient id="coin" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFF4B8"/><stop offset=".35" stop-color="#FFD54A"/><stop offset=".8" stop-color="#F2A81D"/><stop offset="1" stop-color="#D98C0C"/></radialGradient>
+ <radialGradient id="nv" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#D9FFB0"/><stop offset=".4" stop-color="#76B900"/><stop offset="1" stop-color="#3E6B00"/></radialGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#5a2a0a" flood-opacity=".28"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="#fff" stroke-width="${size*.14}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?'#FFD21F':'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1420" text-anchor="middle" font-size="${fs}" stroke="#2a1608" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+
+
+
+const fmt=v=>'$'+Math.round(v).toLocaleString('en-US');
+function cart(x,y,s,t,tag,tagCol){ const b=Math.sin(t*2)*4; return `<g transform="translate(${x} ${y+b}) scale(${s})" filter="url(#sh)">
+  <path d="M-260 -160 L-200 -160 L-150 80 L190 80 L230 -100 L-180 -100" fill="none" stroke="#2b1a0e" stroke-width="18" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="-160" y="-90" width="70" height="80" rx="10" fill="#3D7FD6"/><rect x="-80" y="-120" width="90" height="110" rx="10" fill="#D7261E"/><rect x="20" y="-100" width="80" height="90" rx="10" fill="#11885A"/><rect x="110" y="-80" width="60" height="70" rx="10" fill="#F2A81D"/>
+  <circle cx="-120" cy="130" r="30" fill="#2b1a0e"/><circle cx="150" cy="130" r="30" fill="#2b1a0e"/>
+  <g transform="rotate(-8 200 -200)"><path d="M120 -260 h220 a20 20 0 0 1 20 20 v80 a20 20 0 0 1 -20 20 h-220 l-50 -60z" fill="${tagCol}" stroke="#2b1a0e" stroke-width="6"/><circle cx="105" cy="-200" r="10" fill="#fff"/>
+  <text x="235" y="-182" text-anchor="middle" font-size="62" fill="#fff">${tag}</text></g></g>`; }
+function card(x,y,s){ return `<g transform="translate(${x} ${y}) scale(${s})" filter="url(#sh)"><rect x="-240" y="-150" width="480" height="300" rx="30" fill="#2b4a8a"/><rect x="-240" y="-90" width="480" height="50" fill="#1b2f5a"/><rect x="-190" y="10" width="90" height="70" rx="12" fill="#F2C94C"/><text x="40" y="110" font-size="40" fill="#cfe0ff">•••• 2026</text></g>`; }
+function frame(t){
+  const L=TL.lines.map(l=>l.start);
+  let g=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+  if(t<L[1]-.1){ // hook: the cart
+    g+=label(540,250,'CYBER MONDAY',72,'#fff','#2b1a0e',clamp(pop(t,.1)));
+    const k=seg(t,2.6,4.6); g+=cart(430,820,1.45,t,k<.5?'$1,000':'$1,000?',k<.5?'#11885A':'#D7261E');
+  } else if(t<L[2]-.1){ // 22.36%
+    g+=label(540,250,'AVERAGE CARD INTEREST',60,'#fff','#2b1a0e',1);
+    g+=card(540,700,1.3)+big(540,1180,'22.36%',190,'#D7261E',clamp(pop(t,L[1]+.4)));
+    g+=`<text x="540" y="1270" text-anchor="middle" font-size="46" fill="#5a2f12" opacity="${f(seg(t,L[1]+1.5,L[1]+2.2))}">a year · Federal Reserve</text>`;
+  } else if(t<L[3]-.1){ // 53 months
+    const k=eout(seg(t,L[2]+.6,L[2]+4)), m=Math.round(53*k);
+    g+=label(540,250,'PAYING $30 A MONTH',64,'#fff','#2b1a0e',1);
+    g+=`<g filter="url(#sh)">`; for(let i=0;i<54;i++){ const r=Math.floor(i/9),c=i%9; if(i>=53) break;
+      g+=`<rect x="${135+c*92}" y="${400+r*92}" width="78" height="78" rx="12" fill="${i<m?'#D7261E':'#fff'}" stroke="#2b1a0e" stroke-width="4"/>`; } g+=`</g>`;
+    g+=big(540,1060,m+' MONTHS',140,'#D7261E',clamp(pop(t,L[2]+.3)));
+    g+=`<text x="540" y="1160" text-anchor="middle" font-size="52" fill="#5a2f12" opacity="${f(seg(t,L[2]+4,L[2]+4.6))}">almost 4½ years</text>`;
+  } else if(t<L[4]-.1){ // the real price
+    const k=eout(seg(t,L[3]+.5,L[3]+2.5));
+    g+=cart(450,800,1.35,t,fmt(1000+577*k),k>.5?'#D7261E':'#11885A');
+    g+=label(540,250,'INTEREST: '+fmt(577*k),68,'#fff','#D7261E',1);
+    g+=big(540,1210,'YOU PAY '+fmt(1000+577*k),96,'#D7261E',clamp(pop(t,L[3]+3)));
+  } else if(t<L[5]-.1){ // the race
+    const k=eout(seg(t,L[4]+.5,L[4]+4));
+    g+=label(540,250,'SAME $1,000 CART',66,'#fff','#2b1a0e',1);
+    const rows=[['$30 / MONTH',53,577,'#D7261E'],['$100 / MONTH',12,117,'#11885A']];
+    rows.forEach(([nm,mo,int,col],i)=>{ const y=520+i*330, w=760*mo/53*k;
+      g+=`<text x="160" y="${y}" font-size="54" fill="#2b1a0e">${nm}</text>`;
+      g+=`<rect x="160" y="${y+30}" width="${f(Math.max(10,w))}" height="100" rx="20" fill="${col}"/>`;
+      if(k>.6) g+=`<text x="160" y="${y+200}" font-size="46" fill="${col}">${mo} months · ${fmt(int)} interest</text>`; });
+  } else if(t<L[6]-.1){ // pay in full
+    const k=clamp(pop(t,L[5]+.3));
+    g+=label(540,250,'PAY IN FULL BY THE DUE DATE',54,'#fff','#11885A',1);
+    g+=`<g transform="translate(540 720) scale(${f(k)})" filter="url(#sh)"><circle r="230" fill="#11885A"/><path d="M-110 0 L-30 90 L120 -90" stroke="#fff" stroke-width="44" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+    g+=big(540,1170,'$0 INTEREST',140,'#11885A',clamp(pop(t,L[5]+1.4)));
+  } else { // end card
+    const k=clamp(pop(t,L[6]));
+    g+=cart(500,1000,1.1,t,'?','#2b4a8a');
+    g+=label(540,300,'HOW LONG FOR YOURS?',72,'#fff','#2b1a0e',k);
+    g+=`<text x="540" y="460" text-anchor="middle" font-size="48" fill="#5a2f12" opacity="${f(k)}">Tell me in the comments</text>`;
+  }
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:t>=L[2]&&t<L[4]?'worried':'happy',mouth:TL.mouth[fr],blink:(t%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=captions(t);
+  g+=`<text x="540" y="1890" text-anchor="middle" font-size="22" fill="#7a6650">APR: Federal Reserve G.19, Aug 2026 (accounts charged interest) · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>
