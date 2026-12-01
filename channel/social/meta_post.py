@@ -8,7 +8,8 @@
 The video must be reachable at a public https URL, because Instagram fetches it from there. stage() copies the mp4
 into the website (channel/site/dist/reels/) so it is served at SITE_URL/reels/<name>.mp4 after the next deploy.
 
-Key: META_PAGE_TOKEN = a long-lived Page access token for the Coin Theory Page, with pages_manage_posts,
+Key: META_PAGE_TOKEN = the owner's never-expiring user token from the Coin Theory Publisher app (swapped at run time
+for the Coin Theory Page token) or a Page access token for the Coin Theory Page, with pages_manage_posts,
 pages_read_engagement, instagram_basic and instagram_content_publish. It is read from the environment only and is
 never printed or logged. Optional: META_GRAPH_VERSION (default v23.0). Posts are recorded in
 channel/out/social_posts.json so nothing is posted twice.
@@ -33,7 +34,7 @@ def token():
     t = os.environ.get('META_PAGE_TOKEN', '').strip()
     if not t:
         sys.exit('META_PAGE_TOKEN is not set. Add it in the cloud environment settings (never paste it in chat).')
-    return t
+    return page_token(t)
 
 
 def call(method, path, params=None, base=GRAPH, headers=None):
@@ -52,6 +53,21 @@ def call(method, path, params=None, base=GRAPH, headers=None):
         body = e.read().decode(errors='replace')
         # never echo the request URL: it can carry the token
         sys.exit(f'Meta API error {e.code} on {path.split("?")[0]}: {body[:400]}')
+
+
+def page_token(tok):
+    """META_PAGE_TOKEN may hold the Page token itself or the owner's (never-expiring) user token; for a user token,
+    swap it for the Coin Theory Page's token."""
+    url = f'{GRAPH}/me/accounts?' + urllib.parse.urlencode({'fields': 'name,access_token', 'access_token': tok})
+    try:
+        with urllib.request.urlopen(url, timeout=60) as r:
+            accts = json.loads(r.read().decode())
+    except urllib.error.HTTPError:  # a Page token has no /me/accounts: it already is the Page token
+        return tok
+    for a in accts.get('data', []):
+        if a.get('name') == 'Coin Theory':
+            return a['access_token']
+    return tok
 
 
 def ids(tok):
