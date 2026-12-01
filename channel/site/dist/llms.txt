@@ -7,6 +7,7 @@
 - [S&P 500 "what if I invested" calculator](https://coin-theory-money.vercel.app/calculators/sp500.html): growth of a one-time investment since 1988, dividends reinvested.
 
 ## Videos
+- [Who Lost Money When the 6% Crash Vanished?](https://coin-theory-money.vercel.app/videos/who-lost-money-when-the-6-crash-vanished.html): The stock market crash of Nov 17-20, 2026 is gone: the S&P 500 fell 5.9% in three days (7,340.53 on Nov 17 to 6,910.39 on Nov 20) and closed at 7,344.73 today, 
 - [The Poorest Man in Town Left $2 Million. How?](https://coin-theory-money.vercel.app/videos/the-poorest-man-in-town-left-2-million-how.html): Walter was the school janitor. Same mop, same coat with eleven safety pins, soup every night. When he died, his will left $2,032,554 to the town library and the
 - [Why Nvidia's 37% Crash Hits Your 401(k)](https://coin-theory-money.vercel.app/videos/why-nvidia-s-37-crash-hits-your-401-k.html): Is the AI bubble bursting, and what does it mean for your 401(k)? If you own an S&P 500 index fund, about $6.05 of every $100 is Nvidia, and Nvidia's stock fell
 - [Grandpa Gave 3 Kids $1,000. Who Won?](https://coin-theory-money.vercel.app/videos/grandpa-gave-3-kids-1-000-who-won.html): What if you invested $1,000 in the S&P 500 in 1996, or kept it in a cookie jar? Grandpa's three grandkids found out.  Thirty years ago, Grandpa Joe gave his thr
