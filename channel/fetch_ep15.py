@@ -19,7 +19,14 @@ SYMS = {'sp500': '^GSPC', 'nasdaq': '^IXIC', 'vix': '^VIX', 'nvda': 'NVDA'}
 
 def closes(sym, start='2026-09-01'):
     df = yf.Ticker(sym).history(start=start, interval='1d', auto_adjust=False)
-    return [(str(i.date()), round(float(c), 2)) for i, c in zip(df.index, df['Close']) if c == c]
+    rows = [(str(i.date()), round(float(c), 2)) for i, c in zip(df.index, df['Close']) if c == c]
+    # Yahoo sometimes leaves the newest daily bar empty for hours; fill it from the quote's regular-market close
+    last = str(df.index[-1].date())
+    if rows and rows[-1][0] != last:
+        info = yf.Ticker(sym).fast_info
+        rows.append((last, round(float(info['lastPrice']), 2)))
+        print('  filled', sym, last, 'from the quote:', rows[-1][1])
+    return rows
 
 
 out = {'fetched': dt.datetime.now(dt.UTC).isoformat(timespec='seconds'), 'source': 'Yahoo Finance via yfinance',
