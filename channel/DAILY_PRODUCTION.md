@@ -122,3 +122,16 @@ embedded video, VideoObject schema), sitemap.xml, robots.txt, llms.txt. After ea
 `python3 channel/site/build.py`, commit + push, then redeploy with the Vercel MCP create_deployment (gitSource
 github sihabalam67/zsi-header, ref = this branch, sha = new commit, project coin-theory-money, target production,
 rootDirectory channel/site/dist, no build command). Link the matching calculator in the video's description.
+
+## Social cross-posting (added Dec 1, 2026) — every Short goes to Instagram + Facebook + TikTok
+Accounts: Instagram @cointheoryhq (Creator, linked to the Coin Theory Facebook Page), Facebook Page "Coin Theory"
+(Creator), TikTok @coin.theory (Personal, so it can join Creator Rewards). Owner made all three on Dec 1.
+1. After the Short is uploaded to YouTube: `python3 channel/social/meta_post.py stage <name>` (copies the mp4 into
+   channel/site/dist/reels/), commit, push, redeploy the site with Vercel (as in the website routine), wait for
+   https://coin-theory-money.vercel.app/reels/<name>.mp4 to return 200.
+2. Post the same day as the YouTube Short goes public: `python3 channel/social/meta_post.py <name>` (needs the
+   META_PAGE_TOKEN environment secret; `--whoami` checks it; `--dry-run` shows the caption). Logged in
+   channel/out/social_posts.json so nothing posts twice. Never print the token.
+3. TikTok has no unattended posting (TikTok requires a person to press Post): send the owner the mp4 with
+   SendUserFile plus a ready caption (title + 3 hashtags + "Full video: YouTube @cointheoryhq").
+4. Weekly (Thursday report): compare views per platform; keep the platform only if it brings views or subscribers.
