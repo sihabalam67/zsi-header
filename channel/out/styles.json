@@ -92,5 +92,24 @@
    "Timeline Slam"
   ],
   "format": "news explainer"
+ },
+ "ep15_crash_erased": {
+  "look": "newsroom",
+  "family": "Gold Desk",
+  "devices": [
+   "Money Machine",
+   "Receipt & Recipe",
+   "Stopwatch dot strip",
+   "One-Shape Money Morph"
+  ],
+  "format": "news explainer"
+ },
+ "ep15_short_one_monday": {
+  "look": "paper",
+  "family": "Penny Storybook",
+  "devices": [
+   "Comeback Jar"
+  ],
+  "format": "short from news"
  }
 }

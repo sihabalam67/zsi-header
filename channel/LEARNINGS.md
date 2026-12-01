@@ -156,3 +156,12 @@ Long-video watch hours, all time: ~59 of 4,000 (Nov 23).
 - Everything evergreen got ~0 in its first week: Groceries 1, Grandpa 12, story #3 2, and Nvidia 14 (published on Black Friday about a 7-week-old drop: not fresh).
 - Shorts: one history-number Short hit 1,204 ("$100 in 1962 = $1,112 Today"); most get 30-250. The story Short (cookie jar) has the best rewatch (152% average view) but few views.
 - RULE 0d: the daily long video is a FAST money-news video on a move that happened in the last 1-3 days (same day if possible), framed for 401(k)/everyday owners. Evergreen and story long videos only once a week at most until the channel has a bigger audience; their job is search, judged after 4 weeks. Shorts: copy the "$X in YEAR = $Y today" history-number format more often.
+
+### Nov 30 daily note (ep15 + Short)
+- Same-week sequel to the crash we covered Nov 20-21: "Who Lost Money When the 6% Crash Vanished?" (single-question title
+  shape, 0% of our titles; newsroom look with new devices: odometer wallets, sell receipt, stopwatch dot strip, recap morph).
+  Short: "Sold Friday? You Missed 75% of the Comeback" (Comeback Jar device). Judge both on their first 3 days vs ep12/ep14.
+- DATA: Yahoo's settled VIX close for Nov 20 is 35.89; our old data/VIX_max.csv snapshot (and the ep11 title "Fear Index Hits 37")
+  used an earlier 37.37 print. Always re-fetch closes the next day before reusing a number.
+- Thumbnails: the live bet must also avoid reusing the SAME CAST character as a recent live thumbnail (Ben was on s01 X).
+- Voice: Chatterbox needs ~4 min to load before the first line, then ~30 s per line (62 lines ~ 30 min); start --plan first.

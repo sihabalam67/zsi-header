@@ -1440,5 +1440,258 @@
     ]
    }
   ]
+ },
+ "ep15_crash_erased_A": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 1300,
+    "y": 520,
+    "c1": "#FFC233",
+    "c2": "#FF8A00"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "js",
+    "code": "`<circle cx='1380' cy='600' r='440' fill='#FFF3B0' opacity='0.65' filter='url(#soft)'/>`"
+   },
+   {
+    "type": "chart",
+    "x": 90,
+    "y": 400,
+    "w": 760,
+    "h": 420,
+    "pts": [
+     [
+      0,
+      0.9
+     ],
+     [
+      0.22,
+      0.78
+     ],
+     [
+      0.45,
+      0.05
+     ],
+     [
+      0.62,
+      0.62
+     ],
+     [
+      0.8,
+      0.75
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "color": "#11A866",
+    "sw": 36
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><g transform='translate(560 930) scale(1 0.8)'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(650 930) scale(1 0.8)'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(740 930) scale(1 0.8)'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(830 930) scale(1 0.8)'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(605 870) scale(1 0.8)'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(695 870) scale(1 0.8)'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(785 870) scale(1 0.8)'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g></g>"
+   },
+   {
+    "type": "js",
+    "code": "`<g filter='url(#sticker)'>${CAST.rosie({adult:true,x:1390,y:2080,h:1950,mood:'laugh',t:.3,look:[-1,0],armL:150,armR:40,shirt:'#2563EB'})}</g>`"
+   },
+   {
+    "type": "text",
+    "x": 640,
+    "y": 250,
+    "size": 150,
+    "lines": [
+     [
+      [
+       "SHE",
+       "w"
+      ],
+      [
+       "DID",
+       "y"
+      ]
+     ],
+     [
+      [
+       "NOTHING",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.15
+   }
+  ]
+ },
+ "ep15_crash_erased_B": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 520,
+    "y": 560,
+    "c1": "#3B8BFF",
+    "c2": "#1748B8"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "js",
+    "code": "`<circle cx='520' cy='640' r='420' fill='#BFE0FF' opacity='0.55' filter='url(#soft)'/>`"
+   },
+   {
+    "type": "penny",
+    "x": 480,
+    "y": 1150,
+    "r": 320,
+    "mood": "shocked",
+    "armL": -150,
+    "armR": -40,
+    "sweat": 0,
+    "lines": true,
+    "look": [
+     0.8,
+     0
+    ]
+   },
+   {
+    "type": "tag",
+    "x": 1330,
+    "y": 590,
+    "label": "$9,414",
+    "color": "#E5202B",
+    "rot": -6,
+    "s": 1.15,
+    "sub": "SOLD FRIDAY"
+   },
+   {
+    "type": "arrow",
+    "x1": 1150,
+    "y1": 700,
+    "x2": 1150,
+    "y2": 790,
+    "color": "#11A866",
+    "w": 40,
+    "bend": 0.5
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)' transform='translate(1080 870) rotate(4)'><rect x='-200' y='-70' width='400' height='140' rx='30' fill='#E5202B' stroke='#fff' stroke-width='12'/><text y='35' text-anchor='middle' font-size='100' fill='#fff'>SELL</text></g>"
+   },
+   {
+    "type": "text",
+    "x": 1250,
+    "y": 230,
+    "size": 150,
+    "lines": [
+     [
+      [
+       "SOLD",
+       "w"
+      ],
+      [
+       "TOO",
+       "y"
+      ]
+     ],
+     [
+      [
+       "SOON?",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.12
+   }
+  ]
+ },
+ "ep15_crash_erased_C": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 700,
+    "y": 560,
+    "c1": "#FF4FB8",
+    "c2": "#C3127A"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><rect x='330' y='250' width='500' height='800' rx='60' fill='#1E2236' stroke='#fff' stroke-width='14'/><rect x='365' y='300' width='430' height='700' rx='34' fill='#0E1628'/></g>"
+   },
+   {
+    "type": "chart",
+    "x": 395,
+    "y": 520,
+    "w": 370,
+    "h": 300,
+    "pts": [
+     [
+      0,
+      0.85
+     ],
+     [
+      0.35,
+      0.05
+     ],
+     [
+      0.6,
+      0.55
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "color": "#22D38A",
+    "sw": 18
+   },
+   {
+    "type": "raw",
+    "svg": "<text x='580' y='420' text-anchor='middle' font-size='92' fill='#fff' font-family='P'>$10,006</text>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><g transform='translate(480 930) scale(1 0.8)'><circle r='40' fill='url(#coin)' stroke='#7a4a08' stroke-width='5'/><circle r='27' fill='none' stroke='#FFF2A8' stroke-width='3.5'/><text y='14' text-anchor='middle' font-size='40' fill='#B7791F'>$</text></g><g transform='translate(580 904) scale(1 0.8)'><circle r='40' fill='url(#coin)' stroke='#7a4a08' stroke-width='5'/><circle r='27' fill='none' stroke='#FFF2A8' stroke-width='3.5'/><text y='14' text-anchor='middle' font-size='40' fill='#B7791F'>$</text></g><g transform='translate(680 930) scale(1 0.8)'><circle r='40' fill='url(#coin)' stroke='#7a4a08' stroke-width='5'/><circle r='27' fill='none' stroke='#FFF2A8' stroke-width='3.5'/><text y='14' text-anchor='middle' font-size='40' fill='#B7791F'>$</text></g></g>"
+   },
+   {
+    "type": "js",
+    "code": "`<g filter='url(#sticker)'>${CAST.mia({adult:true,x:1400,y:2060,h:1900,mood:'shocked',t:.3,look:[-1,0],armL:150,armR:-30})}</g>`"
+   },
+   {
+    "type": "text",
+    "x": 1000,
+    "y": 190,
+    "size": 140,
+    "lines": [
+     [
+      [
+       "THE",
+       "w"
+      ],
+      [
+       "$592",
+       "g"
+      ],
+      [
+       "GAP",
+       "y"
+      ]
+     ]
+    ]
+   }
+  ]
  }
 }
