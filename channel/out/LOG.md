@@ -23,3 +23,5 @@
 - 2026-11-28: ep13 retitled "Your Groceries Cost 32% More. Why?" -> "Why Are Groceries So Expensive? (Up 32% Since 2020)" (1 view in 4 days; search-phrased title).
 - 2026-11-29 3 PM ET: SHORT "The Janitor Who Left $2 Million #shorts" (44 s, from story #3, Timeline Tower + mop bucket, links Ug5gOlHXzH0) https://youtu.be/8ZOjtvS6PBE
 - 2026-11-30 1 PM ET: SHORT "Your $1,000 Cyber Monday Cart Could Cost $1,577 #shorts" (41 s, seasonal; Price Tag That Grows + payoff race; Fed G.19 22.36% APR) https://youtu.be/QmaOH-yVyz8
+- 2026-12-01 12 PM ET: LONG "Who Lost Money When the 6% Crash Vanished?" (8:17, newsroom/Gold Desk, odometer wallets + receipt + stopwatch dot strip; first video under LEARNINGS 0d fast-news rule) https://youtu.be/mtRvuAmiDbA
+- 2026-12-01 3 PM ET: SHORT "Sold Friday? You Missed 75% of the Comeback #shorts" (38 s, Comeback Jar) https://youtu.be/Xv2iuvRgnEk

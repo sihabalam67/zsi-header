@@ -57,6 +57,8 @@ https://claude.ai/artifact/QpErtvBZgo9XZvtmFaG4Hp
 | Sun Nov 29 | Story | 12 PM: The Poorest Man in Town Left $2 Million. How? | https://youtu.be/Ug5gOlHXzH0 |
 | Sun Nov 29 | Short | 3 PM: The Janitor Who Left $2 Million | https://youtu.be/8ZOjtvS6PBE |
 | Mon Nov 30 | Short | 1 PM: Your $1,000 Cyber Monday Cart Could Cost $1,577 | https://youtu.be/QmaOH-yVyz8 |
+| Tue Dec 1 | Long | 12 PM: Who Lost Money When the 6% Crash Vanished? | https://youtu.be/mtRvuAmiDbA |
+| Tue Dec 1 | Short | 3 PM: Sold Friday? You Missed 75% of the Comeback | https://youtu.be/Xv2iuvRgnEk |
 
 Next: week 3 (Fri Nov 13 to Wed Nov 18) is made automatically on Thu Nov 5: ep06 "How banks create money out of
 thin air" plus one trending topic. WEEK1.md and WEEK2.md are the original plans and are out of date.
