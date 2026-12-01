@@ -24,7 +24,7 @@
   "personal finance"
  ],
  "categoryId": 27,
- "thumbnail": "channel/out/thumbs/ep14_nvidia_401k_A.jpg",
+ "thumbnail": "channel/out/thumbs/ep14_nvidia_401k_B.jpg",
  "captions": "channel/out/ep14_nvidia_401k.en.srt",
  "privacy": "private",
  "madeForKids": false,
@@ -35,5 +35,5 @@
   "B": "channel/out/thumbs/ep14_nvidia_401k_B.jpg",
   "C": "channel/out/thumbs/ep14_nvidia_401k_C.jpg"
  },
- "thumb_live": "channel/out/thumbs/ep14_nvidia_401k_A.jpg"
+ "thumb_live": "channel/out/thumbs/ep14_nvidia_401k_B.jpg"
 }

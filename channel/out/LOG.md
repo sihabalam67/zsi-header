@@ -25,3 +25,4 @@
 - 2026-11-30 1 PM ET: SHORT "Your $1,000 Cyber Monday Cart Could Cost $1,577 #shorts" (41 s, seasonal; Price Tag That Grows + payoff race; Fed G.19 22.36% APR) https://youtu.be/QmaOH-yVyz8
 - 2026-12-01 12 PM ET: LONG "Who Lost Money When the 6% Crash Vanished?" (8:17, newsroom/Gold Desk, odometer wallets + receipt + stopwatch dot strip; first video under LEARNINGS 0d fast-news rule) https://youtu.be/mtRvuAmiDbA
 - 2026-12-01 3 PM ET: SHORT "Sold Friday? You Missed 75% of the Comeback #shorts" (38 s, Comeback Jar) https://youtu.be/Xv2iuvRgnEk
+- 2026-12-01: ep14 thumbnail A -> B ("$6 OF $100", coin grid) after 14 views in 4 days (rule: fix after 3 days). Check views/day vs Nov 28-30.
