@@ -1,0 +1,1324 @@
+1
+00:00:00,550 --> 00:00:01,610
+The crash is gone.
+
+2
+00:00:02,155 --> 00:00:03,195
+Ten days ago,
+
+3
+00:00:03,175 --> 00:00:05,375
+the stock market fell almost 6%
+
+4
+00:00:05,175 --> 00:00:06,215
+in three days.
+
+5
+00:00:06,555 --> 00:00:08,535
+Today it closed higher than before
+
+6
+00:00:08,335 --> 00:00:09,355
+the fall started.
+
+7
+00:00:09,879 --> 00:00:11,485
+Two people had the same ten
+
+8
+00:00:11,285 --> 00:00:12,979
+thousand dollars in the same index
+
+9
+00:00:12,779 --> 00:00:13,359
+fund.
+
+10
+00:00:13,739 --> 00:00:14,899
+Both watched it fall.
+
+11
+00:00:15,482 --> 00:00:16,862
+One sold on the worst day
+
+12
+00:00:16,662 --> 00:00:17,642
+and locked in the loss.
+
+13
+00:00:17,962 --> 00:00:18,762
+The other did nothing,
+
+14
+00:00:18,562 --> 00:00:19,582
+and is back to even.
+
+15
+00:00:20,118 --> 00:00:21,138
+Explained simply:
+
+16
+00:00:20,938 --> 00:00:22,798
+how it came back so fast,
+
+17
+00:00:22,878 --> 00:00:24,198
+who still lost money anyway,
+
+18
+00:00:24,418 --> 00:00:26,438
+and a warning from September 2008
+
+19
+00:00:26,238 --> 00:00:27,638
+that keeps all of this honest.
+
+20
+00:00:29,083 --> 00:00:30,323
+Meet Alex and Sam.
+
+21
+00:00:30,723 --> 00:00:31,403
+They're made up,
+
+22
+00:00:31,443 --> 00:00:32,723
+but every number is real.
+
+23
+00:00:33,303 --> 00:00:33,763
+On Tuesday,
+
+24
+00:00:33,803 --> 00:00:35,083
+November 17th,
+
+25
+00:00:35,003 --> 00:00:36,763
+each had ten thousand dollars in
+
+26
+00:00:36,563 --> 00:00:38,823
+an S&P 500 index fund.
+
+27
+00:00:39,645 --> 00:00:40,225
+Wednesday,
+
+28
+00:00:40,285 --> 00:00:41,025
+a tiny dip.
+
+29
+00:00:41,525 --> 00:00:41,725
+Thursday,
+
+30
+00:00:41,805 --> 00:00:42,785
+down 2%.
+
+31
+00:00:42,585 --> 00:00:43,625
+Then Friday,
+
+32
+00:00:43,825 --> 00:00:44,845
+November 20th,
+
+33
+00:00:44,645 --> 00:00:45,805
+the worst day of the fall.
+
+34
+00:00:46,381 --> 00:00:47,141
+By Friday's close,
+
+35
+00:00:47,401 --> 00:00:48,941
+both wallets showed $9,414.
+
+36
+00:00:49,941 --> 00:00:52,221
+That's $586 gone in three trading
+
+37
+00:00:52,021 --> 00:00:52,501
+days.
+
+38
+00:00:53,073 --> 00:00:54,773
+Alex couldn't take it anymore and
+
+39
+00:00:54,573 --> 00:00:55,193
+hit sell.
+
+40
+00:00:55,413 --> 00:00:56,953
+Sam didn't even open the app.
+
+41
+00:00:57,363 --> 00:00:58,663
+Now jump to today,
+
+42
+00:00:58,823 --> 00:00:59,223
+Monday,
+
+43
+00:00:59,463 --> 00:01:00,503
+November 30th.
+
+44
+00:01:00,703 --> 00:01:02,703
+Sam's fund is worth $10,006.
+
+45
+00:01:03,283 --> 00:01:04,143
+Back to even,
+
+46
+00:01:03,943 --> 00:01:05,123
+plus a few dollars.
+
+47
+00:01:05,781 --> 00:01:07,261
+Alex still has $9,414.
+
+48
+00:01:08,361 --> 00:01:08,901
+Same fund,
+
+49
+00:01:09,061 --> 00:01:09,661
+same week,
+
+50
+00:01:09,801 --> 00:01:10,341
+one button.
+
+51
+00:01:10,521 --> 00:01:11,181
+If this is useful,
+
+52
+00:01:11,341 --> 00:01:11,761
+subscribe.
+
+53
+00:01:12,361 --> 00:01:13,461
+Every week we turn the market
+
+54
+00:01:13,261 --> 00:01:14,501
+news into your money.
+
+55
+00:01:15,750 --> 00:01:17,370
+Here's what those three days looked
+
+56
+00:01:17,170 --> 00:01:17,650
+like.
+
+57
+00:01:18,030 --> 00:01:21,710
+The S&P 500 closed at 7,341
+
+58
+00:01:21,510 --> 00:01:23,430
+on November 17th,
+
+59
+00:01:23,230 --> 00:01:25,970
+and 6,910 on the 20th.
+
+60
+00:01:26,030 --> 00:01:27,670
+Down 5.9%.
+
+61
+00:01:28,488 --> 00:01:29,308
+The Nasdaq,
+
+62
+00:01:29,448 --> 00:01:30,328
+full of tech companies,
+
+63
+00:01:30,528 --> 00:01:31,108
+fell harder:
+
+64
+00:01:30,908 --> 00:01:33,028
+7.4% in just two days.
+
+65
+00:01:33,603 --> 00:01:35,303
+And Wall Street's fear gauge,
+
+66
+00:01:35,343 --> 00:01:36,563
+the VIX,
+
+67
+00:01:36,363 --> 00:01:39,283
+closed at 35.89 that Friday.
+
+68
+00:01:39,783 --> 00:01:41,783
+It measures how wild investors expect
+
+69
+00:01:41,583 --> 00:01:43,283
+prices to swing over the next
+
+70
+00:01:43,083 --> 00:01:43,563
+month.
+
+71
+00:01:43,983 --> 00:01:45,543
+On calm days it often sits
+
+72
+00:01:45,343 --> 00:01:45,963
+in the teens.
+
+73
+00:01:46,726 --> 00:01:48,306
+If you checked your account that
+
+74
+00:01:48,106 --> 00:01:48,926
+Friday night,
+
+75
+00:01:49,046 --> 00:01:50,286
+it felt like the start of
+
+76
+00:01:50,086 --> 00:01:51,046
+something much bigger.
+
+77
+00:01:52,450 --> 00:01:53,710
+Then came the comeback.
+
+78
+00:01:54,070 --> 00:01:55,590
+Here's every trading day since.
+
+79
+00:01:56,183 --> 00:01:56,803
+Monday,
+
+80
+00:01:56,723 --> 00:01:57,943
+November 23rd:
+
+81
+00:01:57,823 --> 00:02:00,083
+up 4.7% in a single day.
+
+82
+00:01:59,883 --> 00:02:03,443
+Nvidia alone jumped 31.5% that day.
+
+83
+00:02:04,092 --> 00:02:05,832
+Then two small down days,
+
+84
+00:02:05,952 --> 00:02:07,672
+a short trading day after Thanksgiving
+
+85
+00:02:08,252 --> 00:02:10,432
+that still added 1.6%,
+
+86
+00:02:10,232 --> 00:02:11,112
+and today,
+
+87
+00:02:10,912 --> 00:02:13,832
+another 0.65%.
+
+88
+00:02:14,219 --> 00:02:15,339
+Here's the part that stings.
+
+89
+00:02:15,559 --> 00:02:17,339
+About 75% of the whole comeback
+
+90
+00:02:17,139 --> 00:02:18,739
+came on that one Monday,
+
+91
+00:02:18,859 --> 00:02:20,639
+the very first trading day after
+
+92
+00:02:20,439 --> 00:02:21,119
+the bottom.
+
+93
+00:02:21,596 --> 00:02:23,236
+So anyone who sold on Friday
+
+94
+00:02:23,036 --> 00:02:24,856
+afternoon missed most of the rebound
+
+95
+00:02:24,656 --> 00:02:26,136
+before they had a chance to
+
+96
+00:02:25,936 --> 00:02:26,836
+change their mind.
+
+97
+00:02:27,316 --> 00:02:28,756
+The Nasdaq told the same story:
+
+98
+00:02:29,116 --> 00:02:31,196
+today it closed at 24,479,
+
+99
+00:02:30,996 --> 00:02:33,436
+above where its two-day fall began.
+
+100
+00:02:34,917 --> 00:02:36,437
+Let's print Alex's receipt.
+
+101
+00:02:37,075 --> 00:02:39,235
+Fund value on November 17th:
+
+102
+00:02:39,215 --> 00:02:39,915
+ten thousand dollars.
+
+103
+00:02:40,695 --> 00:02:42,975
+Sold on the 20th for $9,414.
+
+104
+00:02:43,835 --> 00:02:44,235
+Loss:
+
+105
+00:02:44,495 --> 00:02:45,195
+$586.
+
+106
+00:02:46,055 --> 00:02:46,955
+Before the sale,
+
+107
+00:02:47,095 --> 00:02:48,695
+that loss was only on paper.
+
+108
+00:02:49,315 --> 00:02:50,115
+Selling made it real.
+
+109
+00:02:50,712 --> 00:02:52,132
+To buy back the same piece
+
+110
+00:02:51,932 --> 00:02:53,432
+of the fund at today's close,
+
+111
+00:02:53,732 --> 00:02:55,532
+Alex would need $10,006.
+
+112
+00:02:56,112 --> 00:02:58,912
+That's $592 more than Alex has.
+
+113
+00:02:59,567 --> 00:03:00,887
+And what if Alex panicked,
+
+114
+00:03:01,127 --> 00:03:02,387
+then bought back at the very
+
+115
+00:03:02,187 --> 00:03:02,967
+next close,
+
+116
+00:03:02,767 --> 00:03:03,847
+on Monday?
+
+117
+00:03:04,447 --> 00:03:04,987
+Even then,
+
+118
+00:03:05,007 --> 00:03:07,427
+the same money buys 4.5% fewer
+
+119
+00:03:07,227 --> 00:03:07,727
+shares.
+
+120
+00:03:08,227 --> 00:03:08,427
+Today,
+
+121
+00:03:08,487 --> 00:03:11,007
+Alex would be about $452 behind
+
+122
+00:03:10,807 --> 00:03:11,347
+Sam.
+
+123
+00:03:11,943 --> 00:03:13,483
+These numbers leave out fees,
+
+124
+00:03:13,603 --> 00:03:14,483
+taxes and dividends.
+
+125
+00:03:15,463 --> 00:03:16,983
+Inside a 401(k),
+
+126
+00:03:16,783 --> 00:03:18,523
+selling doesn't trigger a tax bill,
+
+127
+00:03:18,703 --> 00:03:20,103
+but it still locks in the
+
+128
+00:03:19,903 --> 00:03:20,303
+price.
+
+129
+00:03:21,917 --> 00:03:23,077
+Before we judge Alex,
+
+130
+00:03:23,317 --> 00:03:24,157
+let's be fair.
+
+131
+00:03:24,657 --> 00:03:25,657
+On that Friday night,
+
+132
+00:03:25,757 --> 00:03:27,297
+selling felt like the smart move.
+
+133
+00:03:27,961 --> 00:03:29,441
+The app showed a red number.
+
+134
+00:03:29,741 --> 00:03:30,921
+The headlines said plunge.
+
+135
+00:03:31,641 --> 00:03:32,801
+Every refresh looked worse.
+
+136
+00:03:33,261 --> 00:03:34,801
+Hitting sell makes that feeling stop,
+
+137
+00:03:34,601 --> 00:03:35,461
+instantly.
+
+138
+00:03:36,226 --> 00:03:38,006
+People who study money and behavior
+
+139
+00:03:37,806 --> 00:03:39,326
+have found that a loss hurts
+
+140
+00:03:39,126 --> 00:03:40,306
+more than a gain of the
+
+141
+00:03:40,106 --> 00:03:41,366
+same size feels good.
+
+142
+00:03:41,786 --> 00:03:43,226
+So the relief of selling shows
+
+143
+00:03:43,026 --> 00:03:43,886
+up right away.
+
+144
+00:03:44,394 --> 00:03:45,574
+The cost shows up later,
+
+145
+00:03:45,654 --> 00:03:45,994
+quietly,
+
+146
+00:03:46,254 --> 00:03:47,474
+on a day you're not watching.
+
+147
+00:03:47,654 --> 00:03:48,574
+Like that one Monday.
+
+148
+00:03:49,118 --> 00:03:50,498
+That's why a lot of long-term
+
+149
+00:03:50,298 --> 00:03:51,818
+investors write their rules on a
+
+150
+00:03:51,618 --> 00:03:52,378
+calm day,
+
+151
+00:03:52,178 --> 00:03:54,078
+before the scary week ever comes.
+
+152
+00:03:55,450 --> 00:03:56,730
+Now the honest part.
+
+153
+00:03:57,010 --> 00:03:57,710
+'Did nothing,
+
+154
+00:03:57,510 --> 00:03:59,450
+back to even' isn't the whole
+
+155
+00:03:59,250 --> 00:03:59,850
+story.
+
+156
+00:04:00,230 --> 00:04:01,810
+Some people who sat still are
+
+157
+00:04:01,610 --> 00:04:02,290
+still down.
+
+158
+00:04:02,963 --> 00:04:03,523
+One:
+
+159
+00:04:03,703 --> 00:04:05,003
+anyone who bought at the record.
+
+160
+00:04:05,423 --> 00:04:06,443
+On October 6th,
+
+161
+00:04:06,243 --> 00:04:09,183
+the S&P 500 closed at 7,819.
+
+162
+00:04:09,783 --> 00:04:11,043
+Even after this comeback,
+
+163
+00:04:11,243 --> 00:04:13,223
+it's still 6.1% below that.
+
+164
+00:04:13,876 --> 00:04:14,416
+Two:
+
+165
+00:04:14,656 --> 00:04:15,516
+Nvidia owners.
+
+166
+00:04:16,256 --> 00:04:18,556
+Even after that 31.5% jump,
+
+167
+00:04:18,716 --> 00:04:21,976
+it closed today at $152.55.
+
+168
+00:04:22,436 --> 00:04:24,976
+That's still 36% below its October
+
+169
+00:04:24,776 --> 00:04:25,316
+high.
+
+170
+00:04:25,958 --> 00:04:26,418
+Three:
+
+171
+00:04:26,638 --> 00:04:27,898
+anyone who needed the cash that
+
+172
+00:04:27,698 --> 00:04:28,098
+week,
+
+173
+00:04:28,178 --> 00:04:28,598
+for rent,
+
+174
+00:04:28,698 --> 00:04:29,298
+a down payment,
+
+175
+00:04:29,398 --> 00:04:29,898
+or a bill.
+
+176
+00:04:30,138 --> 00:04:30,958
+They didn't get to wait.
+
+177
+00:04:31,278 --> 00:04:32,218
+That's not a mistake.
+
+178
+00:04:32,458 --> 00:04:33,978
+It's why the timeline matters more
+
+179
+00:04:33,778 --> 00:04:34,458
+than the headline.
+
+180
+00:04:35,167 --> 00:04:36,647
+So the winners of this round
+
+181
+00:04:36,447 --> 00:04:38,007
+weren't the bravest people.
+
+182
+00:04:38,347 --> 00:04:39,807
+They were the people who didn't
+
+183
+00:04:39,607 --> 00:04:40,727
+need to do anything.
+
+184
+00:04:42,117 --> 00:04:43,977
+Here's how fast the fear left.
+
+185
+00:04:44,537 --> 00:04:47,457
+The VIX went from 35.89 on
+
+186
+00:04:47,257 --> 00:04:50,817
+November 20th to 21.96 at today's
+
+187
+00:04:50,617 --> 00:04:51,037
+close.
+
+188
+00:04:51,557 --> 00:04:54,117
+Down about 39% in ten days.
+
+189
+00:04:54,852 --> 00:04:55,372
+Remember,
+
+190
+00:04:55,572 --> 00:04:57,112
+it doesn't say which way stocks
+
+191
+00:04:56,912 --> 00:04:57,792
+go next.
+
+192
+00:04:58,232 --> 00:05:00,112
+It only measures how bumpy investors
+
+193
+00:04:59,912 --> 00:05:01,212
+expect the ride to be.
+
+194
+00:05:01,672 --> 00:05:02,272
+Right now,
+
+195
+00:05:02,392 --> 00:05:03,652
+they expect a calmer one.
+
+196
+00:05:04,159 --> 00:05:05,459
+But calm can change in a
+
+197
+00:05:05,259 --> 00:05:05,659
+day.
+
+198
+00:05:05,959 --> 00:05:07,399
+Which raises the real question:
+
+199
+00:05:07,659 --> 00:05:09,219
+are comebacks this fast normal?
+
+200
+00:05:10,650 --> 00:05:12,770
+I checked every time since 1950
+
+201
+00:05:12,570 --> 00:05:15,270
+that the S&P 500 fell 5%
+
+202
+00:05:15,070 --> 00:05:16,930
+or more within three trading days.
+
+203
+00:05:17,510 --> 00:05:18,450
+Including this one,
+
+204
+00:05:18,630 --> 00:05:19,890
+that's 34 fast drops.
+
+205
+00:05:20,330 --> 00:05:20,930
+Watch them land.
+
+206
+00:05:21,560 --> 00:05:23,200
+Then I timed how long each
+
+207
+00:05:23,000 --> 00:05:24,360
+one took to get back to
+
+208
+00:05:24,160 --> 00:05:24,840
+where it started.
+
+209
+00:05:25,440 --> 00:05:27,100
+This one took 13 days.
+
+210
+00:05:27,718 --> 00:05:29,298
+Only 2 of the 33 earlier
+
+211
+00:05:29,098 --> 00:05:30,458
+drops came back faster.
+
+212
+00:05:30,618 --> 00:05:31,958
+The middle case took about 93
+
+213
+00:05:31,758 --> 00:05:32,398
+days,
+
+214
+00:05:32,458 --> 00:05:33,398
+roughly three months.
+
+215
+00:05:33,965 --> 00:05:35,365
+8 were back within a month.
+
+216
+00:05:35,505 --> 00:05:36,825
+But 4 took more than a
+
+217
+00:05:36,625 --> 00:05:37,045
+year:
+
+218
+00:05:36,845 --> 00:05:37,985
+after 1973,
+
+219
+00:05:38,545 --> 00:05:39,065
+1987,
+
+220
+00:05:39,585 --> 00:05:41,205
+2001 and 2008.
+
+221
+00:05:41,585 --> 00:05:43,085
+The one that started in 2001
+
+222
+00:05:42,885 --> 00:05:44,445
+took more than 5 years.
+
+223
+00:05:45,094 --> 00:05:46,734
+And the fastest comeback of all,
+
+224
+00:05:46,774 --> 00:05:47,714
+just 7 days,
+
+225
+00:05:47,774 --> 00:05:49,554
+happened in September 2008.
+
+226
+00:05:49,774 --> 00:05:50,794
+Keep that one in mind.
+
+227
+00:05:51,383 --> 00:05:52,443
+These are prices only,
+
+228
+00:05:52,243 --> 00:05:53,303
+before dividends,
+
+229
+00:05:53,103 --> 00:05:54,963
+and the past doesn't predict the
+
+230
+00:05:54,763 --> 00:05:55,423
+next drop.
+
+231
+00:05:56,683 --> 00:05:57,983
+Which brings me to the warning
+
+232
+00:05:57,783 --> 00:05:58,663
+I promised.
+
+233
+00:05:58,883 --> 00:06:00,043
+September 2008.
+
+234
+00:06:00,858 --> 00:06:02,418
+On September 17th,
+
+235
+00:06:02,298 --> 00:06:03,158
+2008,
+
+236
+00:06:03,398 --> 00:06:06,378
+the S&P 500 closed 7.6% below
+
+237
+00:06:06,178 --> 00:06:07,778
+where it was three trading days
+
+238
+00:06:07,578 --> 00:06:08,078
+before.
+
+239
+00:06:08,678 --> 00:06:09,398
+Two days later,
+
+240
+00:06:09,198 --> 00:06:10,518
+it was all the way back.
+
+241
+00:06:10,698 --> 00:06:11,838
+A super-fast comeback,
+
+242
+00:06:11,638 --> 00:06:12,898
+just like this one.
+
+243
+00:06:13,589 --> 00:06:14,909
+Then it started falling again,
+
+244
+00:06:14,709 --> 00:06:15,869
+and kept falling,
+
+245
+00:06:15,669 --> 00:06:16,429
+on and off,
+
+246
+00:06:16,229 --> 00:06:17,289
+for almost six months.
+
+247
+00:06:17,609 --> 00:06:19,149
+From that September 19th close to
+
+248
+00:06:18,949 --> 00:06:19,849
+March 2009,
+
+249
+00:06:19,929 --> 00:06:21,469
+it lost 46%.
+
+250
+00:06:22,155 --> 00:06:23,255
+It didn't get back to that
+
+251
+00:06:23,055 --> 00:06:24,795
+level until December 2010.
+
+252
+00:06:25,464 --> 00:06:27,004
+So a fast comeback is good
+
+253
+00:06:26,804 --> 00:06:27,284
+news.
+
+254
+00:06:27,584 --> 00:06:28,624
+It is not a promise.
+
+255
+00:06:28,904 --> 00:06:30,424
+Nobody knows which kind this one
+
+256
+00:06:30,224 --> 00:06:30,644
+is,
+
+257
+00:06:30,724 --> 00:06:31,464
+including me.
+
+258
+00:06:32,783 --> 00:06:34,763
+One more thing about doing nothing.
+
+259
+00:06:35,203 --> 00:06:36,103
+For a lot of people,
+
+260
+00:06:36,123 --> 00:06:37,683
+nothing isn't really nothing.
+
+261
+00:06:38,333 --> 00:06:40,253
+If you have a 401(k),
+
+262
+00:06:40,053 --> 00:06:41,513
+money goes in from every paycheck,
+
+263
+00:06:41,853 --> 00:06:42,353
+automatically.
+
+264
+00:06:43,093 --> 00:06:43,833
+For some people,
+
+265
+00:06:43,873 --> 00:06:45,393
+a deposit landed right on the
+
+266
+00:06:45,193 --> 00:06:45,873
+worst day.
+
+267
+00:06:46,421 --> 00:06:48,561
+Say 500 dollars went in at
+
+268
+00:06:48,361 --> 00:06:49,121
+Friday's close,
+
+269
+00:06:48,921 --> 00:06:50,361
+November 20th.
+
+270
+00:06:50,541 --> 00:06:52,601
+It bought about 6.2% more of
+
+271
+00:06:52,401 --> 00:06:53,954
+the fund than the same 500
+
+272
+00:06:53,754 --> 00:06:55,201
+dollars three days earlier.
+
+273
+00:06:55,761 --> 00:06:56,161
+Today,
+
+274
+00:06:56,241 --> 00:06:58,641
+that one deposit is worth $531.
+
+275
+00:06:59,161 --> 00:07:00,781
+The scariest day of the month
+
+276
+00:07:00,581 --> 00:07:02,121
+was also its lowest price.
+
+277
+00:07:02,795 --> 00:07:04,455
+Not because anyone timed it.
+
+278
+00:07:04,595 --> 00:07:06,255
+Because the plan kept running while
+
+279
+00:07:06,055 --> 00:07:06,935
+the news was loud.
+
+280
+00:07:07,235 --> 00:07:07,975
+And to be fair,
+
+281
+00:07:08,015 --> 00:07:08,935
+it cuts both ways:
+
+282
+00:07:08,735 --> 00:07:10,295
+if prices had kept falling,
+
+283
+00:07:10,095 --> 00:07:11,735
+that deposit would be down too.
+
+284
+00:07:13,150 --> 00:07:14,630
+So before you ever hit sell
+
+285
+00:07:14,430 --> 00:07:15,430
+in a scary week,
+
+286
+00:07:15,510 --> 00:07:17,270
+here are three questions worth asking.
+
+287
+00:07:17,530 --> 00:07:18,210
+Not advice.
+
+288
+00:07:18,550 --> 00:07:19,270
+Just questions.
+
+289
+00:07:20,142 --> 00:07:20,622
+One:
+
+290
+00:07:20,882 --> 00:07:22,422
+when will I actually spend this
+
+291
+00:07:22,222 --> 00:07:22,682
+money?
+
+292
+00:07:22,862 --> 00:07:23,902
+If that's years away,
+
+293
+00:07:24,002 --> 00:07:25,782
+this week's price may matter less
+
+294
+00:07:25,582 --> 00:07:26,282
+than it feels.
+
+295
+00:07:27,001 --> 00:07:27,461
+Two:
+
+296
+00:07:27,801 --> 00:07:29,381
+am I following a plan I
+
+297
+00:07:29,181 --> 00:07:30,321
+made when I was calm,
+
+298
+00:07:30,801 --> 00:07:32,061
+or a feeling I have right
+
+299
+00:07:31,861 --> 00:07:32,341
+now?
+
+300
+00:07:32,958 --> 00:07:33,438
+Three:
+
+301
+00:07:33,618 --> 00:07:34,238
+if I sell,
+
+302
+00:07:34,378 --> 00:07:35,678
+when exactly would I buy back?
+
+303
+00:07:35,938 --> 00:07:37,238
+Alex had no answer to that
+
+304
+00:07:37,038 --> 00:07:37,438
+one,
+
+305
+00:07:37,458 --> 00:07:38,478
+and that's how a loss on
+
+306
+00:07:38,278 --> 00:07:39,578
+paper became a real one.
+
+307
+00:07:39,638 --> 00:07:40,598
+For your own situation,
+
+308
+00:07:40,878 --> 00:07:42,878
+a licensed financial professional can help.
+
+309
+00:07:44,217 --> 00:07:44,857
+Quick recap.
+
+310
+00:07:45,337 --> 00:07:48,097
+The S&P 500 fell 5.9% in
+
+311
+00:07:47,897 --> 00:07:48,517
+three days,
+
+312
+00:07:48,677 --> 00:07:49,937
+then came all the way back
+
+313
+00:07:49,737 --> 00:07:50,697
+in 13 days,
+
+314
+00:07:50,777 --> 00:07:52,157
+with about three quarters of the
+
+315
+00:07:51,957 --> 00:07:52,937
+comeback on one Monday.
+
+316
+00:07:53,477 --> 00:07:54,917
+Selling at the bottom locked in
+
+317
+00:07:54,717 --> 00:07:57,130
+a $586 loss on ten thousand
+
+318
+00:07:56,930 --> 00:07:57,297
+dollars.
+
+319
+00:07:57,697 --> 00:07:59,397
+Doing nothing got back to even.
+
+320
+00:07:59,597 --> 00:08:01,977
+But the index is still 6.1%
+
+321
+00:08:01,777 --> 00:08:03,217
+below its October record.
+
+322
+00:08:03,779 --> 00:08:04,179
+So,
+
+323
+00:08:04,259 --> 00:08:05,299
+one word in the comments:
+
+324
+00:08:05,439 --> 00:08:06,419
+in that scary week,
+
+325
+00:08:06,439 --> 00:08:07,019
+did you sell,
+
+326
+00:08:07,099 --> 00:08:07,559
+buy,
+
+327
+00:08:07,359 --> 00:08:08,279
+or do nothing?
+
+328
+00:08:08,818 --> 00:08:10,558
+Subscribe for next week's market news,
+
+329
+00:08:10,898 --> 00:08:11,858
+turned into your money.
+
+330
+00:08:12,438 --> 00:08:13,838
+Everything here is education only,
+
+331
+00:08:13,958 --> 00:08:15,238
+not financial advice.
+
