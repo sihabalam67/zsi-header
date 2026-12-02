@@ -187,3 +187,19 @@ files in channel/research/competitors/transcripts/.
   split ×0.55/×0.05/×0.10 468x); two-character dialogue skits (dad/son "How the rich transfer houses" 731x, "I'm 18 and
   want to buy a car" 234x); an animated parable with simple characters ("Ducky explains taxes" 251x). All three are
   things we can make: our cloned character voices can do the dialogue skits.
+
+### Rule 0f (Dec 2, 2026): Facebook + Instagram (owner's Apify account 2, Sep-Dec 2026; small samples)
+Facebook: 678 posts from 33 US money Pages (Dave Ramsey, Penny Hoarder, Money Guy, Clever Girl Finance, NerdWallet...).
+- **Reels beat everything else:** engagement per 1,000 followers: Reels **0.31**, photo/text 0.13, regular video 0.07,
+  link posts 0.05. Median views: Reels **12,302** vs regular videos 1,072. Keep posting Reels only; never link posts.
+- Top Facebook Reels (views ÷ the page's median): generational / "X vs Y" comparison ("Boomer vs GenZ" 475,528 views, 22.8x),
+  call-in moments with one shocking number (Ramsey "This caller just won the lottery" 669,747, 25.2x; "1 million in
+  checking??" 15.4x), and relatable feelings about money (Clever Girl Finance, 1.4-2.1x).
+- Days are nearly flat (Sat 1.18 best, Tue 0.70 worst). Hours of the top 50 (ET): **9 PM (8)**, 12 PM (5), 3 PM (5).
+Instagram: 179 Reels from 8 accounts (mostly Humphrey Yang, Minority Mindset, The Financial Diet). No follower counts,
+so score = plays ÷ the account's median.
+- **"Milestones / tiers of wealth" is the repeat winner:** "Once you hit 250k…" 579,236 (7.6x), "After you hit $100,000…
+  the Crossover point" 491,835 (6.4x), "The 4 Tiers of Wealth in 2026" 2.3x, "$5M milestone" 2.3x.
+- Top 40 length **68 s** vs 60 s for the rest; best hours (ET) **2 PM (9 of 40)**, 7 PM (6); days flat.
+- Captions end with a question ("Do you agree or disagree? Let me know"), so meta_post.py now adds the launch question.
+Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Shorts; allow 60-80 s versions for Reels.
