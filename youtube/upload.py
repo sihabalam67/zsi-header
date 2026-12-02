@@ -85,6 +85,8 @@ def upload(m):
             print(f'  uploading {st.progress() * 100:.0f}%', flush=True)
     vid = resp['id']
     print('uploaded: https://youtu.be/' + vid)
+    # videos.list never returns this field; the insert/update response is the only place to confirm it
+    print('  containsSyntheticMedia:', resp.get('status', {}).get('containsSyntheticMedia'))
     if m.get('thumbnail'):
         try:
             yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(path(m['thumbnail']))).execute()
