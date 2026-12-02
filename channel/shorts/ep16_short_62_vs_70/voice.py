@@ -44,6 +44,7 @@ for i, ln in enumerate(LINES):
     p = os.path.join(HERE, 'vo', f'{i}.npy')
     a = np.load(p) if os.path.exists(p) else E.speak(toks, exag=0.7 if drama else None)
     np.save(p, a)
+    a = E.voice_post(a)  # cloned-voice pacing (no-op for other engines)
     words, cov = E.align(toks, E.word_times(a), len(a) / E.SR)
     out.append(dict(text=' '.join(dd for dd, _ in toks), start=t, dur=len(a) / E.SR,
                     words=[dict(w=x['w'], s=t + x['s'], e=t + x['e']) for x in words]))
