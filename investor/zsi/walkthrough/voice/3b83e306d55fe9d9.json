@@ -1,0 +1,53 @@
+{
+"text": "Back to the Overview, to put it all together.",
+"spoken": "Back to the Overview, to put it all together.",
+"dur": 2.6212471655328797,
+"coverage": 1.0,
+"words": [
+{
+"w": "Back",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "to",
+"s": 0.16,
+"e": 0.36
+},
+{
+"w": "the",
+"s": 0.36,
+"e": 0.46
+},
+{
+"w": "Overview,",
+"s": 0.46,
+"e": 0.88
+},
+{
+"w": "to",
+"s": 0.88,
+"e": 1.26
+},
+{
+"w": "put",
+"s": 1.26,
+"e": 1.44
+},
+{
+"w": "it",
+"s": 1.44,
+"e": 1.62
+},
+{
+"w": "all",
+"s": 1.62,
+"e": 1.82
+},
+{
+"w": "together.",
+"s": 1.82,
+"e": 2.16
+}
+]
+}

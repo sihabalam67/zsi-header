@@ -1,0 +1,98 @@
+{
+"text": "And fourth, the largest revenue source: GoldenMark Money, with {73.8%|seventy-three point eight percent} of the total. That shapes the whole proposal.",
+"spoken": "And fourth, the largest revenue source: GoldenMark Money, with seventy-three point eight percent of the total. That shapes the whole proposal.",
+"dur": 11.656417233560092,
+"coverage": 0.9545454545454546,
+"words": [
+{
+"w": "And",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "fourth,",
+"s": 0.14,
+"e": 0.44
+},
+{
+"w": "the",
+"s": 0.96,
+"e": 1.2
+},
+{
+"w": "largest",
+"s": 1.2,
+"e": 1.64
+},
+{
+"w": "revenue",
+"s": 1.64,
+"e": 2.08
+},
+{
+"w": "source:",
+"s": 2.08,
+"e": 2.66
+},
+{
+"w": "GoldenMark",
+"s": 2.66,
+"e": 4.02
+},
+{
+"w": "Money,",
+"s": 4.02,
+"e": 4.62
+},
+{
+"w": "with",
+"s": 4.62,
+"e": 5.14
+},
+{
+"w": "73.8%",
+"s": 5.14,
+"e": 7.4
+},
+{
+"w": "of",
+"s": 7.4,
+"e": 7.92
+},
+{
+"w": "the",
+"s": 7.92,
+"e": 8.1
+},
+{
+"w": "total.",
+"s": 8.1,
+"e": 8.46
+},
+{
+"w": "That",
+"s": 8.96,
+"e": 9.24
+},
+{
+"w": "shapes",
+"s": 9.24,
+"e": 9.52
+},
+{
+"w": "the",
+"s": 9.8,
+"e": 10.16
+},
+{
+"w": "whole",
+"s": 10.16,
+"e": 10.42
+},
+{
+"w": "proposal.",
+"s": 10.42,
+"e": 11.1
+}
+]
+}

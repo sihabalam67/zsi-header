@@ -1,0 +1,123 @@
+{
+"text": "Five-year fee revenue falls to {$3.6 million|three point six million dollars}, and monthly revenue at full capacity to {$120,000|one hundred twenty thousand dollars}. The fee matters a great deal to this stream.",
+"spoken": "Five-year fee revenue falls to three point six million dollars, and monthly revenue at full capacity to one hundred twenty thousand dollars. The fee matters a great deal to this stream.",
+"dur": 13.839092970521541,
+"coverage": 0.96875,
+"words": [
+{
+"w": "Five-year",
+"s": 0.0,
+"e": 0.6
+},
+{
+"w": "fee",
+"s": 0.6,
+"e": 1.0
+},
+{
+"w": "revenue",
+"s": 1.0,
+"e": 1.42
+},
+{
+"w": "falls",
+"s": 1.42,
+"e": 1.96
+},
+{
+"w": "to",
+"s": 1.96,
+"e": 2.7
+},
+{
+"w": "$3.6 million,",
+"s": 2.7,
+"e": 4.68
+},
+{
+"w": "and",
+"s": 4.68,
+"e": 5.74
+},
+{
+"w": "monthly",
+"s": 5.74,
+"e": 5.98
+},
+{
+"w": "revenue",
+"s": 5.98,
+"e": 6.74
+},
+{
+"w": "at",
+"s": 6.74,
+"e": 6.98
+},
+{
+"w": "full",
+"s": 6.98,
+"e": 7.26
+},
+{
+"w": "capacity",
+"s": 7.26,
+"e": 7.62
+},
+{
+"w": "to",
+"s": 7.62,
+"e": 8.1
+},
+{
+"w": "$120,000.",
+"s": 8.1,
+"e": 9.52
+},
+{
+"w": "The",
+"s": 10.46,
+"e": 10.72
+},
+{
+"w": "fee",
+"s": 10.72,
+"e": 10.96
+},
+{
+"w": "matters",
+"s": 10.96,
+"e": 11.64
+},
+{
+"w": "a",
+"s": 11.64,
+"e": 12.02
+},
+{
+"w": "great",
+"s": 12.02,
+"e": 12.2
+},
+{
+"w": "deal",
+"s": 12.2,
+"e": 12.54
+},
+{
+"w": "to",
+"s": 12.54,
+"e": 12.82
+},
+{
+"w": "this",
+"s": 12.82,
+"e": 13.0
+},
+{
+"w": "stream.",
+"s": 13.0,
+"e": 13.38
+}
+]
+}

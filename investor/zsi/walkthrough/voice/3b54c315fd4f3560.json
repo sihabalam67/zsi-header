@@ -1,0 +1,128 @@
+{
+"text": "Customer growth: {10%|ten percent} of subscriptions are cancelled each year, and new paid subscriptions rise from {300|three hundred} in Year 1 to {1,250|one thousand two hundred fifty} in Year 5.",
+"spoken": "Customer growth: ten percent of subscriptions are cancelled each year, and new paid subscriptions rise from three hundred in Year one to one thousand two hundred fifty in Year five.",
+"dur": 14.265102040816327,
+"coverage": 1.0,
+"words": [
+{
+"w": "Customer",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "growth:",
+"s": 0.46,
+"e": 0.96
+},
+{
+"w": "10%",
+"s": 1.66,
+"e": 2.14
+},
+{
+"w": "of",
+"s": 2.14,
+"e": 2.34
+},
+{
+"w": "subscriptions",
+"s": 2.34,
+"e": 2.84
+},
+{
+"w": "are",
+"s": 2.84,
+"e": 3.38
+},
+{
+"w": "cancelled",
+"s": 3.38,
+"e": 3.82
+},
+{
+"w": "each",
+"s": 3.82,
+"e": 4.3
+},
+{
+"w": "year,",
+"s": 4.3,
+"e": 4.76
+},
+{
+"w": "and",
+"s": 4.76,
+"e": 5.46
+},
+{
+"w": "new",
+"s": 5.46,
+"e": 5.88
+},
+{
+"w": "paid",
+"s": 5.88,
+"e": 6.36
+},
+{
+"w": "subscriptions",
+"s": 6.36,
+"e": 6.82
+},
+{
+"w": "rise",
+"s": 7.1,
+"e": 7.58
+},
+{
+"w": "from",
+"s": 7.58,
+"e": 8.14
+},
+{
+"w": "300",
+"s": 8.14,
+"e": 8.56
+},
+{
+"w": "in",
+"s": 8.56,
+"e": 9.3
+},
+{
+"w": "Year",
+"s": 9.3,
+"e": 9.54
+},
+{
+"w": "1",
+"s": 9.54,
+"e": 9.98
+},
+{
+"w": "to",
+"s": 9.98,
+"e": 10.6
+},
+{
+"w": "1,250",
+"s": 10.6,
+"e": 12.54
+},
+{
+"w": "in",
+"s": 12.54,
+"e": 13.06
+},
+{
+"w": "Year",
+"s": 13.06,
+"e": 13.32
+},
+{
+"w": "5.",
+"s": 13.32,
+"e": 13.94
+}
+]
+}

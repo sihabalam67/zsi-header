@@ -1,0 +1,93 @@
+{
+"text": "Further down are a year-by-year marketing plan, and the value of one customer at different check volumes.",
+"spoken": "Further down are a year-by-year marketing plan, and the value of one customer at different check volumes.",
+"dur": 8.171723356009071,
+"coverage": 1.0,
+"words": [
+{
+"w": "Further",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "down",
+"s": 0.34,
+"e": 0.84
+},
+{
+"w": "are",
+"s": 0.84,
+"e": 1.16
+},
+{
+"w": "a",
+"s": 1.16,
+"e": 1.42
+},
+{
+"w": "year-by-year",
+"s": 1.42,
+"e": 2.52
+},
+{
+"w": "marketing",
+"s": 2.52,
+"e": 3.22
+},
+{
+"w": "plan,",
+"s": 3.22,
+"e": 3.52
+},
+{
+"w": "and",
+"s": 3.52,
+"e": 4.14
+},
+{
+"w": "the",
+"s": 4.14,
+"e": 4.3
+},
+{
+"w": "value",
+"s": 4.3,
+"e": 4.64
+},
+{
+"w": "of",
+"s": 4.64,
+"e": 4.94
+},
+{
+"w": "one",
+"s": 4.94,
+"e": 5.22
+},
+{
+"w": "customer",
+"s": 5.22,
+"e": 5.68
+},
+{
+"w": "at",
+"s": 5.68,
+"e": 6.16
+},
+{
+"w": "different",
+"s": 6.16,
+"e": 6.58
+},
+{
+"w": "check",
+"s": 6.58,
+"e": 7.02
+},
+{
+"w": "volumes.",
+"s": 7.02,
+"e": 7.48
+}
+]
+}

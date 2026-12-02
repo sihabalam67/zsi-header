@@ -1,0 +1,78 @@
+{
+"text": "First, combined five-year revenue: {$52,383,004|fifty-two million three hundred eighty-three thousand four dollars}. All the money customers pay, from all four streams.",
+"spoken": "First, combined five-year revenue: fifty-two million three hundred eighty-three thousand four dollars. All the money customers pay, from all four streams.",
+"dur": 11.981496598639456,
+"coverage": 0.9583333333333334,
+"words": [
+{
+"w": "First,",
+"s": 0.0,
+"e": 0.5
+},
+{
+"w": "combined",
+"s": 0.68,
+"e": 1.04
+},
+{
+"w": "five-year",
+"s": 1.04,
+"e": 1.98
+},
+{
+"w": "revenue:",
+"s": 1.98,
+"e": 2.48
+},
+{
+"w": "$52,383,004.",
+"s": 2.9,
+"e": 6.68
+},
+{
+"w": "All",
+"s": 7.76,
+"e": 8.06
+},
+{
+"w": "the",
+"s": 8.06,
+"e": 8.28
+},
+{
+"w": "money",
+"s": 8.28,
+"e": 8.48
+},
+{
+"w": "customers",
+"s": 8.48,
+"e": 8.92
+},
+{
+"w": "pay,",
+"s": 8.92,
+"e": 9.56
+},
+{
+"w": "from",
+"s": 9.56,
+"e": 9.98
+},
+{
+"w": "all",
+"s": 9.98,
+"e": 10.42
+},
+{
+"w": "four",
+"s": 10.42,
+"e": 10.88
+},
+{
+"w": "streams.",
+"s": 10.88,
+"e": 11.42
+}
+]
+}

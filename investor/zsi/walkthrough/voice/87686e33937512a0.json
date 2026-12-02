@@ -1,0 +1,93 @@
+{
+"text": "Now the honest part. The notes at the bottom explain that each bottom line includes different costs.",
+"spoken": "Now the honest part. The notes at the bottom explain that each bottom line includes different costs.",
+"dur": 8.157528344671201,
+"coverage": 0.9411764705882353,
+"words": [
+{
+"w": "Now",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "the",
+"s": 0.56,
+"e": 0.74
+},
+{
+"w": "honest",
+"s": 0.74,
+"e": 1.1
+},
+{
+"w": "part.",
+"s": 1.1,
+"e": 1.76
+},
+{
+"w": "The",
+"s": 2.38,
+"e": 2.54
+},
+{
+"w": "notes",
+"s": 2.54,
+"e": 2.82
+},
+{
+"w": "at",
+"s": 2.82,
+"e": 3.1
+},
+{
+"w": "the",
+"s": 3.1,
+"e": 3.24
+},
+{
+"w": "bottom",
+"s": 3.24,
+"e": 3.56
+},
+{
+"w": "explain",
+"s": 3.56,
+"e": 4.14
+},
+{
+"w": "that",
+"s": 4.14,
+"e": 4.64
+},
+{
+"w": "each",
+"s": 4.64,
+"e": 4.96
+},
+{
+"w": "bottom",
+"s": 4.96,
+"e": 5.34
+},
+{
+"w": "line",
+"s": 5.34,
+"e": 5.7
+},
+{
+"w": "includes",
+"s": 5.7,
+"e": 6.28
+},
+{
+"w": "different",
+"s": 6.28,
+"e": 7.08
+},
+{
+"w": "costs.",
+"s": 7.08,
+"e": 8.157528344671201
+}
+]
+}

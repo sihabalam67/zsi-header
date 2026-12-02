@@ -1,0 +1,73 @@
+{
+"text": "Now a what-if. Suppose competition pushes the fee down from {0.8%|zero point eight percent} to {0.5%|zero point five percent}.",
+"spoken": "Now a what-if. Suppose competition pushes the fee down from zero point eight percent to zero point five percent.",
+"dur": 8.916462585034013,
+"coverage": 1.0,
+"words": [
+{
+"w": "Now",
+"s": 0.0,
+"e": 0.28
+},
+{
+"w": "a",
+"s": 0.62,
+"e": 0.74
+},
+{
+"w": "what-if.",
+"s": 0.74,
+"e": 1.58
+},
+{
+"w": "Suppose",
+"s": 1.98,
+"e": 2.36
+},
+{
+"w": "competition",
+"s": 2.36,
+"e": 2.94
+},
+{
+"w": "pushes",
+"s": 2.94,
+"e": 3.66
+},
+{
+"w": "the",
+"s": 3.66,
+"e": 3.98
+},
+{
+"w": "fee",
+"s": 3.98,
+"e": 4.2
+},
+{
+"w": "down",
+"s": 4.2,
+"e": 4.54
+},
+{
+"w": "from",
+"s": 4.54,
+"e": 4.92
+},
+{
+"w": "0.8%",
+"s": 4.92,
+"e": 6.56
+},
+{
+"w": "to",
+"s": 6.56,
+"e": 6.98
+},
+{
+"w": "0.5%.",
+"s": 6.98,
+"e": 8.6
+}
+]
+}

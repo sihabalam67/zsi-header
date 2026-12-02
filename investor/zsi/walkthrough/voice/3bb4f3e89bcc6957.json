@@ -1,0 +1,188 @@
+{
+"text": "The note is clear: this is not net profit. Staff, hosting, support and taxes still have to come out. And the biggest assumption is customer growth, from {100|one hundred} to {20,000|twenty thousand} average active customers in five years.",
+"spoken": "The note is clear: this is not net profit. Staff, hosting, support and taxes still have to come out. And the biggest assumption is customer growth, from one hundred to twenty thousand average active customers in five years.",
+"dur": 17.246326530612244,
+"coverage": 1.0,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.12
+},
+{
+"w": "note",
+"s": 0.12,
+"e": 0.4
+},
+{
+"w": "is",
+"s": 0.4,
+"e": 0.74
+},
+{
+"w": "clear:",
+"s": 0.74,
+"e": 1.1
+},
+{
+"w": "this",
+"s": 1.76,
+"e": 1.78
+},
+{
+"w": "is",
+"s": 1.78,
+"e": 1.96
+},
+{
+"w": "not",
+"s": 1.96,
+"e": 2.22
+},
+{
+"w": "net",
+"s": 2.22,
+"e": 2.48
+},
+{
+"w": "profit.",
+"s": 2.48,
+"e": 2.94
+},
+{
+"w": "Staff,",
+"s": 3.46,
+"e": 3.86
+},
+{
+"w": "hosting,",
+"s": 3.86,
+"e": 4.58
+},
+{
+"w": "support",
+"s": 4.58,
+"e": 5.1
+},
+{
+"w": "and",
+"s": 5.1,
+"e": 5.56
+},
+{
+"w": "taxes",
+"s": 5.56,
+"e": 5.92
+},
+{
+"w": "still",
+"s": 5.92,
+"e": 6.42
+},
+{
+"w": "have",
+"s": 6.42,
+"e": 6.78
+},
+{
+"w": "to",
+"s": 6.78,
+"e": 7.04
+},
+{
+"w": "come",
+"s": 7.04,
+"e": 7.22
+},
+{
+"w": "out.",
+"s": 7.22,
+"e": 7.52
+},
+{
+"w": "And",
+"s": 8.2,
+"e": 8.2
+},
+{
+"w": "the",
+"s": 8.2,
+"e": 8.56
+},
+{
+"w": "biggest",
+"s": 8.56,
+"e": 8.86
+},
+{
+"w": "assumption",
+"s": 8.86,
+"e": 9.42
+},
+{
+"w": "is",
+"s": 9.42,
+"e": 9.98
+},
+{
+"w": "customer",
+"s": 9.98,
+"e": 10.44
+},
+{
+"w": "growth,",
+"s": 10.44,
+"e": 11.0
+},
+{
+"w": "from",
+"s": 11.0,
+"e": 11.76
+},
+{
+"w": "100",
+"s": 11.76,
+"e": 12.28
+},
+{
+"w": "to",
+"s": 12.28,
+"e": 12.74
+},
+{
+"w": "20,000",
+"s": 12.74,
+"e": 13.58
+},
+{
+"w": "average",
+"s": 13.58,
+"e": 14.06
+},
+{
+"w": "active",
+"s": 14.06,
+"e": 14.7
+},
+{
+"w": "customers",
+"s": 14.7,
+"e": 15.18
+},
+{
+"w": "in",
+"s": 15.44,
+"e": 16.0
+},
+{
+"w": "five",
+"s": 16.0,
+"e": 16.4
+},
+{
+"w": "years.",
+"s": 16.4,
+"e": 16.76
+}
+]
+}

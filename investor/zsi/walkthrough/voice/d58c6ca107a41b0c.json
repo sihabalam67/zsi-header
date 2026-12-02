@@ -1,0 +1,123 @@
+{
+"text": "In summary: four revenue streams, {$52.4 million|fifty-two point four million dollars} in combined revenue over five years, {$24.8 million|twenty-four point eight million dollars} in Year 5, and a best-case bottom line of {$48 million|forty-eight million dollars}.",
+"spoken": "In summary: four revenue streams, fifty-two point four million dollars in combined revenue over five years, twenty-four point eight million dollars in Year five, and a best-case bottom line of forty-eight million dollars.",
+"dur": 17.507845804988662,
+"coverage": 1.0,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.12
+},
+{
+"w": "summary:",
+"s": 0.12,
+"e": 0.48
+},
+{
+"w": "four",
+"s": 0.92,
+"e": 1.28
+},
+{
+"w": "revenue",
+"s": 1.28,
+"e": 1.74
+},
+{
+"w": "streams,",
+"s": 1.74,
+"e": 2.18
+},
+{
+"w": "$52.4 million",
+"s": 2.86,
+"e": 4.68
+},
+{
+"w": "in",
+"s": 4.68,
+"e": 5.5
+},
+{
+"w": "combined",
+"s": 5.5,
+"e": 5.8
+},
+{
+"w": "revenue",
+"s": 5.8,
+"e": 6.68
+},
+{
+"w": "over",
+"s": 6.68,
+"e": 7.12
+},
+{
+"w": "five",
+"s": 7.12,
+"e": 7.48
+},
+{
+"w": "years,",
+"s": 7.48,
+"e": 7.8
+},
+{
+"w": "$24.8 million",
+"s": 8.44,
+"e": 10.24
+},
+{
+"w": "in",
+"s": 10.82,
+"e": 11.26
+},
+{
+"w": "Year",
+"s": 11.26,
+"e": 11.5
+},
+{
+"w": "5,",
+"s": 11.5,
+"e": 11.96
+},
+{
+"w": "and",
+"s": 12.56,
+"e": 12.68
+},
+{
+"w": "a",
+"s": 12.68,
+"e": 12.94
+},
+{
+"w": "best-case",
+"s": 12.94,
+"e": 13.52
+},
+{
+"w": "bottom",
+"s": 13.52,
+"e": 14.16
+},
+{
+"w": "line",
+"s": 14.16,
+"e": 14.6
+},
+{
+"w": "of",
+"s": 14.6,
+"e": 14.98
+},
+{
+"w": "$48 million.",
+"s": 14.98,
+"e": 16.5
+}
+]
+}

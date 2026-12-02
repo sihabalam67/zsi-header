@@ -1,0 +1,43 @@
+{
+"text": "Now the first revenue stream: SaaS Platforms.",
+"spoken": "Now the first revenue stream: SaaS Platforms.",
+"dur": 3.0397278911564625,
+"coverage": 1.0,
+"words": [
+{
+"w": "Now",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "the",
+"s": 0.16,
+"e": 0.32
+},
+{
+"w": "first",
+"s": 0.32,
+"e": 0.56
+},
+{
+"w": "revenue",
+"s": 0.56,
+"e": 1.06
+},
+{
+"w": "stream:",
+"s": 1.06,
+"e": 1.5
+},
+{
+"w": "SaaS",
+"s": 1.5,
+"e": 2.1
+},
+{
+"w": "Platforms.",
+"s": 2.1,
+"e": 2.54
+}
+]
+}

@@ -1,0 +1,143 @@
+{
+"text": "The table shows the engine behind it. Checks sold grow from {120,000|one hundred twenty thousand} in Year 1 to {30,000,000|thirty million} in Year 5, which is {$19.5 million|nineteen point five million dollars} of revenue that year.",
+"spoken": "The table shows the engine behind it. Checks sold grow from one hundred twenty thousand in Year one to thirty million in Year five, which is nineteen point five million dollars of revenue that year.",
+"dur": 14.675011337868481,
+"coverage": 1.0,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "table",
+"s": 0.18,
+"e": 0.76
+},
+{
+"w": "shows",
+"s": 0.76,
+"e": 1.26
+},
+{
+"w": "the",
+"s": 1.26,
+"e": 1.76
+},
+{
+"w": "engine",
+"s": 1.76,
+"e": 2.08
+},
+{
+"w": "behind",
+"s": 2.08,
+"e": 2.58
+},
+{
+"w": "it.",
+"s": 2.58,
+"e": 2.84
+},
+{
+"w": "Checks",
+"s": 3.22,
+"e": 3.44
+},
+{
+"w": "sold",
+"s": 3.44,
+"e": 4.14
+},
+{
+"w": "grow",
+"s": 4.14,
+"e": 4.54
+},
+{
+"w": "from",
+"s": 4.54,
+"e": 4.92
+},
+{
+"w": "120,000",
+"s": 4.92,
+"e": 6.74
+},
+{
+"w": "in",
+"s": 6.74,
+"e": 7.04
+},
+{
+"w": "Year",
+"s": 7.04,
+"e": 7.24
+},
+{
+"w": "1",
+"s": 7.24,
+"e": 7.62
+},
+{
+"w": "to",
+"s": 7.62,
+"e": 7.82
+},
+{
+"w": "30,000,000",
+"s": 7.82,
+"e": 8.52
+},
+{
+"w": "in",
+"s": 8.52,
+"e": 8.86
+},
+{
+"w": "Year",
+"s": 8.86,
+"e": 9.12
+},
+{
+"w": "5,",
+"s": 9.12,
+"e": 9.56
+},
+{
+"w": "which",
+"s": 10.06,
+"e": 10.08
+},
+{
+"w": "is",
+"s": 10.08,
+"e": 10.26
+},
+{
+"w": "$19.5 million",
+"s": 10.26,
+"e": 12.72
+},
+{
+"w": "of",
+"s": 12.72,
+"e": 13.14
+},
+{
+"w": "revenue",
+"s": 13.14,
+"e": 13.52
+},
+{
+"w": "that",
+"s": 13.52,
+"e": 14.02
+},
+{
+"w": "year.",
+"s": 14.02,
+"e": 14.32
+}
+]
+}

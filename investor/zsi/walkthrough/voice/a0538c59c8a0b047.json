@@ -1,0 +1,183 @@
+{
+"text": "On the left are the inputs; everything else is calculated from them. Pricing: {$75|seventy-five dollars} a month per subscription, plus a one-time setup fee of {$500|five hundred dollars}. So a new subscription's first full year is worth {$1,400|one thousand four hundred dollars}.",
+"spoken": "On the left are the inputs; everything else is calculated from them. Pricing: seventy-five dollars a month per subscription, plus a one-time setup fee of five hundred dollars. So a new subscription's first full year is worth one thousand four hundred dollars.",
+"dur": 20.897959183673468,
+"coverage": 1.0,
+"words": [
+{
+"w": "On",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "the",
+"s": 0.14,
+"e": 0.34
+},
+{
+"w": "left",
+"s": 0.34,
+"e": 0.62
+},
+{
+"w": "are",
+"s": 0.62,
+"e": 1.02
+},
+{
+"w": "the",
+"s": 1.02,
+"e": 1.42
+},
+{
+"w": "inputs;",
+"s": 1.42,
+"e": 1.78
+},
+{
+"w": "everything",
+"s": 2.3,
+"e": 2.56
+},
+{
+"w": "else",
+"s": 2.56,
+"e": 3.1
+},
+{
+"w": "is",
+"s": 3.1,
+"e": 3.46
+},
+{
+"w": "calculated",
+"s": 3.46,
+"e": 4.04
+},
+{
+"w": "from",
+"s": 4.04,
+"e": 4.62
+},
+{
+"w": "them.",
+"s": 4.62,
+"e": 4.86
+},
+{
+"w": "Pricing:",
+"s": 5.26,
+"e": 5.72
+},
+{
+"w": "$75",
+"s": 5.72,
+"e": 7.12
+},
+{
+"w": "a",
+"s": 7.12,
+"e": 7.96
+},
+{
+"w": "month",
+"s": 7.96,
+"e": 8.28
+},
+{
+"w": "per",
+"s": 8.28,
+"e": 8.66
+},
+{
+"w": "subscription,",
+"s": 8.66,
+"e": 9.3
+},
+{
+"w": "plus",
+"s": 9.3,
+"e": 10.2
+},
+{
+"w": "a",
+"s": 10.2,
+"e": 10.64
+},
+{
+"w": "one-time",
+"s": 10.64,
+"e": 11.16
+},
+{
+"w": "setup",
+"s": 11.16,
+"e": 11.54
+},
+{
+"w": "fee",
+"s": 11.54,
+"e": 11.88
+},
+{
+"w": "of",
+"s": 11.88,
+"e": 12.22
+},
+{
+"w": "$500.",
+"s": 12.22,
+"e": 13.14
+},
+{
+"w": "So",
+"s": 14.12,
+"e": 14.2
+},
+{
+"w": "a",
+"s": 14.2,
+"e": 14.54
+},
+{
+"w": "new",
+"s": 14.54,
+"e": 14.76
+},
+{
+"w": "subscription's",
+"s": 14.76,
+"e": 15.72
+},
+{
+"w": "first",
+"s": 15.72,
+"e": 16.14
+},
+{
+"w": "full",
+"s": 16.14,
+"e": 16.6
+},
+{
+"w": "year",
+"s": 16.6,
+"e": 17.06
+},
+{
+"w": "is",
+"s": 17.06,
+"e": 17.4
+},
+{
+"w": "worth",
+"s": 17.4,
+"e": 17.7
+},
+{
+"w": "$1,400.",
+"s": 17.7,
+"e": 19.5
+}
+]
+}

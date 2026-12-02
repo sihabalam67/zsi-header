@@ -1,0 +1,153 @@
+{
+"text": "Watch the top cards. Five-year revenue jumps to {$9.7 million|nine point seven million dollars}, and profit before tax to {$6.9 million|six point nine million dollars}. Most costs don't depend on price, so nearly all the extra revenue becomes profit.",
+"spoken": "Watch the top cards. Five-year revenue jumps to nine point seven million dollars, and profit before tax to six point nine million dollars. Most costs don't depend on price, so nearly all the extra revenue becomes profit.",
+"dur": 16.439727891156462,
+"coverage": 1.0,
+"words": [
+{
+"w": "Watch",
+"s": 0.0,
+"e": 0.28
+},
+{
+"w": "the",
+"s": 0.28,
+"e": 0.62
+},
+{
+"w": "top",
+"s": 0.62,
+"e": 0.82
+},
+{
+"w": "cards.",
+"s": 0.82,
+"e": 1.12
+},
+{
+"w": "Five-year",
+"s": 1.78,
+"e": 2.14
+},
+{
+"w": "revenue",
+"s": 2.14,
+"e": 2.68
+},
+{
+"w": "jumps",
+"s": 2.68,
+"e": 3.04
+},
+{
+"w": "to",
+"s": 3.04,
+"e": 3.4
+},
+{
+"w": "$9.7 million,",
+"s": 3.4,
+"e": 5.24
+},
+{
+"w": "and",
+"s": 5.24,
+"e": 5.88
+},
+{
+"w": "profit",
+"s": 5.88,
+"e": 6.28
+},
+{
+"w": "before",
+"s": 6.28,
+"e": 6.96
+},
+{
+"w": "tax",
+"s": 6.96,
+"e": 7.3
+},
+{
+"w": "to",
+"s": 7.58,
+"e": 7.94
+},
+{
+"w": "$6.9 million.",
+"s": 7.94,
+"e": 9.9
+},
+{
+"w": "Most",
+"s": 10.32,
+"e": 10.48
+},
+{
+"w": "costs",
+"s": 10.48,
+"e": 10.82
+},
+{
+"w": "don't",
+"s": 10.82,
+"e": 11.4
+},
+{
+"w": "depend",
+"s": 11.4,
+"e": 11.64
+},
+{
+"w": "on",
+"s": 11.64,
+"e": 11.98
+},
+{
+"w": "price,",
+"s": 11.98,
+"e": 12.32
+},
+{
+"w": "so",
+"s": 12.82,
+"e": 13.1
+},
+{
+"w": "nearly",
+"s": 13.1,
+"e": 13.46
+},
+{
+"w": "all",
+"s": 13.46,
+"e": 13.94
+},
+{
+"w": "the",
+"s": 13.94,
+"e": 14.14
+},
+{
+"w": "extra",
+"s": 14.14,
+"e": 14.38
+},
+{
+"w": "revenue",
+"s": 14.38,
+"e": 14.92
+},
+{
+"w": "becomes",
+"s": 14.92,
+"e": 15.48
+},
+{
+"w": "profit.",
+"s": 15.48,
+"e": 15.88
+}
+]
+}

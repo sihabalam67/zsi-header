@@ -1,0 +1,73 @@
+{
+"text": "First, how to find your way around. Across the top are five tabs.",
+"spoken": "First, how to find your way around. Across the top are five tabs.",
+"dur": 5.433469387755102,
+"coverage": 1.0,
+"words": [
+{
+"w": "First,",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "how",
+"s": 0.36,
+"e": 0.8
+},
+{
+"w": "to",
+"s": 0.8,
+"e": 1.14
+},
+{
+"w": "find",
+"s": 1.14,
+"e": 1.66
+},
+{
+"w": "your",
+"s": 1.66,
+"e": 2.14
+},
+{
+"w": "way",
+"s": 2.14,
+"e": 2.4
+},
+{
+"w": "around.",
+"s": 2.4,
+"e": 2.8
+},
+{
+"w": "Across",
+"s": 2.8,
+"e": 3.46
+},
+{
+"w": "the",
+"s": 3.46,
+"e": 3.7
+},
+{
+"w": "top",
+"s": 3.7,
+"e": 3.96
+},
+{
+"w": "are",
+"s": 3.96,
+"e": 4.26
+},
+{
+"w": "five",
+"s": 4.26,
+"e": 4.56
+},
+{
+"w": "tabs.",
+"s": 4.56,
+"e": 4.94
+}
+]
+}

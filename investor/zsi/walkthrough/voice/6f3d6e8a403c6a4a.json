@@ -1,0 +1,53 @@
+{
+"text": "In Year 5 alone, {$24.8 million|twenty-four point eight million dollars}, about {$2.1 million|two point one million dollars} a month.",
+"spoken": "In Year five alone, twenty-four point eight million dollars, about two point one million dollars a month.",
+"dur": 9.195102040816327,
+"coverage": 1.0,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "Year",
+"s": 0.2,
+"e": 0.6
+},
+{
+"w": "5",
+"s": 0.6,
+"e": 1.2
+},
+{
+"w": "alone,",
+"s": 1.2,
+"e": 1.74
+},
+{
+"w": "$24.8 million,",
+"s": 2.1,
+"e": 4.42
+},
+{
+"w": "about",
+"s": 5.46,
+"e": 5.78
+},
+{
+"w": "$2.1 million",
+"s": 5.78,
+"e": 7.62
+},
+{
+"w": "a",
+"s": 7.62,
+"e": 8.46
+},
+{
+"w": "month.",
+"s": 8.46,
+"e": 8.74
+}
+]
+}

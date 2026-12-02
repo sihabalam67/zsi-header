@@ -1,0 +1,48 @@
+{
+"text": "Let's start with the Overview, card by card.",
+"spoken": "Let's start with the Overview, card by card.",
+"dur": 2.9003174603174604,
+"coverage": 1.0,
+"words": [
+{
+"w": "Let's",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "start",
+"s": 0.24,
+"e": 0.5
+},
+{
+"w": "with",
+"s": 0.5,
+"e": 0.84
+},
+{
+"w": "the",
+"s": 0.84,
+"e": 1.0
+},
+{
+"w": "Overview,",
+"s": 1.0,
+"e": 1.44
+},
+{
+"w": "card",
+"s": 1.44,
+"e": 2.0
+},
+{
+"w": "by",
+"s": 2.0,
+"e": 2.26
+},
+{
+"w": "card.",
+"s": 2.26,
+"e": 2.56
+}
+]
+}

@@ -1,0 +1,43 @@
+{
+"text": "Revenue: all the money customers pay us.",
+"spoken": "Revenue: all the money customers pay us.",
+"dur": 2.433718820861678,
+"coverage": 1.0,
+"words": [
+{
+"w": "Revenue:",
+"s": 0.0,
+"e": 0.32
+},
+{
+"w": "all",
+"s": 0.72,
+"e": 0.78
+},
+{
+"w": "the",
+"s": 0.78,
+"e": 0.94
+},
+{
+"w": "money",
+"s": 0.94,
+"e": 1.12
+},
+{
+"w": "customers",
+"s": 1.12,
+"e": 1.44
+},
+{
+"w": "pay",
+"s": 1.44,
+"e": 1.82
+},
+{
+"w": "us.",
+"s": 1.82,
+"e": 2.0
+}
+]
+}

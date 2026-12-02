@@ -1,0 +1,83 @@
+{
+"text": "And a revenue stream is one way the company makes money. Here, there are four.",
+"spoken": "And a revenue stream is one way the company makes money. Here, there are four.",
+"dur": 5.730249433106576,
+"coverage": 1.0,
+"words": [
+{
+"w": "And",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "a",
+"s": 0.2,
+"e": 0.44
+},
+{
+"w": "revenue",
+"s": 0.44,
+"e": 0.84
+},
+{
+"w": "stream",
+"s": 0.84,
+"e": 1.42
+},
+{
+"w": "is",
+"s": 1.42,
+"e": 1.84
+},
+{
+"w": "one",
+"s": 1.84,
+"e": 2.14
+},
+{
+"w": "way",
+"s": 2.14,
+"e": 2.44
+},
+{
+"w": "the",
+"s": 2.44,
+"e": 2.66
+},
+{
+"w": "company",
+"s": 2.66,
+"e": 3.04
+},
+{
+"w": "makes",
+"s": 3.04,
+"e": 3.58
+},
+{
+"w": "money.",
+"s": 3.58,
+"e": 3.98
+},
+{
+"w": "Here,",
+"s": 4.56,
+"e": 4.66
+},
+{
+"w": "there",
+"s": 4.94,
+"e": 5.04
+},
+{
+"w": "are",
+"s": 5.04,
+"e": 5.18
+},
+{
+"w": "four.",
+"s": 5.18,
+"e": 5.48
+}
+]
+}

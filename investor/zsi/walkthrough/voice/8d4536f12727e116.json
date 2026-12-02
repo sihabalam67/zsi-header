@@ -1,0 +1,133 @@
+{
+"text": "SaaS means software as a service: businesses pay a monthly subscription to use our software. There are {5|five} platforms here, sold by one shared team.",
+"spoken": "SaaS means software as a service: businesses pay a monthly subscription to use our software. There are five platforms here, sold by one shared team.",
+"dur": 12.863854875283447,
+"coverage": 0.96,
+"words": [
+{
+"w": "SaaS",
+"s": 0.0,
+"e": 0.32
+},
+{
+"w": "means",
+"s": 0.32,
+"e": 0.64
+},
+{
+"w": "software",
+"s": 0.64,
+"e": 1.52
+},
+{
+"w": "as",
+"s": 1.52,
+"e": 2.14
+},
+{
+"w": "a",
+"s": 2.14,
+"e": 2.26
+},
+{
+"w": "service:",
+"s": 2.26,
+"e": 2.68
+},
+{
+"w": "businesses",
+"s": 3.3,
+"e": 3.96
+},
+{
+"w": "pay",
+"s": 3.96,
+"e": 4.4
+},
+{
+"w": "a",
+"s": 4.4,
+"e": 4.78
+},
+{
+"w": "monthly",
+"s": 4.78,
+"e": 5.04
+},
+{
+"w": "subscription",
+"s": 5.04,
+"e": 5.74
+},
+{
+"w": "to",
+"s": 5.74,
+"e": 6.44
+},
+{
+"w": "use",
+"s": 6.44,
+"e": 6.68
+},
+{
+"w": "our",
+"s": 6.68,
+"e": 7.02
+},
+{
+"w": "software.",
+"s": 7.02,
+"e": 7.5
+},
+{
+"w": "There",
+"s": 8.14,
+"e": 8.3
+},
+{
+"w": "are",
+"s": 8.3,
+"e": 8.46
+},
+{
+"w": "5",
+"s": 8.46,
+"e": 8.86
+},
+{
+"w": "platforms",
+"s": 8.86,
+"e": 9.48
+},
+{
+"w": "here,",
+"s": 9.48,
+"e": 10.0
+},
+{
+"w": "sold",
+"s": 10.0,
+"e": 10.64
+},
+{
+"w": "by",
+"s": 10.64,
+"e": 11.0
+},
+{
+"w": "one",
+"s": 11.0,
+"e": 11.48
+},
+{
+"w": "shared",
+"s": 11.48,
+"e": 11.96
+},
+{
+"w": "team.",
+"s": 11.96,
+"e": 12.44
+}
+]
+}

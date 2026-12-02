@@ -1,0 +1,183 @@
+{
+"text": "In the chart, growth slows over time, from {200%|two hundred percent} in Year 2 to {28.6%|twenty-eight point six percent} in Year 5, because the same number of merchants is added every year. Online shops bring in {75%|seventy-five percent} of the revenue.",
+"spoken": "In the chart, growth slows over time, from two hundred percent in Year two to twenty-eight point six percent in Year five, because the same number of merchants is added every year. Online shops bring in seventy-five percent of the revenue.",
+"dur": 18.622403628117915,
+"coverage": 1.0,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.12
+},
+{
+"w": "the",
+"s": 0.12,
+"e": 0.26
+},
+{
+"w": "chart,",
+"s": 0.26,
+"e": 0.6
+},
+{
+"w": "growth",
+"s": 0.6,
+"e": 1.34
+},
+{
+"w": "slows",
+"s": 1.34,
+"e": 2.1
+},
+{
+"w": "over",
+"s": 2.1,
+"e": 2.76
+},
+{
+"w": "time,",
+"s": 2.76,
+"e": 3.1
+},
+{
+"w": "from",
+"s": 3.1,
+"e": 3.58
+},
+{
+"w": "200%",
+"s": 3.58,
+"e": 4.82
+},
+{
+"w": "in",
+"s": 4.82,
+"e": 5.2
+},
+{
+"w": "Year",
+"s": 5.2,
+"e": 5.48
+},
+{
+"w": "2",
+"s": 5.48,
+"e": 5.88
+},
+{
+"w": "to",
+"s": 5.88,
+"e": 6.3
+},
+{
+"w": "28.6%",
+"s": 6.3,
+"e": 8.32
+},
+{
+"w": "in",
+"s": 8.32,
+"e": 8.68
+},
+{
+"w": "Year",
+"s": 8.68,
+"e": 8.96
+},
+{
+"w": "5,",
+"s": 8.96,
+"e": 9.44
+},
+{
+"w": "because",
+"s": 9.44,
+"e": 10.0
+},
+{
+"w": "the",
+"s": 10.0,
+"e": 10.2
+},
+{
+"w": "same",
+"s": 10.2,
+"e": 10.44
+},
+{
+"w": "number",
+"s": 10.44,
+"e": 10.92
+},
+{
+"w": "of",
+"s": 10.92,
+"e": 11.12
+},
+{
+"w": "merchants",
+"s": 11.12,
+"e": 11.58
+},
+{
+"w": "is",
+"s": 11.58,
+"e": 11.98
+},
+{
+"w": "added",
+"s": 11.98,
+"e": 12.4
+},
+{
+"w": "every",
+"s": 12.4,
+"e": 12.92
+},
+{
+"w": "year.",
+"s": 12.92,
+"e": 13.26
+},
+{
+"w": "Online",
+"s": 13.78,
+"e": 13.94
+},
+{
+"w": "shops",
+"s": 13.94,
+"e": 14.46
+},
+{
+"w": "bring",
+"s": 14.46,
+"e": 14.96
+},
+{
+"w": "in",
+"s": 14.96,
+"e": 15.34
+},
+{
+"w": "75%",
+"s": 15.34,
+"e": 17.26
+},
+{
+"w": "of",
+"s": 17.26,
+"e": 17.56
+},
+{
+"w": "the",
+"s": 17.56,
+"e": 17.72
+},
+{
+"w": "revenue.",
+"s": 17.72,
+"e": 18.08
+}
+]
+}

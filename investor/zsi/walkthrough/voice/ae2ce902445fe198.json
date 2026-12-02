@@ -1,0 +1,63 @@
+{
+"text": "Before any numbers, the page explains four words in plain English.",
+"spoken": "Before any numbers, the page explains four words in plain English.",
+"dur": 5.2175736961451245,
+"coverage": 1.0,
+"words": [
+{
+"w": "Before",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "any",
+"s": 0.3,
+"e": 0.68
+},
+{
+"w": "numbers,",
+"s": 0.68,
+"e": 1.18
+},
+{
+"w": "the",
+"s": 1.7,
+"e": 1.78
+},
+{
+"w": "page",
+"s": 1.78,
+"e": 2.0
+},
+{
+"w": "explains",
+"s": 2.0,
+"e": 2.68
+},
+{
+"w": "four",
+"s": 2.68,
+"e": 3.1
+},
+{
+"w": "words",
+"s": 3.1,
+"e": 3.56
+},
+{
+"w": "in",
+"s": 3.56,
+"e": 3.92
+},
+{
+"w": "plain",
+"s": 3.92,
+"e": 4.22
+},
+{
+"w": "English.",
+"s": 4.22,
+"e": 4.76
+}
+]
+}

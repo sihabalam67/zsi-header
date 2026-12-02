@@ -1,0 +1,128 @@
+{
+"text": "The results: {$38.6 million|thirty-eight point six million dollars} in check revenue over five years, from about {59.5 million|fifty-nine point five million} checks. After check costs and marketing, {$37.1 million|thirty-seven point one million dollars} remains, before any other costs.",
+"spoken": "The results: thirty-eight point six million dollars in check revenue over five years, from about fifty-nine point five million checks. After check costs and marketing, thirty-seven point one million dollars remains, before any other costs.",
+"dur": 19.431587301587303,
+"coverage": 1.0,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.16
+},
+{
+"w": "results:",
+"s": 0.16,
+"e": 0.64
+},
+{
+"w": "$38.6 million",
+"s": 1.34,
+"e": 3.68
+},
+{
+"w": "in",
+"s": 3.68,
+"e": 4.62
+},
+{
+"w": "check",
+"s": 4.62,
+"e": 4.88
+},
+{
+"w": "revenue",
+"s": 4.88,
+"e": 5.38
+},
+{
+"w": "over",
+"s": 5.38,
+"e": 6.2
+},
+{
+"w": "five",
+"s": 6.2,
+"e": 6.6
+},
+{
+"w": "years,",
+"s": 6.6,
+"e": 6.9
+},
+{
+"w": "from",
+"s": 6.9,
+"e": 7.6
+},
+{
+"w": "about",
+"s": 7.6,
+"e": 7.86
+},
+{
+"w": "59.5 million",
+"s": 7.86,
+"e": 10.22
+},
+{
+"w": "checks.",
+"s": 10.22,
+"e": 10.58
+},
+{
+"w": "After",
+"s": 11.42,
+"e": 11.62
+},
+{
+"w": "check",
+"s": 11.62,
+"e": 11.92
+},
+{
+"w": "costs",
+"s": 11.92,
+"e": 12.42
+},
+{
+"w": "and",
+"s": 12.42,
+"e": 12.74
+},
+{
+"w": "marketing,",
+"s": 12.74,
+"e": 13.1
+},
+{
+"w": "$37.1 million",
+"s": 13.78,
+"e": 15.78
+},
+{
+"w": "remains,",
+"s": 15.78,
+"e": 16.88
+},
+{
+"w": "before",
+"s": 16.88,
+"e": 17.68
+},
+{
+"w": "any",
+"s": 17.68,
+"e": 18.26
+},
+{
+"w": "other",
+"s": 18.26,
+"e": 18.56
+},
+{
+"w": "costs.",
+"s": 18.56,
+"e": 18.92
+}
+]
+}

@@ -1,0 +1,143 @@
+{
+"text": "Year 1 starts at {$643,400|six hundred forty-three thousand four hundred dollars}, and the total grows to {$24.8 million|twenty-four point eight million dollars} by Year 5. You can see the gold band, GoldenMark Money, take over from Year 3.",
+"spoken": "Year one starts at six hundred forty-three thousand four hundred dollars, and the total grows to twenty-four point eight million dollars by Year five. You can see the gold band, GoldenMark Money, take over from Year three.",
+"dur": 18.232403628117915,
+"coverage": 0.9743589743589743,
+"words": [
+{
+"w": "Year",
+"s": 0.0,
+"e": 0.32
+},
+{
+"w": "1",
+"s": 0.32,
+"e": 0.94
+},
+{
+"w": "starts",
+"s": 0.94,
+"e": 1.64
+},
+{
+"w": "at",
+"s": 1.64,
+"e": 2.3
+},
+{
+"w": "$643,400,",
+"s": 2.3,
+"e": 5.06
+},
+{
+"w": "and",
+"s": 5.06,
+"e": 6.58
+},
+{
+"w": "the",
+"s": 6.58,
+"e": 6.74
+},
+{
+"w": "total",
+"s": 6.74,
+"e": 7.0
+},
+{
+"w": "grows",
+"s": 7.0,
+"e": 7.46
+},
+{
+"w": "to",
+"s": 7.46,
+"e": 7.96
+},
+{
+"w": "$24.8 million",
+"s": 7.96,
+"e": 10.08
+},
+{
+"w": "by",
+"s": 10.08,
+"e": 11.06
+},
+{
+"w": "Year",
+"s": 11.06,
+"e": 11.4
+},
+{
+"w": "5.",
+"s": 11.4,
+"e": 12.0
+},
+{
+"w": "You",
+"s": 12.64,
+"e": 12.66
+},
+{
+"w": "can",
+"s": 12.66,
+"e": 12.8
+},
+{
+"w": "see",
+"s": 12.8,
+"e": 13.06
+},
+{
+"w": "the",
+"s": 13.06,
+"e": 13.32
+},
+{
+"w": "gold",
+"s": 13.32,
+"e": 13.58
+},
+{
+"w": "band,",
+"s": 13.58,
+"e": 14.56
+},
+{
+"w": "GoldenMark",
+"s": 14.56,
+"e": 15.2
+},
+{
+"w": "Money,",
+"s": 15.2,
+"e": 15.66
+},
+{
+"w": "take",
+"s": 16.2,
+"e": 16.42
+},
+{
+"w": "over",
+"s": 16.42,
+"e": 16.88
+},
+{
+"w": "from",
+"s": 16.88,
+"e": 17.3
+},
+{
+"w": "Year",
+"s": 17.3,
+"e": 17.54
+},
+{
+"w": "3.",
+"s": 17.54,
+"e": 18.02
+}
+]
+}

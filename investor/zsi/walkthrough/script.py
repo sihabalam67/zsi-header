@@ -251,19 +251,19 @@ LINES = [
       [hl('top', ov_kpi(3)), hover('top', ov_kpi(3) + ' .v')]),
     L(3, "Below are four cards, one for each revenue stream, each in its own colour.",
       [zm('top', '#biz', maxs=1.4), hl('top', '#biz')]),
-    L(3, f"SaaS Platforms, in blue: monthly subscriptions to five software products, plus a setup fee. "
+    L(3, f"SaaS Platforms, in blue: software subscriptions. "
          f"{M(BIZ('SaaS Platforms', 'Five-year revenue'))} over five years, growing from {X(BIZ('SaaS Platforms', 'Year 1 revenue'))} in Year 1 "
          f"to {M(BIZ('SaaS Platforms', 'Year 5 revenue'))} in Year 5.",
       [hl('top', bcard(0)), hover('top', bcard(0) + ' .bstats')]),
-    L(3, f"GoldenMark Money, in gold: a small fee for every digital check a business sends. "
+    L(3, f"GoldenMark Money, in gold: a fee on every digital check. "
          f"{M(BIZ('GoldenMark Money', 'Five-year revenue'))} over five years, from {X(BIZ('GoldenMark Money', 'Year 1 revenue'))} in Year 1 "
          f"to {M(BIZ('GoldenMark Money', 'Year 5 revenue'))} in Year 5.",
       [hl('top', bcard(1)), hover('top', bcard(1) + ' .bstats')]),
-    L(3, f"ZSI PAY, in red-orange: a small percentage of every online sale processed for restaurants and online shops. "
+    L(3, f"ZSI PAY, in red-orange: a percentage of online sales. "
          f"{M(BIZ('ZSI PAY', 'Five-year revenue'))} over five years, from {X(BIZ('ZSI PAY', 'Year 1 revenue'))} in Year 1 "
          f"to {M(BIZ('ZSI PAY', 'Year 5 revenue'))} in Year 5.",
       [hl('top', bcard(2)), hover('top', bcard(2) + ' .bstats')]),
-    L(3, f"And Miscellaneous, in purple: outside projects the sales team wins along the way. A steady "
+    L(3, f"And Miscellaneous, in purple: outside projects, a steady "
          f"{X(BIZ('Miscellaneous', 'Year 1 revenue'))} a year.",
       [hl('top', bcard(3)), hover('top', bcard(3) + ' .bstats')]),
     L(3, "Each card's Open calculator button jumps to that stream's tab.",
@@ -298,11 +298,9 @@ LINES = [
     L(4, f"SaaS means software as a service: businesses pay a monthly subscription to use our software. "
          f"There are {W(IN(S, 'in-platforms'))} platforms here, sold by one shared team.",
       [hl(S, 'main > header h1'), hover(S, 'main > header h1')]),
-    L(4, "On the left are the assumptions, the inputs. Everything else on the page is calculated from them.",
-      [hl(S, 'aside.panel'), hover(S, '.panel-head h2')]),
-    L(4, f"Pricing: {X('$' + IN(S, 'in-price'))} a month per subscription, plus a one-time setup fee of {X('$' + IN(S, 'in-setup'))}. "
+        L(4, f"On the left are the inputs; everything else is calculated from them. Pricing: {X('$' + IN(S, 'in-price'))} a month per subscription, plus a one-time setup fee of {X('$' + IN(S, 'in-setup'))}. "
          f"So a new subscription's first full year is worth {X(s_first_year)}.",
-      [zm(S, 'aside.panel', maxs=1.35, pad=30), hl(S, '#grp-0'), hover(S, '#in-price'), hover(S, '#in-setup', at='w:setup')]),
+      [hl(S, 'aside.panel'), hover(S, '.panel-head h2'), zm(S, 'aside.panel', at='w:Pricing:', maxs=1.35, pad=30), hl(S, '#grp-0', at='w:Pricing:'), hover(S, '#in-price', at='w:Pricing:'), hover(S, '#in-setup', at='w:setup')]),
     L(4, f"Customer growth: {P(IN(S, 'in-churn') + '%')} of subscriptions are cancelled each year, and new paid subscriptions rise from "
          f"{X(IN(S, 'in-newSubs-0'))} in Year 1 to {X(IN(S, 'in-newSubs-4'))} in Year 5.",
       [hl(S, '#grp-1'), hover(S, '#in-churn'), hover(S, '#in-newSubs-0', at='w:rise'), hover(S, '#in-newSubs-4', at='w:Year#2', dur=1.2)]),
@@ -313,17 +311,17 @@ LINES = [
          f"{P(IN(S, 'in-proc') + '%')} of revenue, development, and administration.",
       [click(S, '#grp-2 > summary', at=0.0), click(S, '#grp-3 > summary', at=1.0), hl(S, '#grp-3', at=2.2),
        hover(S, '#in-host', at='w:hosting'), hover(S, '#in-proc', at='w:card')]),
-    L(4, f"Now the results. Five-year revenue: {X(KV(S, 'Five-year revenue'))}, from {X(find(KS(S, 'Five-year revenue'), r'[\d,]+'))} new subscriptions.",
+    L(4, f"Now the results. Five-year revenue: {M(KV(S, 'Five-year revenue'))}, from {X(find(KS(S, 'Five-year revenue'), r'[\d,]+'))} new subscriptions.",
       [click(S, '#grp-3 > summary', at=0.0), zm(None, at=0.3), zm(S, '#kpis', at=1.2, maxs=1.4), hl(S, '#kpis .kpi>>0', at=1.2),
        hover(S, '#kpis .kpi>>0 .v', at=1.2)]),
-    L(4, f"Five-year profit before tax: {X(KV(S, 'Five-year profit before tax'))}. That's {P(pct_in(KS(S, 'Five-year profit before tax')))} of revenue.",
+    L(4, f"Five-year profit before tax: {M(KV(S, 'Five-year profit before tax'))}. That's {P(pct_in(KS(S, 'Five-year profit before tax')))} of revenue.",
       [hl(S, '#kpis .kpi>>1'), hover(S, '#kpis .kpi>>1 .v')]),
     L(4, f"It's profitable from Year 1, with a small profit of {X(money_in(KS(S, 'First profitable year')))}, "
          f"so the peak cumulative shortfall, the deepest it would ever be in the red, is {X(KV(S, 'Peak cumulative shortfall'))}.",
       [hl(S, '#kpis .kpi>>2'), hover(S, '#kpis .kpi>>2 .v'), hl(S, '#kpis .kpi>>3', at='w:peak'), hover(S, '#kpis .kpi>>3 .v', at='w:peak')]),
     L(4, f"In the chart, blue bars are revenue, grey bars are expenses, and the green line is the profit margin. Year 1 is tight, a margin of just "
          f"{P(TB(S, 'tProfit', 'Profit margin', 0))}. By Year 5, revenue reaches {M(TB(S, 'tProfit', 'Total revenue', 4))} while expenses are "
-         f"{X(TB(S, 'tProfit', 'Total expenses', 4))}, so the margin climbs to {P(TB(S, 'tProfit', 'Profit margin', 4))}.",
+         f"{M(TB(S, 'tProfit', 'Total expenses', 4))}, so the margin climbs to {P(TB(S, 'tProfit', 'Profit margin', 4))}.",
       [hl(None), zm(S, 'section.card.chart', maxs=1.25), hl(S, '.chart .legend', at=1.0), hover(S, '.chart .legend', at=1.0),
        hl(S, '#chart', at='w:Year'), hover(S, '#chart text@@' + TB(S, 'tProfit', 'Profit margin', 0), at='w:Year'),
        hover(S, '#chart text@@' + TB(S, 'tProfit', 'Profit margin', 4), at='w:Year#2', dur=1.4)]),
@@ -331,7 +329,7 @@ LINES = [
          f"{X(TB(S, 'tGrowth', 'Active subscriptions at year-end', 4))} active subscriptions by the end of Year 5, paying every month.",
       [hl(None), zm(None, dur=1.0), scr(S, '#tGrowth', at=0.4, off=150), zm(S, '#tGrowth', at=2.4, maxs=1.3),
        hl(S, '#tGrowth tr@@Active subscriptions', at='w:leave'), hover(S, '#tGrowth tr@@Active subscriptions', at='w:leave')]),
-    L(4, "Expenses are listed line by line, from sales staff and marketing to hosting and card processing, each also as a share of revenue.",
+    L(4, "Expenses are listed line by line, from sales staff to card processing, each also as a share of revenue.",
       [hl(None), zm(None, dur=1.0), scr(S, '#expCard', at=0.2, off=40), hl(S, '#tExpenses', at=2.0), hover(S, '#tExpenses tr@@In-person', at=2.0, dur=1.0),
        hover(S, '#tExpenses tr@@Payment processing', at='w:card', dur=1.4)]),
     L(4, f"Most of them grow slowly while subscriptions pile up, so profit before tax rises from "
@@ -347,8 +345,8 @@ LINES = [
     L(4, f"Let's test it live. I'll raise the monthly price from {X('$' + IN(S, 'in-price'))} to {X('$100')}.",
       [hl(None), zm(None, dur=1.0), scr(S, None, y=0, at=0.0, dur=1.6), zm(S, 'aside.panel', at=1.8, maxs=1.3, pad=30),
        hl(S, '#in-price', at=1.8), typ(S, '#in-price', '100', at='w:to')], post=1.6),
-    L(4, f"Watch the top cards. Five-year revenue jumps to {X(DK('saas_price100', 'Five-year revenue'))}, and profit before tax to "
-         f"{X(DK('saas_price100', 'Five-year profit before tax'))}. Most costs don't depend on price, so nearly all the extra revenue becomes profit.",
+    L(4, f"Watch the top cards. Five-year revenue jumps to {M(DK('saas_price100', 'Five-year revenue'))}, and profit before tax to "
+         f"{M(DK('saas_price100', 'Five-year profit before tax'))}. Most costs don't depend on price, so nearly all the extra revenue becomes profit.",
       [zm(S, '#kpis', maxs=1.4), hl(S, '#kpis .kpi>>0', '#kpis .kpi>>1'), hover(S, '#kpis .kpi>>0 .v'),
        hover(S, '#kpis .kpi>>1 .v', at='w:profit')]),
     L(4, f"I'll reset to the proposal, and try the Conservative scenario: new subscriptions at {_tok(s_cons_x, 'zero point seven')} times the plan, "
@@ -385,8 +383,8 @@ LINES = [
       [hl(G, '#tInputs tr@@checks per'), hover(G, '#in-cpm-0'), hl(G, '#tInputs tr@@Digital marketing', at='w:Digital'),
        hover(G, '#in-mkt-0', at='w:Digital'), hover(G, '#in-mkt-4', at='w:to'),
        hl(G, '#tInputs tr@@Other operating', at='w:Other'), hover(G, '#in-other-0', at='w:Other')]),
-    L(5, f"The results: {X(KV(G, 'Five-year check revenue'))} in check revenue over five years, from {X(find(KS(G, 'Five-year check revenue'), r'[\d,]+'))} checks. "
-         f"After check costs and marketing, {X(KV(G, 'Remaining before other costs'))} remains, before any other costs.",
+    L(5, f"The results: {M(KV(G, 'Five-year check revenue'))} in check revenue over five years, from about {_tok(f"{_num(find(KS(G, 'Five-year check revenue'), r'[\d,]+')) / 1e6:.1f} million", say(f"{_num(find(KS(G, 'Five-year check revenue'), r'[\d,]+')) / 1e6:.1f}") + ' million')} checks. "
+         f"After check costs and marketing, {M(KV(G, 'Remaining before other costs'))} remains, before any other costs.",
       [hl(None), zm(None, dur=1.0), scr(G, '#kpis', at=0.2, off=200), zm(G, '#kpis', at=2.0, maxs=1.4), hl(G, '#kpis .kpi>>0', at=2.0),
        hover(G, '#kpis .kpi>>0 .v', at=2.0), hl(G, '#kpis .kpi>>3', at='w:After'), hover(G, '#kpis .kpi>>3 .v', at='w:After')]),
     L(5, f"The chart shows where each year's revenue goes. Green is what remains: from Year 3 on, about "
@@ -399,11 +397,10 @@ LINES = [
       [hl(None), zm(None, dur=1.0), scr(G, '#tProj', at=0.2, off=120), zm(G, '#tProj', at=2.0, maxs=1.25),
        hl(G, '#tProj tr@@Digital checks sold', at=2.0), hover(G, '#tProj tr@@Digital checks sold', at=2.0),
        hl(G, '#tProj tr@@Revenue at', at='w:which'), hover(G, '#tProj tr@@Revenue at', at='w:which')]),
-    L(5, f"Further down: a year-by-year marketing plan, and the value of one customer. A business sending {X(g_cpm[0])} checks a month pays "
-         f"{X(first(g_cust_tbl[g_cpm[0]][1]))} a year.",
+    L(5, f"Further down are a year-by-year marketing plan, and the value of one customer at different check volumes.",
       [hl(None), zm(None, dur=1.0), scr(G, '#tPlan', at=0.2, off=140), hl(G, '#tPlan', at=2.0), hover(G, '#tPlan tr@@Year 1', at=2.0),
-       scr(G, '#tCustomer', at='w:value', off=200), hl(G, f'#tCustomer tr@@{g_cpm[0]}', at='w:business'),
-       hover(G, f'#tCustomer tr@@{g_cpm[0]}', at='w:business')]),
+       scr(G, '#tCustomer', at='w:value', off=200), hl(G, '#tCustomer', at='w:value'),
+       hover(G, f'#tCustomer tr@@{g_cpm[0]}', at='w:check')]),
     L(5, f"The note is clear: this is not net profit. Staff, hosting, support and taxes still have to come out. And the biggest assumption is "
          f"customer growth, from {X(g_cust[0])} to {X(g_cust[4])} average active customers in five years.",
       [hl(None), scr(G, '#notes', at=0.2, off=420), zm(G, '#notes', at=2.0, maxs=1.35), hl(G, '#notes p@@Not net profit', at=2.0),
@@ -437,7 +434,7 @@ LINES = [
          f"Two optional settings, merchants leaving and processor charges taken from the fee, are both left at zero: the best case.",
       [hl(Z, '.seg.rest .yr-grid', '.seg.ecom .yr-grid'), hover(Z, '#in-restNew-0'), hover(Z, '#in-ecomNew-0', at='w:restaurants'),
        zm(None, at='w:Two', dur=1.0), hl(Z, '.opts', at='w:Two'), hover(Z, '#churn', at='w:merchants'), hover(Z, '#passCost', at='w:processor')]),
-    L(6, f"The results: {X(KV(Z, 'Five-year ZSI PAY fee revenue'))} in fee revenue over five years, before operating expenses, from "
+    L(6, f"The results: {M(KV(Z, 'Five-year ZSI PAY fee revenue'))} in fee revenue over five years, before operating expenses, from "
          f"{_tok(KV(Z, 'Online payments processed').replace('.0M', ' million'), say(KV(Z, 'Online payments processed').replace('.0M', '').replace('$', '')) + ' million dollars')} "
          f"in payments processed, by {X(KV(Z, 'Merchants at end of Year 5'))} merchants at the end of Year 5.",
       [hl(None), scr(Z, '#kpis', at=0.2, off=200), zm(Z, '#kpis', at=2.0, maxs=1.4), hl(Z, '#kpis .kpi>>0', at=2.0), hover(Z, '#kpis .kpi>>0 .v', at=2.0),
@@ -453,7 +450,7 @@ LINES = [
     L(6, f"Now a what-if. Suppose competition pushes the fee down from {P(IN(Z, 'rate') + '%')} to {P('0.5%')}.",
       [hl(None), zm(None, dur=1.0), scr(Z, None, y=0, at=0.0, dur=1.6), zm(Z, '.fee', at=1.8, maxs=1.5, pad=40), hl(Z, '#rate', at=1.8),
        typ(Z, '#rate', '0.5', at='w:to')], post=1.4),
-    L(6, f"Five-year fee revenue falls to {X(DK('zsi_fee05', 'Five-year ZSI PAY fee revenue'))}, and monthly revenue at full capacity to "
+    L(6, f"Five-year fee revenue falls to {M(DK('zsi_fee05', 'Five-year ZSI PAY fee revenue'))}, and monthly revenue at full capacity to "
          f"{X(DK('zsi_fee05', 'Monthly revenue at full capacity'))}. The fee matters a great deal to this stream.",
       [zm(None, dur=1.0), scr(Z, '#kpis', at=0.2, off=420), zm(Z, '#kpis', at=2.0, maxs=1.4), hl(Z, '#kpis .kpi>>0', at=2.0),
        hover(Z, '#kpis .kpi>>0 .v', at=2.0), hl(Z, '#kpis .kpi>>3', at='w:monthly'), hover(Z, '#kpis .kpi>>3 .v', at='w:monthly')]),

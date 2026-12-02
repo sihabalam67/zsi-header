@@ -1,0 +1,93 @@
+{
+"text": "Combined revenue grows {213.8%|two hundred thirteen point eight percent} in Year 2, {365.5%|three hundred sixty-five point five percent} in Year 3, and still {59.4%|fifty-nine point four percent} in Year 5.",
+"spoken": "Combined revenue grows two hundred thirteen point eight percent in Year two, three hundred sixty-five point five percent in Year three, and still fifty-nine point four percent in Year five.",
+"dur": 13.139206349206349,
+"coverage": 1.0,
+"words": [
+{
+"w": "Combined",
+"s": 0.0,
+"e": 0.44
+},
+{
+"w": "revenue",
+"s": 0.44,
+"e": 1.24
+},
+{
+"w": "grows",
+"s": 1.24,
+"e": 1.86
+},
+{
+"w": "213.8%",
+"s": 1.86,
+"e": 4.44
+},
+{
+"w": "in",
+"s": 4.44,
+"e": 4.72
+},
+{
+"w": "Year",
+"s": 4.72,
+"e": 4.92
+},
+{
+"w": "2,",
+"s": 4.92,
+"e": 5.38
+},
+{
+"w": "365.5%",
+"s": 6.46,
+"e": 8.24
+},
+{
+"w": "in",
+"s": 8.24,
+"e": 8.52
+},
+{
+"w": "Year",
+"s": 8.52,
+"e": 8.7
+},
+{
+"w": "3,",
+"s": 8.7,
+"e": 9.14
+},
+{
+"w": "and",
+"s": 9.44,
+"e": 9.72
+},
+{
+"w": "still",
+"s": 9.72,
+"e": 9.94
+},
+{
+"w": "59.4%",
+"s": 9.94,
+"e": 11.7
+},
+{
+"w": "in",
+"s": 11.7,
+"e": 12.0
+},
+{
+"w": "Year",
+"s": 12.0,
+"e": 12.24
+},
+{
+"w": "5.",
+"s": 12.24,
+"e": 12.74
+}
+]
+}

@@ -1,0 +1,38 @@
+{
+"text": "Reset to proposal puts it back.",
+"spoken": "Reset to proposal puts it back.",
+"dur": 2.8328344671201813,
+"coverage": 1.0,
+"words": [
+{
+"w": "Reset",
+"s": 0.0,
+"e": 0.5
+},
+{
+"w": "to",
+"s": 0.5,
+"e": 0.88
+},
+{
+"w": "proposal",
+"s": 0.98,
+"e": 1.36
+},
+{
+"w": "puts",
+"s": 1.8,
+"e": 1.9
+},
+{
+"w": "it",
+"s": 1.9,
+"e": 2.12
+},
+{
+"w": "back.",
+"s": 2.12,
+"e": 2.38
+}
+]
+}

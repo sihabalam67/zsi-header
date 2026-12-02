@@ -1,0 +1,108 @@
+{
+"text": "Growth does the opposite: {1.25|one point two five} times the new subscriptions, and {8%|eight percent} cancellations. Revenue rises to {$9.8 million|nine point eight million dollars}, and profit to {$6.8 million|six point eight million dollars}.",
+"spoken": "Growth does the opposite: one point two five times the new subscriptions, and eight percent cancellations. Revenue rises to nine point eight million dollars, and profit to six point eight million dollars.",
+"dur": 16.904126984126986,
+"coverage": 1.0,
+"words": [
+{
+"w": "Growth",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "does",
+"s": 0.34,
+"e": 1.02
+},
+{
+"w": "the",
+"s": 1.02,
+"e": 1.56
+},
+{
+"w": "opposite:",
+"s": 1.56,
+"e": 2.22
+},
+{
+"w": "1.25",
+"s": 2.92,
+"e": 3.6
+},
+{
+"w": "times",
+"s": 3.6,
+"e": 4.2
+},
+{
+"w": "the",
+"s": 4.2,
+"e": 4.4
+},
+{
+"w": "new",
+"s": 4.4,
+"e": 4.58
+},
+{
+"w": "subscriptions,",
+"s": 4.58,
+"e": 5.12
+},
+{
+"w": "and",
+"s": 5.12,
+"e": 6.16
+},
+{
+"w": "8%",
+"s": 6.16,
+"e": 7.24
+},
+{
+"w": "cancellations.",
+"s": 7.24,
+"e": 8.46
+},
+{
+"w": "Revenue",
+"s": 8.84,
+"e": 9.18
+},
+{
+"w": "rises",
+"s": 9.18,
+"e": 10.02
+},
+{
+"w": "to",
+"s": 10.02,
+"e": 10.52
+},
+{
+"w": "$9.8 million,",
+"s": 10.52,
+"e": 12.24
+},
+{
+"w": "and",
+"s": 12.24,
+"e": 13.66
+},
+{
+"w": "profit",
+"s": 13.66,
+"e": 14.02
+},
+{
+"w": "to",
+"s": 14.02,
+"e": 14.44
+},
+{
+"w": "$6.8 million.",
+"s": 14.44,
+"e": 15.98
+}
+]
+}

@@ -1,0 +1,103 @@
+{
+"text": "Businesses use it to send digital checks. They pay per check, with no monthly fee and no setup fee.",
+"spoken": "Businesses use it to send digital checks. They pay per check, with no monthly fee and no setup fee.",
+"dur": 7.9412244897959186,
+"coverage": 1.0,
+"words": [
+{
+"w": "Businesses",
+"s": 0.0,
+"e": 0.8
+},
+{
+"w": "use",
+"s": 0.8,
+"e": 1.4
+},
+{
+"w": "it",
+"s": 1.4,
+"e": 1.68
+},
+{
+"w": "to",
+"s": 1.68,
+"e": 1.88
+},
+{
+"w": "send",
+"s": 1.88,
+"e": 2.2
+},
+{
+"w": "digital",
+"s": 2.2,
+"e": 2.72
+},
+{
+"w": "checks.",
+"s": 2.72,
+"e": 3.22
+},
+{
+"w": "They",
+"s": 3.92,
+"e": 3.94
+},
+{
+"w": "pay",
+"s": 3.94,
+"e": 4.2
+},
+{
+"w": "per",
+"s": 4.2,
+"e": 4.64
+},
+{
+"w": "check,",
+"s": 4.64,
+"e": 4.92
+},
+{
+"w": "with",
+"s": 4.92,
+"e": 5.26
+},
+{
+"w": "no",
+"s": 5.26,
+"e": 5.52
+},
+{
+"w": "monthly",
+"s": 5.52,
+"e": 5.76
+},
+{
+"w": "fee",
+"s": 5.76,
+"e": 6.22
+},
+{
+"w": "and",
+"s": 6.22,
+"e": 6.64
+},
+{
+"w": "no",
+"s": 6.64,
+"e": 6.88
+},
+{
+"w": "setup",
+"s": 6.88,
+"e": 7.18
+},
+{
+"w": "fee.",
+"s": 7.18,
+"e": 7.56
+}
+]
+}

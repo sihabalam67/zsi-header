@@ -1,0 +1,193 @@
+{
+"text": "The next table is the bottom line: the money each business keeps after its expenses. Combined, it rises from {$331,450|three hundred thirty-one thousand four hundred fifty dollars} in Year 1 to {$23.2 million|twenty-three point two million dollars} in Year 5, and the profit margin climbs from {51.5%|fifty-one point five percent} to {93.5%|ninety-three point five percent}.",
+"spoken": "The next table is the bottom line: the money each business keeps after its expenses. Combined, it rises from three hundred thirty-one thousand four hundred fifty dollars in Year one to twenty-three point two million dollars in Year five, and the profit margin climbs from fifty-one point five percent to ninety-three point five percent.",
+"dur": 26.192108843537415,
+"coverage": 1.0,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "next",
+"s": 0.24,
+"e": 0.72
+},
+{
+"w": "table",
+"s": 0.72,
+"e": 1.08
+},
+{
+"w": "is",
+"s": 1.08,
+"e": 1.42
+},
+{
+"w": "the",
+"s": 1.42,
+"e": 1.72
+},
+{
+"w": "bottom",
+"s": 1.72,
+"e": 2.04
+},
+{
+"w": "line:",
+"s": 2.04,
+"e": 2.36
+},
+{
+"w": "the",
+"s": 2.86,
+"e": 2.9
+},
+{
+"w": "money",
+"s": 2.9,
+"e": 3.22
+},
+{
+"w": "each",
+"s": 3.22,
+"e": 3.66
+},
+{
+"w": "business",
+"s": 3.66,
+"e": 4.34
+},
+{
+"w": "keeps",
+"s": 4.34,
+"e": 4.98
+},
+{
+"w": "after",
+"s": 4.98,
+"e": 5.62
+},
+{
+"w": "its",
+"s": 5.62,
+"e": 5.84
+},
+{
+"w": "expenses.",
+"s": 5.84,
+"e": 6.34
+},
+{
+"w": "Combined,",
+"s": 7.1,
+"e": 7.34
+},
+{
+"w": "it",
+"s": 7.82,
+"e": 7.88
+},
+{
+"w": "rises",
+"s": 7.88,
+"e": 8.4
+},
+{
+"w": "from",
+"s": 8.4,
+"e": 9.04
+},
+{
+"w": "$331,450",
+"s": 9.04,
+"e": 12.08
+},
+{
+"w": "in",
+"s": 12.08,
+"e": 13.3
+},
+{
+"w": "Year",
+"s": 13.3,
+"e": 13.64
+},
+{
+"w": "1",
+"s": 13.64,
+"e": 14.1
+},
+{
+"w": "to",
+"s": 14.1,
+"e": 14.44
+},
+{
+"w": "$23.2 million",
+"s": 14.44,
+"e": 16.62
+},
+{
+"w": "in",
+"s": 16.62,
+"e": 17.56
+},
+{
+"w": "Year",
+"s": 17.56,
+"e": 17.84
+},
+{
+"w": "5,",
+"s": 17.84,
+"e": 18.34
+},
+{
+"w": "and",
+"s": 18.34,
+"e": 18.96
+},
+{
+"w": "the",
+"s": 18.96,
+"e": 19.18
+},
+{
+"w": "profit",
+"s": 19.18,
+"e": 19.54
+},
+{
+"w": "margin",
+"s": 19.54,
+"e": 19.96
+},
+{
+"w": "climbs",
+"s": 19.96,
+"e": 20.42
+},
+{
+"w": "from",
+"s": 20.42,
+"e": 21.18
+},
+{
+"w": "51.5%",
+"s": 21.18,
+"e": 23.24
+},
+{
+"w": "to",
+"s": 23.24,
+"e": 23.68
+},
+{
+"w": "93.5%.",
+"s": 23.68,
+"e": 25.84
+}
+]
+}

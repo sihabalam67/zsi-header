@@ -1,0 +1,58 @@
+{
+"text": "Each card's Open calculator button jumps to that stream's tab.",
+"spoken": "Each card's Open calculator button jumps to that stream's tab.",
+"dur": 4.783310657596372,
+"coverage": 1.0,
+"words": [
+{
+"w": "Each",
+"s": 0.0,
+"e": 0.28
+},
+{
+"w": "card's",
+"s": 0.28,
+"e": 0.78
+},
+{
+"w": "Open",
+"s": 0.78,
+"e": 1.24
+},
+{
+"w": "calculator",
+"s": 1.24,
+"e": 1.68
+},
+{
+"w": "button",
+"s": 1.68,
+"e": 2.58
+},
+{
+"w": "jumps",
+"s": 2.58,
+"e": 2.98
+},
+{
+"w": "to",
+"s": 2.98,
+"e": 3.42
+},
+{
+"w": "that",
+"s": 3.42,
+"e": 3.6
+},
+{
+"w": "stream's",
+"s": 3.6,
+"e": 3.9
+},
+{
+"w": "tab.",
+"s": 3.9,
+"e": 4.38
+}
+]
+}

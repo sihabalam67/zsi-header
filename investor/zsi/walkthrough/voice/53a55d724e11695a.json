@@ -1,0 +1,103 @@
+{
+"text": "Five-year revenue falls to {$5.2 million|five point two million dollars}, profit before tax to {$2.9 million|two point nine million dollars}, and the first profitable year moves to Year 2.",
+"spoken": "Five-year revenue falls to five point two million dollars, profit before tax to two point nine million dollars, and the first profitable year moves to Year two.",
+"dur": 12.027936507936507,
+"coverage": 0.9642857142857143,
+"words": [
+{
+"w": "Five-year",
+"s": 0.0,
+"e": 0.56
+},
+{
+"w": "revenue",
+"s": 0.56,
+"e": 1.06
+},
+{
+"w": "falls",
+"s": 1.06,
+"e": 1.44
+},
+{
+"w": "to",
+"s": 1.44,
+"e": 1.98
+},
+{
+"w": "$5.2 million,",
+"s": 1.98,
+"e": 3.16
+},
+{
+"w": "profit",
+"s": 3.16,
+"e": 4.06
+},
+{
+"w": "before",
+"s": 4.06,
+"e": 4.82
+},
+{
+"w": "tax",
+"s": 4.82,
+"e": 5.14
+},
+{
+"w": "to",
+"s": 5.14,
+"e": 5.52
+},
+{
+"w": "$2.9 million,",
+"s": 5.52,
+"e": 7.04
+},
+{
+"w": "and",
+"s": 7.04,
+"e": 8.2
+},
+{
+"w": "the",
+"s": 8.2,
+"e": 8.36
+},
+{
+"w": "first",
+"s": 8.36,
+"e": 8.6
+},
+{
+"w": "profitable",
+"s": 8.6,
+"e": 9.18
+},
+{
+"w": "year",
+"s": 9.18,
+"e": 9.74
+},
+{
+"w": "moves",
+"s": 9.74,
+"e": 10.52
+},
+{
+"w": "to",
+"s": 10.52,
+"e": 10.98
+},
+{
+"w": "Year",
+"s": 10.98,
+"e": 11.2
+},
+{
+"w": "2.",
+"s": 11.2,
+"e": 11.68
+}
+]
+}

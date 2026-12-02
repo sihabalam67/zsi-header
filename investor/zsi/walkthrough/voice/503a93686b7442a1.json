@@ -1,0 +1,163 @@
+{
+"text": "The plan adds {60|sixty} restaurants and {120|one hundred twenty} online shops every year. Two optional settings, merchants leaving and processor charges taken from the fee, are both left at zero: the best case.",
+"spoken": "The plan adds sixty restaurants and one hundred twenty online shops every year. Two optional settings, merchants leaving and processor charges taken from the fee, are both left at zero: the best case.",
+"dur": 17.184784580498867,
+"coverage": 1.0,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.12
+},
+{
+"w": "plan",
+"s": 0.12,
+"e": 0.4
+},
+{
+"w": "adds",
+"s": 0.4,
+"e": 1.12
+},
+{
+"w": "60",
+"s": 1.12,
+"e": 1.78
+},
+{
+"w": "restaurants",
+"s": 1.78,
+"e": 2.12
+},
+{
+"w": "and",
+"s": 2.12,
+"e": 2.76
+},
+{
+"w": "120",
+"s": 2.76,
+"e": 3.66
+},
+{
+"w": "online",
+"s": 3.66,
+"e": 4.22
+},
+{
+"w": "shops",
+"s": 4.22,
+"e": 4.88
+},
+{
+"w": "every",
+"s": 4.88,
+"e": 5.4
+},
+{
+"w": "year.",
+"s": 5.4,
+"e": 5.76
+},
+{
+"w": "Two",
+"s": 6.52,
+"e": 6.58
+},
+{
+"w": "optional",
+"s": 6.58,
+"e": 6.96
+},
+{
+"w": "settings,",
+"s": 6.96,
+"e": 7.64
+},
+{
+"w": "merchants",
+"s": 8.12,
+"e": 8.74
+},
+{
+"w": "leaving",
+"s": 8.74,
+"e": 9.34
+},
+{
+"w": "and",
+"s": 9.34,
+"e": 9.82
+},
+{
+"w": "processor",
+"s": 9.82,
+"e": 10.24
+},
+{
+"w": "charges",
+"s": 10.24,
+"e": 10.92
+},
+{
+"w": "taken",
+"s": 10.92,
+"e": 11.28
+},
+{
+"w": "from",
+"s": 11.28,
+"e": 11.8
+},
+{
+"w": "the",
+"s": 11.8,
+"e": 12.0
+},
+{
+"w": "fee,",
+"s": 12.0,
+"e": 12.22
+},
+{
+"w": "are",
+"s": 12.22,
+"e": 12.96
+},
+{
+"w": "both",
+"s": 12.96,
+"e": 13.32
+},
+{
+"w": "left",
+"s": 13.32,
+"e": 13.92
+},
+{
+"w": "at",
+"s": 13.92,
+"e": 14.36
+},
+{
+"w": "zero:",
+"s": 14.36,
+"e": 15.0
+},
+{
+"w": "the",
+"s": 15.62,
+"e": 15.9
+},
+{
+"w": "best",
+"s": 15.9,
+"e": 16.14
+},
+{
+"w": "case.",
+"s": 16.14,
+"e": 16.6
+}
+]
+}

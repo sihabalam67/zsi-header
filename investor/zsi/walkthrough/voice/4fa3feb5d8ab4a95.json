@@ -1,0 +1,113 @@
+{
+"text": "None of this is hidden. Each one is an input you can change, and you've just seen how the numbers respond.",
+"spoken": "None of this is hidden. Each one is an input you can change, and you've just seen how the numbers respond.",
+"dur": 8.777142857142858,
+"coverage": 1.0,
+"words": [
+{
+"w": "None",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "of",
+"s": 0.26,
+"e": 0.68
+},
+{
+"w": "this",
+"s": 0.68,
+"e": 0.98
+},
+{
+"w": "is",
+"s": 0.98,
+"e": 1.42
+},
+{
+"w": "hidden.",
+"s": 1.42,
+"e": 2.0
+},
+{
+"w": "Each",
+"s": 2.5,
+"e": 2.52
+},
+{
+"w": "one",
+"s": 2.52,
+"e": 2.92
+},
+{
+"w": "is",
+"s": 2.92,
+"e": 3.2
+},
+{
+"w": "an",
+"s": 3.2,
+"e": 3.36
+},
+{
+"w": "input",
+"s": 3.36,
+"e": 3.82
+},
+{
+"w": "you",
+"s": 3.82,
+"e": 4.46
+},
+{
+"w": "can",
+"s": 4.46,
+"e": 4.6
+},
+{
+"w": "change,",
+"s": 4.6,
+"e": 4.96
+},
+{
+"w": "and",
+"s": 4.96,
+"e": 5.44
+},
+{
+"w": "you've",
+"s": 5.44,
+"e": 5.74
+},
+{
+"w": "just",
+"s": 5.74,
+"e": 5.98
+},
+{
+"w": "seen",
+"s": 5.98,
+"e": 6.58
+},
+{
+"w": "how",
+"s": 6.58,
+"e": 7.04
+},
+{
+"w": "the",
+"s": 7.04,
+"e": 7.4
+},
+{
+"w": "numbers",
+"s": 7.4,
+"e": 7.74
+},
+{
+"w": "respond.",
+"s": 7.74,
+"e": 8.3
+}
+]
+}

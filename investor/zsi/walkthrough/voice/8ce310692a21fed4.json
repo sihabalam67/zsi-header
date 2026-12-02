@@ -1,0 +1,63 @@
+{
+"text": "Bottom line, or profit: revenue minus expenses. The money we keep.",
+"spoken": "Bottom line, or profit: revenue minus expenses. The money we keep.",
+"dur": 6.0114739229024945,
+"coverage": 1.0,
+"words": [
+{
+"w": "Bottom",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "line,",
+"s": 0.3,
+"e": 0.56
+},
+{
+"w": "or",
+"s": 0.56,
+"e": 0.88
+},
+{
+"w": "profit:",
+"s": 0.88,
+"e": 1.36
+},
+{
+"w": "revenue",
+"s": 1.74,
+"e": 2.12
+},
+{
+"w": "minus",
+"s": 2.12,
+"e": 3.06
+},
+{
+"w": "expenses.",
+"s": 3.06,
+"e": 3.58
+},
+{
+"w": "The",
+"s": 4.62,
+"e": 4.8
+},
+{
+"w": "money",
+"s": 4.8,
+"e": 5.08
+},
+{
+"w": "we",
+"s": 5.08,
+"e": 5.32
+},
+{
+"w": "keep.",
+"s": 5.32,
+"e": 5.64
+}
+]
+}

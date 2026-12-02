@@ -1,0 +1,123 @@
+{
+"text": "So, three assumptions to watch. One: GoldenMark Money is {73.8%|seventy-three point eight percent} of combined revenue, and depends on growing from {100|one hundred} to {20,000|twenty thousand} active customers.",
+"spoken": "So, three assumptions to watch. One: GoldenMark Money is seventy-three point eight percent of combined revenue, and depends on growing from one hundred to twenty thousand active customers.",
+"dur": 15.053356009070296,
+"coverage": 0.9655172413793104,
+"words": [
+{
+"w": "So,",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "three",
+"s": 0.2,
+"e": 0.62
+},
+{
+"w": "assumptions",
+"s": 0.62,
+"e": 1.18
+},
+{
+"w": "to",
+"s": 1.18,
+"e": 1.78
+},
+{
+"w": "watch.",
+"s": 1.78,
+"e": 1.98
+},
+{
+"w": "One:",
+"s": 2.94,
+"e": 2.94
+},
+{
+"w": "GoldenMark",
+"s": 2.94,
+"e": 4.2
+},
+{
+"w": "Money",
+"s": 4.2,
+"e": 4.78
+},
+{
+"w": "is",
+"s": 4.78,
+"e": 5.08
+},
+{
+"w": "73.8%",
+"s": 5.08,
+"e": 7.22
+},
+{
+"w": "of",
+"s": 7.22,
+"e": 7.74
+},
+{
+"w": "combined",
+"s": 7.74,
+"e": 8.0
+},
+{
+"w": "revenue,",
+"s": 8.0,
+"e": 9.08
+},
+{
+"w": "and",
+"s": 9.08,
+"e": 9.64
+},
+{
+"w": "depends",
+"s": 9.64,
+"e": 9.92
+},
+{
+"w": "on",
+"s": 9.92,
+"e": 10.32
+},
+{
+"w": "growing",
+"s": 10.32,
+"e": 10.6
+},
+{
+"w": "from",
+"s": 10.6,
+"e": 11.12
+},
+{
+"w": "100",
+"s": 11.12,
+"e": 11.68
+},
+{
+"w": "to",
+"s": 11.68,
+"e": 12.46
+},
+{
+"w": "20,000",
+"s": 12.46,
+"e": 13.36
+},
+{
+"w": "active",
+"s": 13.36,
+"e": 13.86
+},
+{
+"w": "customers.",
+"s": 13.86,
+"e": 14.28
+}
+]
+}

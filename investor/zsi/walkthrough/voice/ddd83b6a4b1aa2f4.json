@@ -1,0 +1,228 @@
+{
+"text": "In the chart, blue bars are revenue, grey bars are expenses, and the green line is the profit margin. Year 1 is tight, a margin of just {8.6%|eight point six percent}. By Year 5, revenue reaches {$3.2 million|three point two million dollars} while expenses are {$0.8 million|zero point eight million dollars}, so the margin climbs to {73.3%|seventy-three point three percent}.",
+"spoken": "In the chart, blue bars are revenue, grey bars are expenses, and the green line is the profit margin. Year one is tight, a margin of just eight point six percent. By Year five, revenue reaches three point two million dollars while expenses are zero point eight million dollars, so the margin climbs to seventy-three point three percent.",
+"dur": 26.656507936507936,
+"coverage": 0.9830508474576272,
+"words": [
+{
+"w": "In",
+"s": 0.0,
+"e": 0.18
+},
+{
+"w": "the",
+"s": 0.18,
+"e": 0.6
+},
+{
+"w": "chart,",
+"s": 0.6,
+"e": 0.92
+},
+{
+"w": "blue",
+"s": 1.26,
+"e": 1.44
+},
+{
+"w": "bars",
+"s": 1.44,
+"e": 1.8
+},
+{
+"w": "are",
+"s": 1.8,
+"e": 2.22
+},
+{
+"w": "revenue,",
+"s": 2.22,
+"e": 2.48
+},
+{
+"w": "grey",
+"s": 2.48,
+"e": 3.28
+},
+{
+"w": "bars",
+"s": 3.28,
+"e": 3.62
+},
+{
+"w": "are",
+"s": 3.62,
+"e": 3.94
+},
+{
+"w": "expenses,",
+"s": 3.94,
+"e": 4.32
+},
+{
+"w": "and",
+"s": 5.26,
+"e": 5.26
+},
+{
+"w": "the",
+"s": 5.26,
+"e": 5.42
+},
+{
+"w": "green",
+"s": 5.42,
+"e": 5.64
+},
+{
+"w": "line",
+"s": 5.64,
+"e": 6.0
+},
+{
+"w": "is",
+"s": 6.0,
+"e": 6.38
+},
+{
+"w": "the",
+"s": 6.38,
+"e": 6.56
+},
+{
+"w": "profit",
+"s": 6.56,
+"e": 6.92
+},
+{
+"w": "margin.",
+"s": 6.92,
+"e": 7.28
+},
+{
+"w": "Year",
+"s": 8.18,
+"e": 8.22
+},
+{
+"w": "1",
+"s": 8.22,
+"e": 8.56
+},
+{
+"w": "is",
+"s": 8.56,
+"e": 8.88
+},
+{
+"w": "tight,",
+"s": 8.88,
+"e": 9.2
+},
+{
+"w": "a",
+"s": 9.52,
+"e": 9.58
+},
+{
+"w": "margin",
+"s": 9.58,
+"e": 9.88
+},
+{
+"w": "of",
+"s": 9.88,
+"e": 10.32
+},
+{
+"w": "just",
+"s": 10.32,
+"e": 10.76
+},
+{
+"w": "8.6%.",
+"s": 10.76,
+"e": 12.6
+},
+{
+"w": "By",
+"s": 12.6,
+"e": 13.2
+},
+{
+"w": "Year",
+"s": 13.2,
+"e": 13.44
+},
+{
+"w": "5,",
+"s": 13.44,
+"e": 13.96
+},
+{
+"w": "revenue",
+"s": 14.26,
+"e": 14.68
+},
+{
+"w": "reaches",
+"s": 14.68,
+"e": 15.22
+},
+{
+"w": "$3.2 million",
+"s": 15.22,
+"e": 17.04
+},
+{
+"w": "while",
+"s": 17.6,
+"e": 17.9
+},
+{
+"w": "expenses",
+"s": 17.9,
+"e": 18.5
+},
+{
+"w": "are",
+"s": 18.5,
+"e": 19.12
+},
+{
+"w": "$0.8 million,",
+"s": 19.12,
+"e": 21.72
+},
+{
+"w": "so",
+"s": 22.44,
+"e": 22.58
+},
+{
+"w": "the",
+"s": 22.58,
+"e": 22.88
+},
+{
+"w": "margin",
+"s": 22.88,
+"e": 23.22
+},
+{
+"w": "climbs",
+"s": 23.22,
+"e": 23.62
+},
+{
+"w": "to",
+"s": 23.62,
+"e": 24.06
+},
+{
+"w": "73.3%.",
+"s": 24.06,
+"e": 26.04
+}
+]
+}

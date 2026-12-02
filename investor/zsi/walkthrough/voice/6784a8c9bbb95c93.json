@@ -1,0 +1,148 @@
+{
+"text": "So project income is {$50,000|fifty thousand dollars} a year, {$250,000|two hundred fifty thousand dollars} over five years, and {$125,000|one hundred twenty-five thousand dollars} net. A small stream, {0.5%|zero point five percent} of combined revenue, but extra income beyond the core products.",
+"spoken": "So project income is fifty thousand dollars a year, two hundred fifty thousand dollars over five years, and one hundred twenty-five thousand dollars net. A small stream, zero point five percent of combined revenue, but extra income beyond the core products.",
+"dur": 20.521632653061225,
+"coverage": 1.0,
+"words": [
+{
+"w": "So",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "project",
+"s": 0.38,
+"e": 0.66
+},
+{
+"w": "income",
+"s": 0.66,
+"e": 0.96
+},
+{
+"w": "is",
+"s": 0.96,
+"e": 1.6
+},
+{
+"w": "$50,000",
+"s": 1.6,
+"e": 3.0
+},
+{
+"w": "a",
+"s": 3.0,
+"e": 3.72
+},
+{
+"w": "year,",
+"s": 3.72,
+"e": 3.94
+},
+{
+"w": "$250,000",
+"s": 5.06,
+"e": 6.26
+},
+{
+"w": "over",
+"s": 6.26,
+"e": 7.12
+},
+{
+"w": "five",
+"s": 7.12,
+"e": 7.54
+},
+{
+"w": "years,",
+"s": 7.54,
+"e": 7.86
+},
+{
+"w": "and",
+"s": 8.6,
+"e": 8.64
+},
+{
+"w": "$125,000",
+"s": 8.64,
+"e": 11.36
+},
+{
+"w": "net.",
+"s": 11.36,
+"e": 11.72
+},
+{
+"w": "A",
+"s": 12.28,
+"e": 12.3
+},
+{
+"w": "small",
+"s": 12.3,
+"e": 12.58
+},
+{
+"w": "stream,",
+"s": 12.58,
+"e": 13.04
+},
+{
+"w": "0.5%",
+"s": 13.6,
+"e": 15.22
+},
+{
+"w": "of",
+"s": 15.22,
+"e": 15.56
+},
+{
+"w": "combined",
+"s": 15.56,
+"e": 16.0
+},
+{
+"w": "revenue,",
+"s": 16.0,
+"e": 16.72
+},
+{
+"w": "but",
+"s": 17.0,
+"e": 17.2
+},
+{
+"w": "extra",
+"s": 17.2,
+"e": 17.56
+},
+{
+"w": "income",
+"s": 17.56,
+"e": 18.14
+},
+{
+"w": "beyond",
+"s": 18.14,
+"e": 18.64
+},
+{
+"w": "the",
+"s": 18.64,
+"e": 19.22
+},
+{
+"w": "core",
+"s": 19.22,
+"e": 19.46
+},
+{
+"w": "products.",
+"s": 19.46,
+"e": 19.98
+}
+]
+}

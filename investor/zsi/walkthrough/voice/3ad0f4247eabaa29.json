@@ -1,0 +1,53 @@
+{
+"text": "Five-year profit before tax: {$5.1 million|five point one million dollars}. That's {65.4%|sixty-five point four percent} of revenue.",
+"spoken": "Five-year profit before tax: five point one million dollars. That's sixty-five point four percent of revenue.",
+"dur": 7.523265306122449,
+"coverage": 0.9473684210526315,
+"words": [
+{
+"w": "Five-year",
+"s": 0.0,
+"e": 0.52
+},
+{
+"w": "profit",
+"s": 0.52,
+"e": 0.96
+},
+{
+"w": "before",
+"s": 0.96,
+"e": 1.44
+},
+{
+"w": "tax:",
+"s": 1.44,
+"e": 1.7
+},
+{
+"w": "$5.1 million.",
+"s": 2.14,
+"e": 3.28
+},
+{
+"w": "That's",
+"s": 4.26,
+"e": 4.52
+},
+{
+"w": "65.4%",
+"s": 4.52,
+"e": 6.3
+},
+{
+"w": "of",
+"s": 6.3,
+"e": 6.64
+},
+{
+"w": "revenue.",
+"s": 6.64,
+"e": 6.96
+}
+]
+}

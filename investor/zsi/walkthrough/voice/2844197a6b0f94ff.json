@@ -1,0 +1,93 @@
+{
+"text": "This is the {ZSI.Ai|Z.S.I. A.I.} Proposal Calculator, live in a web browser, exactly as an investor sees it.",
+"spoken": "This is the Z.S.I. A.I. Proposal Calculator, live in a web browser, exactly as an investor sees it.",
+"dur": 10.077460317460318,
+"coverage": 0.8888888888888888,
+"words": [
+{
+"w": "This",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "is",
+"s": 0.34,
+"e": 0.84
+},
+{
+"w": "the",
+"s": 0.84,
+"e": 1.18
+},
+{
+"w": "ZSI.Ai",
+"s": 1.18,
+"e": 3.54
+},
+{
+"w": "Proposal",
+"s": 3.54,
+"e": 4.24
+},
+{
+"w": "Calculator,",
+"s": 4.24,
+"e": 5.12
+},
+{
+"w": "live",
+"s": 5.84,
+"e": 5.96
+},
+{
+"w": "in",
+"s": 5.96,
+"e": 6.36
+},
+{
+"w": "a",
+"s": 6.36,
+"e": 6.48
+},
+{
+"w": "web",
+"s": 6.48,
+"e": 6.64
+},
+{
+"w": "browser,",
+"s": 6.64,
+"e": 7.24
+},
+{
+"w": "exactly",
+"s": 7.24,
+"e": 7.9
+},
+{
+"w": "as",
+"s": 7.9,
+"e": 8.44
+},
+{
+"w": "an",
+"s": 8.44,
+"e": 8.7
+},
+{
+"w": "investor",
+"s": 8.7,
+"e": 9.06
+},
+{
+"w": "sees",
+"s": 9.06,
+"e": 9.52
+},
+{
+"w": "it.",
+"s": 9.52,
+"e": 9.78
+}
+]
+}

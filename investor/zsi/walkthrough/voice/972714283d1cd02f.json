@@ -1,0 +1,113 @@
+{
+"text": "SaaS Platforms, in blue: software subscriptions. {$7.7 million|seven point seven million dollars} over five years, growing from {$285,000|two hundred eighty-five thousand dollars} in Year 1 to {$3.2 million|three point two million dollars} in Year 5.",
+"spoken": "SaaS Platforms, in blue: software subscriptions. seven point seven million dollars over five years, growing from two hundred eighty-five thousand dollars in Year one to three point two million dollars in Year five.",
+"dur": 17.41496598639456,
+"coverage": 0.9705882352941176,
+"words": [
+{
+"w": "SaaS",
+"s": 0.0,
+"e": 0.44
+},
+{
+"w": "Platforms,",
+"s": 0.44,
+"e": 0.98
+},
+{
+"w": "in",
+"s": 1.78,
+"e": 1.98
+},
+{
+"w": "blue:",
+"s": 1.98,
+"e": 2.26
+},
+{
+"w": "software",
+"s": 2.26,
+"e": 2.98
+},
+{
+"w": "subscriptions.",
+"s": 2.98,
+"e": 4.14
+},
+{
+"w": "$7.7 million",
+"s": 4.98,
+"e": 6.84
+},
+{
+"w": "over",
+"s": 6.84,
+"e": 8.06
+},
+{
+"w": "five",
+"s": 8.06,
+"e": 8.52
+},
+{
+"w": "years,",
+"s": 8.52,
+"e": 8.78
+},
+{
+"w": "growing",
+"s": 9.34,
+"e": 9.66
+},
+{
+"w": "from",
+"s": 9.66,
+"e": 10.1
+},
+{
+"w": "$285,000",
+"s": 10.1,
+"e": 12.14
+},
+{
+"w": "in",
+"s": 12.56,
+"e": 12.88
+},
+{
+"w": "Year",
+"s": 12.88,
+"e": 13.16
+},
+{
+"w": "1",
+"s": 13.16,
+"e": 13.52
+},
+{
+"w": "to",
+"s": 13.52,
+"e": 14.16
+},
+{
+"w": "$3.2 million",
+"s": 14.16,
+"e": 15.92
+},
+{
+"w": "in",
+"s": 15.92,
+"e": 16.16
+},
+{
+"w": "Year",
+"s": 16.16,
+"e": 16.48
+},
+{
+"w": "5.",
+"s": 16.48,
+"e": 17.0
+}
+]
+}

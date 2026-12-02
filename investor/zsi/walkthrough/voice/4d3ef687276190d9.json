@@ -1,0 +1,173 @@
+{
+"text": "SaaS takes out all of its expenses, except tax. GoldenMark Money only takes out the check cost and digital marketing. {ZSI PAY|Z.S.I. Pay} has no expenses added yet. And Miscellaneous takes out its development cost.",
+"spoken": "SaaS takes out all of its expenses, except tax. GoldenMark Money only takes out the check cost and digital marketing. Z.S.I. Pay has no expenses added yet. And Miscellaneous takes out its development cost.",
+"dur": 17.84609977324263,
+"coverage": 0.9411764705882353,
+"words": [
+{
+"w": "SaaS",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "takes",
+"s": 0.3,
+"e": 0.68
+},
+{
+"w": "out",
+"s": 0.68,
+"e": 1.14
+},
+{
+"w": "all",
+"s": 1.14,
+"e": 1.6
+},
+{
+"w": "of",
+"s": 1.6,
+"e": 1.78
+},
+{
+"w": "its",
+"s": 1.78,
+"e": 2.02
+},
+{
+"w": "expenses,",
+"s": 2.02,
+"e": 2.36
+},
+{
+"w": "except",
+"s": 2.36,
+"e": 3.04
+},
+{
+"w": "tax.",
+"s": 3.04,
+"e": 3.54
+},
+{
+"w": "GoldenMark",
+"s": 3.54,
+"e": 5.18
+},
+{
+"w": "Money",
+"s": 5.18,
+"e": 5.62
+},
+{
+"w": "only",
+"s": 5.62,
+"e": 5.98
+},
+{
+"w": "takes",
+"s": 5.98,
+"e": 6.48
+},
+{
+"w": "out",
+"s": 6.48,
+"e": 6.9
+},
+{
+"w": "the",
+"s": 6.9,
+"e": 7.26
+},
+{
+"w": "check",
+"s": 7.26,
+"e": 7.5
+},
+{
+"w": "cost",
+"s": 7.5,
+"e": 7.92
+},
+{
+"w": "and",
+"s": 7.92,
+"e": 8.64
+},
+{
+"w": "digital",
+"s": 8.64,
+"e": 8.92
+},
+{
+"w": "marketing.",
+"s": 8.92,
+"e": 9.64
+},
+{
+"w": "ZSI PAY",
+"s": 10.28,
+"e": 11.18
+},
+{
+"w": "has",
+"s": 11.18,
+"e": 11.8
+},
+{
+"w": "no",
+"s": 11.8,
+"e": 12.16
+},
+{
+"w": "expenses",
+"s": 12.16,
+"e": 12.72
+},
+{
+"w": "added",
+"s": 12.72,
+"e": 13.3
+},
+{
+"w": "yet.",
+"s": 13.3,
+"e": 13.7
+},
+{
+"w": "And",
+"s": 13.7,
+"e": 14.5
+},
+{
+"w": "Miscellaneous",
+"s": 14.5,
+"e": 15.28
+},
+{
+"w": "takes",
+"s": 15.28,
+"e": 15.76
+},
+{
+"w": "out",
+"s": 15.96,
+"e": 16.12
+},
+{
+"w": "its",
+"s": 16.12,
+"e": 16.4
+},
+{
+"w": "development",
+"s": 16.4,
+"e": 16.8
+},
+{
+"w": "cost.",
+"s": 16.8,
+"e": 17.34
+}
+]
+}

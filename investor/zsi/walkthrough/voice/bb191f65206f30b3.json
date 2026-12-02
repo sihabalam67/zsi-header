@@ -1,0 +1,93 @@
+{
+"text": "Two: SaaS needs its sales and marketing cost per new subscription to fall from {$560|five hundred sixty dollars} to {$259|two hundred fifty-nine dollars}.",
+"spoken": "Two: SaaS needs its sales and marketing cost per new subscription to fall from five hundred sixty dollars to two hundred fifty-nine dollars.",
+"dur": 11.795056689342404,
+"coverage": 1.0,
+"words": [
+{
+"w": "Two:",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "SaaS",
+"s": 0.84,
+"e": 1.32
+},
+{
+"w": "needs",
+"s": 1.32,
+"e": 1.68
+},
+{
+"w": "its",
+"s": 1.68,
+"e": 2.04
+},
+{
+"w": "sales",
+"s": 2.04,
+"e": 2.4
+},
+{
+"w": "and",
+"s": 2.4,
+"e": 2.9
+},
+{
+"w": "marketing",
+"s": 2.9,
+"e": 3.44
+},
+{
+"w": "cost",
+"s": 3.44,
+"e": 3.98
+},
+{
+"w": "per",
+"s": 3.98,
+"e": 4.44
+},
+{
+"w": "new",
+"s": 4.44,
+"e": 4.8
+},
+{
+"w": "subscription",
+"s": 4.8,
+"e": 5.14
+},
+{
+"w": "to",
+"s": 5.14,
+"e": 5.8
+},
+{
+"w": "fall",
+"s": 5.8,
+"e": 6.04
+},
+{
+"w": "from",
+"s": 6.04,
+"e": 6.6
+},
+{
+"w": "$560",
+"s": 6.6,
+"e": 7.38
+},
+{
+"w": "to",
+"s": 7.38,
+"e": 9.26
+},
+{
+"w": "$259.",
+"s": 9.26,
+"e": 10.8
+}
+]
+}

@@ -1,0 +1,118 @@
+{
+"text": "{ZSI PAY|Z.S.I. Pay}, in red-orange: a percentage of online sales. {$5.76 million|five point seven six million dollars} over five years, from {$230,400|two hundred thirty thousand four hundred dollars} in Year 1 to {$2.1 million|two point one million dollars} in Year 5.",
+"spoken": "Z.S.I. Pay, in red-orange: a percentage of online sales. five point seven six million dollars over five years, from two hundred thirty thousand four hundred dollars in Year one to two point one million dollars in Year five.",
+"dur": 16.473718820861677,
+"coverage": 1.0,
+"words": [
+{
+"w": "ZSI PAY,",
+"s": 0.0,
+"e": 1.0
+},
+{
+"w": "in",
+"s": 1.0,
+"e": 1.6
+},
+{
+"w": "red-orange:",
+"s": 1.6,
+"e": 2.5
+},
+{
+"w": "a",
+"s": 2.5,
+"e": 2.88
+},
+{
+"w": "percentage",
+"s": 2.88,
+"e": 3.4
+},
+{
+"w": "of",
+"s": 3.4,
+"e": 3.84
+},
+{
+"w": "online",
+"s": 3.84,
+"e": 4.26
+},
+{
+"w": "sales.",
+"s": 4.26,
+"e": 5.0
+},
+{
+"w": "$5.76 million",
+"s": 5.54,
+"e": 7.58
+},
+{
+"w": "over",
+"s": 7.58,
+"e": 8.5
+},
+{
+"w": "five",
+"s": 8.5,
+"e": 8.82
+},
+{
+"w": "years,",
+"s": 8.82,
+"e": 9.18
+},
+{
+"w": "from",
+"s": 9.18,
+"e": 9.88
+},
+{
+"w": "$230,400",
+"s": 9.88,
+"e": 11.5
+},
+{
+"w": "in",
+"s": 12.08,
+"e": 12.6
+},
+{
+"w": "Year",
+"s": 12.6,
+"e": 12.82
+},
+{
+"w": "1",
+"s": 12.82,
+"e": 13.22
+},
+{
+"w": "to",
+"s": 13.22,
+"e": 13.46
+},
+{
+"w": "$2.1 million",
+"s": 13.46,
+"e": 14.78
+},
+{
+"w": "in",
+"s": 14.78,
+"e": 15.56
+},
+{
+"w": "Year",
+"s": 15.56,
+"e": 15.76
+},
+{
+"w": "5.",
+"s": 15.76,
+"e": 16.2
+}
+]
+}

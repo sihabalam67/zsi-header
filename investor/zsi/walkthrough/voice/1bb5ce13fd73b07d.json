@@ -1,0 +1,88 @@
+{
+"text": "It processes online payments for restaurants and online shops, and earns a percentage of every sale.",
+"spoken": "It processes online payments for restaurants and online shops, and earns a percentage of every sale.",
+"dur": 8.916462585034013,
+"coverage": 1.0,
+"words": [
+{
+"w": "It",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "processes",
+"s": 0.22,
+"e": 0.94
+},
+{
+"w": "online",
+"s": 0.94,
+"e": 1.52
+},
+{
+"w": "payments",
+"s": 1.52,
+"e": 2.28
+},
+{
+"w": "for",
+"s": 2.28,
+"e": 2.68
+},
+{
+"w": "restaurants",
+"s": 2.68,
+"e": 3.28
+},
+{
+"w": "and",
+"s": 3.28,
+"e": 3.92
+},
+{
+"w": "online",
+"s": 3.92,
+"e": 4.44
+},
+{
+"w": "shops,",
+"s": 4.44,
+"e": 4.94
+},
+{
+"w": "and",
+"s": 4.94,
+"e": 5.66
+},
+{
+"w": "earns",
+"s": 5.66,
+"e": 6.2
+},
+{
+"w": "a",
+"s": 6.2,
+"e": 6.64
+},
+{
+"w": "percentage",
+"s": 6.64,
+"e": 7.12
+},
+{
+"w": "of",
+"s": 7.12,
+"e": 7.6
+},
+{
+"w": "every",
+"s": 7.6,
+"e": 8.1
+},
+{
+"w": "sale.",
+"s": 8.1,
+"e": 8.54
+}
+]
+}

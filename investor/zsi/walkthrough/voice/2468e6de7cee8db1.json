@@ -1,0 +1,148 @@
+{
+"text": "While selling the main products, the sales team also wins outside projects. The proposal assumes {5|five} a year, at {$10,000|ten thousand dollars} each, with development costing {50%|fifty percent} of the value.",
+"spoken": "While selling the main products, the sales team also wins outside projects. The proposal assumes five a year, at ten thousand dollars each, with development costing fifty percent of the value.",
+"dur": 14.349931972789115,
+"coverage": 1.0,
+"words": [
+{
+"w": "While",
+"s": 0.0,
+"e": 0.34
+},
+{
+"w": "selling",
+"s": 0.34,
+"e": 0.76
+},
+{
+"w": "the",
+"s": 0.76,
+"e": 1.22
+},
+{
+"w": "main",
+"s": 1.22,
+"e": 1.46
+},
+{
+"w": "products,",
+"s": 1.46,
+"e": 1.88
+},
+{
+"w": "the",
+"s": 2.56,
+"e": 2.6
+},
+{
+"w": "sales",
+"s": 2.6,
+"e": 2.74
+},
+{
+"w": "team",
+"s": 2.74,
+"e": 3.26
+},
+{
+"w": "also",
+"s": 3.26,
+"e": 3.82
+},
+{
+"w": "wins",
+"s": 3.82,
+"e": 4.14
+},
+{
+"w": "outside",
+"s": 4.14,
+"e": 4.58
+},
+{
+"w": "projects.",
+"s": 4.58,
+"e": 5.4
+},
+{
+"w": "The",
+"s": 6.08,
+"e": 6.1
+},
+{
+"w": "proposal",
+"s": 6.1,
+"e": 6.4
+},
+{
+"w": "assumes",
+"s": 6.4,
+"e": 7.1
+},
+{
+"w": "5",
+"s": 7.1,
+"e": 7.62
+},
+{
+"w": "a",
+"s": 7.62,
+"e": 7.84
+},
+{
+"w": "year,",
+"s": 7.84,
+"e": 8.12
+},
+{
+"w": "at",
+"s": 8.12,
+"e": 8.62
+},
+{
+"w": "$10,000",
+"s": 8.62,
+"e": 9.58
+},
+{
+"w": "each,",
+"s": 9.58,
+"e": 10.24
+},
+{
+"w": "with",
+"s": 10.72,
+"e": 10.88
+},
+{
+"w": "development",
+"s": 10.88,
+"e": 11.34
+},
+{
+"w": "costing",
+"s": 11.34,
+"e": 11.94
+},
+{
+"w": "50%",
+"s": 11.94,
+"e": 13.04
+},
+{
+"w": "of",
+"s": 13.04,
+"e": 13.4
+},
+{
+"w": "the",
+"s": 13.4,
+"e": 13.58
+},
+{
+"w": "value.",
+"s": 13.58,
+"e": 13.9
+}
+]
+}

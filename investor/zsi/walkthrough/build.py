@@ -41,14 +41,34 @@ def ledger():
     return json.load(open(LEDGER)) if os.path.exists(LEDGER) else {'characters': 0, 'calls': 0, 'lines': {}}
 
 
-_orig_tts = engine.tts_elevenlabs
+SPEED = 1.08   # the cloned voice reads at ~11 characters a second; a touch quicker keeps the video near 15 minutes
+
+
+def _el_tts(text, seed=0, exag=None):
+    """engine.tts_elevenlabs plus ElevenLabs' speed setting. Never prints the key or voice ID."""
+    import urllib.request as _u
+    vid = os.environ['ELEVENLABS_VOICE_ID']
+    body = {'text': text, 'model_id': os.environ.get('ELEVENLABS_MODEL', 'eleven_multilingual_v2'), 'seed': seed,
+            'voice_settings': {'stability': 0.5, 'similarity_boost': 0.85, 'style': 0.15, 'use_speaker_boost': True,
+                               'speed': SPEED}}
+    req = _u.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=pcm_44100',
+                     data=json.dumps(body).encode(), method='POST',
+                     headers={'Content-Type': 'application/json',
+                              'xi-api-key': os.environ.get('ELEVENLABS_API_KEY', 'proxy-fills-this')})
+    try:
+        with _u.urlopen(req, timeout=180) as r:
+            pcm = r.read()
+    except _u.HTTPError as e:
+        print(f'  ElevenLabs error {e.code}: {e.read().decode(errors="replace")[:200]}', flush=True)
+        return None
+    return np.frombuffer(pcm, dtype='<i2').astype(np.float32) / 32768.0
 
 
 def _counted_tts(text, seed=0, exag=None):
     lg = ledger()
     if lg['characters'] + len(text) > BUDGET - SAFETY:
         sys.exit(f'ElevenLabs budget guard: {lg["characters"]} used, next line {len(text)}; stopping')
-    a = _orig_tts(text, seed=seed, exag=exag)
+    a = _el_tts(text, seed=seed, exag=exag)
     lg['characters'] += len(text)
     lg['calls'] += 1
     json.dump(lg, open(LEDGER, 'w'), indent=1)
@@ -61,7 +81,7 @@ engine.tts_elevenlabs = _counted_tts
 def line_key(ln):
     toks = engine.parse_line(ln['text'])
     spoken = ' '.join(sp for _, sp in toks)
-    return hashlib.sha1(('el1|' + spoken).encode()).hexdigest()[:16], toks, spoken
+    return hashlib.sha1((f'el2-{SPEED}|' + spoken).encode()).hexdigest()[:16], toks, spoken
 
 
 def load_voice(key):

@@ -1,0 +1,108 @@
+{
+"text": "The chart shows where each year's revenue goes. Green is what remains: from Year 3 on, about {96%|ninety-six percent} of revenue.",
+"spoken": "The chart shows where each year's revenue goes. Green is what remains: from Year three on, about ninety-six percent of revenue.",
+"dur": 10.251927437641724,
+"coverage": 1.0,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.12
+},
+{
+"w": "chart",
+"s": 0.12,
+"e": 0.36
+},
+{
+"w": "shows",
+"s": 0.36,
+"e": 0.94
+},
+{
+"w": "where",
+"s": 0.94,
+"e": 1.46
+},
+{
+"w": "each",
+"s": 1.46,
+"e": 1.84
+},
+{
+"w": "year's",
+"s": 1.84,
+"e": 2.66
+},
+{
+"w": "revenue",
+"s": 2.66,
+"e": 3.18
+},
+{
+"w": "goes.",
+"s": 3.18,
+"e": 3.68
+},
+{
+"w": "Green",
+"s": 4.86,
+"e": 4.86
+},
+{
+"w": "is",
+"s": 4.86,
+"e": 5.14
+},
+{
+"w": "what",
+"s": 5.14,
+"e": 5.4
+},
+{
+"w": "remains:",
+"s": 5.4,
+"e": 5.74
+},
+{
+"w": "from",
+"s": 6.52,
+"e": 6.62
+},
+{
+"w": "Year",
+"s": 6.62,
+"e": 6.84
+},
+{
+"w": "3",
+"s": 6.84,
+"e": 7.26
+},
+{
+"w": "on,",
+"s": 7.26,
+"e": 7.54
+},
+{
+"w": "about",
+"s": 7.54,
+"e": 7.98
+},
+{
+"w": "96%",
+"s": 7.98,
+"e": 9.22
+},
+{
+"w": "of",
+"s": 9.22,
+"e": 9.52
+},
+{
+"w": "revenue.",
+"s": 9.52,
+"e": 9.82
+}
+]
+}

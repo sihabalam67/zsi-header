@@ -1,0 +1,128 @@
+{
+"text": "Why so fast? The tables explain it. New subscriptions, minus cancellations, leave {3,319|three thousand three hundred nineteen} active subscriptions by the end of Year 5, paying every month.",
+"spoken": "Why so fast? The tables explain it. New subscriptions, minus cancellations, leave three thousand three hundred nineteen active subscriptions by the end of Year five, paying every month.",
+"dur": 15.54170068027211,
+"coverage": 1.0,
+"words": [
+{
+"w": "Why",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "so",
+"s": 0.26,
+"e": 0.84
+},
+{
+"w": "fast?",
+"s": 0.84,
+"e": 1.2
+},
+{
+"w": "The",
+"s": 1.88,
+"e": 1.88
+},
+{
+"w": "tables",
+"s": 1.88,
+"e": 2.22
+},
+{
+"w": "explain",
+"s": 2.22,
+"e": 2.86
+},
+{
+"w": "it.",
+"s": 2.86,
+"e": 3.18
+},
+{
+"w": "New",
+"s": 3.92,
+"e": 3.92
+},
+{
+"w": "subscriptions,",
+"s": 3.92,
+"e": 4.36
+},
+{
+"w": "minus",
+"s": 4.36,
+"e": 5.4
+},
+{
+"w": "cancellations,",
+"s": 5.4,
+"e": 6.58
+},
+{
+"w": "leave",
+"s": 6.58,
+"e": 7.28
+},
+{
+"w": "3,319",
+"s": 7.28,
+"e": 9.44
+},
+{
+"w": "active",
+"s": 9.44,
+"e": 10.74
+},
+{
+"w": "subscriptions",
+"s": 10.74,
+"e": 11.22
+},
+{
+"w": "by",
+"s": 11.78,
+"e": 12.26
+},
+{
+"w": "the",
+"s": 12.26,
+"e": 12.56
+},
+{
+"w": "end",
+"s": 12.56,
+"e": 12.84
+},
+{
+"w": "of",
+"s": 12.84,
+"e": 13.08
+},
+{
+"w": "Year",
+"s": 13.08,
+"e": 13.38
+},
+{
+"w": "5,",
+"s": 13.38,
+"e": 13.88
+},
+{
+"w": "paying",
+"s": 14.18,
+"e": 14.38
+},
+{
+"w": "every",
+"s": 14.38,
+"e": 14.92
+},
+{
+"w": "month.",
+"s": 14.92,
+"e": 15.22
+}
+]
+}

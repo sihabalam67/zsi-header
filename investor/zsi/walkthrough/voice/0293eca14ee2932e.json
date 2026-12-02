@@ -1,0 +1,103 @@
+{
+"text": "Operations: hosting and support at {$5|five dollars} per subscription per month, card processing at {3%|three percent} of revenue, development, and administration.",
+"spoken": "Operations: hosting and support at five dollars per subscription per month, card processing at three percent of revenue, development, and administration.",
+"dur": 11.179886621315193,
+"coverage": 1.0,
+"words": [
+{
+"w": "Operations:",
+"s": 0.0,
+"e": 0.64
+},
+{
+"w": "hosting",
+"s": 1.06,
+"e": 1.58
+},
+{
+"w": "and",
+"s": 1.58,
+"e": 2.0
+},
+{
+"w": "support",
+"s": 2.0,
+"e": 2.46
+},
+{
+"w": "at",
+"s": 2.46,
+"e": 2.86
+},
+{
+"w": "$5",
+"s": 2.86,
+"e": 3.56
+},
+{
+"w": "per",
+"s": 3.56,
+"e": 3.94
+},
+{
+"w": "subscription",
+"s": 3.94,
+"e": 4.5
+},
+{
+"w": "per",
+"s": 4.5,
+"e": 4.92
+},
+{
+"w": "month,",
+"s": 4.92,
+"e": 5.26
+},
+{
+"w": "card",
+"s": 5.74,
+"e": 5.9
+},
+{
+"w": "processing",
+"s": 5.9,
+"e": 6.36
+},
+{
+"w": "at",
+"s": 6.36,
+"e": 6.78
+},
+{
+"w": "3%",
+"s": 6.78,
+"e": 7.58
+},
+{
+"w": "of",
+"s": 7.58,
+"e": 7.9
+},
+{
+"w": "revenue,",
+"s": 7.9,
+"e": 8.22
+},
+{
+"w": "development,",
+"s": 8.58,
+"e": 8.96
+},
+{
+"w": "and",
+"s": 8.96,
+"e": 9.98
+},
+{
+"w": "administration.",
+"s": 9.98,
+"e": 10.52
+}
+]
+}

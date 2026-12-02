@@ -1,0 +1,63 @@
+{
+"text": "And a combined bottom line of {$48 million|forty-eight million dollars}, as a best case.",
+"spoken": "And a combined bottom line of forty-eight million dollars, as a best case.",
+"dur": 5.3513605442176875,
+"coverage": 0.9285714285714286,
+"words": [
+{
+"w": "And",
+"s": 0.0,
+"e": 0.14
+},
+{
+"w": "a",
+"s": 0.14,
+"e": 0.22
+},
+{
+"w": "combined",
+"s": 0.22,
+"e": 0.58
+},
+{
+"w": "bottom",
+"s": 0.58,
+"e": 0.98
+},
+{
+"w": "line",
+"s": 0.98,
+"e": 1.4
+},
+{
+"w": "of",
+"s": 1.4,
+"e": 1.74
+},
+{
+"w": "$48 million,",
+"s": 1.74,
+"e": 2.82
+},
+{
+"w": "as",
+"s": 2.82,
+"e": 3.7
+},
+{
+"w": "a",
+"s": 3.7,
+"e": 4.06
+},
+{
+"w": "best",
+"s": 4.06,
+"e": 4.54
+},
+{
+"w": "case.",
+"s": 4.54,
+"e": 4.88
+}
+]
+}

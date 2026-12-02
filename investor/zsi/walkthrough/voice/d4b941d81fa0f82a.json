@@ -1,0 +1,98 @@
+{
+"text": "Overview brings everything together. The other four are the revenue streams: SaaS Platforms, GoldenMark Money, {ZSI PAY|Z.S.I. Pay}, and Miscellaneous.",
+"spoken": "Overview brings everything together. The other four are the revenue streams: SaaS Platforms, GoldenMark Money, Z.S.I. Pay, and Miscellaneous.",
+"dur": 11.331337868480725,
+"coverage": 0.9473684210526315,
+"words": [
+{
+"w": "Overview",
+"s": 0.0,
+"e": 0.42
+},
+{
+"w": "brings",
+"s": 0.42,
+"e": 1.02
+},
+{
+"w": "everything",
+"s": 1.02,
+"e": 1.5
+},
+{
+"w": "together.",
+"s": 1.5,
+"e": 2.3
+},
+{
+"w": "The",
+"s": 2.88,
+"e": 2.88
+},
+{
+"w": "other",
+"s": 2.88,
+"e": 3.14
+},
+{
+"w": "four",
+"s": 3.14,
+"e": 3.52
+},
+{
+"w": "are",
+"s": 3.52,
+"e": 3.86
+},
+{
+"w": "the",
+"s": 3.86,
+"e": 4.14
+},
+{
+"w": "revenue",
+"s": 4.14,
+"e": 4.46
+},
+{
+"w": "streams:",
+"s": 4.46,
+"e": 4.86
+},
+{
+"w": "SaaS",
+"s": 5.58,
+"e": 5.78
+},
+{
+"w": "Platforms,",
+"s": 5.78,
+"e": 6.16
+},
+{
+"w": "GoldenMark",
+"s": 6.16,
+"e": 7.24
+},
+{
+"w": "Money,",
+"s": 7.24,
+"e": 7.62
+},
+{
+"w": "ZSI PAY,",
+"s": 8.26,
+"e": 9.4
+},
+{
+"w": "and",
+"s": 9.4,
+"e": 10.12
+},
+{
+"w": "Miscellaneous.",
+"s": 10.12,
+"e": 10.42
+}
+]
+}

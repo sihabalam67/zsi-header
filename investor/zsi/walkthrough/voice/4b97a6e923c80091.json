@@ -1,0 +1,38 @@
+{
+"text": "Reset to proposal brings back {0.8%|zero point eight percent}.",
+"spoken": "Reset to proposal brings back zero point eight percent.",
+"dur": 4.513582766439909,
+"coverage": 1.0,
+"words": [
+{
+"w": "Reset",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "to",
+"s": 0.46,
+"e": 0.84
+},
+{
+"w": "proposal",
+"s": 0.84,
+"e": 1.26
+},
+{
+"w": "brings",
+"s": 1.26,
+"e": 1.84
+},
+{
+"w": "back",
+"s": 1.84,
+"e": 2.24
+},
+{
+"w": "0.8%.",
+"s": 2.24,
+"e": 4.3
+}
+]
+}

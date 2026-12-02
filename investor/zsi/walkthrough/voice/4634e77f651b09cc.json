@@ -1,0 +1,73 @@
+{
+"text": "Let's test it live. I'll raise the monthly price from {$75|seventy-five dollars} to {$100|one hundred dollars}.",
+"spoken": "Let's test it live. I'll raise the monthly price from seventy-five dollars to one hundred dollars.",
+"dur": 6.449909297052154,
+"coverage": 1.0,
+"words": [
+{
+"w": "Let's",
+"s": 0.0,
+"e": 0.32
+},
+{
+"w": "test",
+"s": 0.32,
+"e": 0.52
+},
+{
+"w": "it",
+"s": 0.52,
+"e": 0.74
+},
+{
+"w": "live.",
+"s": 0.74,
+"e": 1.04
+},
+{
+"w": "I'll",
+"s": 1.4,
+"e": 1.6
+},
+{
+"w": "raise",
+"s": 1.6,
+"e": 1.82
+},
+{
+"w": "the",
+"s": 1.82,
+"e": 2.1
+},
+{
+"w": "monthly",
+"s": 2.1,
+"e": 2.32
+},
+{
+"w": "price",
+"s": 2.32,
+"e": 2.88
+},
+{
+"w": "from",
+"s": 2.88,
+"e": 3.4
+},
+{
+"w": "$75",
+"s": 3.4,
+"e": 4.2
+},
+{
+"w": "to",
+"s": 4.2,
+"e": 5.04
+},
+{
+"w": "$100.",
+"s": 5.04,
+"e": 5.66
+}
+]
+}

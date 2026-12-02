@@ -1,0 +1,103 @@
+{
+"text": "Third, the combined bottom line over five years: {$48,038,483|forty-eight million thirty-eight thousand four hundred eighty-three dollars}. Note the words best case. I'll come back to them.",
+"spoken": "Third, the combined bottom line over five years: forty-eight million thirty-eight thousand four hundred eighty-three dollars. Note the words best case. I'll come back to them.",
+"dur": 13.235374149659863,
+"coverage": 0.8620689655172413,
+"words": [
+{
+"w": "Third,",
+"s": 0.0,
+"e": 0.5
+},
+{
+"w": "the",
+"s": 0.5,
+"e": 0.7
+},
+{
+"w": "combined",
+"s": 0.7,
+"e": 1.04
+},
+{
+"w": "bottom",
+"s": 1.04,
+"e": 1.74
+},
+{
+"w": "line",
+"s": 1.74,
+"e": 2.3
+},
+{
+"w": "over",
+"s": 2.3,
+"e": 2.76
+},
+{
+"w": "five",
+"s": 2.76,
+"e": 3.28
+},
+{
+"w": "years:",
+"s": 3.28,
+"e": 3.62
+},
+{
+"w": "$48,038,483.",
+"s": 3.62,
+"e": 9.7
+},
+{
+"w": "Note",
+"s": 9.7,
+"e": 10.1
+},
+{
+"w": "the",
+"s": 10.1,
+"e": 10.44
+},
+{
+"w": "words",
+"s": 10.44,
+"e": 10.68
+},
+{
+"w": "best",
+"s": 10.68,
+"e": 11.22
+},
+{
+"w": "case.",
+"s": 11.22,
+"e": 11.56
+},
+{
+"w": "I'll",
+"s": 11.94,
+"e": 12.06
+},
+{
+"w": "come",
+"s": 12.06,
+"e": 12.26
+},
+{
+"w": "back",
+"s": 12.26,
+"e": 12.5
+},
+{
+"w": "to",
+"s": 12.5,
+"e": 12.72
+},
+{
+"w": "them.",
+"s": 12.72,
+"e": 12.86
+}
+]
+}

@@ -1,0 +1,128 @@
+{
+"text": "GoldenMark Money, in gold: a fee on every digital check. {$38.6 million|thirty-eight point six million dollars} over five years, from {$78,000|seventy-eight thousand dollars} in Year 1 to {$19.5 million|nineteen point five million dollars} in Year 5.",
+"spoken": "GoldenMark Money, in gold: a fee on every digital check. thirty-eight point six million dollars over five years, from seventy-eight thousand dollars in Year one to nineteen point five million dollars in Year five.",
+"dur": 17.878979591836735,
+"coverage": 0.9722222222222222,
+"words": [
+{
+"w": "GoldenMark",
+"s": 0.0,
+"e": 1.12
+},
+{
+"w": "Money,",
+"s": 1.12,
+"e": 1.88
+},
+{
+"w": "in",
+"s": 1.88,
+"e": 2.42
+},
+{
+"w": "gold:",
+"s": 2.42,
+"e": 2.72
+},
+{
+"w": "a",
+"s": 3.04,
+"e": 3.26
+},
+{
+"w": "fee",
+"s": 3.26,
+"e": 3.54
+},
+{
+"w": "on",
+"s": 3.54,
+"e": 3.94
+},
+{
+"w": "every",
+"s": 3.94,
+"e": 4.42
+},
+{
+"w": "digital",
+"s": 4.42,
+"e": 4.86
+},
+{
+"w": "check.",
+"s": 4.86,
+"e": 5.34
+},
+{
+"w": "$38.6 million",
+"s": 5.88,
+"e": 8.06
+},
+{
+"w": "over",
+"s": 8.06,
+"e": 8.98
+},
+{
+"w": "five",
+"s": 8.98,
+"e": 9.36
+},
+{
+"w": "years,",
+"s": 9.36,
+"e": 9.66
+},
+{
+"w": "from",
+"s": 9.94,
+"e": 10.42
+},
+{
+"w": "$78,000",
+"s": 10.42,
+"e": 11.82
+},
+{
+"w": "in",
+"s": 11.82,
+"e": 12.74
+},
+{
+"w": "Year",
+"s": 12.74,
+"e": 13.0
+},
+{
+"w": "1",
+"s": 13.0,
+"e": 13.68
+},
+{
+"w": "to",
+"s": 13.68,
+"e": 14.22
+},
+{
+"w": "$19.5 million",
+"s": 14.22,
+"e": 15.84
+},
+{
+"w": "in",
+"s": 15.84,
+"e": 16.86
+},
+{
+"w": "Year",
+"s": 16.86,
+"e": 17.14
+},
+{
+"w": "5.",
+"s": 17.14,
+"e": 17.72
+}
+]
+}

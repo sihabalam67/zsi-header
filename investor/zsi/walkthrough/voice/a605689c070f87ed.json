@@ -1,0 +1,113 @@
+{
+"text": "Two more groups fold open. Sales and marketing: each salesperson costs {$60,000|sixty thousand dollars} a year, plus a digital marketing budget and travel.",
+"spoken": "Two more groups fold open. Sales and marketing: each salesperson costs sixty thousand dollars a year, plus a digital marketing budget and travel.",
+"dur": 12.953083900226757,
+"coverage": 1.0,
+"words": [
+{
+"w": "Two",
+"s": 0.0,
+"e": 0.22
+},
+{
+"w": "more",
+"s": 0.22,
+"e": 0.46
+},
+{
+"w": "groups",
+"s": 0.46,
+"e": 0.78
+},
+{
+"w": "fold",
+"s": 0.78,
+"e": 1.22
+},
+{
+"w": "open.",
+"s": 1.22,
+"e": 1.7
+},
+{
+"w": "Sales",
+"s": 2.32,
+"e": 2.62
+},
+{
+"w": "and",
+"s": 2.62,
+"e": 3.12
+},
+{
+"w": "marketing:",
+"s": 3.12,
+"e": 3.64
+},
+{
+"w": "each",
+"s": 4.4,
+"e": 4.48
+},
+{
+"w": "salesperson",
+"s": 4.48,
+"e": 5.64
+},
+{
+"w": "costs",
+"s": 5.64,
+"e": 5.96
+},
+{
+"w": "$60,000",
+"s": 5.96,
+"e": 7.82
+},
+{
+"w": "a",
+"s": 7.82,
+"e": 8.58
+},
+{
+"w": "year,",
+"s": 8.58,
+"e": 8.88
+},
+{
+"w": "plus",
+"s": 9.52,
+"e": 9.7
+},
+{
+"w": "a",
+"s": 9.7,
+"e": 10.0
+},
+{
+"w": "digital",
+"s": 10.0,
+"e": 10.3
+},
+{
+"w": "marketing",
+"s": 10.3,
+"e": 10.96
+},
+{
+"w": "budget",
+"s": 10.96,
+"e": 11.64
+},
+{
+"w": "and",
+"s": 11.64,
+"e": 12.06
+},
+{
+"w": "travel.",
+"s": 12.06,
+"e": 12.52
+}
+]
+}

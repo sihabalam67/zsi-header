@@ -1,0 +1,148 @@
+{
+"text": "Below is the growth plan. Average active business customers grow from {100|one hundred} in Year 1 to {700|seven hundred} in Year 2, then {7,000|seven thousand}, {12,000|twelve thousand}, and {20,000|twenty thousand} in Year 5.",
+"spoken": "Below is the growth plan. Average active business customers grow from one hundred in Year one to seven hundred in Year two, then seven thousand, twelve thousand, and twenty thousand in Year five.",
+"dur": 15.74312925170068,
+"coverage": 1.0,
+"words": [
+{
+"w": "Below",
+"s": 0.0,
+"e": 0.28
+},
+{
+"w": "is",
+"s": 0.28,
+"e": 0.72
+},
+{
+"w": "the",
+"s": 0.72,
+"e": 1.18
+},
+{
+"w": "growth",
+"s": 1.18,
+"e": 1.54
+},
+{
+"w": "plan.",
+"s": 1.54,
+"e": 2.22
+},
+{
+"w": "Average",
+"s": 3.14,
+"e": 3.16
+},
+{
+"w": "active",
+"s": 3.16,
+"e": 3.86
+},
+{
+"w": "business",
+"s": 3.86,
+"e": 4.26
+},
+{
+"w": "customers",
+"s": 4.26,
+"e": 4.78
+},
+{
+"w": "grow",
+"s": 4.78,
+"e": 5.44
+},
+{
+"w": "from",
+"s": 5.44,
+"e": 5.94
+},
+{
+"w": "100",
+"s": 5.94,
+"e": 6.9
+},
+{
+"w": "in",
+"s": 6.9,
+"e": 7.46
+},
+{
+"w": "Year",
+"s": 7.46,
+"e": 7.7
+},
+{
+"w": "1",
+"s": 7.7,
+"e": 8.08
+},
+{
+"w": "to",
+"s": 8.08,
+"e": 8.46
+},
+{
+"w": "700",
+"s": 8.46,
+"e": 9.02
+},
+{
+"w": "in",
+"s": 9.02,
+"e": 9.58
+},
+{
+"w": "Year",
+"s": 9.58,
+"e": 9.8
+},
+{
+"w": "2,",
+"s": 9.8,
+"e": 10.22
+},
+{
+"w": "then",
+"s": 10.52,
+"e": 10.88
+},
+{
+"w": "7,000,",
+"s": 10.88,
+"e": 11.98
+},
+{
+"w": "12,000,",
+"s": 12.24,
+"e": 12.9
+},
+{
+"w": "and",
+"s": 12.9,
+"e": 13.28
+},
+{
+"w": "20,000",
+"s": 13.28,
+"e": 14.24
+},
+{
+"w": "in",
+"s": 14.24,
+"e": 14.54
+},
+{
+"w": "Year",
+"s": 14.54,
+"e": 14.82
+},
+{
+"w": "5.",
+"s": 14.82,
+"e": 15.28
+}
+]
+}

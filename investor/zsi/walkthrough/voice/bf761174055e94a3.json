@@ -1,0 +1,63 @@
+{
+"text": "And Miscellaneous, in purple: outside projects, a steady {$50,000|fifty thousand dollars} a year.",
+"spoken": "And Miscellaneous, in purple: outside projects, a steady fifty thousand dollars a year.",
+"dur": 6.03718820861678,
+"coverage": 1.0,
+"words": [
+{
+"w": "And",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "Miscellaneous,",
+"s": 0.2,
+"e": 1.06
+},
+{
+"w": "in",
+"s": 1.06,
+"e": 1.68
+},
+{
+"w": "purple:",
+"s": 1.68,
+"e": 2.04
+},
+{
+"w": "outside",
+"s": 2.04,
+"e": 2.58
+},
+{
+"w": "projects,",
+"s": 2.58,
+"e": 3.38
+},
+{
+"w": "a",
+"s": 3.38,
+"e": 3.62
+},
+{
+"w": "steady",
+"s": 3.62,
+"e": 3.9
+},
+{
+"w": "$50,000",
+"s": 3.9,
+"e": 4.9
+},
+{
+"w": "a",
+"s": 4.9,
+"e": 5.48
+},
+{
+"w": "year.",
+"s": 5.48,
+"e": 5.7
+}
+]
+}

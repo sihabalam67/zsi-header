@@ -1,0 +1,88 @@
+{
+"text": "Second, combined Year 5 revenue: {$24,776,489|twenty-four million seven hundred seventy-six thousand four hundred eighty-nine dollars}. That's the yearly level the plan reaches by the end.",
+"spoken": "Second, combined Year five revenue: twenty-four million seven hundred seventy-six thousand four hundred eighty-nine dollars. That's the yearly level the plan reaches by the end.",
+"dur": 13.11063492063492,
+"coverage": 1.0,
+"words": [
+{
+"w": "Second,",
+"s": 0.0,
+"e": 0.4
+},
+{
+"w": "combined",
+"s": 0.9,
+"e": 1.46
+},
+{
+"w": "Year",
+"s": 1.46,
+"e": 1.98
+},
+{
+"w": "5",
+"s": 1.98,
+"e": 2.5
+},
+{
+"w": "revenue:",
+"s": 2.5,
+"e": 3.1
+},
+{
+"w": "$24,776,489.",
+"s": 3.4,
+"e": 8.34
+},
+{
+"w": "That's",
+"s": 9.44,
+"e": 10.0
+},
+{
+"w": "the",
+"s": 10.0,
+"e": 10.14
+},
+{
+"w": "yearly",
+"s": 10.14,
+"e": 10.34
+},
+{
+"w": "level",
+"s": 10.34,
+"e": 10.84
+},
+{
+"w": "the",
+"s": 10.84,
+"e": 11.12
+},
+{
+"w": "plan",
+"s": 11.12,
+"e": 11.38
+},
+{
+"w": "reaches",
+"s": 11.38,
+"e": 11.9
+},
+{
+"w": "by",
+"s": 11.9,
+"e": 12.3
+},
+{
+"w": "the",
+"s": 12.3,
+"e": 12.54
+},
+{
+"w": "end.",
+"s": 12.54,
+"e": 12.82
+}
+]
+}

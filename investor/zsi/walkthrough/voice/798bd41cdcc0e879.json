@@ -1,0 +1,98 @@
+{
+"text": "Three: {ZSI PAY|Z.S.I. Pay} assumes no merchants leave and the full {0.8%|zero point eight percent} fee is kept, with no operating costs yet.",
+"spoken": "Three: Z.S.I. Pay assumes no merchants leave and the full zero point eight percent fee is kept, with no operating costs yet.",
+"dur": 11.19201814058957,
+"coverage": 1.0,
+"words": [
+{
+"w": "Three:",
+"s": 0.0,
+"e": 0.28
+},
+{
+"w": "ZSI PAY",
+"s": 0.98,
+"e": 2.56
+},
+{
+"w": "assumes",
+"s": 2.56,
+"e": 3.02
+},
+{
+"w": "no",
+"s": 3.02,
+"e": 3.5
+},
+{
+"w": "merchants",
+"s": 3.5,
+"e": 3.88
+},
+{
+"w": "leave",
+"s": 3.88,
+"e": 4.5
+},
+{
+"w": "and",
+"s": 4.5,
+"e": 5.1
+},
+{
+"w": "the",
+"s": 5.1,
+"e": 5.28
+},
+{
+"w": "full",
+"s": 5.28,
+"e": 5.54
+},
+{
+"w": "0.8%",
+"s": 5.54,
+"e": 7.46
+},
+{
+"w": "fee",
+"s": 7.46,
+"e": 7.9
+},
+{
+"w": "is",
+"s": 7.9,
+"e": 8.18
+},
+{
+"w": "kept,",
+"s": 8.18,
+"e": 8.48
+},
+{
+"w": "with",
+"s": 8.48,
+"e": 9.1
+},
+{
+"w": "no",
+"s": 9.1,
+"e": 9.44
+},
+{
+"w": "operating",
+"s": 9.44,
+"e": 9.88
+},
+{
+"w": "costs",
+"s": 9.88,
+"e": 10.32
+},
+{
+"w": "yet.",
+"s": 10.32,
+"e": 10.72
+}
+]
+}

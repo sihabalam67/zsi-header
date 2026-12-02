@@ -1,0 +1,83 @@
+{
+"text": "Everything you'll see is a projection from the proposal's assumptions: a plan, not a guarantee.",
+"spoken": "Everything you'll see is a projection from the proposal's assumptions: a plan, not a guarantee.",
+"dur": 7.894784580498866,
+"coverage": 1.0,
+"words": [
+{
+"w": "Everything",
+"s": 0.0,
+"e": 0.46
+},
+{
+"w": "you'll",
+"s": 0.46,
+"e": 1.12
+},
+{
+"w": "see",
+"s": 1.12,
+"e": 1.44
+},
+{
+"w": "is",
+"s": 1.44,
+"e": 1.88
+},
+{
+"w": "a",
+"s": 1.88,
+"e": 2.24
+},
+{
+"w": "projection",
+"s": 2.24,
+"e": 2.72
+},
+{
+"w": "from",
+"s": 2.72,
+"e": 3.5
+},
+{
+"w": "the",
+"s": 3.5,
+"e": 3.8
+},
+{
+"w": "proposal's",
+"s": 3.8,
+"e": 4.6
+},
+{
+"w": "assumptions:",
+"s": 4.6,
+"e": 5.16
+},
+{
+"w": "a",
+"s": 5.76,
+"e": 5.88
+},
+{
+"w": "plan,",
+"s": 5.88,
+"e": 6.16
+},
+{
+"w": "not",
+"s": 6.16,
+"e": 6.74
+},
+{
+"w": "a",
+"s": 6.74,
+"e": 6.96
+},
+{
+"w": "guarantee.",
+"s": 6.96,
+"e": 7.38
+}
+]
+}

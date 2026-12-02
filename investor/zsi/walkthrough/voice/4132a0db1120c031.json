@@ -1,0 +1,83 @@
+{
+"text": "Expenses: what we spend to run each project. Staff, marketing, development, hosting, and so on.",
+"spoken": "Expenses: what we spend to run each project. Staff, marketing, development, hosting, and so on.",
+"dur": 6.548027210884354,
+"coverage": 1.0,
+"words": [
+{
+"w": "Expenses:",
+"s": 0.0,
+"e": 0.58
+},
+{
+"w": "what",
+"s": 1.08,
+"e": 1.46
+},
+{
+"w": "we",
+"s": 1.46,
+"e": 1.64
+},
+{
+"w": "spend",
+"s": 1.64,
+"e": 1.88
+},
+{
+"w": "to",
+"s": 1.88,
+"e": 2.26
+},
+{
+"w": "run",
+"s": 2.26,
+"e": 2.42
+},
+{
+"w": "each",
+"s": 2.42,
+"e": 2.66
+},
+{
+"w": "project.",
+"s": 2.66,
+"e": 3.12
+},
+{
+"w": "Staff,",
+"s": 3.5,
+"e": 3.84
+},
+{
+"w": "marketing,",
+"s": 4.08,
+"e": 4.34
+},
+{
+"w": "development,",
+"s": 4.56,
+"e": 4.76
+},
+{
+"w": "hosting,",
+"s": 4.92,
+"e": 5.5
+},
+{
+"w": "and",
+"s": 5.5,
+"e": 5.88
+},
+{
+"w": "so",
+"s": 5.88,
+"e": 6.08
+},
+{
+"w": "on.",
+"s": 6.08,
+"e": 6.22
+}
+]
+}

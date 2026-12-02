@@ -1,0 +1,123 @@
+{
+"text": "Five-year check revenue drops from {$38.6 million|thirty-eight point six million dollars} to {$28.9 million|twenty-eight point nine million dollars}. This one input moves the whole proposal, so it's the number to watch most closely.",
+"spoken": "Five-year check revenue drops from thirty-eight point six million dollars to twenty-eight point nine million dollars. This one input moves the whole proposal, so it's the number to watch most closely.",
+"dur": 15.980657596371882,
+"coverage": 0.9714285714285714,
+"words": [
+{
+"w": "Five-year",
+"s": 0.0,
+"e": 0.58
+},
+{
+"w": "check",
+"s": 0.58,
+"e": 1.0
+},
+{
+"w": "revenue",
+"s": 1.0,
+"e": 1.5
+},
+{
+"w": "drops",
+"s": 1.5,
+"e": 2.02
+},
+{
+"w": "from",
+"s": 2.02,
+"e": 2.48
+},
+{
+"w": "$38.6 million",
+"s": 2.48,
+"e": 4.6
+},
+{
+"w": "to",
+"s": 4.6,
+"e": 5.68
+},
+{
+"w": "$28.9 million.",
+"s": 5.68,
+"e": 7.72
+},
+{
+"w": "This",
+"s": 9.08,
+"e": 9.3
+},
+{
+"w": "one",
+"s": 9.3,
+"e": 9.62
+},
+{
+"w": "input",
+"s": 9.62,
+"e": 10.12
+},
+{
+"w": "moves",
+"s": 10.12,
+"e": 10.72
+},
+{
+"w": "the",
+"s": 10.72,
+"e": 11.44
+},
+{
+"w": "whole",
+"s": 11.44,
+"e": 11.95
+},
+{
+"w": "proposal,",
+"s": 11.95,
+"e": 12.41
+},
+{
+"w": "so",
+"s": 12.67,
+"e": 12.81
+},
+{
+"w": "it's",
+"s": 12.81,
+"e": 13.23
+},
+{
+"w": "the",
+"s": 13.23,
+"e": 13.39
+},
+{
+"w": "number",
+"s": 13.39,
+"e": 13.71
+},
+{
+"w": "to",
+"s": 13.71,
+"e": 14.11
+},
+{
+"w": "watch",
+"s": 14.11,
+"e": 14.39
+},
+{
+"w": "most",
+"s": 14.39,
+"e": 15.07
+},
+{
+"w": "closely.",
+"s": 15.07,
+"e": 15.57
+}
+]
+}

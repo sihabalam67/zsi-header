@@ -1,0 +1,58 @@
+{
+"text": "Now the results. Five-year revenue: {$7.7 million|seven point seven million dollars}, from {3,800|three thousand eight hundred} new subscriptions.",
+"spoken": "Now the results. Five-year revenue: seven point seven million dollars, from three thousand eight hundred new subscriptions.",
+"dur": 8.823582766439909,
+"coverage": 0.9444444444444444,
+"words": [
+{
+"w": "Now",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "the",
+"s": 0.54,
+"e": 0.74
+},
+{
+"w": "results.",
+"s": 0.74,
+"e": 1.06
+},
+{
+"w": "Five-year",
+"s": 1.06,
+"e": 2.14
+},
+{
+"w": "revenue:",
+"s": 2.14,
+"e": 2.58
+},
+{
+"w": "$7.7 million,",
+"s": 3.26,
+"e": 4.82
+},
+{
+"w": "from",
+"s": 4.82,
+"e": 5.78
+},
+{
+"w": "3,800",
+"s": 5.78,
+"e": 7.3
+},
+{
+"w": "new",
+"s": 7.3,
+"e": 7.58
+},
+{
+"w": "subscriptions.",
+"s": 7.58,
+"e": 7.98
+}
+]
+}
