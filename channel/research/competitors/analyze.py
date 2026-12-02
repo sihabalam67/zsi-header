@@ -25,6 +25,7 @@ KIDS = re.compile(r'\bkids?\b|toy|cartoon|nursery|song for|#shorts? ?#funny|pigg
                   r'celebrity|lakh|rupay|rupee|crore|\bpost office\b|raj shamani|navy seal|bhoot|#fyp|meme|lifestyle and|partner, family', re.I)
 NONLATIN = re.compile(r'[\u0900-\u0DFF\u0600-\u06FF\u0400-\u04FF\u4E00-\u9FFF\u3040-\u30FF\uAC00-\uD7AF]')
 TOPICS = [  # first match wins
+    ('economy / prices / recession', r'inflation|recession|econom|price|crash|cost of living|tariff|crisis|bubble|dollar|\bfed\b|government|america|china|elite|collapse|debt spiral'),
     ('credit cards / credit score', r'credit card|credit score|build credit|\bcredit\b'),
     ('debt / loans', r'debt|loan|student loan|mortgage|car payment'),
     ('retirement (401k/IRA/Social Security)', r'401|\bira\b|roth|retire|social security|pension'),
@@ -33,7 +34,6 @@ TOPICS = [  # first match wins
     ('side hustle / make money', r'side hustle|make money|passive income|online business|earn \$|per day|per month'),
     ('saving / budgeting / frugal', r'sav(e|ing)|budget|frugal|emergency fund|paycheck|spend'),
     ('housing / rent', r'house|home|rent|real estate|apartment'),
-    ('economy / prices / recession', r'inflation|recession|econom|price|crash|cost of living|tariff'),
     ('rich mindset / habits / net worth', r'rich|millionaire|billionaire|wealth|net worth|habit|mindset|poor'),
     ('taxes', r'tax'),
     ('jobs / salary', r'salary|job|career|raise|paid'),
@@ -48,10 +48,10 @@ def num(x):
 
 
 def topic(title, tags):
-    s = f'{title} {tags}'.lower()
-    for name, rx in TOPICS:
-        if re.search(rx, s):
-            return name
+    for s in (title.lower(), f'{title} {tags}'.lower()):  # title first: big channels reuse the same tags everywhere
+        for name, rx in TOPICS:
+            if re.search(rx, s):
+                return name
     return 'other money'
 
 
