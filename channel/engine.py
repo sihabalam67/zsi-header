@@ -35,7 +35,8 @@ VOICE = os.environ.get('VOICE', 'af_heart')
 # AUDIO_STYLE=upgrade: GeneralUser GS soundfont (free incl. commercial) + Kenney CC0 interface sounds
 AUDIO_STYLE = os.environ.get('AUDIO_STYLE', 'upgrade')  # 'classic' = weeks 1-2 sound
 # VOICE_ENGINE=chatterbox: expressive MIT-licensed voice; each line is checked with Whisper, retried, then Kokoro
-VOICE_ENGINE = os.environ.get('VOICE_ENGINE', 'chatterbox')  # 'kokoro' = weeks 1-2 voice
+VOICE_ENGINE = os.environ.get('VOICE_ENGINE', 'elevenlabs' if os.environ.get('ELEVENLABS_VOICE_ID') else 'chatterbox')
+# 'elevenlabs' = the owner's own cloned voice (from Dec 2, 2026), 'chatterbox' = default before, 'kokoro' = weeks 1-2
 VOICELAB_PY = os.environ.get('VOICELAB_PY', '/home/user/voicelab/venv/bin/python')
 CB_EXAG, CB_CFG = 0.5, 0.3                         # calmer, slower delivery than Chatterbox's defaults
 CB_DRAMA = 0.8  # lines written with a leading '!' (hooks, big reveals) get a more expressive read
@@ -660,9 +661,47 @@ def tts_chatterbox(text, seed=0, _retry=True, exag=None, ref=None, cfg=None):
     return (a / peak * 0.9 if peak > 0 else a).astype(np.float32)
 
 
+def tts_elevenlabs(text, seed=0, exag=None):
+    """The owner's cloned voice via the ElevenLabs API. Key: ELEVENLABS_API_KEY, or a network secret on
+    api.elevenlabs.io (the proxy fills in the xi-api-key header). Voice: ELEVENLABS_VOICE_ID. Returns mono float32 at SR."""
+    import json as _j, urllib.request as _u
+    vid = os.environ['ELEVENLABS_VOICE_ID']
+    body = {'text': text, 'model_id': os.environ.get('ELEVENLABS_MODEL', 'eleven_multilingual_v2'), 'seed': seed,
+            'voice_settings': {'stability': 0.35 if exag else 0.5, 'similarity_boost': 0.85,
+                               'style': 0.35 if exag else 0.15, 'use_speaker_boost': True}}
+    req = _u.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=pcm_44100',
+                     data=_j.dumps(body).encode(), method='POST',
+                     headers={'Content-Type': 'application/json',
+                              'xi-api-key': os.environ.get('ELEVENLABS_API_KEY', 'proxy-fills-this')})
+    try:
+        with _u.urlopen(req, timeout=180) as r:
+            pcm = r.read()
+    except _u.HTTPError as e:  # never print the request headers (key)
+        print(f'  ElevenLabs error {e.code}: {e.read().decode(errors="replace")[:200]}', flush=True)
+        return None
+    a = np.frombuffer(pcm, dtype='<i2').astype(np.float32) / 32768.0
+    return a if SR == 44100 else None
+
+
 def speak(toks, min_coverage=0.9, exag=None):
-    """Narrate one line: Chatterbox when enabled (Whisper-checked, up to 5 tries), else or failing that Kokoro."""
+    """Narrate one line: the owner's ElevenLabs voice or Chatterbox when enabled (Whisper-checked, a few tries),
+    else or failing that Kokoro."""
     spoken = ' '.join(sp for _, sp in toks)
+    if VOICE_ENGINE == 'elevenlabs':
+        best = None
+        for attempt in range(3):
+            a = tts_elevenlabs(spoken, seed=attempt, exag=exag)
+            if a is None:
+                break
+            cov = align(toks, word_times(a), len(a) / SR)[1]
+            if best is None or cov > best[1]:
+                best = (a, cov)
+            if cov >= min_coverage:
+                return a
+        if best is not None and best[1] >= 0.8:
+            return best[0]
+        sys.exit(f'ElevenLabs voice failed for: {spoken[:60]!r} (check the key and ELEVENLABS_VOICE_ID); '
+                 'not mixing in another voice')
     if VOICE_ENGINE == 'chatterbox' and os.path.exists(VOICELAB_PY):
         best = None
         for attempt in range(5):
