@@ -111,5 +111,27 @@
    "Comeback Jar"
   ],
   "format": "short from news"
+ },
+ "ep16_social_security": {
+  "look": "paper",
+  "family": "Paper & Marker",
+  "devices": [
+   "Three Doors",
+   "Board-Game Race",
+   "Reduction Machine (month grid)",
+   "Coins as Data",
+   "Penny corner anchor"
+  ],
+  "format": "explained like you're five"
+ },
+ "ep16_short_62_vs_70": {
+  "look": "paper",
+  "family": "Penny Storybook",
+  "devices": [
+   "Three Doors",
+   "Coins as Data",
+   "Crossing Lines"
+  ],
+  "format": "short from explainer"
  }
 }
