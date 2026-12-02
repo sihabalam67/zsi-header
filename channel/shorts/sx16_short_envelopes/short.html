@@ -1,0 +1,102 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "100 Envelopes = $5,050" (Dec 3, 2026). Penny Storybook, 1080x1920, kraft-paper desk look (new vs the
+     sky/ice looks of sx15). Devices: Envelope Wall, Pairing Arcs, Split Bar, Finish-Line Calendar. Numbers: arithmetic. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E6B57"/><stop offset="1" stop-color="#1D4A3C"/></linearGradient>
+ <linearGradient id="kraft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3DDB3"/><stop offset="1" stop-color="#DDBB82"/></linearGradient>
+ <linearGradient id="cash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BFE8B0"/><stop offset="1" stop-color="#6FB65A"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#06140f" flood-opacity=".4"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const money=v=>'$'+Math.round(v).toLocaleString('en-US');
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="#fff" stroke-width="${size*.14}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?'#FFD21F':'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="#0b2019" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+// one envelope, centred at x,y, width w; fill 0..1 = cash showing; hi = highlight
+function env(x,y,w,n,fill=0,hi=false,s=1){ const h=w*.66;
+  return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})">`+
+   (fill>0?`<rect x="${f(-w*.38)}" y="${f(-h*.5-h*.45*fill)}" width="${f(w*.76)}" height="${f(h*.7)}" rx="${f(w*.04)}" fill="url(#cash)" stroke="#3E7A32" stroke-width="${f(w*.02)}"/>`:'')+
+   `<rect x="${f(-w/2)}" y="${f(-h/2)}" width="${f(w)}" height="${f(h)}" rx="${f(w*.06)}" fill="${hi?'#FFD21F':'url(#kraft)'}" stroke="#7A5524" stroke-width="${f(Math.max(1.5,w*.025))}"/>`+
+   `<path d="M${f(-w/2)} ${f(-h/2)} L0 ${f(h*.08)} L${f(w/2)} ${f(-h/2)}" fill="none" stroke="#7A5524" stroke-width="${f(Math.max(1.5,w*.025))}"/>`+
+   (n!=null?`<text y="${f(h*.36)}" text-anchor="middle" font-size="${f(w*.34)}" fill="#4A2F10">${n}</text>`:'')+`</g>`; }
+// the 10x10 wall: k = how many have appeared (0..100), pick = highlighted number
+function wall(k,pick,y0=420,scale=1){ let g=''; const cw=92*scale, x0=540-cw*4.5;
+  for(let i=0;i<100;i++){ const a=clamp(k-i); if(a<=0) continue; const c=i%10, r=Math.floor(i/10);
+    g+=env(x0+c*cw, y0+r*cw*.74, cw*.86, i+1, 0, pick===i+1, eout(a)); }
+  return g; }
+const RANDOM=[7,82,33,61,14,95,48,2,77,56,23,90];
+function frame(t){
+  const L=TL.lines.map(l=>l.start); let g=`<rect width="1080" height="1920" fill="url(#desk)"/>`;
+  if(t<L[1]-.05){ // HOOK: wall floods in, the total counts up
+    const k=eout(seg(t,0,L[1]-.4));
+    g+=big(540,300,money(5050*k),150,'#1D4A3C',1);
+    g+=wall(100*seg(t,0,1.6),null,520);
+  } else if(t<L[2]-.05){ // rules: random grab
+    const i=Math.floor((t-L[1])*3)%RANDOM.length;
+    g+=label(540,260,'1 ENVELOPE A DAY',76,'#1D4A3C','#FFD21F',clamp(pop(t,L[1])));
+    g+=wall(100,RANDOM[i],470);
+  } else if(t<L[3]-.05){ // 7 and 82
+    const mid=(L[2]+L[3])/2, two=t>mid, n=two?82:7, k=clamp(pop(t,two?mid:L[2]));
+    g+=env(540,700,560,n,eout(seg(t,(two?mid:L[2])+.2,(two?mid:L[2])+.9)),false,k);
+    g+=big(540,1130,'= '+money(n),150,'#FFD21F',clamp(pop(t,(two?mid:L[2])+.35)));
+  } else if(t<L[6]-.05){ // the pairing trick (lines 3-5)
+    g+=label(540,250,t<L[5]?'WHY $5,050?':'50 PAIRS × 101',t<L[5]?84:76,'#1D4A3C','#FFD21F',1);
+    // number line 1..100 as two rows: top 1..50, bottom 100..51, pairs drawn as links
+    const pairs=t<L[4]?0:Math.min(50,Math.floor(50*eout(seg(t,L[4]+.2,L[5]+1.2))));
+    for(let i=0;i<50;i++){ const x=95+i*18.2;
+      g+=`<rect x="${f(x-8)}" y="560" width="16" height="${f(22+i*1.2)}" rx="4" fill="#F3DDB3" transform="translate(0 ${f(-(i*1.2))})"/>`;
+      g+=`<rect x="${f(x-8)}" y="${f(860)}" width="16" height="${f(22+(99-i)*1.2)}" rx="4" fill="#F3DDB3"/>`;
+      if(i<pairs) g+=`<line x1="${f(x)}" y1="600" x2="${f(x)}" y2="850" stroke="#FFD21F" stroke-width="5"/>`; }
+    g+=`<text x="95" y="525" font-size="40" fill="#fff">1</text><text x="985" y="525" text-anchor="end" font-size="40" fill="#fff">50</text>`;
+    g+=`<text x="95" y="1050" font-size="40" fill="#fff">100</text><text x="985" y="1050" text-anchor="end" font-size="40" fill="#fff">51</text>`;
+    if(t>=L[4]) g+=big(540,740,'101',110,'#1D4A3C',clamp(pop(t,L[4]+.3)));
+    if(t>=L[5]) g+=big(540,1210,'50 × 101 = $5,050',96,'#FFD21F',clamp(pop(t,L[5]+.2)));
+  } else if(t<L[8]-.05){ // the catch: split bar
+    const k1=eout(seg(t,L[6]+.5,L[6]+1.6)), k2=t<L[7]?0:eout(seg(t,L[7]+.2,L[7]+1.6));
+    g+=label(540,250,'THE CATCH',90,'#fff','#D7261E',clamp(pop(t,L[6])));
+    const H=640, base=1180;
+    g+=`<rect x="170" y="${f(base-H*.25*k1)}" width="300" height="${f(H*.25*k1)}" rx="20" fill="#BFE8B0"/>`;
+    g+=`<rect x="610" y="${f(base-H*.75*k2)}" width="300" height="${f(H*.75*k2)}" rx="20" fill="#6FB65A"/>`;
+    g+=`<text x="320" y="1250" text-anchor="middle" font-size="44" fill="#fff">envelopes 1-50</text><text x="760" y="1250" text-anchor="middle" font-size="44" fill="#fff">envelopes 51-100</text>`;
+    if(k1>.3) g+=big(320,f(base-H*.25*k1-40),money(1275),74,'#1D4A3C',clamp(k1));
+    if(k2>.3) g+=big(760,f(base-H*.75*k2-40),money(3775),74,'#1D4A3C',clamp(k2));
+    if(t>=L[7]+1.6) g+=label(760,f(base-H*.75-150),'3× MORE',60,'#fff','#D7261E',clamp(pop(t,L[7]+1.6)));
+  } else if(t<L[9]-.05){ // finish-line calendar
+    const k=eout(seg(t,L[8]+.3,L[9]-.4)), day=Math.max(1,Math.round(100*k));
+    const d=new Date(Date.UTC(2026,11,3)+ (day-1)*864e5), mon=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'][d.getUTCMonth()];
+    g+=label(540,250,'DAY '+day+' OF 100',80,'#1D4A3C','#FFD21F',1);
+    g+=`<g transform="translate(540 720)" filter="url(#sh)"><rect x="-250" y="-270" width="500" height="520" rx="40" fill="#fff" stroke="#0b2019" stroke-width="8"/><rect x="-250" y="-270" width="500" height="140" rx="40" fill="#D7261E"/><rect x="-250" y="-170" width="500" height="40" fill="#D7261E"/><text y="-170" text-anchor="middle" font-size="84" fill="#fff">${mon}</text><text y="150" text-anchor="middle" font-size="250" fill="#0b2019">${d.getUTCDate()}</text></g>`;
+    g+=`<text x="540" y="1150" text-anchor="middle" font-size="46" fill="#fff">about $50.50 a day, on average</text>`;
+  } else { // loop: back to the wall, which number?
+    const i=Math.floor((t-L[9])*4)%RANDOM.length;
+    g+=label(540,260,'WHICH ONE WOULD YOU DREAD?',58,'#fff','#D7261E',clamp(pop(t,L[9])));
+    g+=wall(100,RANDOM[(i+5)%RANDOM.length],470);
+  }
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:t>=L[6]&&t<L[8]?'worried':'happy',mouth:TL.mouth[fr],blink:(t%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=captions(t);
+  g+=`<text x="540" y="1890" text-anchor="middle" font-size="22" fill="#cfe3da">100 Envelope Challenge: plain arithmetic · day 100 counted from Dec 3, 2026 · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

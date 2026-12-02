@@ -1,543 +1,243 @@
 {
- "date": "2026-11-26",
+ "date": "2026-12-02",
  "results": [
   {
-   "topic": "new tariffs 2026",
-   "demand": 128000,
-   "top": 576798,
-   "small": 1,
-   "score": 136533,
-   "examples": [
-    {
-     "title": "Trump Announces 25% Tariffs on India: What Next? | The Palki Sharma Show | IGR | India Global Review",
-     "channel": "India Global Review",
-     "subs": 984000,
-     "vpd": 576798,
-     "minutes": 8.6
-    },
-    {
-     "title": "Trump to impose new tariffs on India-China | The Chanakya Dialogues Major Gaurav Arya |",
-     "channel": "THE CHANAKYA DIALOGUES HINDI",
-     "subs": 4820000,
-     "vpd": 324428,
-     "minutes": 18.8
-    },
-    {
-     "title": "What do Trump\u2019s latest tariffs tell us about his trade war with Canada? | Power & Politics",
-     "channel": "CBC News",
-     "subs": 4790000,
-     "vpd": 235401,
-     "minutes": 16.2
-    }
-   ]
-  },
-  {
-   "topic": "nvidia stock crash",
-   "demand": 96352,
-   "top": 329500,
-   "small": 5,
-   "score": 128469,
-   "examples": [
-    {
-     "title": "Wall Street Just Did The UNTHINKABLE To Nvidia | Jensen huang Return Just Failed ",
-     "channel": "Next Trillion ",
-     "subs": 3240,
-     "vpd": 329500,
-     "minutes": 15.4
-    },
-    {
-     "title": "Wall Street Is Selling Tech Stocks. Here's Why.",
-     "channel": "Hedge Fund Explained",
-     "subs": 10900,
-     "vpd": 277385,
-     "minutes": 12.6
-    },
-    {
-     "title": "BACKFIRE: Trump STUNNED as Nvidia CRASHES",
-     "channel": "Pondering Politics",
-     "subs": 912000,
-     "vpd": 193617,
-     "minutes": 11.1
-    }
-   ]
-  },
-  {
-   "topic": "ai bubble",
-   "demand": 105259,
-   "top": 675860,
-   "small": 0,
-   "score": 105259,
-   "examples": [
-    {
-     "title": "It's Worth Being Angry About This",
-     "channel": "Hank Green",
-     "subs": 3210000,
-     "vpd": 675860,
-     "minutes": 14.9
-    },
-    {
-     "title": "The AI Bubble Finally Deflates: But Why Now?",
-     "channel": "TLDR Business",
-     "subs": 243000,
-     "vpd": 323524,
-     "minutes": 8.7
-    },
-    {
-     "title": "Who's Actually Paying For The AI Bubble?",
-     "channel": "MonkeyExplains",
-     "subs": 264000,
-     "vpd": 227520,
-     "minutes": 15.0
-    }
-   ]
-  },
-  {
-   "topic": "black friday deals",
-   "demand": 75563,
-   "top": 579198,
-   "small": 2,
-   "score": 85638,
-   "examples": [
-    {
-     "title": "Drew Barrymore & Ross Mathews Reveal Stunning Amazon Black Friday Week & Cyber Monday Deals!",
-     "channel": "The Drew Barrymore Show",
-     "subs": 1500000,
-     "vpd": 579198,
-     "minutes": 4.7
-    },
-    {
-     "title": "Top 10 Costco Black Friday Deals 2026",
-     "channel": "The Deal Guy",
-     "subs": 2990000,
-     "vpd": 529211,
-     "minutes": 17.8
-    },
-    {
-     "title": "Best BLACK FRIDAY Gaming Deals You SHOULDN'T Miss (2026)",
-     "channel": "gameranx",
-     "subs": 8670000,
-     "vpd": 527634,
-     "minutes": 13.0
-    }
-   ]
-  },
-  {
-   "topic": "black friday 2026",
-   "demand": 75563,
-   "top": 529210,
-   "small": 2,
-   "score": 85638,
-   "examples": [
-    {
-     "title": "Top 10 Costco Black Friday Deals 2026",
-     "channel": "The Deal Guy",
-     "subs": 2990000,
-     "vpd": 529210,
-     "minutes": 17.8
-    },
-    {
-     "title": "Best BLACK FRIDAY Gaming Deals You SHOULDN'T Miss (2026)",
-     "channel": "gameranx",
-     "subs": 8670000,
-     "vpd": 527628,
-     "minutes": 13.0
-    },
-    {
-     "title": "Top 50 Walmart Black Friday Deals 2026",
-     "channel": "The Deal Guy",
-     "subs": 2990000,
-     "vpd": 268389,
-     "minutes": 13.7
-    }
-   ]
-  },
-  {
-   "topic": "oil prices",
-   "demand": 74172,
-   "top": 658732,
-   "small": 1,
-   "score": 79117,
-   "examples": [
-    {
-     "title": "Yemen's Houthis attack Saudi Arabia's largest oil refinery | BBC News",
-     "channel": "BBC News",
-     "subs": 20300000,
-     "vpd": 658732,
-     "minutes": 11.2
-    },
-    {
-     "title": "Oil Price Drop !! New Price ?? | 7PM Headlines Geo News  (25 Nov 2026)",
-     "channel": "Geo News",
-     "subs": 21400000,
-     "vpd": 146575,
-     "minutes": 12.4
-    },
-    {
-     "title": "Oil Prices Increased in Pakistan! What Are the New Rates? | 5PM Headlines Geo News (26 Nov 2026)",
-     "channel": "Geo News",
-     "subs": 21400000,
-     "vpd": 94616,
-     "minutes": 8.9
-    }
-   ]
-  },
-  {
-   "topic": "are black friday deals real",
-   "demand": 34913,
-   "top": 529208,
+   "topic": "stock market today",
+   "demand": 52942,
+   "top": 167300,
    "small": 3,
-   "score": 41896,
+   "score": 63530,
    "examples": [
     {
-     "title": "Top 10 Costco Black Friday Deals 2026",
-     "channel": "The Deal Guy",
-     "subs": 2990000,
-     "vpd": 529208,
-     "minutes": 17.8
+     "title": "Market Crash Ka Asli Sach: Bechne Ki Galti Mat Karna!",
+     "channel": "Abhishek Kar",
+     "subs": 2160000,
+     "vpd": 167300,
+     "minutes": 7.4
     },
     {
-     "title": "Best BLACK FRIDAY Gaming Deals You SHOULDN'T Miss (2026)",
-     "channel": "gameranx",
-     "subs": 8670000,
-     "vpd": 527622,
-     "minutes": 13.0
+     "title": "Can the US Economy Withstand a Stock Market Crash?",
+     "channel": "TLDR News Global",
+     "subs": 1200000,
+     "vpd": 104741,
+     "minutes": 8.5
     },
     {
-     "title": "Top 50 Walmart Black Friday Deals 2026",
-     "channel": "The Deal Guy",
-     "subs": 2990000,
-     "vpd": 268388,
-     "minutes": 13.7
+     "title": "What Wall Street\u2019s Latest Move Means For Nvidia ",
+     "channel": "Next Trillion ",
+     "subs": 4100,
+     "vpd": 72981,
+     "minutes": 15.4
     }
    ]
   },
   {
    "topic": "bitcoin crash",
-   "demand": 38168,
-   "top": 189436,
+   "demand": 43839,
+   "top": 1042295,
+   "small": 2,
+   "score": 49684,
+   "examples": [
+    {
+     "title": "Trump family\u2019s crypto firm rocked by token meltdown",
+     "channel": "CNN",
+     "subs": 20100000,
+     "vpd": 1042295,
+     "minutes": 12.4
+    },
+    {
+     "title": "The Biggest Crypto Heist in History | Binance Hack",
+     "channel": "Zem TV",
+     "subs": 6140000,
+     "vpd": 177048,
+     "minutes": 17.0
+    },
+    {
+     "title": "Trump CRYPTO CRASHES As His Family Cashes In",
+     "channel": "Breaking Points",
+     "subs": 2140000,
+     "vpd": 164579,
+     "minutes": 13.8
+    }
+   ]
+  },
+  {
+   "topic": "stock market rally",
+   "demand": 38081,
+   "top": 224565,
+   "small": 3,
+   "score": 45697,
+   "examples": [
+    {
+     "title": "India\u2019s Stock Rally Was \u2018Frustrating\u2019 Xi Jinping | The Palki Sharma Show",
+     "channel": "India Global Review",
+     "subs": 997000,
+     "vpd": 224565,
+     "minutes": 5.4
+    },
+    {
+     "title": "Jensen Testimony Shocker? Tech Rally, Santa Clause Rally, Warning Signs SURGE!",
+     "channel": "Verified Investing",
+     "subs": 143000,
+     "vpd": 130041,
+     "minutes": 17.2
+    },
+    {
+     "title": "What Wall Street\u2019s Latest Move Means For Nvidia ",
+     "channel": "Next Trillion ",
+     "subs": 4100,
+     "vpd": 72981,
+     "minutes": 15.4
+    }
+   ]
+  },
+  {
+   "topic": "gold price",
+   "demand": 40709,
+   "top": 194734,
+   "small": 0,
+   "score": 40709,
+   "examples": [
+    {
+     "title": "Don\u2019t Buy Gold Without Watching This!",
+     "channel": "Zero1 by Zerodha",
+     "subs": 872000,
+     "vpd": 194734,
+     "minutes": 10.2
+    },
+    {
+     "title": "Gold Rate Today 02 December 2026 | Aaj Ka Sone Ka Bhav | 22K 24K Gold Price Today | Silver Rate",
+     "channel": "Gold update India",
+     "subs": 1960000,
+     "vpd": 72026,
+     "minutes": 8.2
+    },
+    {
+     "title": "Gold price Kami anathunala we purchased Gold Again \ud83d\udd25\ud83d\ude07  expect the unexpected \ud83d\ude01#agvlogs #goldprice ",
+     "channel": "AG Vlog's",
+     "subs": 1870000,
+     "vpd": 57746,
+     "minutes": 16.1
+    }
+   ]
+  },
+  {
+   "topic": "gas prices",
+   "demand": 21193,
+   "top": 283840,
    "small": 1,
-   "score": 40713,
+   "score": 22606,
    "examples": [
     {
-     "title": "Stocks, Gold and Bitcoin All Crashed at Once. Here\u2019s What\u2019s Next",
-     "channel": "Mark Moss",
-     "subs": 834000,
-     "vpd": 189436,
-     "minutes": 19.0
+     "title": "5 Big Changes From December 1st - Aadhar Update | Gas Cylinder | SBI, ICICI, RBL Credit Card Changes",
+     "channel": "Kowshik Maridi",
+     "subs": 822000,
+     "vpd": 283840,
+     "minutes": 9.1
     },
     {
-     "title": "Gold, Bitcoin and Silver Prices Crash Amid New US Tariff Plans",
-     "channel": "Haqeeqat TV - Science & Health",
-     "subs": 1130000,
-     "vpd": 126048,
-     "minutes": 10.7
+     "title": "The Only Economic Variable That Matters (to most people)",
+     "channel": "How Money Works",
+     "subs": 1770000,
+     "vpd": 199117,
+     "minutes": 13.6
     },
     {
-     "title": "BOMBSHELL: I Just Discovered What\u2019s REALLY Going On With Crypto Crash (Trump, Tariffs, Nvidia)",
-     "channel": "Altcoin Daily",
-     "subs": 1660000,
-     "vpd": 81407,
-     "minutes": 12.8
+     "title": "Jim Jordan HUMILIATED As CNN Plays His Own Words Back To Him",
+     "channel": "The Damage Report",
+     "subs": 1390000,
+     "vpd": 64774,
+     "minutes": 8.2
     }
    ]
   },
   {
-   "topic": "inflation 2026",
-   "demand": 34571,
-   "top": 128014,
-   "small": 1,
-   "score": 36876,
+   "topic": "oil prices",
+   "demand": 21744,
+   "top": 113663,
+   "small": 0,
+   "score": 21744,
    "examples": [
     {
-     "title": "Inflation shock has economists warning Australia is entering stagflation | The Business | ABC NEWS",
-     "channel": "ABC News (Australia)",
-     "subs": 2640000,
-     "vpd": 128014,
-     "minutes": 9.4
+     "title": "Iraq threatens OPEC unity as oil dispute with Saudi Arabia deepens | DW News",
+     "channel": "DW News",
+     "subs": 6520000,
+     "vpd": 113663,
+     "minutes": 15.1
     },
     {
-     "title": "Inflation surges to 4.9% shocking economists and the market | ABC NEWS",
-     "channel": "ABC News (Australia)",
-     "subs": 2640000,
-     "vpd": 91252,
-     "minutes": 7.6
+     "title": "Yemen's Houthis attack Saudi Arabia's largest oil refinery | BBC News",
+     "channel": "BBC News",
+     "subs": 20300000,
+     "vpd": 101083,
+     "minutes": 11.2
     },
     {
-     "title": "\u2018It\u2019s going to get worse\u2019: Kochie reveals his predictions for the economy | Sunrise",
-     "channel": "Sunrise",
-     "subs": 368000,
-     "vpd": 87134,
-     "minutes": 5.3
+     "title": "YILIN SON B\u00dcY\u00dcK HESAPLA\u015eMASI! ALTIN, DOLAR, PETROL,BTC VE BORSALARDA ARALIK SENARYOSU?",
+     "channel": "Tuna KAYA",
+     "subs": 337000,
+     "vpd": 43318,
+     "minutes": 13.3
     }
    ]
   },
   {
-   "topic": "pce inflation",
-   "demand": 15688,
-   "top": 82263,
-   "small": 5,
-   "score": 20917,
+   "topic": "layoffs",
+   "demand": 18023,
+   "top": 56419,
+   "small": 3,
+   "score": 21628,
    "examples": [
     {
-     "title": "\u2060Gold Price Crash Alert! These 3 Dates Could Trigger a Bigger Fall\u2014or a Rally!",
-     "channel": "DeepakWadhwa.Official",
-     "subs": 1000000,
-     "vpd": 82263,
-     "minutes": 11.1
-    },
-    {
-     "title": "Core PCE 3.3%: Watch What Gold & Silver Did After 10 AM",
-     "channel": "Precious Pulse News",
-     "subs": 1590,
-     "vpd": 53616,
-     "minutes": 9.7
-    },
-    {
-     "title": "Hotter inflation puts the Fed in a BIND",
-     "channel": "Fox Business",
-     "subs": 3400000,
-     "vpd": 50414,
-     "minutes": 5.3
-    }
-   ]
-  },
-  {
-   "topic": "recession 2026",
-   "demand": 13874,
-   "top": 97209,
-   "small": 5,
-   "score": 18499,
-   "examples": [
-    {
-     "title": "Consultoras apuntan a una recesi\u00f3n t\u00e9cnica en Argentina tras dos trimestres seguidos de contracci\u00f3n",
-     "channel": "FRANCE 24 Espa\u00f1ol",
-     "subs": 2180000,
-     "vpd": 97209,
-     "minutes": 8.7
-    },
-    {
-     "title": "Is World heading towards Financial Disaster? Next Global economic crash",
-     "channel": "Study Glows",
-     "subs": 2430000,
-     "vpd": 86532,
-     "minutes": 16.8
-    },
-    {
-     "title": "Without a recession, this is a correction not a bear market, says Ed Yardeni",
-     "channel": "CNBC Television",
-     "subs": 3430000,
-     "vpd": 50699,
-     "minutes": 4.7
-    }
-   ]
-  },
-  {
-   "topic": "mortgage rates",
-   "demand": 7661,
-   "top": 102461,
-   "small": 10,
-   "score": 12768,
-   "examples": [
-    {
-     "title": "The Unthinkable Is Happening To UK House Prices",
-     "channel": "British Home Group",
-     "subs": 26900,
-     "vpd": 102461,
-     "minutes": 7.6
-    },
-    {
-     "title": "Behind Ontario\u2019s surge in mortgage defaults",
-     "channel": "CTV News",
-     "subs": 2440000,
-     "vpd": 64721,
+     "title": "America's Ghost Town Crisis: Jobs Disappear Amid Mass Layoffs, 8 Cities 'Shrink' | Firstpost America",
+     "channel": "Firstpost",
+     "subs": 9870000,
+     "vpd": 56419,
      "minutes": 5.8
     },
     {
-     "title": "They're Lying About the Housing Market...Interest Rates Aren't The Problem",
-     "channel": "Michael Bordenaro Clips",
-     "subs": 42600,
-     "vpd": 25376,
-     "minutes": 11.3
+     "title": "Your Life in America If You're Still Working at 65 \u2014 What NOBODY Says",
+     "channel": "The Nest Egg Decoded",
+     "subs": 6080,
+     "vpd": 35247,
+     "minutes": 19.3
+    },
+    {
+     "title": "Hyderabad Real Estate Shock! 40,000 Houses Vacant Due to IT Layoff Fears? | SV Chalapathi Rao",
+     "channel": "SumanTV Motivation Life",
+     "subs": 152000,
+     "vpd": 30040,
+     "minutes": 13.8
     }
    ]
   },
   {
-   "topic": "credit card debt",
-   "demand": 6488,
-   "top": 63608,
-   "small": 4,
-   "score": 8218,
+   "topic": "Fed rate cut December",
+   "demand": 27,
+   "top": 4056,
+   "small": 15,
+   "score": 54,
    "examples": [
     {
-     "title": "How Credit Card Companies Make Money From You (Even If You Pay in Full)",
-     "channel": "Mogulnomics",
-     "subs": 543,
-     "vpd": 63608,
-     "minutes": 10.2
+     "title": "Fed Rate Hike December 2026: What Happens Next?",
+     "channel": "Chart Origins",
+     "subs": 2900,
+     "vpd": 4056,
+     "minutes": 9.7
     },
     {
-     "title": "FEDERAL OFFICIALS ARE CHANGING THE 2027 RULES ON CREDIT CARDS \u2014 AMERICANS BORN BEFORE 1965 ACT NOW",
-     "channel": "Frank USA",
-     "subs": 131000,
-     "vpd": 39404,
-     "minutes": 18.9
+     "title": "Why the Fed Is Suddenly Raising Rates Again",
+     "channel": "Finance Explained",
+     "subs": 679,
+     "vpd": 3826,
+     "minutes": 10.7
     },
     {
-     "title": "What Happens If You Just Stop Paying Your Credit Cards?",
-     "channel": "The Lady Like Lawyer | Adrienne Hines",
-     "subs": 3380,
-     "vpd": 31384,
-     "minutes": 7.4
-    }
-   ]
-  },
-  {
-   "topic": "buy now pay later",
-   "demand": 3433,
-   "top": 63608,
-   "small": 5,
-   "score": 4577,
-   "examples": [
-    {
-     "title": "How Credit Card Companies Make Money From You (Even If You Pay in Full)",
-     "channel": "Mogulnomics",
-     "subs": 543,
-     "vpd": 63608,
-     "minutes": 10.2
-    },
-    {
-     "title": "Taking on credit card debt to buy food",
-     "channel": "CBS Sunday Morning",
-     "subs": 1890000,
-     "vpd": 27000,
-     "minutes": 6.5
-    },
-    {
-     "title": "Every Type of Black Friday Shopper by Income Level",
-     "channel": "Rich Kit",
-     "subs": 1450,
-     "vpd": 25905,
-     "minutes": 16.1
-    }
-   ]
-  },
-  {
-   "topic": "fed rate hike december",
-   "demand": 2404,
-   "top": 309737,
-   "small": 7,
-   "score": 3526,
-   "examples": [
-    {
-     "title": "\ud83d\udea8GOLD & SILVER Prices Crash | 4 Real Reasons Behind 2026 Gold Crash | SEBI Warning| VR Raja Explains",
-     "channel": "V R RAJA",
-     "subs": 1960000,
-     "vpd": 309737,
-     "minutes": 19.4
-    },
-    {
-     "title": "Bottom In, Time To Buy?",
-     "channel": "STOCK UP! with LARRY JONES",
-     "subs": 695000,
-     "vpd": 36878,
-     "minutes": 15.8
-    },
-    {
-     "title": "Is the Fed About to Do the One Thing Gold Can't Survive?",
-     "channel": "Cargo & Capital ",
-     "subs": 272,
-     "vpd": 19485,
-     "minutes": 12.2
-    }
-   ]
-  },
-  {
-   "topic": "gas prices thanksgiving",
-   "demand": 2345,
-   "top": 420418,
-   "small": 0,
-   "score": 2345,
-   "examples": [
-    {
-     "title": "Trump Celebrates Thanksgiving at Mar-a-Lago | The Tonight Show Starring Jimmy Fallon",
-     "channel": "The Tonight Show Starring Jimmy Fallon",
-     "subs": 34300000,
-     "vpd": 420418,
-     "minutes": 9.4
-    },
-    {
-     "title": "This Morning\u2019s Top Headlines \u2013 Nov. 25 | Morning News NOW",
-     "channel": "NBC News",
-     "subs": 12200000,
-     "vpd": 123296,
-     "minutes": 16.1
-    },
-    {
-     "title": "East Coast BRACES for heavy rain, travel delays after historic Florida flooding",
-     "channel": "Fox News",
-     "subs": 15600000,
-     "vpd": 105078,
-     "minutes": 12.8
-    }
-   ]
-  },
-  {
-   "topic": "401k",
-   "demand": 1044,
-   "top": 70721,
-   "small": 11,
-   "score": 1810,
-   "examples": [
-    {
-     "title": "Your 401(k) Is Down 10%. Here's What History Says Comes Next.",
-     "channel": "Whyse",
-     "subs": 1560,
-     "vpd": 70721,
-     "minutes": 10.1
-    },
-    {
-     "title": "Goldman Sachs & BofA Just Issued a Rare Warning for 401(k)s",
-     "channel": "Rational Wealth",
-     "subs": 3560,
-     "vpd": 27994,
-     "minutes": 17.8
-    },
-    {
-     "title": "Your 401(k) Is in a Correction. Here's the Date to Watch.",
-     "channel": "Whyse",
-     "subs": 1560,
-     "vpd": 4535,
-     "minutes": 8.8
-    }
-   ]
-  },
-  {
-   "topic": "tariffs black friday",
-   "demand": 12,
-   "top": 2632,
-   "small": 13,
-   "score": 22,
-   "examples": [
-    {
-     "title": "BITCOIN 57K: TRUMP VOLTOU COM AS TARIFAS E BLACKROCK DERRUBOU TUDO!",
-     "channel": "Investidor Matuto",
-     "subs": 89300,
-     "vpd": 2632,
-     "minutes": 14.8
-    },
-    {
-     "title": "Trump\u2019s New Tariffs: What Shoppers Need to Know Before Christmas",
-     "channel": "Money Instructor",
-     "subs": 168000,
-     "vpd": 1410,
-     "minutes": 9.3
-    },
-    {
-     "title": "Stocks rebound as CPI & Tariffs return   MPC Markets Morning Call",
-     "channel": "MPC Markets",
-     "subs": 349,
-     "vpd": 89,
-     "minutes": 17.7
+     "title": "Big reversal in GOLD ? What will happen in FED RATE  9th December | FED RATE DECISION ",
+     "channel": "FOREXWITHSANDEEPOFFICIAL",
+     "subs": 4460,
+     "vpd": 101,
+     "minutes": 6.0
     }
    ]
   }
