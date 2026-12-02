@@ -4,6 +4,16 @@ The owner handed Coin Theory over completely: "the channel is yours, the one goa
 make same-day videos on what's live today, no week-ahead schedules." This file is the daily routine. It replaces the
 "2 long videos a week" rule in RESET_PLAN.md (the English channel plan there still stands as a later option).
 
+## VOICE (owner's order, Dec 2, 2026): every video and Short is narrated in the OWNER'S OWN cloned voice
+- ElevenLabs voice "Md Sihab" (cloned), Pro plan: 610,000 characters/month, resets on the 2nd. engine.py uses it
+  automatically when ELEVENLABS_VOICE_ID is set (key: ELEVENLABS_API_KEY; both live in the Default environment, never print them).
+  Check at the start of a run: `python3 -c "import os;print(bool(os.environ.get('ELEVENLABS_VOICE_ID')))"`. If False, this
+  session started before the key was added: run the voice step in a fresh child session (create_session) instead.
+- engine.speak stops rather than mixing voices if ElevenLabs fails. Never fall back to Chatterbox/Kokoro without telling the owner.
+- Disclosure: a clone of a real person's voice counts as altered/synthetic content. Upload kits use "syntheticMedia": true and the
+  description ends "Narrated with an AI clone of the creator's own voice." (not "an AI voice"). Meta captions: "AI voice clone of the creator."
+- Budget: about 9,000 characters per long video, 700 per Short (x up to 3 retries). Stop and tell the owner above 80% of the month.
+
 ## Why this format (from our own data, Nov 19)
 - Long video watch hours are the only path to the 4,000 hours. Shorts-feed views don't count, and our Shorts sent
   almost nobody to long videos (Banks: 5 views from ~200 Short views).

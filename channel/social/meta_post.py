@@ -87,7 +87,7 @@ def caption(name):
     tags = '#money #personalfinance #investing #stockmarket #moneytips'
     # Reels that end the caption with a question get more comments (LEARNINGS 0f): reuse the YouTube launch question
     q = json.load(open(os.path.join(OUT, 'launch_comments.json'))).get(name) or 'Agree or disagree? Tell me below.'
-    return f"{title}\n\n{desc}\n\n{q}\n\nEducation only, not financial advice. AI voice.\n{tags}"[:2150]
+    return f"{title}\n\n{desc}\n\n{q}\n\nEducation only, not financial advice. AI voice clone of the creator.\n{tags}"[:2150]
 
 
 def stage(name):
