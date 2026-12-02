@@ -15,6 +15,7 @@ never printed or logged. Optional: META_GRAPH_VERSION (default v23.0). Posts are
 channel/out/social_posts.json so nothing is posted twice.
 """
 import json
+import re
 import os
 import shutil
 import sys
@@ -78,12 +79,11 @@ def ids(tok):
 
 def caption(name):
     kit = json.load(open(os.path.join(OUT, f'{name}.upload.json')))
-    vids = json.load(open(os.path.join(OUT, 'video_ids.json')))
     title = kit['title'].replace(' #shorts', '').strip()
     desc = kit['description'].split('\n\nThis video is for education only')[0]
-    parent = next((n for n in vids if n.startswith(name.split('_')[0] + '_') and '_short_' not in n), None)
-    yt = f"https://youtu.be/{vids[parent]}" if parent else 'youtube.com/@cointheoryhq'
-    desc = desc.replace('Full video on the Coin Theory channel.', f'Full video on YouTube: {yt}')
+    # Meta shows posts that send people to YouTube to fewer people: point to the bio link instead of pasting it
+    desc = desc.replace('Full video on the Coin Theory channel.', 'Full video: link in bio.')
+    desc = re.sub(r'\s*:?\s*https?://\S+', '', desc)  # keep the source names, drop the links
     tags = '#money #personalfinance #investing #stockmarket #moneytips'
     return f"{title}\n\n{desc}\n\nEducation only, not financial advice. AI voice.\n{tags}"[:2150]
 
