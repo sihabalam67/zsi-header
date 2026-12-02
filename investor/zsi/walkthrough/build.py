@@ -249,9 +249,14 @@ def final():
     lst = os.path.join(BUILD, 'concat.txt')
     open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
     out = os.path.join(OUT, 'zsi_calculator_walkthrough.mp4')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', os.path.join(BUILD, 'mix.wav'),
-                    '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest',
-                    '-movflags', '+faststart', out], check=True)
+    # ffmpeg's AAC overshot the mix's -1.9 dBFS peaks by up to 7 dB on loud sibilants: encode without PNS/IS/MS/TNS and
+    # limit at 4x oversampling, so the file stays near -14 LUFS with true peak under -1 dBTP
+    m4a = os.path.join(BUILD, 'mix.m4a')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(BUILD, 'mix.wav'), '-af',
+                    'volume=0.6dB,aresample=176400,alimiter=limit=0.72:level=false:attack=1:release=60,aresample=44100',
+                    '-c:a', 'aac', '-aac_pns', '0', '-aac_is', '0', '-aac_ms', '0', '-aac_tns', '0', '-b:a', '192k', m4a], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-i', m4a,
+                    '-map', '0:v', '-map', '1:a', '-c', 'copy', '-shortest', '-movflags', '+faststart', out], check=True)
     print('wrote', out)
 
 
@@ -260,19 +265,20 @@ def preview():
     tl = json.load(open(os.path.join(BUILD, 'timeline.json')))
     src = os.path.join(OUT, 'zsi_calculator_walkthrough.mp4')
     ch = {c['ch']: c for c in tl['chapters']}
-    demo = [ln for ln in ch[4]['lines'] if 'raise the monthly price' in ln['text']][0]
+    demo = [ln for ln in ch[4]['lines'] if 'Let\'s try it live' in ln['text']][0]
     segs = [(0, ch[1]['dur']),
             (ch[4]['start'] + demo['at'] - 0.3, ch[4]['start'] + demo['at'] + 22),
             (ch[8]['start'] + ch[8]['dur'] - 18, ch[8]['start'] + ch[8]['dur'])]
-    fl, n = [], 0
+    ins, fl = [], []
     for i, (a, b) in enumerate(segs):
-        fl.append(f'[0:v]trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS,fade=t=in:st=0:d=0.3,fade=t=out:st={b - a - 0.3:.3f}:d=0.3[v{i}];'
-                  f'[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.3,afade=t=out:st={b - a - 0.3:.3f}:d=0.3[a{i}];')
-        n += 1
+        ins += ['-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', src]
+        fl.append(f'[{i}:v]setpts=PTS-STARTPTS,fade=t=in:st=0:d=0.3,fade=t=out:st={b - a - 0.3:.3f}:d=0.3[v{i}];'
+                  f'[{i}:a]asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.3,afade=t=out:st={b - a - 0.3:.3f}:d=0.3[a{i}];')
+    n = len(segs)
     fl.append(''.join(f'[v{i}][a{i}]' for i in range(n)) + f'concat=n={n}:v=1:a=1[v][a]')
     out = os.path.join(OUT, 'zsi_calculator_walkthrough_preview.mp4')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter_complex', ''.join(fl), '-map', '[v]', '-map', '[a]',
-                    '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ''.join(fl), '-map', '[v]', '-map', '[a]',
+                    '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-aac_pns', '0', '-aac_is', '0', '-aac_ms', '0', '-aac_tns', '0', '-b:a', '192k',
                     '-movflags', '+faststart', out], check=True)
     print('wrote', out)
 
