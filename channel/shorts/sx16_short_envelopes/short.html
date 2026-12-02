@@ -48,9 +48,9 @@ const RANDOM=[7,82,33,61,14,95,48,2,77,56,23,90];
 function frame(t){
   const L=TL.lines.map(l=>l.start); let g=`<rect width="1080" height="1920" fill="url(#desk)"/>`;
   if(t<L[1]-.05){ // HOOK: wall floods in, the total counts up
-    const k=eout(seg(t,0,L[1]-.4));
-    g+=big(540,300,money(5050*k),150,'#1D4A3C',1);
-    g+=wall(100*seg(t,0,1.6),null,520);
+    g+=big(540,300,'$5,050',170,'#1D4A3C',1+.06*Math.sin(t*6));
+    g+=label(540,450,'100 ENVELOPES',64,'#1D4A3C','#FFD21F',clamp(pop(t,.6)));
+    g+=wall(100*seg(t,0,1.6),null,600);
   } else if(t<L[2]-.05){ // rules: random grab
     const i=Math.floor((t-L[1])*3)%RANDOM.length;
     g+=label(540,260,'1 ENVELOPE A DAY',76,'#1D4A3C','#FFD21F',clamp(pop(t,L[1])));
@@ -67,7 +67,7 @@ function frame(t){
       g+=`<rect x="${f(x-8)}" y="560" width="16" height="${f(22+i*1.2)}" rx="4" fill="#F3DDB3" transform="translate(0 ${f(-(i*1.2))})"/>`;
       g+=`<rect x="${f(x-8)}" y="${f(860)}" width="16" height="${f(22+(99-i)*1.2)}" rx="4" fill="#F3DDB3"/>`;
       if(i<pairs) g+=`<line x1="${f(x)}" y1="600" x2="${f(x)}" y2="850" stroke="#FFD21F" stroke-width="5"/>`; }
-    g+=`<text x="95" y="525" font-size="40" fill="#fff">1</text><text x="985" y="525" text-anchor="end" font-size="40" fill="#fff">50</text>`;
+    g+=`<text x="95" y="470" font-size="40" fill="#fff">1</text><text x="985" y="470" text-anchor="end" font-size="40" fill="#fff">50</text>`;
     g+=`<text x="95" y="1050" font-size="40" fill="#fff">100</text><text x="985" y="1050" text-anchor="end" font-size="40" fill="#fff">51</text>`;
     if(t>=L[4]) g+=big(540,740,'101',110,'#1D4A3C',clamp(pop(t,L[4]+.3)));
     if(t>=L[5]) g+=big(540,1210,'50 × 101 = $5,050',96,'#FFD21F',clamp(pop(t,L[5]+.2)));
@@ -82,7 +82,7 @@ function frame(t){
     if(k2>.3) g+=big(760,f(base-H*.75*k2-40),money(3775),74,'#1D4A3C',clamp(k2));
     if(t>=L[7]+1.6) g+=label(760,f(base-H*.75-150),'3× MORE',60,'#fff','#D7261E',clamp(pop(t,L[7]+1.6)));
   } else if(t<L[9]-.05){ // finish-line calendar
-    const k=eout(seg(t,L[8]+.3,L[9]-.4)), day=Math.max(1,Math.round(100*k));
+    const k=eout(seg(t,L[8]+.2,L[9]-1.2)), day=Math.max(1,Math.round(100*k));
     const d=new Date(Date.UTC(2026,11,3)+ (day-1)*864e5), mon=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'][d.getUTCMonth()];
     g+=label(540,250,'DAY '+day+' OF 100',80,'#1D4A3C','#FFD21F',1);
     g+=`<g transform="translate(540 720)" filter="url(#sh)"><rect x="-250" y="-270" width="500" height="520" rx="40" fill="#fff" stroke="#0b2019" stroke-width="8"/><rect x="-250" y="-270" width="500" height="140" rx="40" fill="#D7261E"/><rect x="-250" y="-170" width="500" height="40" fill="#D7261E"/><text y="-170" text-anchor="middle" font-size="84" fill="#fff">${mon}</text><text y="150" text-anchor="middle" font-size="250" fill="#0b2019">${d.getUTCDate()}</text></g>`;
