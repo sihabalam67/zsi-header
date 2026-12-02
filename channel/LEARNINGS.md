@@ -165,3 +165,25 @@ Long-video watch hours, all time: ~59 of 4,000 (Nov 23).
   used an earlier 37.37 print. Always re-fetch closes the next day before reusing a number.
 - Thumbnails: the live bet must also avoid reusing the SAME CAST character as a recent live thumbnail (Ben was on s01 X).
 - Voice: Chatterbox needs ~4 min to load before the first line, then ~30 s per line (62 lines ~ 30 min); start --plan first.
+
+### Rule 0e (Dec 2, 2026): script playbook from the transcripts of the top outlier videos
+Source: 100 transcripts of the merged top outliers (owner's Apify scrape), 84 usable English (59 long, 25 Shorts);
+files in channel/research/competitors/transcripts/.
+- **Long-video opening, most common winning form among faceless channels: a 2-4 sentence micro-scene with a named
+  (made-up or historical) person, a time, a place and one exact money number, then a pivot line.** 16 of the 54 clean long
+  hooks open this way, median outlier ~42x (e.g. "At 7:14 on a Friday morning in Toledo, Ohio … a pharmacy technician
+  … moves exactly $50" — The $50 Rule, 40x; "Bill and Susan are both 62…" — Social Security 62 vs 70, 191x; "Jake signs a
+  lease … Marcus signs a mortgage…" — Rent vs Buy, 33x). Pivot lines: "And here's the part that should get your
+  attention", "That is not even the worst part of this story", "Here is the problem with every … debate you have ever heard".
+  Other winning hooks: urgent news + "your 401(k)" (6, median ~50x); a direct question or promise (15, ~34x).
+  Personal "I did this" hooks (6, ~36x) need a real creator: we don't use them (AI narrator can't claim experiences).
+- **State the promise early:** 39 of 59 long scripts say it outright ("By the end of this video you'll know…", "Here's
+  how…") at a median of word 105 (~40 s).
+- **Pace:** long videos 163 words/min (middle half 143-181) = our pace; median script 2,133 words (~13 min). Shorts
+  201 words/min (151-225): our Shorts read slower (~145-190), so tighten them.
+- **Voice:** "you/your" 3.8 per 100 words vs "I/my/me" 0.5 in long videos: talk to the viewer. 2.1 numbers per 100 words.
+- **Subscribe ask:** 31 of 59 long videos ask; most at the very end (median 96% of the script). Shorts: 0 of 25 ask.
+- **Shorts formats that win** (outlier): step-by-step money instructions with exact math (100 envelopes 924x, paycheck
+  split ×0.55/×0.05/×0.10 468x); two-character dialogue skits (dad/son "How the rich transfer houses" 731x, "I'm 18 and
+  want to buy a car" 234x); an animated parable with simple characters ("Ducky explains taxes" 251x). All three are
+  things we can make: our cloned character voices can do the dialogue skits.
