@@ -1,0 +1,11 @@
+A calm, screen-by-screen walkthrough of the live ZSI.Ai Proposal Calculator (moosa-proposal-calculator.vercel.app): what every card, input, chart and table means, how each of the four revenue streams (SaaS Platforms, GoldenMark Money, ZSI PAY and Miscellaneous) grows from Year 1 to Year 5, three live what-if tests (SaaS price, GoldenMark Money Year 5 customers, ZSI PAY fee), and the assumptions and best-case caveats the page itself notes. Default proposal figures, read from the live page on 2026-12-02: combined five-year revenue $52,383,004, Year 5 revenue $24,776,489, combined bottom line $48,038,483 (best case, not audited profit). These are projections from the calculator's assumptions, not a guarantee of future results.
+
+Chapters
+0:00 Cold open
+0:26 How the calculator works
+1:58 The Overview, card by card
+5:32 SaaS Platforms
+10:09 GoldenMark Money
+13:04 ZSI PAY
+15:24 Miscellaneous
+16:05 The big picture, risks and next steps
