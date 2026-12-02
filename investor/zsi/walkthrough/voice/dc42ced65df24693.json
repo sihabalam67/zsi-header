@@ -1,0 +1,103 @@
+{
+"text": "So what happens if we only reach half the customers in Year 5? Let's try it: {20,000|twenty thousand} becomes {10,000|ten thousand}.",
+"spoken": "So what happens if we only reach half the customers in Year five? Let's try it: twenty thousand becomes ten thousand.",
+"dur": 9.984580498866213,
+"coverage": 1.0,
+"words": [
+{
+"w": "So",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "what",
+"s": 0.34,
+"e": 0.5
+},
+{
+"w": "happens",
+"s": 0.5,
+"e": 0.96
+},
+{
+"w": "if",
+"s": 0.96,
+"e": 1.8
+},
+{
+"w": "we",
+"s": 1.8,
+"e": 2.08
+},
+{
+"w": "only",
+"s": 2.08,
+"e": 2.48
+},
+{
+"w": "reach",
+"s": 2.48,
+"e": 3.12
+},
+{
+"w": "half",
+"s": 3.12,
+"e": 3.58
+},
+{
+"w": "the",
+"s": 3.58,
+"e": 3.88
+},
+{
+"w": "customers",
+"s": 3.88,
+"e": 4.26
+},
+{
+"w": "in",
+"s": 4.26,
+"e": 4.9
+},
+{
+"w": "Year",
+"s": 4.9,
+"e": 5.1
+},
+{
+"w": "5?",
+"s": 5.1,
+"e": 5.52
+},
+{
+"w": "Let's",
+"s": 6.2,
+"e": 6.36
+},
+{
+"w": "try",
+"s": 6.36,
+"e": 6.58
+},
+{
+"w": "it:",
+"s": 6.58,
+"e": 6.84
+},
+{
+"w": "20,000",
+"s": 7.68,
+"e": 8.16
+},
+{
+"w": "becomes",
+"s": 8.16,
+"e": 8.5
+},
+{
+"w": "10,000.",
+"s": 8.5,
+"e": 9.62
+}
+]
+}

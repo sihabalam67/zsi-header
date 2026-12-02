@@ -1,0 +1,188 @@
+{
+"text": "That's about {$1,625,000|one million six hundred twenty-five thousand dollars} a month by Year 5. And one row answers a practical question: how many customers are needed just to pay for the marketing? Only {32|thirty-two} in Year 1, and {159|one hundred fifty-nine} in Year 5.",
+"spoken": "That's about one million six hundred twenty-five thousand dollars a month by Year five. And one row answers a practical question: how many customers are needed just to pay for the marketing? Only thirty-two in Year one, and one hundred fifty-nine in Year five.",
+"dur": 21.400839002267574,
+"coverage": 1.0,
+"words": [
+{
+"w": "That's",
+"s": 0.0,
+"e": 0.36
+},
+{
+"w": "about",
+"s": 0.36,
+"e": 0.58
+},
+{
+"w": "$1,625,000",
+"s": 0.58,
+"e": 4.9
+},
+{
+"w": "a",
+"s": 4.9,
+"e": 5.42
+},
+{
+"w": "month",
+"s": 5.42,
+"e": 5.7
+},
+{
+"w": "by",
+"s": 5.7,
+"e": 6.14
+},
+{
+"w": "Year",
+"s": 6.14,
+"e": 6.5
+},
+{
+"w": "5.",
+"s": 6.5,
+"e": 6.92
+},
+{
+"w": "And",
+"s": 7.24,
+"e": 7.88
+},
+{
+"w": "one",
+"s": 7.88,
+"e": 8.26
+},
+{
+"w": "row",
+"s": 8.26,
+"e": 8.66
+},
+{
+"w": "answers",
+"s": 8.66,
+"e": 9.26
+},
+{
+"w": "a",
+"s": 9.26,
+"e": 9.64
+},
+{
+"w": "practical",
+"s": 9.64,
+"e": 10.04
+},
+{
+"w": "question:",
+"s": 10.04,
+"e": 10.6
+},
+{
+"w": "how",
+"s": 11.44,
+"e": 11.52
+},
+{
+"w": "many",
+"s": 11.52,
+"e": 11.72
+},
+{
+"w": "customers",
+"s": 11.72,
+"e": 12.08
+},
+{
+"w": "are",
+"s": 12.08,
+"e": 12.66
+},
+{
+"w": "needed",
+"s": 12.66,
+"e": 13.04
+},
+{
+"w": "just",
+"s": 13.04,
+"e": 13.58
+},
+{
+"w": "to",
+"s": 13.58,
+"e": 13.8
+},
+{
+"w": "pay",
+"s": 13.8,
+"e": 14.0
+},
+{
+"w": "for",
+"s": 14.0,
+"e": 14.3
+},
+{
+"w": "the",
+"s": 14.3,
+"e": 14.48
+},
+{
+"w": "marketing?",
+"s": 14.48,
+"e": 14.88
+},
+{
+"w": "Only",
+"s": 14.88,
+"e": 15.9
+},
+{
+"w": "32",
+"s": 15.9,
+"e": 16.44
+},
+{
+"w": "in",
+"s": 16.44,
+"e": 17.16
+},
+{
+"w": "Year",
+"s": 17.16,
+"e": 17.36
+},
+{
+"w": "1,",
+"s": 17.36,
+"e": 17.86
+},
+{
+"w": "and",
+"s": 17.86,
+"e": 18.56
+},
+{
+"w": "159",
+"s": 18.56,
+"e": 19.64
+},
+{
+"w": "in",
+"s": 19.64,
+"e": 20.42
+},
+{
+"w": "Year",
+"s": 20.42,
+"e": 20.6
+},
+{
+"w": "5.",
+"s": 20.6,
+"e": 21.1
+}
+]
+}

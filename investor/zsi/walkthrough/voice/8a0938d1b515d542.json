@@ -1,0 +1,83 @@
+{
+"text": "Once all of them are active, {ZSI PAY|Z.S.I. Pay} earns {$192,000|one hundred ninety-two thousand dollars} a month, or {$2,304,000|two million three hundred four thousand dollars} a year.",
+"spoken": "Once all of them are active, Z.S.I. Pay earns one hundred ninety-two thousand dollars a month, or two million three hundred four thousand dollars a year.",
+"dur": 12.218185941043084,
+"coverage": 1.0,
+"words": [
+{
+"w": "Once",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "all",
+"s": 0.2,
+"e": 0.76
+},
+{
+"w": "of",
+"s": 0.76,
+"e": 0.88
+},
+{
+"w": "them",
+"s": 0.88,
+"e": 1.12
+},
+{
+"w": "are",
+"s": 1.12,
+"e": 1.46
+},
+{
+"w": "active,",
+"s": 1.46,
+"e": 1.9
+},
+{
+"w": "ZSI PAY",
+"s": 2.4,
+"e": 3.44
+},
+{
+"w": "earns",
+"s": 3.44,
+"e": 4.04
+},
+{
+"w": "$192,000",
+"s": 4.04,
+"e": 7.12
+},
+{
+"w": "a",
+"s": 7.12,
+"e": 7.5
+},
+{
+"w": "month,",
+"s": 7.5,
+"e": 7.78
+},
+{
+"w": "or",
+"s": 7.78,
+"e": 8.24
+},
+{
+"w": "$2,304,000",
+"s": 8.24,
+"e": 11.06
+},
+{
+"w": "a",
+"s": 11.06,
+"e": 11.76
+},
+{
+"w": "year.",
+"s": 11.76,
+"e": 12.0
+}
+]
+}

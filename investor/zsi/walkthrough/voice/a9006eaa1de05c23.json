@@ -1,0 +1,128 @@
+{
+"text": "Development and maintenance is set at {33.3%|thirty-three point three percent} of setup-fee revenue, and the initial build and launch cost is set at zero in this proposal.",
+"spoken": "Development and maintenance is set at thirty-three point three percent of setup-fee revenue, and the initial build and launch cost is set at zero in this proposal.",
+"dur": 11.972471655328798,
+"coverage": 1.0,
+"words": [
+{
+"w": "Development",
+"s": 0.0,
+"e": 0.6
+},
+{
+"w": "and",
+"s": 0.6,
+"e": 1.1
+},
+{
+"w": "maintenance",
+"s": 1.1,
+"e": 1.52
+},
+{
+"w": "is",
+"s": 1.52,
+"e": 2.08
+},
+{
+"w": "set",
+"s": 2.08,
+"e": 2.4
+},
+{
+"w": "at",
+"s": 2.4,
+"e": 2.78
+},
+{
+"w": "33.3%",
+"s": 2.78,
+"e": 5.0
+},
+{
+"w": "of",
+"s": 5.0,
+"e": 5.28
+},
+{
+"w": "setup-fee",
+"s": 5.28,
+"e": 6.14
+},
+{
+"w": "revenue,",
+"s": 6.14,
+"e": 6.54
+},
+{
+"w": "and",
+"s": 6.54,
+"e": 7.28
+},
+{
+"w": "the",
+"s": 7.28,
+"e": 7.4
+},
+{
+"w": "initial",
+"s": 7.4,
+"e": 7.7
+},
+{
+"w": "build",
+"s": 7.7,
+"e": 8.0
+},
+{
+"w": "and",
+"s": 8.0,
+"e": 8.56
+},
+{
+"w": "launch",
+"s": 8.56,
+"e": 8.78
+},
+{
+"w": "cost",
+"s": 8.78,
+"e": 9.24
+},
+{
+"w": "is",
+"s": 9.24,
+"e": 9.6
+},
+{
+"w": "set",
+"s": 9.6,
+"e": 9.88
+},
+{
+"w": "at",
+"s": 9.88,
+"e": 10.14
+},
+{
+"w": "zero",
+"s": 10.14,
+"e": 10.52
+},
+{
+"w": "in",
+"s": 10.52,
+"e": 10.92
+},
+{
+"w": "this",
+"s": 10.92,
+"e": 11.12
+},
+{
+"w": "proposal.",
+"s": 11.12,
+"e": 11.56
+}
+]
+}

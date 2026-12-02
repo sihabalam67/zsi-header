@@ -1,0 +1,103 @@
+{
+"text": "The five-year totals table sums it up: {$5.8 million|five point eight million dollars} from subscriptions, {$1.9 million|one point nine million dollars} from setup fees, and {$2.7 million|two point seven million dollars} in total expenses.",
+"spoken": "The five-year totals table sums it up: five point eight million dollars from subscriptions, one point nine million dollars from setup fees, and two point seven million dollars in total expenses.",
+"dur": 15.394739229024943,
+"coverage": 0.90625,
+"words": [
+{
+"w": "The",
+"s": 0.0,
+"e": 0.1
+},
+{
+"w": "five-year",
+"s": 0.1,
+"e": 0.76
+},
+{
+"w": "totals",
+"s": 0.76,
+"e": 1.24
+},
+{
+"w": "table",
+"s": 1.24,
+"e": 1.72
+},
+{
+"w": "sums",
+"s": 1.72,
+"e": 2.06
+},
+{
+"w": "it",
+"s": 2.06,
+"e": 2.34
+},
+{
+"w": "up:",
+"s": 2.34,
+"e": 2.44
+},
+{
+"w": "$5.8 million",
+"s": 2.72,
+"e": 4.24
+},
+{
+"w": "from",
+"s": 4.24,
+"e": 5.28
+},
+{
+"w": "subscriptions,",
+"s": 5.28,
+"e": 5.74
+},
+{
+"w": "$1.9 million",
+"s": 6.68,
+"e": 8.08
+},
+{
+"w": "from",
+"s": 8.08,
+"e": 9.12
+},
+{
+"w": "setup",
+"s": 9.12,
+"e": 9.54
+},
+{
+"w": "fees,",
+"s": 9.54,
+"e": 9.96
+},
+{
+"w": "and",
+"s": 10.58,
+"e": 10.6
+},
+{
+"w": "$2.7 million",
+"s": 10.6,
+"e": 12.3
+},
+{
+"w": "in",
+"s": 12.3,
+"e": 13.44
+},
+{
+"w": "total",
+"s": 13.44,
+"e": 13.84
+},
+{
+"w": "expenses.",
+"s": 13.84,
+"e": 14.68
+}
+]
+}

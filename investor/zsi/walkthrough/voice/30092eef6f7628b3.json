@@ -1,0 +1,103 @@
+{
+"text": "A footnote adds that hosting works out to {7%|seven percent} of subscription revenue, and that AI-heavy platforms may cost more.",
+"spoken": "A footnote adds that hosting works out to seven percent of subscription revenue, and that AI-heavy platforms may cost more.",
+"dur": 10.821746031746033,
+"coverage": 1.0,
+"words": [
+{
+"w": "A",
+"s": 0.0,
+"e": 0.08
+},
+{
+"w": "footnote",
+"s": 0.08,
+"e": 0.44
+},
+{
+"w": "adds",
+"s": 0.44,
+"e": 1.24
+},
+{
+"w": "that",
+"s": 1.24,
+"e": 1.78
+},
+{
+"w": "hosting",
+"s": 1.78,
+"e": 2.22
+},
+{
+"w": "works",
+"s": 2.22,
+"e": 2.66
+},
+{
+"w": "out",
+"s": 2.66,
+"e": 3.22
+},
+{
+"w": "to",
+"s": 3.22,
+"e": 3.7
+},
+{
+"w": "7%",
+"s": 3.7,
+"e": 4.96
+},
+{
+"w": "of",
+"s": 4.96,
+"e": 5.14
+},
+{
+"w": "subscription",
+"s": 5.14,
+"e": 5.6
+},
+{
+"w": "revenue,",
+"s": 5.6,
+"e": 6.24
+},
+{
+"w": "and",
+"s": 6.24,
+"e": 7.16
+},
+{
+"w": "that",
+"s": 7.16,
+"e": 7.38
+},
+{
+"w": "AI-heavy",
+"s": 7.38,
+"e": 8.46
+},
+{
+"w": "platforms",
+"s": 8.46,
+"e": 9.1
+},
+{
+"w": "may",
+"s": 9.1,
+"e": 9.66
+},
+{
+"w": "cost",
+"s": 9.66,
+"e": 10.1
+},
+{
+"w": "more.",
+"s": 10.1,
+"e": 10.54
+}
+]
+}

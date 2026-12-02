@@ -1,0 +1,138 @@
+{
+"text": "Quick recap of {ZSI PAY|Z.S.I. Pay}: {0.8%|zero point eight percent} of every online sale, {900|nine hundred} merchants by Year 5, and {$5.76 million|five point seven six million dollars} in fee revenue over five years, before any operating costs.",
+"spoken": "Quick recap of Z.S.I. Pay: zero point eight percent of every online sale, nine hundred merchants by Year five, and five point seven six million dollars in fee revenue over five years, before any operating costs.",
+"dur": 16.054943310657595,
+"coverage": 1.0,
+"words": [
+{
+"w": "Quick",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "recap",
+"s": 0.24,
+"e": 0.76
+},
+{
+"w": "of",
+"s": 0.76,
+"e": 1.06
+},
+{
+"w": "ZSI PAY:",
+"s": 1.06,
+"e": 2.26
+},
+{
+"w": "0.8%",
+"s": 2.8,
+"e": 4.4
+},
+{
+"w": "of",
+"s": 4.4,
+"e": 4.76
+},
+{
+"w": "every",
+"s": 4.76,
+"e": 5.24
+},
+{
+"w": "online",
+"s": 5.24,
+"e": 5.48
+},
+{
+"w": "sale,",
+"s": 5.48,
+"e": 6.04
+},
+{
+"w": "900",
+"s": 6.42,
+"e": 7.0
+},
+{
+"w": "merchants",
+"s": 7.0,
+"e": 7.42
+},
+{
+"w": "by",
+"s": 7.42,
+"e": 7.84
+},
+{
+"w": "Year",
+"s": 7.84,
+"e": 8.06
+},
+{
+"w": "5,",
+"s": 8.06,
+"e": 8.5
+},
+{
+"w": "and",
+"s": 8.5,
+"e": 8.94
+},
+{
+"w": "$5.76 million",
+"s": 8.94,
+"e": 11.3
+},
+{
+"w": "in",
+"s": 11.3,
+"e": 11.54
+},
+{
+"w": "fee",
+"s": 11.54,
+"e": 11.8
+},
+{
+"w": "revenue",
+"s": 11.8,
+"e": 12.16
+},
+{
+"w": "over",
+"s": 12.16,
+"e": 12.74
+},
+{
+"w": "five",
+"s": 12.74,
+"e": 13.04
+},
+{
+"w": "years,",
+"s": 13.04,
+"e": 13.38
+},
+{
+"w": "before",
+"s": 13.38,
+"e": 14.14
+},
+{
+"w": "any",
+"s": 14.14,
+"e": 14.5
+},
+{
+"w": "operating",
+"s": 14.5,
+"e": 15.04
+},
+{
+"w": "costs.",
+"s": 15.04,
+"e": 15.54
+}
+]
+}

@@ -1,0 +1,158 @@
+{
+"text": "Why such big jumps in the middle years? Look at the GoldenMark Money row: it starts small and then grows very fast. We'll see exactly why on its own tab.",
+"spoken": "Why such big jumps in the middle years? Look at the GoldenMark Money row: it starts small and then grows very fast. We'll see exactly why on its own tab.",
+"dur": 12.863854875283447,
+"coverage": 0.967741935483871,
+"words": [
+{
+"w": "Why",
+"s": 0.0,
+"e": 0.3
+},
+{
+"w": "such",
+"s": 0.3,
+"e": 0.96
+},
+{
+"w": "big",
+"s": 0.96,
+"e": 1.28
+},
+{
+"w": "jumps",
+"s": 1.28,
+"e": 1.58
+},
+{
+"w": "in",
+"s": 1.58,
+"e": 2.1
+},
+{
+"w": "the",
+"s": 2.1,
+"e": 2.26
+},
+{
+"w": "middle",
+"s": 2.26,
+"e": 2.54
+},
+{
+"w": "years?",
+"s": 2.54,
+"e": 2.9
+},
+{
+"w": "Look",
+"s": 3.7,
+"e": 3.7
+},
+{
+"w": "at",
+"s": 3.7,
+"e": 3.86
+},
+{
+"w": "the",
+"s": 3.86,
+"e": 4.0
+},
+{
+"w": "GoldenMark",
+"s": 4.0,
+"e": 4.62
+},
+{
+"w": "Money",
+"s": 4.62,
+"e": 5.06
+},
+{
+"w": "row:",
+"s": 5.06,
+"e": 5.28
+},
+{
+"w": "it",
+"s": 5.88,
+"e": 5.92
+},
+{
+"w": "starts",
+"s": 5.92,
+"e": 6.26
+},
+{
+"w": "small",
+"s": 6.26,
+"e": 6.94
+},
+{
+"w": "and",
+"s": 6.94,
+"e": 7.4
+},
+{
+"w": "then",
+"s": 7.4,
+"e": 7.62
+},
+{
+"w": "grows",
+"s": 7.62,
+"e": 7.98
+},
+{
+"w": "very",
+"s": 7.98,
+"e": 8.66
+},
+{
+"w": "fast.",
+"s": 8.66,
+"e": 9.14
+},
+{
+"w": "We'll",
+"s": 9.8,
+"e": 9.98
+},
+{
+"w": "see",
+"s": 9.98,
+"e": 10.12
+},
+{
+"w": "exactly",
+"s": 10.12,
+"e": 10.4
+},
+{
+"w": "why",
+"s": 10.4,
+"e": 10.86
+},
+{
+"w": "on",
+"s": 10.86,
+"e": 11.4
+},
+{
+"w": "its",
+"s": 11.4,
+"e": 11.62
+},
+{
+"w": "own",
+"s": 11.62,
+"e": 11.98
+},
+{
+"w": "tab.",
+"s": 11.98,
+"e": 12.4
+}
+]
+}

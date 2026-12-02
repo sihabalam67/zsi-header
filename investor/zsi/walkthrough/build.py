@@ -28,7 +28,7 @@ OUT = os.path.join(HERE, 'out')
 LEDGER = os.path.join(VOICE_DIR, 'ledger.json')
 BUDGET = 30000
 SAFETY = 1500   # stop before the budget, leaving room
-GAP = 0.45      # silence between lines
+GAP = 0.55      # silence between lines
 CH_GAP = 0.9    # extra silence at a chapter change
 SR = engine.SR
 FPS = 30
@@ -100,7 +100,11 @@ def voice(only=None):
         meta = os.path.join(VOICE_DIR, key + '.json')
         if os.path.exists(meta):
             continue
-        a = engine.speak(toks, min_coverage=0.85)
+        if ln.get('nocheck'):   # e.g. the Arabic greeting: Whisper can't score it, so one take, no retries
+            a = engine.tts_elevenlabs(spoken)
+            assert a is not None
+        else:
+            a = engine.speak(toks, min_coverage=0.85)
         a = trim(a)
         words, cov = engine.align(toks, engine.word_times(a), len(a) / SR)
         sf.write(os.path.join(VOICE_DIR, key + '.flac'), a, SR, subtype='PCM_16')

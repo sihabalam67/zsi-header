@@ -1,0 +1,108 @@
+{
+"text": "Now a question every investor should ask. What if competition pushes the fee down from {0.8%|zero point eight percent} to {0.5%|zero point five percent}? Let's see.",
+"spoken": "Now a question every investor should ask. What if competition pushes the fee down from zero point eight percent to zero point five percent? Let's see.",
+"dur": 11.981496598639456,
+"coverage": 1.0,
+"words": [
+{
+"w": "Now",
+"s": 0.0,
+"e": 0.26
+},
+{
+"w": "a",
+"s": 0.26,
+"e": 0.54
+},
+{
+"w": "question",
+"s": 0.54,
+"e": 1.0
+},
+{
+"w": "every",
+"s": 1.0,
+"e": 1.72
+},
+{
+"w": "investor",
+"s": 1.72,
+"e": 2.34
+},
+{
+"w": "should",
+"s": 2.34,
+"e": 2.88
+},
+{
+"w": "ask.",
+"s": 2.88,
+"e": 3.24
+},
+{
+"w": "What",
+"s": 4.04,
+"e": 4.06
+},
+{
+"w": "if",
+"s": 4.06,
+"e": 4.32
+},
+{
+"w": "competition",
+"s": 4.32,
+"e": 4.74
+},
+{
+"w": "pushes",
+"s": 4.74,
+"e": 5.48
+},
+{
+"w": "the",
+"s": 5.48,
+"e": 5.78
+},
+{
+"w": "fee",
+"s": 5.78,
+"e": 5.96
+},
+{
+"w": "down",
+"s": 5.96,
+"e": 6.24
+},
+{
+"w": "from",
+"s": 6.24,
+"e": 6.56
+},
+{
+"w": "0.8%",
+"s": 6.56,
+"e": 8.42
+},
+{
+"w": "to",
+"s": 8.42,
+"e": 9.08
+},
+{
+"w": "0.5%?",
+"s": 9.08,
+"e": 10.76
+},
+{
+"w": "Let's",
+"s": 11.32,
+"e": 11.5
+},
+{
+"w": "see.",
+"s": 11.5,
+"e": 11.62
+}
+]
+}

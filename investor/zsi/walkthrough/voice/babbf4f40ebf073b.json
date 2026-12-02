@@ -1,0 +1,183 @@
+{
+"text": "Over five years, restaurants account for {$180 million|one hundred eighty million dollars} of payments, and online shops {$540 million|five hundred forty million dollars}. And the fee-per-merchant table shows what one business is worth: a shop selling {$100,000|one hundred thousand dollars} a month online pays {ZSI PAY|Z.S.I. Pay} {$800|eight hundred dollars} a month.",
+"spoken": "Over five years, restaurants account for one hundred eighty million dollars of payments, and online shops five hundred forty million dollars. And the fee-per-merchant table shows what one business is worth: a shop selling one hundred thousand dollars a month online pays Z.S.I. Pay eight hundred dollars a month.",
+"dur": 23.637913832199548,
+"coverage": 1.0,
+"words": [
+{
+"w": "Over",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "five",
+"s": 0.24,
+"e": 0.56
+},
+{
+"w": "years,",
+"s": 0.56,
+"e": 0.92
+},
+{
+"w": "restaurants",
+"s": 1.32,
+"e": 1.78
+},
+{
+"w": "account",
+"s": 1.78,
+"e": 2.32
+},
+{
+"w": "for",
+"s": 2.32,
+"e": 2.88
+},
+{
+"w": "$180 million",
+"s": 2.88,
+"e": 4.7
+},
+{
+"w": "of",
+"s": 4.7,
+"e": 5.74
+},
+{
+"w": "payments,",
+"s": 5.74,
+"e": 6.22
+},
+{
+"w": "and",
+"s": 7.08,
+"e": 7.12
+},
+{
+"w": "online",
+"s": 7.12,
+"e": 7.4
+},
+{
+"w": "shops",
+"s": 7.4,
+"e": 7.82
+},
+{
+"w": "$540 million.",
+"s": 7.82,
+"e": 9.88
+},
+{
+"w": "And",
+"s": 10.72,
+"e": 11.08
+},
+{
+"w": "the",
+"s": 11.08,
+"e": 11.24
+},
+{
+"w": "fee-per-merchant",
+"s": 11.24,
+"e": 12.12
+},
+{
+"w": "table",
+"s": 12.12,
+"e": 12.64
+},
+{
+"w": "shows",
+"s": 12.64,
+"e": 13.1
+},
+{
+"w": "what",
+"s": 13.1,
+"e": 13.56
+},
+{
+"w": "one",
+"s": 13.56,
+"e": 13.92
+},
+{
+"w": "business",
+"s": 13.92,
+"e": 14.38
+},
+{
+"w": "is",
+"s": 14.38,
+"e": 14.72
+},
+{
+"w": "worth:",
+"s": 14.72,
+"e": 15.08
+},
+{
+"w": "a",
+"s": 15.64,
+"e": 15.74
+},
+{
+"w": "shop",
+"s": 15.74,
+"e": 15.94
+},
+{
+"w": "selling",
+"s": 15.94,
+"e": 16.38
+},
+{
+"w": "$100,000",
+"s": 16.38,
+"e": 17.68
+},
+{
+"w": "a",
+"s": 17.68,
+"e": 18.16
+},
+{
+"w": "month",
+"s": 18.16,
+"e": 18.38
+},
+{
+"w": "online",
+"s": 18.94,
+"e": 18.94
+},
+{
+"w": "pays",
+"s": 18.94,
+"e": 19.46
+},
+{
+"w": "ZSI PAY",
+"s": 19.46,
+"e": 21.44
+},
+{
+"w": "$800",
+"s": 21.44,
+"e": 22.34
+},
+{
+"w": "a",
+"s": 22.34,
+"e": 22.78
+},
+{
+"w": "month.",
+"s": 22.78,
+"e": 23.16
+}
+]
+}

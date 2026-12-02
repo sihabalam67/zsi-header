@@ -1,0 +1,103 @@
+{
+"text": "So here's a question. What if each subscription cost {$100|one hundred dollars} a month instead of {$75|seventy-five dollars}? Let's try it live.",
+"spoken": "So here's a question. What if each subscription cost one hundred dollars a month instead of seventy-five dollars? Let's try it live.",
+"dur": 9.082199546485262,
+"coverage": 1.0,
+"words": [
+{
+"w": "So",
+"s": 0.0,
+"e": 0.2
+},
+{
+"w": "here's",
+"s": 0.2,
+"e": 0.7
+},
+{
+"w": "a",
+"s": 0.7,
+"e": 0.8
+},
+{
+"w": "question.",
+"s": 0.8,
+"e": 1.12
+},
+{
+"w": "What",
+"s": 1.78,
+"e": 2.0
+},
+{
+"w": "if",
+"s": 2.0,
+"e": 2.34
+},
+{
+"w": "each",
+"s": 2.34,
+"e": 2.56
+},
+{
+"w": "subscription",
+"s": 2.56,
+"e": 3.06
+},
+{
+"w": "cost",
+"s": 3.06,
+"e": 3.64
+},
+{
+"w": "$100",
+"s": 3.64,
+"e": 4.6
+},
+{
+"w": "a",
+"s": 4.6,
+"e": 5.16
+},
+{
+"w": "month",
+"s": 5.16,
+"e": 5.36
+},
+{
+"w": "instead",
+"s": 5.36,
+"e": 5.94
+},
+{
+"w": "of",
+"s": 5.94,
+"e": 6.12
+},
+{
+"w": "$75?",
+"s": 6.12,
+"e": 6.74
+},
+{
+"w": "Let's",
+"s": 7.64,
+"e": 8.04
+},
+{
+"w": "try",
+"s": 8.04,
+"e": 8.26
+},
+{
+"w": "it",
+"s": 8.26,
+"e": 8.46
+},
+{
+"w": "live.",
+"s": 8.46,
+"e": 8.7
+}
+]
+}

@@ -1,0 +1,88 @@
+{
+"text": "Revenue has two parts: the monthly subscriptions, which repeat every year, and the one-time setup fees.",
+"spoken": "Revenue has two parts: the monthly subscriptions, which repeat every year, and the one-time setup fees.",
+"dur": 8.777732426303855,
+"coverage": 0.9411764705882353,
+"words": [
+{
+"w": "Revenue",
+"s": 0.0,
+"e": 0.4
+},
+{
+"w": "has",
+"s": 0.4,
+"e": 1.02
+},
+{
+"w": "two",
+"s": 1.02,
+"e": 1.64
+},
+{
+"w": "parts:",
+"s": 1.64,
+"e": 2.18
+},
+{
+"w": "the",
+"s": 2.98,
+"e": 3.0
+},
+{
+"w": "monthly",
+"s": 3.0,
+"e": 3.28
+},
+{
+"w": "subscriptions,",
+"s": 3.28,
+"e": 3.92
+},
+{
+"w": "which",
+"s": 3.92,
+"e": 4.7
+},
+{
+"w": "repeat",
+"s": 4.7,
+"e": 5.14
+},
+{
+"w": "every",
+"s": 5.14,
+"e": 5.6
+},
+{
+"w": "year,",
+"s": 5.6,
+"e": 5.96
+},
+{
+"w": "and",
+"s": 5.96,
+"e": 6.4
+},
+{
+"w": "the",
+"s": 6.4,
+"e": 6.62
+},
+{
+"w": "one-time",
+"s": 6.62,
+"e": 7.22
+},
+{
+"w": "setup",
+"s": 7.22,
+"e": 7.8
+},
+{
+"w": "fees.",
+"s": 7.8,
+"e": 8.22
+}
+]
+}

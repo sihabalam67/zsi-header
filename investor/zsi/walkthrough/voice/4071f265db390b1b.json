@@ -1,0 +1,138 @@
+{
+"text": "Quick recap of GoldenMark Money: {$0.65|sixty-five cents} a check, a {96.9%|ninety-six point nine percent} gross margin, {$38.6 million|thirty-eight point six million dollars} over five years, and it all rests on growing to {20,000|twenty thousand} active customers.",
+"spoken": "Quick recap of GoldenMark Money: sixty-five cents a check, a ninety-six point nine percent gross margin, thirty-eight point six million dollars over five years, and it all rests on growing to twenty thousand active customers.",
+"dur": 19.405351473922902,
+"coverage": 0.9473684210526315,
+"words": [
+{
+"w": "Quick",
+"s": 0.0,
+"e": 0.24
+},
+{
+"w": "recap",
+"s": 0.24,
+"e": 0.76
+},
+{
+"w": "of",
+"s": 0.76,
+"e": 1.18
+},
+{
+"w": "GoldenMark",
+"s": 1.18,
+"e": 2.2
+},
+{
+"w": "Money:",
+"s": 2.2,
+"e": 2.74
+},
+{
+"w": "$0.65",
+"s": 3.16,
+"e": 4.4
+},
+{
+"w": "a",
+"s": 4.4,
+"e": 4.66
+},
+{
+"w": "check,",
+"s": 4.66,
+"e": 4.92
+},
+{
+"w": "a",
+"s": 4.92,
+"e": 5.68
+},
+{
+"w": "96.9%",
+"s": 5.68,
+"e": 8.48
+},
+{
+"w": "gross",
+"s": 8.48,
+"e": 8.98
+},
+{
+"w": "margin,",
+"s": 8.98,
+"e": 9.7
+},
+{
+"w": "$38.6 million",
+"s": 10.36,
+"e": 12.64
+},
+{
+"w": "over",
+"s": 13.08,
+"e": 13.58
+},
+{
+"w": "five",
+"s": 13.58,
+"e": 13.94
+},
+{
+"w": "years,",
+"s": 13.94,
+"e": 14.24
+},
+{
+"w": "and",
+"s": 14.76,
+"e": 14.94
+},
+{
+"w": "it",
+"s": 14.94,
+"e": 15.06
+},
+{
+"w": "all",
+"s": 15.06,
+"e": 15.3
+},
+{
+"w": "rests",
+"s": 15.3,
+"e": 15.58
+},
+{
+"w": "on",
+"s": 15.58,
+"e": 15.96
+},
+{
+"w": "growing",
+"s": 15.96,
+"e": 16.26
+},
+{
+"w": "to",
+"s": 16.26,
+"e": 16.78
+},
+{
+"w": "20,000",
+"s": 16.78,
+"e": 17.72
+},
+{
+"w": "active",
+"s": 17.72,
+"e": 18.28
+},
+{
+"w": "customers.",
+"s": 18.28,
+"e": 18.88
+}
+]
+}

@@ -1,0 +1,163 @@
+{
+"text": "Expenses are listed line by line, from sales staff to card processing, each also as a share of revenue. A small switch, Show % of revenue, turns those shares on and off.",
+"spoken": "Expenses are listed line by line, from sales staff to card processing, each also as a share of revenue. A small switch, Show % of revenue, turns those shares on and off.",
+"dur": 14.582131519274377,
+"coverage": 0.967741935483871,
+"words": [
+{
+"w": "Expenses",
+"s": 0.0,
+"e": 0.7
+},
+{
+"w": "are",
+"s": 0.7,
+"e": 1.34
+},
+{
+"w": "listed",
+"s": 1.34,
+"e": 1.72
+},
+{
+"w": "line",
+"s": 1.72,
+"e": 2.36
+},
+{
+"w": "by",
+"s": 2.36,
+"e": 2.76
+},
+{
+"w": "line,",
+"s": 2.76,
+"e": 3.12
+},
+{
+"w": "from",
+"s": 3.12,
+"e": 3.5
+},
+{
+"w": "sales",
+"s": 3.5,
+"e": 3.78
+},
+{
+"w": "staff",
+"s": 3.78,
+"e": 4.24
+},
+{
+"w": "to",
+"s": 4.24,
+"e": 4.66
+},
+{
+"w": "card",
+"s": 4.66,
+"e": 5.04
+},
+{
+"w": "processing,",
+"s": 5.04,
+"e": 5.58
+},
+{
+"w": "each",
+"s": 5.58,
+"e": 6.34
+},
+{
+"w": "also",
+"s": 6.34,
+"e": 7.24
+},
+{
+"w": "as",
+"s": 7.24,
+"e": 7.58
+},
+{
+"w": "a",
+"s": 7.58,
+"e": 7.7
+},
+{
+"w": "share",
+"s": 7.7,
+"e": 7.96
+},
+{
+"w": "of",
+"s": 7.96,
+"e": 8.24
+},
+{
+"w": "revenue.",
+"s": 8.24,
+"e": 8.6
+},
+{
+"w": "A",
+"s": 9.36,
+"e": 9.44
+},
+{
+"w": "small",
+"s": 9.44,
+"e": 9.68
+},
+{
+"w": "switch,",
+"s": 9.68,
+"e": 10.1
+},
+{
+"w": "Show",
+"s": 10.1,
+"e": 10.78
+},
+{
+"w": "of",
+"s": 11.06,
+"e": 11.46
+},
+{
+"w": "revenue,",
+"s": 11.46,
+"e": 11.82
+},
+{
+"w": "turns",
+"s": 11.82,
+"e": 12.56
+},
+{
+"w": "those",
+"s": 12.56,
+"e": 12.84
+},
+{
+"w": "shares",
+"s": 12.84,
+"e": 13.2
+},
+{
+"w": "on",
+"s": 13.2,
+"e": 13.72
+},
+{
+"w": "and",
+"s": 13.72,
+"e": 13.84
+},
+{
+"w": "off.",
+"s": 13.84,
+"e": 14.14
+}
+]
+}
