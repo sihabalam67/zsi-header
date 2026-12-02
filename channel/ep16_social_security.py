@@ -247,8 +247,8 @@ def coin_column(c, x, base, height, col, k, label=None, w=56):
     n = max(1, int(h / 12))
     for i in range(n):
         y = base - i * 12
-        c.ellipse(x, y, w / 2, 8, mix(GOLD, col, 0.15), (150, 92, 0), 2)
-    c.ellipse(x, base - n * 12, w / 2, 9, mix(GOLD, (255, 255, 255), 0.25), (150, 92, 0), 2)
+        c.ellipse(x, y, w / 2, 8, mix(GOLD, col, 0.55), mix(col, (20, 20, 30), 0.4), 2)
+    c.ellipse(x, base - n * 12, w / 2, 9, mix(mix(GOLD, col, 0.55), (255, 255, 255), 0.3), mix(col, (20, 20, 30), 0.4), 2)
     if label:
         c.text(x, base - n * 12 - 30, label, 24, col, 400, family=NUM, shadow=False, a=clamp(k * 2))
 
@@ -257,15 +257,24 @@ def count(v0, v1, t, t0, dur=1.2):
     return lerp(v0, v1, ease(clamp((t - t0) / dur)))
 
 
+def figure(c, x, y, s, col, t=0.0, phase=0.0, mood='happy', a=1.0):
+    """Round character with a light skin-tone head (engine.person() uses the ink color on paper); (x, y) = feet."""
+    bob = math.sin(t * 2 + phase) * 2 * s
+    edge = mix(col, (20, 20, 30), 0.35)
+    c.rrect(x - 30 * s, y - 70 * s + bob, x + 30 * s, y, 26 * s, col, edge, 3 * s, a)
+    c.circle(x, y - 98 * s + bob, 30 * s, (255, 226, 196), edge, 3 * s, a)
+    face(c, x, y - 98 * s + bob, 30 * s, mood, (0, 0), a, t, phase)
+
+
 def pawn(c, x, y, col, k=1.0, label=None, bob=0.0):
     if k <= 0:
         return
     y = y - bob
-    c.ellipse(x, y + 18, 20, 7, (40, 36, 30, 50), a=k)
-    c.poly([(x - 16, y + 16), (x + 16, y + 16), (x + 7, y - 8), (x - 7, y - 8)], col, mix(col, (20, 20, 30), 0.35), 2, a=k)
-    c.circle(x, y - 16, 12, col, mix(col, (20, 20, 30), 0.35), 2, a=k)
+    c.ellipse(x, y + 24, 26, 8, (40, 36, 30, 50), a=k)
+    c.poly([(x - 22, y + 22), (x + 22, y + 22), (x + 9, y - 10), (x - 9, y - 10)], col, mix(col, (20, 20, 30), 0.35), 2, a=k)
+    c.circle(x, y - 22, 17, col, mix(col, (20, 20, 30), 0.35), 2, a=k)
     if label:
-        c.text(x, y - 16, label, 13, (255, 255, 255), 900, a=k, family=LAB, shadow=False)
+        c.text(x, y - 22, label, 17, (255, 255, 255), 900, a=k, family=LAB, shadow=False)
 
 
 # ------------------------------------------------------------------ scenes --
@@ -325,8 +334,8 @@ def s_hook(c, x):
             c.icon('mouse-pointer-click', lerp(lx + 150, lx + 40, cur), lerp(ly + 90, ly + 18, cur), 40, LINE, a=kl)
     # beat 3 (line 2): three doors with their checks
     if len(x.L) > 2 and at(x, 2) - 0.2 <= t < at(x, 3) - 0.2:
-        for i, (ag, f) in enumerate(((62, 0.05), (67, 0.4), (70, 0.75))):
-            k = spring(t - at(x, 2, f), 14)
+        for i, (ag, f) in enumerate(((62, 0.0), (67, 0.4), (70, 0.75))):
+            k = spring(t - at(x, 2, f) + (0.2 if f == 0 else 0), 14)
             amt = count(0, BEN[ag], t, at(x, 2, f) + 0.1, 0.9)
             door(c, 300 + 340 * i, 470, ag, money(amt), DOORC[ag], k, open_k=0.5 * spring(t - at(x, 2, f) - 0.5, 8),
                  sub='A MONTH', w=140, h=230, t=t)
@@ -359,9 +368,9 @@ def s_hook(c, x):
 def bars_at(c, t, x, li, age):
     """Lifetime checks by a given age, one bar per door (drawn on lines 3 and 4 of the hook)."""
     t0 = at(x, li)
-    show(c, 640, 110, f'TOTAL CHECKS BY AGE {age}', 52, WHITE, t, t0, 400, NUM)
+    show(c, 640, 100, f'TOTAL CHECKS BY AGE {age}', 52, WHITE, t, t0, 400, NUM)
     vmax = TOT[90][70]
-    base, top = 520, 190
+    base, top = 530, 250
     for i, ag in enumerate((62, 67, 70)):
         k = clamp((t - t0 - 0.3 - 0.35 * i) / 1.2)
         if k <= 0:
@@ -377,15 +386,15 @@ def bars_at(c, t, x, li, age):
     k = pop(t, at(x, li, 0.6))
     if k > 0:
         bx = 380 + 260 * (0 if win == 62 else 2)
-        pill(c, bx + (120 if win == 62 else -120), 175, txt, DOORC[win], k, 22)
-        c.icon('crown', bx, base - (base - top) * TOT[age][win] / vmax - 75, 44, GOLD, a=clamp(k))
+        pill(c, 640, 160, txt, DOORC[win], k, 24)
+        c.icon('crown', bx, base - (base - top) * TOT[age][win] / vmax - 78, 40, GOLD, a=clamp(k))
 
 
 def s_doors(c, x):
     t = x.t
     title(c, t, 'THREE DOORS, ONE HALLWAY')
     # the age ruler
-    x0, x1, ry = 170, 1110, 520
+    x0, x1, ry = 170, 1110, 560
 
     def X(a):
         return x0 + (x1 - x0) * (a - 62) / 9
@@ -399,28 +408,30 @@ def s_doors(c, x):
     pill(c, 640, 120, 'BORN IN 1960 OR LATER', LINE, spring(t - at(x, 0, 0.1), 14), 20)
     # 67 door first: full retirement age
     k67 = spring(t - at(x, 0, 0.35), 12)
-    door(c, X(67), ry - 30, 67, '100%', C67, k67, glow=0.6 * clamp((t - at(x, 1)) / 0.5) if t < at(x, 2) else 0,
-         w=130, h=210, t=t)
+    door(c, X(67), ry - 110, 67, '100%', C67, k67, glow=0.6 * clamp((t - at(x, 1)) / 0.5) if t < at(x, 2) else 0,
+         w=130, h=200, t=t)
     if t > at(x, 1, 0.1):
-        pill(c, X(67), 165, 'FULL RETIREMENT AGE', C67, pop(t, at(x, 1, 0.1)), 18)
+        pill(c, X(67), 172, 'FULL RETIREMENT AGE', C67, pop(t, at(x, 1, 0.1)), 18)
     # 62: the earliest door; 70: the last one that grows
     k62 = spring(t - at(x, 2, 0.05), 12)
-    door(c, X(62), ry - 30, 62, 'EARLIEST', C62, k62, w=130, h=210, t=t)
+    door(c, X(62), ry - 110, 62, 'EARLIEST', C62, k62, w=130, h=200, t=t)
     if t > at(x, 2, 0.45):
         kk = clamp((t - at(x, 2, 0.45)) / 1.4)
         c.line([(X(67) + 80, 300), (lerp(X(67) + 80, X(70) - 80, ease(kk)), 300)], C70, 6)
         if kk >= 1:
             c.poly([(X(70) - 80, 288), (X(70) - 60, 300), (X(70) - 80, 312)], C70)
-        c.text((X(67) + X(70)) / 2, 270, 'bigger every month', 20, C70, 900, a=kk, family=LAB, shadow=False)
+        c.text((X(67) + X(70)) / 2, 332, 'bigger', 20, C70, 900, a=kk, family=LAB, shadow=False)
+        c.text((X(67) + X(70)) / 2, 356, 'every month', 20, C70, 900, a=kk, family=LAB, shadow=False)
     k70 = spring(t - at(x, 2, 0.6), 12)
-    door(c, X(70), ry - 30, 70, 'LAST RAISE', C70, k70, w=130, h=210, t=t)
+    door(c, X(70), ry - 110, 70, 'LAST RAISE', C70, k70, w=130, h=200, t=t)
     if t > at(x, 3):
         kk = spring(t - at(x, 3, 0.2), 12)
-        c.rrect(X(71) - 20, 300, X(71) + 60, ry - 30, 6, (200, 196, 186), a=kk)
-        c.text(X(71) + 20, 280, '71+', 26, SOFT, 400, a=kk, family=NUM, shadow=False)
-        c.text(X(71) + 20, 400, '+0', 34, SOFT, 400, a=kk, family=NUM, shadow=False)
+        c.rrect(X(71) - 10, 300, X(71) + 70, ry - 110, 6, (200, 196, 186), a=kk)
+        c.text(X(71) + 30, 280, '71+', 26, SOFT, 400, a=kk, family=NUM, shadow=False)
+        c.text(X(71) + 30, 380, '+0', 34, SOFT, 400, a=kk, family=NUM, shadow=False)
     if t > at(x, 4):
         kk = spring(t - at(x, 4, 0.1), 14)
+        c.rrect(0, 90, W, H, 0, (250, 246, 236, int(225 * fade(t, at(x, 4), 0.3))))
         card(c, 360, 200, 920, 330, kk, GOLD)
         c.text(640, 240, "LINDA'S CHECK AT 67", 22, SOFT, 900, a=kk, family=LAB, shadow=False)
         c.text(640, 292, money(count(0, PIA, t, at(x, 4, 0.15), 1.0)) + ' A MONTH', 54, GOLD, 400, a=kk, family=NUM,
@@ -570,7 +581,7 @@ def s_race(c, x):
         c.text(x0 - 30, y, f'CLAIM {ag}', 22, DOORC[ag], 400, anchor='rm', a=k, family=NUM, shadow=False)
         v = lifetime(ag, age)
         started = age >= ag
-        pawn(c, X(v), y - 4, DOORC[ag], k, str(ag), bob=6 * abs(math.sin(t * 6)) if started and age < BE70 else 0)
+        pawn(c, X(v), y - 8, DOORC[ag], k, str(ag), bob=6 * abs(math.sin(t * 6)) if started and age < BE70 else 0)
         c.text(X(v), y + 44, money(v), 20, DOORC[ag], 900, a=k * (1 if started else 0.4), family=LAB, shadow=False)
     for j in range(0, RACE_MAX + 1, 100000):
         c.text(X(j), 570, money(j), 15, SOFT, 900, a=fade(t, 0.6), family=LAB, shadow=False)
@@ -585,7 +596,7 @@ def s_race(c, x):
     if t > at(x, 1):
         pill(c, 1000, 200 - 60, f'GAP CLOSES {money(GAP67)} A MONTH', C67, pop(t, at(x, 1, 0.4)), 16) if t < at(x, 2, 0.7) else None
     if t > at(x, 0, 0.5) and t < at(x, 1, 0.5):
-        pill(c, 640, 590 - 10, f'HEAD START BY 67: {money(HEAD67)}', C62, pop(t, at(x, 0, 0.6)), 18)
+        pill(c, 990, 140, f'HEAD START BY 67: {money(HEAD67)}', C62, pop(t, at(x, 0, 0.6)), 17)
     if age >= BE70 - 1e-6 and t > at(x, 3):
         k = pop(t, at(x, 3, 0.8))
         pill(c, X(lifetime(70, BE70)) - 60, 450 + 48, f'70 CATCHES 67 AT {age_words(BE70).upper()}', C70, k, 17)
@@ -634,7 +645,7 @@ def s_same(c, x):
     if t > at(x, 3):
         for i, ag in enumerate((62, 67, 70)):
             kk = pop(t, at(x, 3, 0.1 + 0.15 * i))
-            pill(c, 900 + 110 * i - 60 + 40, 380, f'{ag}: +{COLA}%', DOORC[ag], kk, 16)
+            pill(c, 905 + 115 * i, 380, f'{ag}: +{COLA}%', DOORC[ag], kk, 15)
         k = spring(t - at(x, 3, 0.6), 12)
         card(c, 860, 420, 1180, 560, k, C67)
         c.icon('flag', 905, 490, 40, C67, a=k)
@@ -733,7 +744,7 @@ def s_work(c, x):
     # Marcus's pay stub
     k = spring(t - at(x, 0, 0.1), 12)
     card(c, 120, 110, 600, 560, k, LINE)
-    person(c, 190, 250, 0.8, C67, t, mood='happy' if t < at(x, 2) else 'worried', a=k)
+    figure(c, 190, 250, 0.8, C67, t, mood='happy' if t < at(x, 2) else 'worried', a=k)
     c.text(250, 160, 'MARCUS, 62 (MADE UP)', 24, WHITE, 400, anchor='lm', a=k, family=NUM, shadow=False)
     c.text(250, 195, 'claims early in 2027', 20, SOFT, 900, anchor='lm', a=k, family=LAB, shadow=False)
     rows = [(at(x, 1, 0.1), 'PAY THIS YEAR', money(M_PAY), WHITE),
@@ -787,7 +798,7 @@ def s_who(c, x):
             continue
         cx = 260 + 380 * i
         card(c, cx - 165, 130 + 25 * (1 - k), cx + 165, 545 + 25 * (1 - k), k, DOORC[ag])
-        person(c, cx - 80, 280 + 25 * (1 - k), 0.85, DOORC[ag], t, phase=i, a=k)
+        figure(c, cx - 80, 280 + 25 * (1 - k), 0.85, DOORC[ag], t, phase=i, a=k)
         c.text(cx + 40, 180 + 25 * (1 - k), name, 40, DOORC[ag], 400, a=k, family=NUM, shadow=False)
         c.icon(ic, cx + 40, 240 + 25 * (1 - k), 44, DOORC[ag], a=k)
         for j, nline in enumerate(notes):
