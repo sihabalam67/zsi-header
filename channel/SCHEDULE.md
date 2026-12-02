@@ -63,3 +63,5 @@ https://claude.ai/artifact/QpErtvBZgo9XZvtmFaG4Hp
 Next: week 3 (Fri Nov 13 to Wed Nov 18) is made automatically on Thu Nov 5: ep06 "How banks create money out of
 thin air" plus one trending topic. WEEK1.md and WEEK2.md are the original plans and are out of date.
 
+
+| Wed Dec 2 | Short | 12 PM: You Get $1 Every Second. How Long to a Billion? (viral test, variant A; B on IG/FB, C on TikTok) | https://youtu.be/po8D_KOR_H0 |
