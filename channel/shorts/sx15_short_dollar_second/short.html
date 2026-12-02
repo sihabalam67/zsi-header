@@ -40,11 +40,12 @@ const fmt=v=>'$'+Math.round(v).toLocaleString('en-US');
 const HOOKLABEL={A:'$1 EVERY SECOND',B:'HOW LONG TO $1 BILLION?',C:'1.3 MILLION YEARS?'};
 let V='A';
 function counter(x,y,val,size,col){ return `<g filter="url(#sh)"><rect x="${x-430}" y="${y-size*.95}" width="860" height="${size*1.35}" rx="28" fill="#1c2340"/><text x="${x}" y="${y+size*.12}" text-anchor="middle" font-size="${size}" fill="${col}" style="font-variant-numeric:tabular-nums">${fmt(val)}</text></g>`; }
-function coinDrop(t,x){ const p=t%1, y=lerp(380,820,eout(Math.min(1,p*1.6))), o=p<.75?1:1-(p-.75)*4; return `<circle cx="${x}" cy="${f(y)}" r="46" fill="url(#coin)" stroke="#B87F0E" stroke-width="5" opacity="${f(o)}"/><text x="${x}" y="${f(y+16)}" text-anchor="middle" font-size="44" fill="#8a5a00">$</text>`; }
+function coinDrop(t,x,y0=380,y1=820){ const p=t%1, y=lerp(y0,y1,eout(Math.min(1,p*1.6))), o=p<.75?1:1-(p-.75)*4; return `<circle cx="${x}" cy="${f(y)}" r="72" fill="url(#coin)" stroke="#B87F0E" stroke-width="5" opacity="${f(o)}"/><text x="${x}" y="${f(y+24)}" text-anchor="middle" font-size="70" fill="#8a5a00">$</text>`; }
 function calendar(x,y,day,s){ return `<g transform="translate(${x} ${y}) scale(${s})" filter="url(#sh)"><rect x="-210" y="-230" width="420" height="440" rx="34" fill="#fff" stroke="#2b1a0e" stroke-width="8"/><rect x="-210" y="-230" width="420" height="120" rx="34" fill="#D7261E"/><rect x="-210" y="-140" width="420" height="30" fill="#D7261E"/><text x="0" y="-150" text-anchor="middle" font-size="60" fill="#fff">DAY</text><text x="0" y="110" text-anchor="middle" font-size="210" fill="#2b1a0e">${day}</text></g>`; }
 function person(x,y,age,s){ const grey=clamp((age-20)/31); const hair=`rgb(${f(lerp(60,215,grey))},${f(lerp(40,215,grey))},${f(lerp(25,215,grey))})`;
   return `<g transform="translate(${x} ${y}) scale(${s})" filter="url(#sh)"><rect x="-55" y="40" width="110" height="170" rx="40" fill="#3D7FD6"/><circle cx="0" cy="-10" r="62" fill="#F2C29B"/><path d="M-64 -20 Q-60 -88 0 -86 Q60 -88 64 -20 Q40 -60 0 -58 Q-40 -60 -64 -20Z" fill="${hair}"/><circle cx="-20" cy="-8" r="7" fill="#2b1a0e"/><circle cx="20" cy="-8" r="7" fill="#2b1a0e"/><path d="M-18 22 Q0 34 18 22" stroke="#2b1a0e" stroke-width="5" fill="none"/></g>`; }
 function snow(t){ let g=''; for(let i=0;i<70;i++){ const x=(i*137.5)%1080, y=((i*263)%1920+t*140*(1+(i%5)/5))%1920; g+=`<circle cx="${f(x)}" cy="${f(y)}" r="${3+(i%4)*2}" fill="#fff" opacity=".85"/>`; } return g; }
+function pile(n){ let g=''; for(let i=0;i<Math.min(n,40);i++){ const c=i%8, r=Math.floor(i/8); g+=`<ellipse cx="${f(330+c*60+(r%2)*30)}" cy="${f(1240-r*26)}" rx="34" ry="14" fill="#F2A81D" stroke="#B87F0E" stroke-width="3"/>`; } return g; }
 function frame(t){
   const L=TL.lines.map(l=>l.start); let g='';
   const tick=Math.floor(t)+1;
@@ -52,7 +53,7 @@ function frame(t){
     g+=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
     g+=label(540,250,HOOKLABEL[V],V==='A'?72:60,'#fff','#2b1a0e',clamp(pop(t,.1)));
     if(V==='C'){ g+=big(540,620,'1,300,000',150,'#D7261E',clamp(pop(t,.3)))+big(540,760,'YEARS',110,'#2b1a0e',clamp(pop(t,.6))); g+=counter(540,1060,tick,150,'#FFD21F'); }
-    else { g+=coinDrop(t,540)+counter(540,1060,tick,170,'#FFD21F'); if(V==='B') g+=`<text x="540" y="1220" text-anchor="middle" font-size="56" fill="#5a2f12">to reach $1,000,000,000?</text>`; }
+    else { g+=counter(540,560,tick,170,'#FFD21F')+pile(tick)+coinDrop(t,540,720,1150); if(V==='B') g+=`<text x="540" y="740" text-anchor="middle" font-size="52" fill="#5a2f12">to reach $1,000,000,000?</text>`; }
   } else if(t<L[2]-.1){ // million: calendar flips
     const k=eout(seg(t,L[1]+.3,L[2]-.6)), day=Math.min(11.6,1+10.6*k);
     g+=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
