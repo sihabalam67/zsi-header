@@ -410,8 +410,16 @@ def s_doors(c, x):
     k67 = spring(t - at(x, 0, 0.35), 12)
     door(c, X(67), ry - 110, 67, '100%', C67, k67, glow=0.6 * clamp((t - at(x, 1)) / 0.5) if t < at(x, 2) else 0,
          w=130, h=200, t=t)
-    if t > at(x, 1, 0.1):
-        pill(c, X(67), 172, 'FULL RETIREMENT AGE', C67, pop(t, at(x, 1, 0.1)), 18)
+    if t > at(x, 0, 0.7):
+        pill(c, X(67), 172, 'FULL RETIREMENT AGE', C67, pop(t, at(x, 0, 0.7)), 18)
+    if at(x, 0, 0.95) < t < at(x, 1, 0.2):
+        pill(c, X(67) + 170, 300, 'AGE 67', C67, pop(t, at(x, 0, 0.95)), 18)
+    if at(x, 1, 0.45) < t < at(x, 2):
+        pill(c, 350, 225, 'PRIMARY INSURANCE AMOUNT', GOLD, pop(t, at(x, 1, 0.45)), 16)
+    if at(x, 1, 0.2) < t < at(x, 2):
+        pill(c, X(67) + 170, 300, 'YOU GET 100%', C67, pop(t, at(x, 1, 0.2)), 18)
+    if at(x, 1, 0.75) < t < at(x, 2):
+        pill(c, X(67) - 170, 300, 'BASE CHECK', GOLD, pop(t, at(x, 1, 0.75)), 18)
     # 62: the earliest door; 70: the last one that grows
     k62 = spring(t - at(x, 2, 0.05), 12)
     door(c, X(62), ry - 110, 62, 'EARLIEST', C62, k62, w=130, h=200, t=t)
@@ -495,6 +503,8 @@ def s_cut(c, x):
             c.text(150, y, str(ag), 40, C62, 400, a=ki, family=NUM, shadow=False)
             c.rrect(200, y - 24, 200 + w, y + 24, 10, mix(C62, (255, 255, 255), 0.45 - 0.08 * i), a=ki)
             c.text(210 + w, y, f'{PCT[ag]:.0f}%', 28, WHITE, 400, anchor='lm', a=ki, family=NUM, shadow=False)
+    if at(x, 4, 0.72) < t < at(x, 5):
+        pill(c, 400, 585, 'COUNTED MONTH BY MONTH', LINE, pop(t, at(x, 4, 0.72)), 17)
     if t > at(x, 5):
         pill(c, 910, 595 - 10, 'THE SMALLER CHECK STAYS SMALLER, FOR LIFE', LINE, pop(t, at(x, 5, 0.2)), 17)
     penny_corner(c, t, 'shocked' if at(x, 3) < t < at(x, 4) else 'happy')
@@ -517,7 +527,7 @@ def s_credit(c, x):
         if ag > 67 and k > 0:
             pill(c, xx - 95, base - 60, '+8%', C70, pop(t, t0 + 0.3), 16)
     # monthly ticks: 2/3 of 1% each month
-    if t > at(x, 1):
+    if at(x, 1) < t < at(x, 3, 0.55):
         kk = pop(t, at(x, 1, 0.0))
         pill(c, 420, 140, '+2/3 OF 1% EVERY MONTH YOU WAIT', C70, kk, 18)
     # $2,480 card
@@ -527,6 +537,12 @@ def s_credit(c, x):
         c.text(1020, 200, 'LINDA AT 70', 22, SOFT, 900, a=kk, family=LAB, shadow=False)
         c.text(1020, 280, money(count(PIA, B70, t, at(x, 2, 0.3), 1.2)), 84, C70, 400, a=kk, family=NUM, shadow=False)
         c.text(1020, 335, f'{PCT[70]:.0f}% of her $2,000', 20, WHITE, 900, a=kk, family=LAB, shadow=False)
+    if at(x, 2, 0.7) < t:
+        pill(c, 1020, 380, f'+{money(GAP70)} A MONTH VS 67', C70, pop(t, at(x, 2, 0.7)), 16) if t < at(x, 4) else None
+    if at(x, 3, 0.6) < t < at(x, 4):
+        pill(c, 640, 140, 'NO PRIZE FOR WAITING PAST 70', SOFT, pop(t, at(x, 3, 0.6)), 17)
+    if t > at(x, 4, 0.6):
+        pill(c, 640, 140, 'NOT A STOCK PICK: A RULE', LINE, pop(t, at(x, 4, 0.6)), 17)
     if t > at(x, 3):
         kk = spring(t - at(x, 3, 0.1), 12)
         xx = 230 + 190 * 4
@@ -642,6 +658,8 @@ def s_same(c, x):
         c.text(1020, 160, '2027 RAISE (COLA)', 22, SOFT, 900, a=k, family=LAB, shadow=False)
         c.text(1020, 235, f'+{count(0, COLA, t, at(x, 2, 0.2), 1.0):.1f}%', 96, GOLD, 400, a=k, family=NUM, shadow=False)
         c.text(1020, 300, 'paid from January 2027', 20, WHITE, 900, a=k, family=LAB, shadow=False)
+        if t < at(x, 3):
+            pill(c, 1020, 380, 'COST-OF-LIVING RAISE', GOLD, pop(t, at(x, 2, 0.65)), 16)
     if t > at(x, 3):
         for i, ag in enumerate((62, 67, 70)):
             kk = pop(t, at(x, 3, 0.1 + 0.15 * i))
@@ -684,6 +702,9 @@ def s_score(c, x):
         if kc > 0:
             j = (62, 67, 70).index(best)
             c.icon('crown', gx - 100 + 100 * j, base - 300 * TOT[ag][best] / vmax - 72, 40, GOLD, a=clamp(kc))
+    for gi, (ag, win, lose) in enumerate(((75, 62, 70), (85, 70, 62), (90, 70, 62))):
+        if at(x, gi, 0.6) < t < at(x, gi + 1):
+            pill(c, 640, 118, f'{win} AHEAD BY {money(TOT[ag][win] - TOT[ag][lose])}', DOORC[win], pop(t, at(x, gi, 0.6)), 18)
     if t > at(x, 3):
         k = fade(t, at(x, 3), 0.35)
         c.rrect(0, 0, W, H, 0, (250, 246, 236, int(235 * k)))
@@ -723,6 +744,10 @@ def s_bridge(c, x):
         card(c, 760, 320, 1150, 440, k, LINE)
         c.text(955, 355, 'PER YEAR, FOR 8 YEARS', 20, SOFT, 900, a=k, family=LAB, shadow=False)
         c.text(955, 405, money(HEAD6270 / (LATE - EARLY)), 54, WHITE, 400, a=k, family=NUM, shadow=False)
+    if at(x, 2, 0.65) < t < at(x, 3):
+        pill(c, 422, 560, 'COULD YOU COVER IT WITHOUT THE CHECK?', C62, pop(t, at(x, 2, 0.65)), 17)
+    if t > at(x, 3, 0.55):
+        pill(c, 422, 560, 'MONEY NOW, OR A BIGGER CHECK LATER', LINE, pop(t, at(x, 3, 0.55)), 17)
     if t > at(x, 3):
         k = spring(t - at(x, 3, 0.1), 12)
         card(c, 760, 460, 1150, 580, k, C70)
@@ -806,7 +831,10 @@ def s_who(c, x):
             c.text(cx, 340 + 36 * j + 25 * (1 - k), nline, 22, WHITE, 900, a=kk, family=LAB, shadow=False)
         pill(c, cx, 500 + 25 * (1 - k), f'DOOR {ag}', DOORC[ag], pop(t, t0 + 1.5), 20)
     if t < at(x, 1):
-        show(c, 640, 330, 'MADE-UP PEOPLE, NOT ADVICE', 52, WHITE, t, 0.3, 400, NUM)
+        show(c, 640, 300, 'MADE-UP PEOPLE, NOT ADVICE', 52, WHITE, t, 0.3, 400, NUM)
+        show(c, 640, 370, 'same math, different lives', 30, SOFT, t, at(x, 0, 0.4), 900, LAB)
+        for i, ag in enumerate((62, 67, 70)):
+            pill(c, 480 + 160 * i, 460, f'DOOR {ag}', DOORC[ag], pop(t, at(x, 0, 0.62 + 0.08 * i)), 22)
     if t > at(x, 4):
         kk = pop(t, at(x, 4, 0.2))
         c.icon('users', 360, 590, 30, C70, a=clamp(kk))
@@ -835,6 +863,10 @@ def s_questions(c, x):
         c.text(205 + 30 * (1 - k), y, str(i + 1), 34, (255, 255, 255), 400, a=k, family=NUM, shadow=False)
         c.icon(ic, 265 + 30 * (1 - k), y, 36, DOORC[ag] if not on else SOFT, a=k)
         c.text(300 + 30 * (1 - k), y, q, 27, WHITE if not on else SOFT, 900, anchor='lm', a=k, family=LAB, shadow=False)
+        kt = pop(t, at(x, i + 1, 0.6))
+        if kt > 0:
+            c.circle(1168, y, 22 * clamp(kt), GOLD)
+            c.text(1168, y, '?', 26, (255, 255, 255), 900, a=clamp(kt), family=LAB, shadow=False)
     if t < at(x, 1):
         k = spring(t - 0.3, 12)
         g = 0.5 + 0.5 * math.sin(t * 5)
@@ -845,8 +877,9 @@ def s_questions(c, x):
         kk = spring(t - at(x, 5, 0.1), 12)
         card(c, 230, 530, 1050, 590, kk, C67)
         c.icon('laptop', 270, 560, 30, C67, a=kk)
-        c.text(300, 560, 'Your own estimate at every age: your my Social Security account', 21, WHITE, 900,
-               anchor='lm', a=kk, family=LAB, shadow=False)
+        txt = ('Your own estimate at every age: your my Social Security account' if t < at(x, 5, 0.55) else
+               'For your situation: a licensed financial professional')
+        c.text(300, 560, txt, 21, WHITE, 900, anchor='lm', a=kk, family=LAB, shadow=False)
     penny_corner(c, t, 'happy')
     source(c, t, 'Education only, not financial advice')
 
@@ -1063,7 +1096,7 @@ def check_numbers():
     assert ym(BE67) == (78, 8) and ym(BE70) == (82, 6) and ym(BE6270) == (80, 4)
     assert abs(BE6270 - (70 + HEAD6270 / GAP6270 / 12)) < 1e-9
     assert TOT[75] == {62: 218400, 67: 192000, 70: 148800} and WIN75 == 69600
-    assert TOT[85] == {62: 386400, 67: 432000, 70: 446400}
+    assert TOT[85] == {62: 386400, 67: 432000, 70: 446400} and TOT[85][70] - TOT[85][62] == 60000
     assert TOT[90] == {62: 470400, 67: 552000, 70: 595200} and WIN90 == 124800
     assert max(TOT[75], key=TOT[75].get) == 62 and max(TOT[85], key=TOT[85].get) == 70
     assert (M_OVER, M_HELD, M_YEAR) == (20000, 10000, 16800)
