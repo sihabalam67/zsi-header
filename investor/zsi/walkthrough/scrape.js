@@ -15,10 +15,14 @@ const GRAB = () => {
     out.biz = out.biz || {}; out.biz[T(c.querySelector('h3'))] = o;
   });
   document.querySelectorAll('table').forEach((t, ti) => {
-    const id = t.id || ('t' + ti); const rows = {};
+    const id = t.id || ('t' + ti); const rows = {}; let prev = '';
     t.querySelectorAll('tr').forEach(tr => {
       const cells = [...tr.children].map(c => T(c));
-      if (cells.length > 1 && cells[0]) rows[cells[0].split('\n')[0]] = cells.slice(1);
+      if (cells.length > 1 && cells[0]) {
+        let key = cells[0].split('\n')[0];
+        if (key in rows) key += ' | ' + prev;  // repeated labels (e.g. "Share of combined revenue") keyed by the row above
+        rows[key] = cells.slice(1); prev = cells[0].split('\n')[0];
+      }
     });
     out.tables[id] = rows;
   });

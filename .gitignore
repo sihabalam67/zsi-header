@@ -19,3 +19,7 @@ channel/shorts/*/voice.npy
 # per-variant voice caches (sx15 and later)
 channel/shorts/*/vo_*/
 channel/shorts/*/voice_*.npy
+
+# ZSI calculator walkthrough: build scratch and rendered videos
+investor/zsi/walkthrough/build/
+investor/zsi/walkthrough/out/*.mp4
