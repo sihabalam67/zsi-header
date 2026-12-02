@@ -1,0 +1,108 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Viral Short "$1 Every Second" (Dec 2, 2026). Penny Storybook, 1080x1920. Devices: the Live Counter (real $1/s ticker),
+     the Flip Calendar, the Year Bar, Ice-Age snowfall, the Deep-Time ruler. Numbers: numbers.json (fetch.py). -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6E2"/><stop offset=".6" stop-color="#FFE3B8"/><stop offset="1" stop-color="#FFC98A"/></linearGradient>
+ <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6F4FF"/><stop offset="1" stop-color="#9CCBF0"/></linearGradient>
+ <radialGradient id="coin" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFF4B8"/><stop offset=".35" stop-color="#FFD54A"/><stop offset=".8" stop-color="#F2A81D"/><stop offset="1" stop-color="#D98C0C"/></radialGradient>
+ <radialGradient id="nv" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#D9FFB0"/><stop offset=".4" stop-color="#76B900"/><stop offset="1" stop-color="#3E6B00"/></radialGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#5a2a0a" flood-opacity=".28"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="#fff" stroke-width="${size*.14}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?'#FFD21F':'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1420" text-anchor="middle" font-size="${fs}" stroke="#2a1608" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+
+
+
+const fmt=v=>'$'+Math.round(v).toLocaleString('en-US');
+const HOOKLABEL={A:'$1 EVERY SECOND',B:'HOW LONG TO $1 BILLION?',C:'1.3 MILLION YEARS?'};
+let V='A';
+function counter(x,y,val,size,col){ return `<g filter="url(#sh)"><rect x="${x-430}" y="${y-size*.95}" width="860" height="${size*1.35}" rx="28" fill="#1c2340"/><text x="${x}" y="${y+size*.12}" text-anchor="middle" font-size="${size}" fill="${col}" style="font-variant-numeric:tabular-nums">${fmt(val)}</text></g>`; }
+function coinDrop(t,x){ const p=t%1, y=lerp(380,820,eout(Math.min(1,p*1.6))), o=p<.75?1:1-(p-.75)*4; return `<circle cx="${x}" cy="${f(y)}" r="46" fill="url(#coin)" stroke="#B87F0E" stroke-width="5" opacity="${f(o)}"/><text x="${x}" y="${f(y+16)}" text-anchor="middle" font-size="44" fill="#8a5a00">$</text>`; }
+function calendar(x,y,day,s){ return `<g transform="translate(${x} ${y}) scale(${s})" filter="url(#sh)"><rect x="-210" y="-230" width="420" height="440" rx="34" fill="#fff" stroke="#2b1a0e" stroke-width="8"/><rect x="-210" y="-230" width="420" height="120" rx="34" fill="#D7261E"/><rect x="-210" y="-140" width="420" height="30" fill="#D7261E"/><text x="0" y="-150" text-anchor="middle" font-size="60" fill="#fff">DAY</text><text x="0" y="110" text-anchor="middle" font-size="210" fill="#2b1a0e">${day}</text></g>`; }
+function person(x,y,age,s){ const grey=clamp((age-20)/31); const hair=`rgb(${f(lerp(60,215,grey))},${f(lerp(40,215,grey))},${f(lerp(25,215,grey))})`;
+  return `<g transform="translate(${x} ${y}) scale(${s})" filter="url(#sh)"><rect x="-55" y="40" width="110" height="170" rx="40" fill="#3D7FD6"/><circle cx="0" cy="-10" r="62" fill="#F2C29B"/><path d="M-64 -20 Q-60 -88 0 -86 Q60 -88 64 -20 Q40 -60 0 -58 Q-40 -60 -64 -20Z" fill="${hair}"/><circle cx="-20" cy="-8" r="7" fill="#2b1a0e"/><circle cx="20" cy="-8" r="7" fill="#2b1a0e"/><path d="M-18 22 Q0 34 18 22" stroke="#2b1a0e" stroke-width="5" fill="none"/></g>`; }
+function snow(t){ let g=''; for(let i=0;i<70;i++){ const x=(i*137.5)%1080, y=((i*263)%1920+t*140*(1+(i%5)/5))%1920; g+=`<circle cx="${f(x)}" cy="${f(y)}" r="${3+(i%4)*2}" fill="#fff" opacity=".85"/>`; } return g; }
+function frame(t){
+  const L=TL.lines.map(l=>l.start); let g='';
+  const tick=Math.floor(t)+1;
+  if(t<L[1]-.1){ // hook: live counter
+    g+=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+    g+=label(540,250,HOOKLABEL[V],V==='A'?72:60,'#fff','#2b1a0e',clamp(pop(t,.1)));
+    if(V==='C'){ g+=big(540,620,'1,300,000',150,'#D7261E',clamp(pop(t,.3)))+big(540,760,'YEARS',110,'#2b1a0e',clamp(pop(t,.6))); g+=counter(540,1060,tick,150,'#FFD21F'); }
+    else { g+=coinDrop(t,540)+counter(540,1060,tick,170,'#FFD21F'); if(V==='B') g+=`<text x="540" y="1220" text-anchor="middle" font-size="56" fill="#5a2f12">to reach $1,000,000,000?</text>`; }
+  } else if(t<L[2]-.1){ // million: calendar flips
+    const k=eout(seg(t,L[1]+.3,L[2]-.6)), day=Math.min(11.6,1+10.6*k);
+    g+=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+    g+=label(540,250,'$1,000,000',84,'#fff','#11885A',1);
+    g+=calendar(540,720,day>=11.55?'11½':Math.floor(day),1.25);
+    g+=counter(540,1180,1e6*k,130,'#7CF0A9');
+  } else if(t<L[3]-.1){ // billion: years + aging
+    const k=eout(seg(t,L[2]+1,L[3]-.5)), yr=31.7*k;
+    g+=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+    g+=label(540,250,'$1,000,000,000',78,'#fff','#2b1a0e',1);
+    g+=big(540,520,yr<31.6?(Math.floor(yr)+' YEARS'):'31.7 YEARS',140,'#D7261E',clamp(pop(t,L[2]+.4)));
+    g+=person(540,860,20+yr,1.6)+`<text x="540" y="1240" text-anchor="middle" font-size="60" fill="#5a2f12">age ${Math.round(20+yr)}</text>`;
+  } else if(t<L[4]-.1){ // trillion: ice age
+    const k=eout(seg(t,L[3]+.4,L[3]+3.2));
+    g+=`<rect width="1080" height="1920" fill="url(#ice)"/>`+snow(t);
+    g+=label(540,250,'$1,000,000,000,000',66,'#fff','#2b4a8a',1);
+    g+=big(540,560,Math.round(31700*k).toLocaleString('en-US'),170,'#2b4a8a',clamp(pop(t,L[3]+.3)))+big(540,700,'YEARS',100,'#2b4a8a',clamp(pop(t,L[3]+.6)));
+    g+=label(540,960,'❄ ICE AGE ❄',80,'#fff','#4E8FD0',clamp(pop(t,L[3]+3.4)));
+  } else if(t<L[5]-.1){ // debt: deep-time ruler
+    const k=eout(seg(t,L[4]+.6,L[4]+4.5));
+    g+=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+    g+=label(540,250,'U.S. DEBT: $40.9 TRILLION',58,'#fff','#D7261E',1);
+    g+=`<line x1="90" y1="900" x2="990" y2="900" stroke="#2b1a0e" stroke-width="10" stroke-linecap="round"/>`;
+    for(let i=0;i<=13;i++){ const x=90+900*i/13; if(i/13<=k) g+=`<line x1="${f(x)}" y1="870" x2="${f(x)}" y2="930" stroke="#2b1a0e" stroke-width="6"/>`; }
+    g+=`<rect x="90" y="880" width="${f(900*k)}" height="40" rx="20" fill="#D7261E" opacity=".85"/>`;
+    g+=big(540,700,(1.3*k).toFixed(1)+' MILLION YEARS',96,'#D7261E',clamp(pop(t,L[4]+.4)));
+    g+=`<text x="90" y="1000" font-size="40" fill="#5a2f12">now</text><text x="990" y="1000" text-anchor="end" font-size="40" fill="#5a2f12">1.3M yrs</text>`;
+  } else if(t<L[6]-.1){ // 4x humans
+    g+=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+    g+=label(540,250,'4× LONGER THAN HUMANS',64,'#fff','#2b1a0e',1);
+    for(let i=0;i<4;i++){ const k=eout(seg(t,L[5]+.3+i*.5,L[5]+.9+i*.5)); g+=`<rect x="140" y="${470+i*150}" width="${f(800*k)}" height="100" rx="24" fill="${i===0?'#11885A':'#F2A81D'}"/>`; if(k>.5) g+=`<text x="160" y="${540+i*150}" font-size="48" fill="#fff">${i===0?'all of human history':'again'}</text>`; }
+    g+=`<text x="540" y="1150" text-anchor="middle" font-size="44" fill="#5a2f12">humans: about 300,000 years</text>`;
+  } else if(t<L[7]-.1){ // 1 vs 1000
+    const k=eout(seg(t,L[6]+.6,L[6]+3));
+    g+=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+    g+=label(540,250,'1 BILLION = 1,000 MILLIONS',58,'#fff','#2b1a0e',1);
+    g+=`<circle cx="190" cy="760" r="60" fill="url(#coin)" stroke="#B87F0E" stroke-width="5"/><text x="190" y="880" text-anchor="middle" font-size="40" fill="#2b1a0e">1 million</text>`;
+    const n=Math.round(1000*k); for(let i=0;i<n;i++){ const c=i%40,r=Math.floor(i/40); g+=`<circle cx="${f(330+c*17)}" cy="${f(1120-r*17)}" r="8" fill="#F2A81D"/>`; }
+    g+=`<text x="660" y="1200" text-anchor="middle" font-size="40" fill="#2b1a0e">1 billion</text>`;
+  } else { // end + loop back
+    const k=clamp(pop(t,L[7]));
+    g+=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+    g+=label(540,300,'HOW LONG WOULD YOU LAST?',62,'#fff','#2b1a0e',k);
+    g+=coinDrop(t,540)+counter(540,1060,Math.max(1,Math.floor(t-L[7]-2)),170,'#FFD21F');
+  }
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:t>=L[3]&&t<L[6]?'worried':'happy',mouth:TL.mouth[fr],blink:(t%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=captions(t);
+  g+=`<text x="540" y="1890" text-anchor="middle" font-size="22" fill="#7a6650">Debt: U.S. Treasury, Debt to the Penny, Nov 30 2026 · math at $1/second · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;V=tl.variant||'A';}; window.frame=frame;
+</script></body></html>
