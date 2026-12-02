@@ -15,3 +15,7 @@ channel/out/thumbs/*_full.png
 channel/shorts/*/vo/
 channel/shorts/*/stills/
 channel/shorts/*/voice.npy
+
+# per-variant voice caches (sx15 and later)
+channel/shorts/*/vo_*/
+channel/shorts/*/voice_*.npy
