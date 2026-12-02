@@ -1,0 +1,2936 @@
+{
+ "captured_at": "2026-12-02T22:35:29.380Z",
+ "url": "https://moosa-proposal-calculator.vercel.app/",
+ "ov": {
+  "kpi": {
+   "Combined five-year revenue": {
+    "v": "$52,383,004",
+    "s": "All money customers pay us, from all four revenue streams"
+   },
+   "Combined Year 5 revenue": {
+    "v": "$24,776,489",
+    "s": "Money coming in during Year 5, about $2,064,707 a month"
+   },
+   "Combined bottom line, five years": {
+    "v": "$48,038,483",
+    "s": "Money left after expenses (best case; see notes)"
+   },
+   "Largest revenue source": {
+    "v": "GoldenMark Money",
+    "s": "Brings in the most money: 73.8% of the total"
+   }
+  },
+  "tables": {
+   "tRev": {
+    "SaaS Platforms": [
+     "$285,000",
+     "$731,500",
+     "$1,370,850",
+     "$2,183,765",
+     "$3,152,889",
+     "$7,724,004"
+    ],
+    "Share of combined revenue (part of the year’s total)": [
+     "7.8%",
+     "2.5%",
+     "0.5%",
+     "0.3%",
+     "0.2%",
+     "0.5%"
+    ],
+    "GoldenMark Money": [
+     "$78,000",
+     "$546,000",
+     "$6,825,000",
+     "$11,700,000",
+     "$19,500,000",
+     "$38,649,000"
+    ],
+    "ZSI PAY": [
+     "$230,400",
+     "$691,200",
+     "$1,152,000",
+     "$1,612,800",
+     "$2,073,600",
+     "$5,760,000"
+    ],
+    "Miscellaneous": [
+     "$50,000",
+     "$50,000",
+     "$50,000",
+     "$50,000",
+     "$50,000",
+     "$250,000"
+    ],
+    "Combined revenue (total money in)": [
+     "$643,400",
+     "$2,018,700",
+     "$9,397,850",
+     "$15,546,565",
+     "$24,776,489",
+     "$52,383,004"
+    ],
+    "Annual growth (increase from last year)": [
+     "—",
+     "213.8%",
+     "365.5%",
+     "65.4%",
+     "59.4%",
+     ""
+    ]
+   },
+   "tBottom": {
+    "SaaS Platforms profit before tax": [
+     "$24,450",
+     "$381,122",
+     "$833,335",
+     "$1,502,334",
+     "$2,312,443",
+     "$5,053,683"
+    ],
+    "GoldenMark Money after check cost and marketing": [
+     "$51,600",
+     "$493,200",
+     "$6,555,000",
+     "$11,250,000",
+     "$18,750,000",
+     "$37,099,800"
+    ],
+    "ZSI PAY gross fee revenue": [
+     "$230,400",
+     "$691,200",
+     "$1,152,000",
+     "$1,612,800",
+     "$2,073,600",
+     "$5,760,000"
+    ],
+    "Miscellaneous net after development cost": [
+     "$25,000",
+     "$25,000",
+     "$25,000",
+     "$25,000",
+     "$25,000",
+     "$125,000"
+    ],
+    "Combined bottom line (total money left)": [
+     "$331,450",
+     "$1,590,522",
+     "$8,565,335",
+     "$14,390,134",
+     "$23,161,043",
+     "$48,038,483"
+    ],
+    "Profit margin (% of revenue we keep)": [
+     "51.5%",
+     "78.8%",
+     "91.1%",
+     "92.6%",
+     "93.5%",
+     "91.7%"
+    ]
+   }
+  },
+  "inputs": {},
+  "text": {
+   ".notes": "What each bottom line includes (which costs are taken out):\n\n• SaaS Platforms – profit before tax: all expenses are taken out (staff, marketing, travel, development, hosting, admin and card processing fees). Tax is not taken out.\n\n• GoldenMark Money: only the 2¢ cost per check and digital marketing are taken out. Staff, hosting and admin are not added yet.\n\n• ZSI PAY – gross fee revenue: the full fee we earn, because no expenses are added yet.\n\n• Miscellaneous – net after development cost: project income minus the 50% development cost.\n\nCombined bottom line is an upper bound (the best case). Because some costs are still missing, the real profit will be somewhat lower.\n\nAssumptions you change in a calculator are saved in this browser only, so other people opening this link see the proposal numbers.",
+   "chart": [
+    "$0",
+    "$5.00M",
+    "$10.0M",
+    "$15.0M",
+    "$20.0M",
+    "$25.0M",
+    "$643K",
+    "Year 1",
+    "$2.02M",
+    "Year 2",
+    "$9.40M",
+    "Year 3",
+    "$15.5M",
+    "Year 4",
+    "$24.8M",
+    "Year 5"
+   ],
+   "notes": "What each bottom line includes (which costs are taken out):\n\n• SaaS Platforms – profit before tax: all expenses are taken out (staff, marketing, travel, development, hosting, admin and card processing fees). Tax is not taken out.\n\n• GoldenMark Money: only the 2¢ cost per check and digital marketing are taken out. Staff, hosting and admin are not added yet.\n\n• ZSI PAY – gross fee revenue: the full fee we earn, because no expenses are added yet.\n\n• Miscellaneous – net after development cost: project income minus the 50% development cost.\n\nCombined bottom line is an upper bound (the best case). Because some costs are still missing, the real profit will be somewhat lower.\n\nAssumptions you change in a calculator are saved in this browser only, so other people opening this link see the proposal numbers."
+  },
+  "biz": {
+   "SaaS Platforms": {
+    "Five-year revenue": "$7,724,004",
+    "Profit before tax": "$5,053,683",
+    "Year 1 revenue": "$285,000",
+    "Year 5 revenue": "$3,152,889"
+   },
+   "GoldenMark Money": {
+    "Five-year revenue": "$38,649,000",
+    "After check cost and marketing": "$37,099,800",
+    "Year 1 revenue": "$78,000",
+    "Year 5 revenue": "$19,500,000"
+   },
+   "ZSI PAY": {
+    "Five-year revenue": "$5,760,000",
+    "Gross fee revenue": "$5,760,000",
+    "Year 1 revenue": "$230,400",
+    "Year 5 revenue": "$2,073,600"
+   },
+   "Miscellaneous": {
+    "Five-year revenue": "$250,000",
+    "Net after development cost": "$125,000",
+    "Year 1 revenue": "$50,000",
+    "Year 5 revenue": "$50,000"
+   }
+  }
+ },
+ "saas": {
+  "kpi": {
+   "Five-year revenue": {
+    "v": "$7,724,004",
+    "s": "3,800 new subscriptions"
+   },
+   "Five-year profit before tax": {
+    "v": "$5,053,683",
+    "s": "65.4% of revenue"
+   },
+   "First profitable year": {
+    "v": "Year 1",
+    "s": "Year 1 result $24,450"
+   },
+   "Peak cumulative shortfall": {
+    "v": "$0",
+    "s": "Annual view; plan funding monthly"
+   }
+  },
+  "tables": {
+   "tGrowth": {
+    "ACROSS ALL PLATFORMS": [
+     "YEAR 1",
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4",
+     "YEAR 5"
+    ],
+    "New paid subscriptions": [
+     "300",
+     "500",
+     "750",
+     "1,000",
+     "1,250"
+    ],
+    "Average new per platform": [
+     "60",
+     "100",
+     "150",
+     "200",
+     "250"
+    ],
+    "Subscriptions cancelled": [
+     "0",
+     "30",
+     "77",
+     "144",
+     "230"
+    ],
+    "Active subscriptions at year-end": [
+     "300",
+     "770",
+     "1,443",
+     "2,299",
+     "3,319"
+    ],
+    "Average active during year": [
+     "150",
+     "535",
+     "1,107",
+     "1,871",
+     "2,809"
+    ],
+    "Sales and marketing per new subscription": [
+     "$560",
+     "$366",
+     "$360",
+     "$297",
+     "$259"
+    ]
+   },
+   "tRevenue": {
+    "REVENUE": [
+     "YEAR 1",
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4",
+     "YEAR 5"
+    ],
+    "Subscription revenue": [
+     "$135,000\n47.4%",
+     "$481,500\n65.8%",
+     "$995,850\n72.6%",
+     "$1,683,765\n77.1%",
+     "$2,527,889\n80.2%"
+    ],
+    "Setup fees": [
+     "$150,000\n52.6%",
+     "$250,000\n34.2%",
+     "$375,000\n27.4%",
+     "$500,000\n22.9%",
+     "$625,000\n19.8%"
+    ],
+    "Total revenue": [
+     "$285,000",
+     "$731,500",
+     "$1,370,850",
+     "$2,183,765",
+     "$3,152,889"
+    ],
+    "Annual revenue growth": [
+     "—",
+     "156.7%",
+     "87.4%",
+     "59.3%",
+     "44.4%"
+    ]
+   },
+   "tExpenses": {
+    "EXPENSE": [
+     "YEAR 1",
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4",
+     "YEAR 5"
+    ],
+    "In-person sales staff": [
+     "$120,000\n2 staff · 42.1%",
+     "$120,000\n2 staff · 16.4%",
+     "$180,000\n3 staff · 13.1%",
+     "$180,000\n3 staff · 8.2%",
+     "$180,000\n3 staff · 5.7%"
+    ],
+    "Digital marketing": [
+     "$36,000\n12.6%",
+     "$48,000\n6.6%",
+     "$72,000\n5.3%",
+     "$96,000\n4.4%",
+     "$120,000\n3.8%"
+    ],
+    "Sales travel, events and materials": [
+     "$12,000\n4.2%",
+     "$15,000\n2.1%",
+     "$18,000\n1.3%",
+     "$21,000\n1.0%",
+     "$24,000\n0.8%"
+    ],
+    "Total sales and marketing": [
+     "$168,000\n58.9%",
+     "$183,000\n25.0%",
+     "$270,000\n19.7%",
+     "$297,000\n13.6%",
+     "$324,000\n10.3%"
+    ],
+    "Development and maintenance (33.3% of setup fees)": [
+     "$50,000\n17.5%",
+     "$83,333\n11.4%",
+     "$125,000\n9.1%",
+     "$166,667\n7.6%",
+     "$208,333\n6.6%"
+    ],
+    "Hosting, usage and customer support¹": [
+     "$9,000\n3.2%",
+     "$32,100\n4.4%",
+     "$66,390\n4.8%",
+     "$112,251\n5.1%",
+     "$168,526\n5.3%"
+    ],
+    "Administration, accounting, insurance, tools": [
+     "$25,000\n8.8%",
+     "$30,000\n4.1%",
+     "$35,000\n2.6%",
+     "$40,000\n1.8%",
+     "$45,000\n1.4%"
+    ],
+    "Payment processing (3% of revenue)": [
+     "$8,550\n3.0%",
+     "$21,945\n3.0%",
+     "$41,126\n3.0%",
+     "$65,513\n3.0%",
+     "$94,587\n3.0%"
+    ],
+    "Initial build and launch": [
+     "—",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    "Total expenses": [
+     "$260,550\n91.4%",
+     "$350,378\n47.9%",
+     "$537,516\n39.2%",
+     "$681,431\n31.2%",
+     "$840,446\n26.7%"
+    ]
+   },
+   "tProfit": {
+    "RESULT": [
+     "YEAR 1",
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4",
+     "YEAR 5"
+    ],
+    "Total revenue": [
+     "$285,000",
+     "$731,500",
+     "$1,370,850",
+     "$2,183,765",
+     "$3,152,889"
+    ],
+    "Annual revenue growth": [
+     "—",
+     "156.7%",
+     "87.4%",
+     "59.3%",
+     "44.4%"
+    ],
+    "Total expenses": [
+     "$260,550",
+     "$350,378",
+     "$537,516",
+     "$681,431",
+     "$840,446"
+    ],
+    "Expenses as % of revenue": [
+     "91.4%",
+     "47.9%",
+     "39.2%",
+     "31.2%",
+     "26.7%"
+    ],
+    "Profit / (loss) before tax": [
+     "$24,450",
+     "$381,122",
+     "$833,335",
+     "$1,502,334",
+     "$2,312,443"
+    ],
+    "Profit margin": [
+     "8.6%",
+     "52.1%",
+     "60.8%",
+     "68.8%",
+     "73.3%"
+    ],
+    "Cumulative profit / (loss)": [
+     "$24,450",
+     "$405,572",
+     "$1,238,906",
+     "$2,741,241",
+     "$5,053,683"
+    ]
+   },
+   "tSM": {
+    "MEASURE": [
+     "YEAR 1",
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4",
+     "YEAR 5"
+    ],
+    "Sales employees": [
+     "2",
+     "2",
+     "3",
+     "3",
+     "3"
+    ],
+    "Total sales and marketing": [
+     "$168,000",
+     "$183,000",
+     "$270,000",
+     "$297,000",
+     "$324,000"
+    ],
+    "As % of revenue": [
+     "58.9%",
+     "25.0%",
+     "19.7%",
+     "13.6%",
+     "10.3%"
+    ],
+    "Per new subscription": [
+     "$560",
+     "$366",
+     "$360",
+     "$297",
+     "$259"
+    ]
+   },
+   "tTotals": {
+    "FIVE-YEAR TOTAL": [
+     "AMOUNT",
+     "% OF REVENUE"
+    ],
+    "Revenue": [
+     "$7,724,004",
+     "100.0%"
+    ],
+    "Subscription revenue": [
+     "$5,824,004",
+     "75.4%"
+    ],
+    "Setup fees": [
+     "$1,900,000",
+     "24.6%"
+    ],
+    "Total expenses": [
+     "$2,670,320",
+     "34.6%"
+    ],
+    "Sales and marketing, included": [
+     "$1,242,000",
+     "16.1%"
+    ],
+    "Hosting and support, included": [
+     "$388,267",
+     "5.0%"
+    ],
+    "Profit before tax": [
+     "$5,053,683",
+     "65.4%"
+    ]
+   }
+  },
+  "inputs": {
+   "in-price": "75",
+   "in-setup": "500",
+   "in-platforms": "5",
+   "in-churn": "10",
+   "in-newSubs-0": "300",
+   "in-newSubs-1": "500",
+   "in-newSubs-2": "750",
+   "in-newSubs-3": "1000",
+   "in-newSubs-4": "1250",
+   "in-staffCost": "60000",
+   "in-staff-0": "2",
+   "in-staff-1": "2",
+   "in-staff-2": "3",
+   "in-staff-3": "3",
+   "in-staff-4": "3",
+   "in-digital-0": "36000",
+   "in-digital-1": "48000",
+   "in-digital-2": "72000",
+   "in-digital-3": "96000",
+   "in-digital-4": "120000",
+   "in-travel-0": "12000",
+   "in-travel-1": "15000",
+   "in-travel-2": "18000",
+   "in-travel-3": "21000",
+   "in-travel-4": "24000",
+   "in-host": "5",
+   "in-proc": "3",
+   "in-build": "0",
+   "in-devPct": "33.33",
+   "in-admin-0": "25000",
+   "in-admin-1": "30000",
+   "in-admin-2": "35000",
+   "in-admin-3": "40000",
+   "in-admin-4": "45000",
+   "pctToggle": true
+  },
+  "text": {
+   "#notes": "Revenue model. $75 per month ($900 per year) plus a $500 setup fee, so a new subscription's first full 12 months are worth $1,400. The 5 platforms share one sales, marketing and technical team.\n\n¹ Hosting assumes $5 per active subscription per month, 7% of subscription revenue. AI-heavy platforms may cost more. Development and maintenance is set at 33.3% of setup-fee revenue each year.\n\nMain assumption to validate: acquisition efficiency. Sales and marketing per new subscription moves from $560 in Year 1 to $259 in Year 5, which requires referrals, a repeatable sales process and effective digital campaigns.\n\nExcluded unless covered by the budgets above: founder compensation, sales commissions, financing costs and taxes. Startup funding needs require a monthly cash-flow forecast, because expenses can occur before customer payments arrive. Conservative and Growth scenarios are illustrative variations (new subscriptions ×0.7 with 15% cancellations, and ×1.25 with 8% cancellations).",
+   ".notes": "Revenue model. $75 per month ($900 per year) plus a $500 setup fee, so a new subscription's first full 12 months are worth $1,400. The 5 platforms share one sales, marketing and technical team.\n\n¹ Hosting assumes $5 per active subscription per month, 7% of subscription revenue. AI-heavy platforms may cost more. Development and maintenance is set at 33.3% of setup-fee revenue each year.\n\nMain assumption to validate: acquisition efficiency. Sales and marketing per new subscription moves from $560 in Year 1 to $259 in Year 5, which requires referrals, a repeatable sales process and effective digital campaigns.\n\nExcluded unless covered by the budgets above: founder compensation, sales commissions, financing costs and taxes. Startup funding needs require a monthly cash-flow forecast, because expenses can occur before customer payments arrive. Conservative and Growth scenarios are illustrative variations (new subscriptions ×0.7 with 15% cancellations, and ×1.25 with 8% cancellations).",
+   "chart": [
+    "$0",
+    "$1.00M",
+    "$2.00M",
+    "$3.00M",
+    "$4.00M",
+    "8.6%",
+    "52.1%",
+    "60.8%",
+    "68.8%",
+    "73.3%",
+    "Year 1",
+    "Year 2",
+    "Year 3",
+    "Year 4",
+    "Year 5"
+   ]
+  }
+ },
+ "goldenmark": {
+  "kpi": {
+   "Five-year check revenue": {
+    "v": "$38,649,000",
+    "s": "59,460,000 checks"
+   },
+   "Gross profit after check cost": {
+    "v": "$37,459,800",
+    "s": "96.9% of revenue"
+   },
+   "Digital marketing, five years": {
+    "v": "$360,000",
+    "s": "0.9% of revenue"
+   },
+   "Remaining before other costs": {
+    "v": "$37,099,800",
+    "s": "96.0% of revenue"
+   }
+  },
+  "tables": {
+   "tInputs": {
+    "ASSUMPTION": [
+     "YEAR 1",
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4",
+     "YEAR 5"
+    ],
+    "Average active business customers": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "Average checks per customer / month": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "Digital marketing budget / month": [
+     "$",
+     "$",
+     "$",
+     "$",
+     "$"
+    ],
+    "Other operating expenses / year (optional)": [
+     "$",
+     "$",
+     "$",
+     "$",
+     "$"
+    ]
+   },
+   "tProj": {
+    "FINANCIAL MEASURE": [
+     "YEAR 1",
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4",
+     "YEAR 5"
+    ],
+    "Average active customers": [
+     "100",
+     "700",
+     "7,000",
+     "12,000",
+     "20,000"
+    ],
+    "Checks per customer / month": [
+     "100",
+     "100",
+     "125",
+     "125",
+     "125"
+    ],
+    "Digital checks sold": [
+     "120,000",
+     "840,000",
+     "10,500,000",
+     "18,000,000",
+     "30,000,000"
+    ],
+    "Average checks / month": [
+     "10,000",
+     "70,000",
+     "875,000",
+     "1,500,000",
+     "2,500,000"
+    ],
+    "Revenue at $0.65 / check": [
+     "$78,000",
+     "$546,000",
+     "$6,825,000",
+     "$11,700,000",
+     "$19,500,000"
+    ],
+    "Annual revenue growth": [
+     "—",
+     "600%",
+     "1150%",
+     "71%",
+     "67%"
+    ],
+    "Average monthly revenue": [
+     "$6,500",
+     "$45,500",
+     "$568,750",
+     "$975,000",
+     "$1,625,000"
+    ],
+    "Direct cost at $0.02 / check": [
+     "$2,400",
+     "$16,800",
+     "$210,000",
+     "$360,000",
+     "$600,000"
+    ],
+    "Gross profit": [
+     "$75,600",
+     "$529,200",
+     "$6,615,000",
+     "$11,340,000",
+     "$18,900,000"
+    ],
+    "Gross margin": [
+     "96.9%",
+     "96.9%",
+     "96.9%",
+     "96.9%",
+     "96.9%"
+    ],
+    "Digital marketing expense": [
+     "$24,000",
+     "$36,000",
+     "$60,000",
+     "$90,000",
+     "$150,000"
+    ],
+    "Marketing as % of revenue": [
+     "30.8%",
+     "6.6%",
+     "0.9%",
+     "0.8%",
+     "0.8%"
+    ],
+    "Remaining after direct cost and marketing": [
+     "$51,600",
+     "$493,200",
+     "$6,555,000",
+     "$11,250,000",
+     "$18,750,000"
+    ],
+    "Remaining as % of revenue": [
+     "66.2%",
+     "90.3%",
+     "96.0%",
+     "96.2%",
+     "96.2%"
+    ],
+    "Marketing per added customer": [
+     "$240",
+     "$60",
+     "$10",
+     "$18",
+     "$19"
+    ],
+    "Customers needed to cover marketing": [
+     "32",
+     "48",
+     "64",
+     "96",
+     "159"
+    ]
+   },
+   "tPlan": {
+    "YEAR": [
+     "MONTHLY BUDGET",
+     "ANNUAL BUDGET",
+     "MAIN OBJECTIVE",
+     "SALES AND MARKETING FOCUS"
+    ],
+    "Year 1": [
+     "$2,000",
+     "$24,000",
+     "Validate demand and secure initial customers",
+     "Test targeted search ads, build landing pages, publish demonstrations, and measure paying-customer acquisition. Founder-led demos and outreach to small businesses, accountants and bookkeepers."
+    ],
+    "Year 2": [
+     "$3,000",
+     "$36,000",
+     "Build a repeatable sales process",
+     "Expand successful campaigns, retarget visitors, introduce customer referrals, and reach accountants and bookkeepers."
+    ],
+    "Year 3": [
+     "$5,000",
+     "$60,000",
+     "Increase customer volume and usage",
+     "Grow SEO, educational content and referral campaigns. Target businesses with recurring vendor payments; develop multi-business accounts."
+    ],
+    "Year 4": [
+     "$7,500",
+     "$90,000",
+     "Expand distribution",
+     "Target higher-volume businesses, develop partner-led campaigns, reseller relationships and software integrations."
+    ],
+    "Year 5": [
+     "$12,500",
+     "$150,000",
+     "Scale retention and partnerships",
+     "Scale channels with proven returns, automate onboarding, improve retention, and offer volume plans with minimum commitments."
+    ]
+   },
+   "tTotals": {
+    "MEASURE": [
+     "FIVE-YEAR TOTAL",
+     "% OF REVENUE"
+    ],
+    "Revenue": [
+     "$38,649,000",
+     "100.0%"
+    ],
+    "Direct check costs": [
+     "$1,189,200",
+     "3.1%"
+    ],
+    "Gross profit": [
+     "$37,459,800",
+     "96.9%"
+    ],
+    "Digital marketing": [
+     "$360,000",
+     "0.9%"
+    ],
+    "Remaining before other operating expenses and taxes": [
+     "$37,099,800",
+     "96.0%"
+    ]
+   },
+   "tCustomer": {
+    "50": [
+     "$32.50",
+     "$390",
+     "$378"
+    ],
+    "100": [
+     "$65.00",
+     "$780",
+     "$756"
+    ],
+    "250": [
+     "$162.50",
+     "$1,950",
+     "$1,890"
+    ],
+    "500": [
+     "$325.00",
+     "$3,900",
+     "$3,780"
+    ],
+    "CHECKS / MONTH": [
+     "MONTHLY REVENUE",
+     "ANNUAL REVENUE",
+     "ANNUAL GROSS PROFIT"
+    ],
+    "1,000": [
+     "$650.00",
+     "$7,800",
+     "$7,560"
+    ]
+   }
+  },
+  "inputs": {
+   "price": "0.65",
+   "cost": "0.02",
+   "in-cust-0": "100",
+   "in-cust-1": "700",
+   "in-cust-2": "7000",
+   "in-cust-3": "12000",
+   "in-cust-4": "20000",
+   "in-cpm-0": "100",
+   "in-cpm-1": "100",
+   "in-cpm-2": "125",
+   "in-cpm-3": "125",
+   "in-cpm-4": "125",
+   "in-mkt-0": "2000",
+   "in-mkt-1": "3000",
+   "in-mkt-2": "5000",
+   "in-mkt-3": "7500",
+   "in-mkt-4": "12500",
+   "in-other-0": "0",
+   "in-other-1": "0",
+   "in-other-2": "0",
+   "in-other-3": "0",
+   "in-other-4": "0"
+  },
+  "text": {
+   "#micr": "PRICE $0.65 : COST $0.02 : KEEP $0.63",
+   "#notes": "Pricing. Customers pay $0.65 per digital check with no monthly subscription or setup fee. Each check costs $0.02 to produce, leaving $0.63 (96.9% gross margin) before marketing and other costs.\n\nNot net profit. The remaining amount must also cover any staff, software maintenance, hosting, customer support, payment processing, administration and taxes not already included in the per-check cost.\n\nCustomers required. Year 1 needs about 100 average active customers printing 100 checks a month; Year 5 needs about 20,000 printing 125. Revenue grows at 298% a year on average over the period. Increase marketing only when campaigns bring in customers whose check usage supports the cost.",
+   ".notes": "Pricing. Customers pay $0.65 per digital check with no monthly subscription or setup fee. Each check costs $0.02 to produce, leaving $0.63 (96.9% gross margin) before marketing and other costs.\n\nNot net profit. The remaining amount must also cover any staff, software maintenance, hosting, customer support, payment processing, administration and taxes not already included in the per-check cost.\n\nCustomers required. Year 1 needs about 100 average active customers printing 100 checks a month; Year 5 needs about 20,000 printing 125. Revenue grows at 298% a year on average over the period. Increase marketing only when campaigns bring in customers whose check usage supports the cost.",
+   ".check .unit": "CUSTOMER PRICE\n$\nOUR COST\n$\nGROSS PROFIT / CHECK\n$0.63\nGROSS MARGIN\n96.9%",
+   "chart": [
+    "$0",
+    "$5.0M",
+    "$10.0M",
+    "$15.0M",
+    "$20.0M",
+    "$78K",
+    "66.2%",
+    "Year 1",
+    "$546K",
+    "90.3%",
+    "Year 2",
+    "$6.8M",
+    "96.0%",
+    "Year 3",
+    "$11.7M",
+    "96.2%",
+    "Year 4",
+    "$19.5M",
+    "96.2%",
+    "Year 5"
+   ]
+  }
+ },
+ "zsipay": {
+  "kpi": {
+   "Five-year ZSI PAY fee revenue": {
+    "v": "$5,760,000",
+    "s": "before operating expenses"
+   },
+   "Online payments processed": {
+    "v": "$720.0M",
+    "s": "$720,000,000 over five years"
+   },
+   "Merchants at end of Year 5": {
+    "v": "900",
+    "s": "300 restaurants · 600 e-commerce"
+   },
+   "Monthly revenue at full capacity": {
+    "v": "$192,000",
+    "s": "$2,304,000 a year once all are active"
+   }
+  },
+  "tables": {
+   "tProj": {
+    "REVENUE DRIVER": [
+     "YEAR 1",
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4",
+     "YEAR 5"
+    ],
+    "Restaurants at year-end": [
+     "60",
+     "120",
+     "180",
+     "240",
+     "300"
+    ],
+    "E-commerce businesses at year-end": [
+     "120",
+     "240",
+     "360",
+     "480",
+     "600"
+    ],
+    "Average active restaurants during year": [
+     "30",
+     "90",
+     "150",
+     "210",
+     "270"
+    ],
+    "Average active e-commerce during year": [
+     "60",
+     "180",
+     "300",
+     "420",
+     "540"
+    ],
+    "Restaurant online payment volume": [
+     "$7,200,000",
+     "$21,600,000",
+     "$36,000,000",
+     "$50,400,000",
+     "$64,800,000"
+    ],
+    "E-commerce online payment volume": [
+     "$21,600,000",
+     "$64,800,000",
+     "$108,000,000",
+     "$151,200,000",
+     "$194,400,000"
+    ],
+    "Total payment volume": [
+     "$28,800,000",
+     "$86,400,000",
+     "$144,000,000",
+     "$201,600,000",
+     "$259,200,000"
+    ],
+    "Restaurant fee revenue at 0.8%": [
+     "$57,600",
+     "$172,800",
+     "$288,000",
+     "$403,200",
+     "$518,400"
+    ],
+    "E-commerce fee revenue at 0.8%": [
+     "$172,800",
+     "$518,400",
+     "$864,000",
+     "$1,209,600",
+     "$1,555,200"
+    ],
+    "Total ZSI PAY revenue": [
+     "$230,400",
+     "$691,200",
+     "$1,152,000",
+     "$1,612,800",
+     "$2,073,600"
+    ],
+    "Annual revenue growth": [
+     "—",
+     "200%",
+     "66.7%",
+     "40%",
+     "28.6%"
+    ],
+    "Average monthly revenue": [
+     "$19,200",
+     "$57,600",
+     "$96,000",
+     "$134,400",
+     "$172,800"
+    ],
+    "Restaurant share of revenue": [
+     "25%",
+     "25%",
+     "25%",
+     "25%",
+     "25%"
+    ],
+    "E-commerce share of revenue": [
+     "75%",
+     "75%",
+     "75%",
+     "75%",
+     "75%"
+    ]
+   },
+   "tTotals": {
+    "MEASURE": [
+     "AMOUNT"
+    ],
+    "Total online payments processed over five years": [
+     "$720,000,000"
+    ],
+    "Restaurant payments": [
+     "$180,000,000"
+    ],
+    "E-commerce payments": [
+     "$540,000,000"
+    ],
+    "Total ZSI PAY fee revenue over five years": [
+     "$5,760,000"
+    ],
+    "From restaurants": [
+     "$1,440,000 · 25%"
+    ],
+    "From e-commerce": [
+     "$4,320,000 · 75%"
+    ],
+    "Monthly revenue once all 900 merchants are active": [
+     "$192,000"
+    ],
+    "Annual revenue with all 900 active for a full year": [
+     "$2,304,000"
+    ]
+   },
+   "tMerchant": {
+    "ONLINE SALES / MONTH": [
+     "FEE / MONTH",
+     "FEE / YEAR"
+    ],
+    "$5,000": [
+     "$40.00",
+     "$480"
+    ],
+    "$10,000": [
+     "$80.00",
+     "$960"
+    ],
+    "$20,000 restaurant avg": [
+     "$160.00",
+     "$1,920"
+    ],
+    "$30,000 e-commerce avg": [
+     "$240.00",
+     "$2,880"
+    ],
+    "$50,000": [
+     "$400.00",
+     "$4,800"
+    ],
+    "$100,000": [
+     "$800.00",
+     "$9,600"
+    ]
+   }
+  },
+  "inputs": {
+   "rate": "0.8",
+   "in-restSales": "20000",
+   "in-restNew-0": "60",
+   "in-restNew-1": "60",
+   "in-restNew-2": "60",
+   "in-restNew-3": "60",
+   "in-restNew-4": "60",
+   "in-ecomSales": "30000",
+   "in-ecomNew-0": "120",
+   "in-ecomNew-1": "120",
+   "in-ecomNew-2": "120",
+   "in-ecomNew-3": "120",
+   "in-ecomNew-4": "120",
+   "churn": "0",
+   "passCost": "0"
+  },
+  "text": {
+   "#der-rest": "ZSI PAY revenue per business: $160.00 / month · $1,920 / year",
+   "#der-ecom": "ZSI PAY revenue per business: $240.00 / month · $2,880 / year",
+   ".fee-per": "$8.00\nfor every $1,000 processed",
+   "#feeLine": "ZSI PAY keeps the full fee; processor and card-network charges are paid separately.",
+   "#notes": "How revenue is earned. ZSI PAY charges 0.8% of online sales processed, which is $8.00 for every $1,000. Only online sales processed through ZSI PAY count.\n\nAssumptions. Restaurants process $20,000 and e-commerce businesses $30,000 in online sales a month, constant over time. Merchants join evenly through each year, and none leave.\n\nGross fee revenue. These figures are before operating expenses. They assume ZSI PAY keeps the full fee, with processor and card-network charges paid separately. If those charges come out of the fee, enter them in the optional setting to see retained revenue.",
+   ".notes": "How revenue is earned. ZSI PAY charges 0.8% of online sales processed, which is $8.00 for every $1,000. Only online sales processed through ZSI PAY count.\n\nAssumptions. Restaurants process $20,000 and e-commerce businesses $30,000 in online sales a month, constant over time. Merchants join evenly through each year, and none leave.\n\nGross fee revenue. These figures are before operating expenses. They assume ZSI PAY keeps the full fee, with processor and card-network charges paid separately. If those charges come out of the fee, enter them in the optional setting to see retained revenue.",
+   "chart": [
+    "$0",
+    "$500K",
+    "$1.00M",
+    "$1.50M",
+    "$2.00M",
+    "$2.50M",
+    "$230K",
+    "start",
+    "Year 1",
+    "$691K",
+    "+200%",
+    "Year 2",
+    "$1.15M",
+    "+66.7%",
+    "Year 3",
+    "$1.61M",
+    "+40%",
+    "Year 4",
+    "$2.07M",
+    "+28.6%",
+    "Year 5"
+   ]
+  }
+ },
+ "misc": {
+  "kpi": {
+   "Five-year project income": {
+    "v": "$250,000",
+    "s": "25 outside customers"
+   },
+   "Development cost": {
+    "v": "$125,000",
+    "s": "50% of project income"
+   },
+   "Five-year net revenue": {
+    "v": "$125,000",
+    "s": "50% of project income"
+   },
+   "Net revenue per year (Year 1)": {
+    "v": "$25,000",
+    "s": "$50,000 income in Year 1"
+   }
+  },
+  "tables": {
+   "tInputs": {
+    "PER YEAR": [
+     "YEAR 1",
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4",
+     "YEAR 5"
+    ],
+    "Outside customers won": [
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   "tProj": {
+    "MEASURE": [
+     "YEAR 1",
+     "YEAR 2",
+     "YEAR 3",
+     "YEAR 4",
+     "YEAR 5",
+     "5-YR TOTAL"
+    ],
+    "Outside customers won": [
+     "5",
+     "5",
+     "5",
+     "5",
+     "5",
+     "25"
+    ],
+    "Project income": [
+     "$50,000",
+     "$50,000",
+     "$50,000",
+     "$50,000",
+     "$50,000",
+     "$250,000"
+    ],
+    "Development cost (50%)": [
+     "$25,000",
+     "$25,000",
+     "$25,000",
+     "$25,000",
+     "$25,000",
+     "$125,000"
+    ],
+    "Net revenue": [
+     "$25,000",
+     "$25,000",
+     "$25,000",
+     "$25,000",
+     "$25,000",
+     "$125,000"
+    ],
+    "Net as % of project income": [
+     "50%",
+     "50%",
+     "50%",
+     "50%",
+     "50%",
+     "50%"
+    ]
+   }
+  },
+  "inputs": {
+   "in-c-0": "5",
+   "in-c-1": "5",
+   "in-c-2": "5",
+   "in-c-3": "5",
+   "in-c-4": "5",
+   "in-value": "10000",
+   "in-devPct": "50"
+  },
+  "text": {
+   "#notes": "How it works. While selling the seven core projects, the sales team also wins outside projects. The proposal assumes 5 outside customers a year at $10,000 each, or $50,000 a year. Development costs 50% of that, so $25,000 a year is net revenue.\n\nChange the customers for any year, the average project value or the development cost, and every figure updates.",
+   ".notes": "How it works. While selling the seven core projects, the sales team also wins outside projects. The proposal assumes 5 outside customers a year at $10,000 each, or $50,000 a year. Development costs 50% of that, so $25,000 a year is net revenue.\n\nChange the customers for any year, the average project value or the development cost, and every figure updates.",
+   "chart": [
+    "$0",
+    "$20K",
+    "$40K",
+    "$60K",
+    "$50K",
+    "Year 1",
+    "$50K",
+    "Year 2",
+    "$50K",
+    "Year 3",
+    "$50K",
+    "Year 4",
+    "$50K",
+    "Year 5"
+   ]
+  }
+ },
+ "demo": {
+  "saas_price100": {
+   "kpi": {
+    "Five-year revenue": {
+     "v": "$9,665,338",
+     "s": "3,800 new subscriptions"
+    },
+    "Five-year profit before tax": {
+     "v": "$6,936,778",
+     "s": "71.8% of revenue"
+    },
+    "First profitable year": {
+     "v": "Year 1",
+     "s": "Year 1 result $68,100"
+    },
+    "Peak cumulative shortfall": {
+     "v": "$0",
+     "s": "Annual view; plan funding monthly"
+    }
+   },
+   "tables": {
+    "tGrowth": {
+     "ACROSS ALL PLATFORMS": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "New paid subscriptions": [
+      "300",
+      "500",
+      "750",
+      "1,000",
+      "1,250"
+     ],
+     "Average new per platform": [
+      "60",
+      "100",
+      "150",
+      "200",
+      "250"
+     ],
+     "Subscriptions cancelled": [
+      "0",
+      "30",
+      "77",
+      "144",
+      "230"
+     ],
+     "Active subscriptions at year-end": [
+      "300",
+      "770",
+      "1,443",
+      "2,299",
+      "3,319"
+     ],
+     "Average active during year": [
+      "150",
+      "535",
+      "1,107",
+      "1,871",
+      "2,809"
+     ],
+     "Sales and marketing per new subscription": [
+      "$560",
+      "$366",
+      "$360",
+      "$297",
+      "$259"
+     ]
+    },
+    "tRevenue": {
+     "REVENUE": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Subscription revenue": [
+      "$180,000\n54.5%",
+      "$642,000\n72.0%",
+      "$1,327,800\n78.0%",
+      "$2,245,020\n81.8%",
+      "$3,370,518\n84.4%"
+     ],
+     "Setup fees": [
+      "$150,000\n45.5%",
+      "$250,000\n28.0%",
+      "$375,000\n22.0%",
+      "$500,000\n18.2%",
+      "$625,000\n15.6%"
+     ],
+     "Total revenue": [
+      "$330,000",
+      "$892,000",
+      "$1,702,800",
+      "$2,745,020",
+      "$3,995,518"
+     ],
+     "Annual revenue growth": [
+      "—",
+      "170.3%",
+      "90.9%",
+      "61.2%",
+      "45.6%"
+     ]
+    },
+    "tExpenses": {
+     "EXPENSE": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "In-person sales staff": [
+      "$120,000\n2 staff · 36.4%",
+      "$120,000\n2 staff · 13.5%",
+      "$180,000\n3 staff · 10.6%",
+      "$180,000\n3 staff · 6.6%",
+      "$180,000\n3 staff · 4.5%"
+     ],
+     "Digital marketing": [
+      "$36,000\n10.9%",
+      "$48,000\n5.4%",
+      "$72,000\n4.2%",
+      "$96,000\n3.5%",
+      "$120,000\n3.0%"
+     ],
+     "Sales travel, events and materials": [
+      "$12,000\n3.6%",
+      "$15,000\n1.7%",
+      "$18,000\n1.1%",
+      "$21,000\n0.8%",
+      "$24,000\n0.6%"
+     ],
+     "Total sales and marketing": [
+      "$168,000\n50.9%",
+      "$183,000\n20.5%",
+      "$270,000\n15.9%",
+      "$297,000\n10.8%",
+      "$324,000\n8.1%"
+     ],
+     "Development and maintenance (33.3% of setup fees)": [
+      "$50,000\n15.2%",
+      "$83,333\n9.3%",
+      "$125,000\n7.3%",
+      "$166,667\n6.1%",
+      "$208,333\n5.2%"
+     ],
+     "Hosting, usage and customer support¹": [
+      "$9,000\n2.7%",
+      "$32,100\n3.6%",
+      "$66,390\n3.9%",
+      "$112,251\n4.1%",
+      "$168,526\n4.2%"
+     ],
+     "Administration, accounting, insurance, tools": [
+      "$25,000\n7.6%",
+      "$30,000\n3.4%",
+      "$35,000\n2.1%",
+      "$40,000\n1.5%",
+      "$45,000\n1.1%"
+     ],
+     "Payment processing (3% of revenue)": [
+      "$9,900\n3.0%",
+      "$26,760\n3.0%",
+      "$51,084\n3.0%",
+      "$82,351\n3.0%",
+      "$119,866\n3.0%"
+     ],
+     "Initial build and launch": [
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     "Total expenses": [
+      "$261,900\n79.4%",
+      "$355,193\n39.8%",
+      "$547,474\n32.2%",
+      "$698,268\n25.4%",
+      "$865,725\n21.7%"
+     ]
+    },
+    "tProfit": {
+     "RESULT": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Total revenue": [
+      "$330,000",
+      "$892,000",
+      "$1,702,800",
+      "$2,745,020",
+      "$3,995,518"
+     ],
+     "Annual revenue growth": [
+      "—",
+      "170.3%",
+      "90.9%",
+      "61.2%",
+      "45.6%"
+     ],
+     "Total expenses": [
+      "$261,900",
+      "$355,193",
+      "$547,474",
+      "$698,268",
+      "$865,725"
+     ],
+     "Expenses as % of revenue": [
+      "79.4%",
+      "39.8%",
+      "32.2%",
+      "25.4%",
+      "21.7%"
+     ],
+     "Profit / (loss) before tax": [
+      "$68,100",
+      "$536,807",
+      "$1,155,326",
+      "$2,046,752",
+      "$3,129,793"
+     ],
+     "Profit margin": [
+      "20.6%",
+      "60.2%",
+      "67.8%",
+      "74.6%",
+      "78.3%"
+     ],
+     "Cumulative profit / (loss)": [
+      "$68,100",
+      "$604,907",
+      "$1,760,233",
+      "$3,806,984",
+      "$6,936,778"
+     ]
+    },
+    "tSM": {
+     "MEASURE": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Sales employees": [
+      "2",
+      "2",
+      "3",
+      "3",
+      "3"
+     ],
+     "Total sales and marketing": [
+      "$168,000",
+      "$183,000",
+      "$270,000",
+      "$297,000",
+      "$324,000"
+     ],
+     "As % of revenue": [
+      "50.9%",
+      "20.5%",
+      "15.9%",
+      "10.8%",
+      "8.1%"
+     ],
+     "Per new subscription": [
+      "$560",
+      "$366",
+      "$360",
+      "$297",
+      "$259"
+     ]
+    },
+    "tTotals": {
+     "FIVE-YEAR TOTAL": [
+      "AMOUNT",
+      "% OF REVENUE"
+     ],
+     "Revenue": [
+      "$9,665,338",
+      "100.0%"
+     ],
+     "Subscription revenue": [
+      "$7,765,338",
+      "80.3%"
+     ],
+     "Setup fees": [
+      "$1,900,000",
+      "19.7%"
+     ],
+     "Total expenses": [
+      "$2,728,560",
+      "28.2%"
+     ],
+     "Sales and marketing, included": [
+      "$1,242,000",
+      "12.9%"
+     ],
+     "Hosting and support, included": [
+      "$388,267",
+      "4.0%"
+     ],
+     "Profit before tax": [
+      "$6,936,778",
+      "71.8%"
+     ]
+    }
+   },
+   "inputs": {
+    "in-price": "100",
+    "in-setup": "500",
+    "in-platforms": "5",
+    "in-churn": "10",
+    "in-newSubs-0": "300",
+    "in-newSubs-1": "500",
+    "in-newSubs-2": "750",
+    "in-newSubs-3": "1000",
+    "in-newSubs-4": "1250",
+    "in-staffCost": "60000",
+    "in-staff-0": "2",
+    "in-staff-1": "2",
+    "in-staff-2": "3",
+    "in-staff-3": "3",
+    "in-staff-4": "3",
+    "in-digital-0": "36000",
+    "in-digital-1": "48000",
+    "in-digital-2": "72000",
+    "in-digital-3": "96000",
+    "in-digital-4": "120000",
+    "in-travel-0": "12000",
+    "in-travel-1": "15000",
+    "in-travel-2": "18000",
+    "in-travel-3": "21000",
+    "in-travel-4": "24000",
+    "in-host": "5",
+    "in-proc": "3",
+    "in-build": "0",
+    "in-devPct": "33.33",
+    "in-admin-0": "25000",
+    "in-admin-1": "30000",
+    "in-admin-2": "35000",
+    "in-admin-3": "40000",
+    "in-admin-4": "45000",
+    "pctToggle": true
+   },
+   "text": {
+    "#notes": "Revenue model. $100 per month ($1,200 per year) plus a $500 setup fee, so a new subscription's first full 12 months are worth $1,700. The 5 platforms share one sales, marketing and technical team.\n\n¹ Hosting assumes $5 per active subscription per month, 5% of subscription revenue. AI-heavy platforms may cost more. Development and maintenance is set at 33.3% of setup-fee revenue each year.\n\nMain assumption to validate: acquisition efficiency. Sales and marketing per new subscription moves from $560 in Year 1 to $259 in Year 5, which requires referrals, a repeatable sales process and effective digital campaigns.\n\nExcluded unless covered by the budgets above: founder compensation, sales commissions, financing costs and taxes. Startup funding needs require a monthly cash-flow forecast, because expenses can occur before customer payments arrive. Conservative and Growth scenarios are illustrative variations (new subscriptions ×0.7 with 15% cancellations, and ×1.25 with 8% cancellations).",
+    ".notes": "Revenue model. $100 per month ($1,200 per year) plus a $500 setup fee, so a new subscription's first full 12 months are worth $1,700. The 5 platforms share one sales, marketing and technical team.\n\n¹ Hosting assumes $5 per active subscription per month, 5% of subscription revenue. AI-heavy platforms may cost more. Development and maintenance is set at 33.3% of setup-fee revenue each year.\n\nMain assumption to validate: acquisition efficiency. Sales and marketing per new subscription moves from $560 in Year 1 to $259 in Year 5, which requires referrals, a repeatable sales process and effective digital campaigns.\n\nExcluded unless covered by the budgets above: founder compensation, sales commissions, financing costs and taxes. Startup funding needs require a monthly cash-flow forecast, because expenses can occur before customer payments arrive. Conservative and Growth scenarios are illustrative variations (new subscriptions ×0.7 with 15% cancellations, and ×1.25 with 8% cancellations).",
+    "chart": [
+     "$0",
+     "$1.00M",
+     "$2.00M",
+     "$3.00M",
+     "$4.00M",
+     "20.6%",
+     "60.2%",
+     "67.8%",
+     "74.6%",
+     "78.3%",
+     "Year 1",
+     "Year 2",
+     "Year 3",
+     "Year 4",
+     "Year 5"
+    ]
+   }
+  },
+  "saas_conservative": {
+   "kpi": {
+    "Five-year revenue": {
+     "v": "$5,224,980",
+     "s": "2,660 new subscriptions"
+    },
+    "Five-year profit before tax": {
+     "v": "$2,948,232",
+     "s": "56.4% of revenue"
+    },
+    "First profitable year": {
+     "v": "Year 2",
+     "s": "Year 1 result ($40,785)"
+    },
+    "Peak cumulative shortfall": {
+     "v": "($40,785)",
+     "s": "Annual view; plan funding monthly"
+    }
+   },
+   "tables": {
+    "tGrowth": {
+     "ACROSS ALL PLATFORMS": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "New paid subscriptions": [
+      "210",
+      "350",
+      "525",
+      "700",
+      "875"
+     ],
+     "Average new per platform": [
+      "42",
+      "70",
+      "105",
+      "140",
+      "175"
+     ],
+     "Subscriptions cancelled": [
+      "0",
+      "32",
+      "79",
+      "146",
+      "229"
+     ],
+     "Active subscriptions at year-end": [
+      "210",
+      "529",
+      "974",
+      "1,528",
+      "2,174"
+     ],
+     "Average active during year": [
+      "105",
+      "369",
+      "751",
+      "1,251",
+      "1,851"
+     ],
+     "Sales and marketing per new subscription": [
+      "$800",
+      "$523",
+      "$514",
+      "$424",
+      "$370"
+     ]
+    },
+    "tRevenue": {
+     "REVENUE": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Subscription revenue": [
+      "$94,500\n47.4%",
+      "$332,325\n65.5%",
+      "$676,226\n72.0%",
+      "$1,126,042\n76.3%",
+      "$1,665,886\n79.2%"
+     ],
+     "Setup fees": [
+      "$105,000\n52.6%",
+      "$175,000\n34.5%",
+      "$262,500\n28.0%",
+      "$350,000\n23.7%",
+      "$437,500\n20.8%"
+     ],
+     "Total revenue": [
+      "$199,500",
+      "$507,325",
+      "$938,726",
+      "$1,476,042",
+      "$2,103,386"
+     ],
+     "Annual revenue growth": [
+      "—",
+      "154.3%",
+      "85.0%",
+      "57.2%",
+      "42.5%"
+     ]
+    },
+    "tExpenses": {
+     "EXPENSE": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "In-person sales staff": [
+      "$120,000\n2 staff · 60.2%",
+      "$120,000\n2 staff · 23.7%",
+      "$180,000\n3 staff · 19.2%",
+      "$180,000\n3 staff · 12.2%",
+      "$180,000\n3 staff · 8.6%"
+     ],
+     "Digital marketing": [
+      "$36,000\n18.0%",
+      "$48,000\n9.5%",
+      "$72,000\n7.7%",
+      "$96,000\n6.5%",
+      "$120,000\n5.7%"
+     ],
+     "Sales travel, events and materials": [
+      "$12,000\n6.0%",
+      "$15,000\n3.0%",
+      "$18,000\n1.9%",
+      "$21,000\n1.4%",
+      "$24,000\n1.1%"
+     ],
+     "Total sales and marketing": [
+      "$168,000\n84.2%",
+      "$183,000\n36.1%",
+      "$270,000\n28.8%",
+      "$297,000\n20.1%",
+      "$324,000\n15.4%"
+     ],
+     "Development and maintenance (33.3% of setup fees)": [
+      "$35,000\n17.5%",
+      "$58,333\n11.5%",
+      "$87,500\n9.3%",
+      "$116,667\n7.9%",
+      "$145,833\n6.9%"
+     ],
+     "Hosting, usage and customer support¹": [
+      "$6,300\n3.2%",
+      "$22,155\n4.4%",
+      "$45,082\n4.8%",
+      "$75,069\n5.1%",
+      "$111,059\n5.3%"
+     ],
+     "Administration, accounting, insurance, tools": [
+      "$25,000\n12.5%",
+      "$30,000\n5.9%",
+      "$35,000\n3.7%",
+      "$40,000\n2.7%",
+      "$45,000\n2.1%"
+     ],
+     "Payment processing (3% of revenue)": [
+      "$5,985\n3.0%",
+      "$15,220\n3.0%",
+      "$28,162\n3.0%",
+      "$44,281\n3.0%",
+      "$63,102\n3.0%"
+     ],
+     "Initial build and launch": [
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     "Total expenses": [
+      "$240,285\n120.4%",
+      "$308,708\n60.9%",
+      "$465,744\n49.6%",
+      "$573,017\n38.8%",
+      "$688,994\n32.8%"
+     ]
+    },
+    "tProfit": {
+     "RESULT": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Total revenue": [
+      "$199,500",
+      "$507,325",
+      "$938,726",
+      "$1,476,042",
+      "$2,103,386"
+     ],
+     "Annual revenue growth": [
+      "—",
+      "154.3%",
+      "85.0%",
+      "57.2%",
+      "42.5%"
+     ],
+     "Total expenses": [
+      "$240,285",
+      "$308,708",
+      "$465,744",
+      "$573,017",
+      "$688,994"
+     ],
+     "Expenses as % of revenue": [
+      "120.4%",
+      "60.9%",
+      "49.6%",
+      "38.8%",
+      "32.8%"
+     ],
+     "Profit / (loss) before tax": [
+      "($40,785)",
+      "$198,617",
+      "$472,983",
+      "$903,025",
+      "$1,414,392"
+     ],
+     "Profit margin": [
+      "−20.4%",
+      "39.1%",
+      "50.4%",
+      "61.2%",
+      "67.2%"
+     ],
+     "Cumulative profit / (loss)": [
+      "($40,785)",
+      "$157,832",
+      "$630,815",
+      "$1,533,840",
+      "$2,948,232"
+     ]
+    },
+    "tSM": {
+     "MEASURE": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Sales employees": [
+      "2",
+      "2",
+      "3",
+      "3",
+      "3"
+     ],
+     "Total sales and marketing": [
+      "$168,000",
+      "$183,000",
+      "$270,000",
+      "$297,000",
+      "$324,000"
+     ],
+     "As % of revenue": [
+      "84.2%",
+      "36.1%",
+      "28.8%",
+      "20.1%",
+      "15.4%"
+     ],
+     "Per new subscription": [
+      "$800",
+      "$523",
+      "$514",
+      "$424",
+      "$370"
+     ]
+    },
+    "tTotals": {
+     "FIVE-YEAR TOTAL": [
+      "AMOUNT",
+      "% OF REVENUE"
+     ],
+     "Revenue": [
+      "$5,224,980",
+      "100.0%"
+     ],
+     "Subscription revenue": [
+      "$3,894,980",
+      "74.5%"
+     ],
+     "Setup fees": [
+      "$1,330,000",
+      "25.5%"
+     ],
+     "Total expenses": [
+      "$2,276,748",
+      "43.6%"
+     ],
+     "Sales and marketing, included": [
+      "$1,242,000",
+      "23.8%"
+     ],
+     "Hosting and support, included": [
+      "$259,665",
+      "5.0%"
+     ],
+     "Profit before tax": [
+      "$2,948,232",
+      "56.4%"
+     ]
+    }
+   },
+   "inputs": {
+    "in-price": "75",
+    "in-setup": "500",
+    "in-platforms": "5",
+    "in-churn": "15",
+    "in-newSubs-0": "210",
+    "in-newSubs-1": "350",
+    "in-newSubs-2": "525",
+    "in-newSubs-3": "700",
+    "in-newSubs-4": "875",
+    "in-staffCost": "60000",
+    "in-staff-0": "2",
+    "in-staff-1": "2",
+    "in-staff-2": "3",
+    "in-staff-3": "3",
+    "in-staff-4": "3",
+    "in-digital-0": "36000",
+    "in-digital-1": "48000",
+    "in-digital-2": "72000",
+    "in-digital-3": "96000",
+    "in-digital-4": "120000",
+    "in-travel-0": "12000",
+    "in-travel-1": "15000",
+    "in-travel-2": "18000",
+    "in-travel-3": "21000",
+    "in-travel-4": "24000",
+    "in-host": "5",
+    "in-proc": "3",
+    "in-build": "0",
+    "in-devPct": "33.33",
+    "in-admin-0": "25000",
+    "in-admin-1": "30000",
+    "in-admin-2": "35000",
+    "in-admin-3": "40000",
+    "in-admin-4": "45000",
+    "pctToggle": true
+   },
+   "text": {
+    "#notes": "Revenue model. $75 per month ($900 per year) plus a $500 setup fee, so a new subscription's first full 12 months are worth $1,400. The 5 platforms share one sales, marketing and technical team.\n\n¹ Hosting assumes $5 per active subscription per month, 7% of subscription revenue. AI-heavy platforms may cost more. Development and maintenance is set at 33.3% of setup-fee revenue each year.\n\nMain assumption to validate: acquisition efficiency. Sales and marketing per new subscription moves from $800 in Year 1 to $370 in Year 5, which requires referrals, a repeatable sales process and effective digital campaigns.\n\nExcluded unless covered by the budgets above: founder compensation, sales commissions, financing costs and taxes. Startup funding needs require a monthly cash-flow forecast, because expenses can occur before customer payments arrive. Conservative and Growth scenarios are illustrative variations (new subscriptions ×0.7 with 15% cancellations, and ×1.25 with 8% cancellations).",
+    ".notes": "Revenue model. $75 per month ($900 per year) plus a $500 setup fee, so a new subscription's first full 12 months are worth $1,400. The 5 platforms share one sales, marketing and technical team.\n\n¹ Hosting assumes $5 per active subscription per month, 7% of subscription revenue. AI-heavy platforms may cost more. Development and maintenance is set at 33.3% of setup-fee revenue each year.\n\nMain assumption to validate: acquisition efficiency. Sales and marketing per new subscription moves from $800 in Year 1 to $370 in Year 5, which requires referrals, a repeatable sales process and effective digital campaigns.\n\nExcluded unless covered by the budgets above: founder compensation, sales commissions, financing costs and taxes. Startup funding needs require a monthly cash-flow forecast, because expenses can occur before customer payments arrive. Conservative and Growth scenarios are illustrative variations (new subscriptions ×0.7 with 15% cancellations, and ×1.25 with 8% cancellations).",
+    "chart": [
+     "−$500K",
+     "$0",
+     "$500K",
+     "$1.00M",
+     "$1.50M",
+     "$2.00M",
+     "$2.50M",
+     "−20.4%",
+     "39.1%",
+     "50.4%",
+     "61.2%",
+     "67.2%",
+     "Year 1",
+     "Year 2",
+     "Year 3",
+     "Year 4",
+     "Year 5"
+    ]
+   }
+  },
+  "saas_growth": {
+   "kpi": {
+    "Five-year revenue": {
+     "v": "$9,791,944",
+     "s": "4,751 new subscriptions"
+    },
+    "Five-year profit before tax": {
+     "v": "$6,794,923",
+     "s": "69.4% of revenue"
+    },
+    "First profitable year": {
+     "v": "Year 1",
+     "s": "Year 1 result $78,813"
+    },
+    "Peak cumulative shortfall": {
+     "v": "$0",
+     "s": "Annual view; plan funding monthly"
+    }
+   },
+   "tables": {
+    "tGrowth": {
+     "ACROSS ALL PLATFORMS": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "New paid subscriptions": [
+      "375",
+      "625",
+      "938",
+      "1,250",
+      "1,563"
+     ],
+     "Average new per platform": [
+      "75",
+      "125",
+      "188",
+      "250",
+      "313"
+     ],
+     "Subscriptions cancelled": [
+      "0",
+      "30",
+      "78",
+      "146",
+      "235"
+     ],
+     "Active subscriptions at year-end": [
+      "375",
+      "970",
+      "1,830",
+      "2,934",
+      "4,262"
+     ],
+     "Average active during year": [
+      "188",
+      "673",
+      "1,400",
+      "2,382",
+      "3,598"
+     ],
+     "Sales and marketing per new subscription": [
+      "$448",
+      "$293",
+      "$288",
+      "$238",
+      "$207"
+     ]
+    },
+    "tRevenue": {
+     "REVENUE": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Subscription revenue": [
+      "$168,750\n47.4%",
+      "$605,250\n65.9%",
+      "$1,260,180\n72.9%",
+      "$2,143,966\n77.4%",
+      "$3,238,298\n80.6%"
+     ],
+     "Setup fees": [
+      "$187,500\n52.6%",
+      "$312,500\n34.1%",
+      "$469,000\n27.1%",
+      "$625,000\n22.6%",
+      "$781,500\n19.4%"
+     ],
+     "Total revenue": [
+      "$356,250",
+      "$917,750",
+      "$1,729,180",
+      "$2,768,966",
+      "$4,019,798"
+     ],
+     "Annual revenue growth": [
+      "—",
+      "157.6%",
+      "88.4%",
+      "60.1%",
+      "45.2%"
+     ]
+    },
+    "tExpenses": {
+     "EXPENSE": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "In-person sales staff": [
+      "$120,000\n2 staff · 33.7%",
+      "$120,000\n2 staff · 13.1%",
+      "$180,000\n3 staff · 10.4%",
+      "$180,000\n3 staff · 6.5%",
+      "$180,000\n3 staff · 4.5%"
+     ],
+     "Digital marketing": [
+      "$36,000\n10.1%",
+      "$48,000\n5.2%",
+      "$72,000\n4.2%",
+      "$96,000\n3.5%",
+      "$120,000\n3.0%"
+     ],
+     "Sales travel, events and materials": [
+      "$12,000\n3.4%",
+      "$15,000\n1.6%",
+      "$18,000\n1.0%",
+      "$21,000\n0.8%",
+      "$24,000\n0.6%"
+     ],
+     "Total sales and marketing": [
+      "$168,000\n47.2%",
+      "$183,000\n19.9%",
+      "$270,000\n15.6%",
+      "$297,000\n10.7%",
+      "$324,000\n8.1%"
+     ],
+     "Development and maintenance (33.3% of setup fees)": [
+      "$62,500\n17.5%",
+      "$104,167\n11.4%",
+      "$156,333\n9.0%",
+      "$208,333\n7.5%",
+      "$260,500\n6.5%"
+     ],
+     "Hosting, usage and customer support¹": [
+      "$11,250\n3.2%",
+      "$40,350\n4.4%",
+      "$84,012\n4.9%",
+      "$142,931\n5.2%",
+      "$215,887\n5.4%"
+     ],
+     "Administration, accounting, insurance, tools": [
+      "$25,000\n7.0%",
+      "$30,000\n3.3%",
+      "$35,000\n2.0%",
+      "$40,000\n1.4%",
+      "$45,000\n1.1%"
+     ],
+     "Payment processing (3% of revenue)": [
+      "$10,688\n3.0%",
+      "$27,533\n3.0%",
+      "$51,875\n3.0%",
+      "$83,069\n3.0%",
+      "$120,594\n3.0%"
+     ],
+     "Initial build and launch": [
+      "—",
+      "—",
+      "—",
+      "—",
+      "—"
+     ],
+     "Total expenses": [
+      "$277,438\n77.9%",
+      "$385,049\n42.0%",
+      "$597,221\n34.5%",
+      "$771,333\n27.9%",
+      "$965,981\n24.0%"
+     ]
+    },
+    "tProfit": {
+     "RESULT": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Total revenue": [
+      "$356,250",
+      "$917,750",
+      "$1,729,180",
+      "$2,768,966",
+      "$4,019,798"
+     ],
+     "Annual revenue growth": [
+      "—",
+      "157.6%",
+      "88.4%",
+      "60.1%",
+      "45.2%"
+     ],
+     "Total expenses": [
+      "$277,438",
+      "$385,049",
+      "$597,221",
+      "$771,333",
+      "$965,981"
+     ],
+     "Expenses as % of revenue": [
+      "77.9%",
+      "42.0%",
+      "34.5%",
+      "27.9%",
+      "24.0%"
+     ],
+     "Profit / (loss) before tax": [
+      "$78,813",
+      "$532,701",
+      "$1,131,959",
+      "$1,997,632",
+      "$3,053,818"
+     ],
+     "Profit margin": [
+      "22.1%",
+      "58.0%",
+      "65.5%",
+      "72.1%",
+      "76.0%"
+     ],
+     "Cumulative profit / (loss)": [
+      "$78,813",
+      "$611,513",
+      "$1,743,473",
+      "$3,741,105",
+      "$6,794,923"
+     ]
+    },
+    "tSM": {
+     "MEASURE": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Sales employees": [
+      "2",
+      "2",
+      "3",
+      "3",
+      "3"
+     ],
+     "Total sales and marketing": [
+      "$168,000",
+      "$183,000",
+      "$270,000",
+      "$297,000",
+      "$324,000"
+     ],
+     "As % of revenue": [
+      "47.2%",
+      "19.9%",
+      "15.6%",
+      "10.7%",
+      "8.1%"
+     ],
+     "Per new subscription": [
+      "$448",
+      "$293",
+      "$288",
+      "$238",
+      "$207"
+     ]
+    },
+    "tTotals": {
+     "FIVE-YEAR TOTAL": [
+      "AMOUNT",
+      "% OF REVENUE"
+     ],
+     "Revenue": [
+      "$9,791,944",
+      "100.0%"
+     ],
+     "Subscription revenue": [
+      "$7,416,444",
+      "75.7%"
+     ],
+     "Setup fees": [
+      "$2,375,500",
+      "24.3%"
+     ],
+     "Total expenses": [
+      "$2,997,021",
+      "30.6%"
+     ],
+     "Sales and marketing, included": [
+      "$1,242,000",
+      "12.7%"
+     ],
+     "Hosting and support, included": [
+      "$494,430",
+      "5.0%"
+     ],
+     "Profit before tax": [
+      "$6,794,923",
+      "69.4%"
+     ]
+    }
+   },
+   "inputs": {
+    "in-price": "75",
+    "in-setup": "500",
+    "in-platforms": "5",
+    "in-churn": "8",
+    "in-newSubs-0": "375",
+    "in-newSubs-1": "625",
+    "in-newSubs-2": "938",
+    "in-newSubs-3": "1250",
+    "in-newSubs-4": "1563",
+    "in-staffCost": "60000",
+    "in-staff-0": "2",
+    "in-staff-1": "2",
+    "in-staff-2": "3",
+    "in-staff-3": "3",
+    "in-staff-4": "3",
+    "in-digital-0": "36000",
+    "in-digital-1": "48000",
+    "in-digital-2": "72000",
+    "in-digital-3": "96000",
+    "in-digital-4": "120000",
+    "in-travel-0": "12000",
+    "in-travel-1": "15000",
+    "in-travel-2": "18000",
+    "in-travel-3": "21000",
+    "in-travel-4": "24000",
+    "in-host": "5",
+    "in-proc": "3",
+    "in-build": "0",
+    "in-devPct": "33.33",
+    "in-admin-0": "25000",
+    "in-admin-1": "30000",
+    "in-admin-2": "35000",
+    "in-admin-3": "40000",
+    "in-admin-4": "45000",
+    "pctToggle": true
+   },
+   "text": {
+    "#notes": "Revenue model. $75 per month ($900 per year) plus a $500 setup fee, so a new subscription's first full 12 months are worth $1,400. The 5 platforms share one sales, marketing and technical team.\n\n¹ Hosting assumes $5 per active subscription per month, 7% of subscription revenue. AI-heavy platforms may cost more. Development and maintenance is set at 33.3% of setup-fee revenue each year.\n\nMain assumption to validate: acquisition efficiency. Sales and marketing per new subscription moves from $448 in Year 1 to $207 in Year 5, which requires referrals, a repeatable sales process and effective digital campaigns.\n\nExcluded unless covered by the budgets above: founder compensation, sales commissions, financing costs and taxes. Startup funding needs require a monthly cash-flow forecast, because expenses can occur before customer payments arrive. Conservative and Growth scenarios are illustrative variations (new subscriptions ×0.7 with 15% cancellations, and ×1.25 with 8% cancellations).",
+    ".notes": "Revenue model. $75 per month ($900 per year) plus a $500 setup fee, so a new subscription's first full 12 months are worth $1,400. The 5 platforms share one sales, marketing and technical team.\n\n¹ Hosting assumes $5 per active subscription per month, 7% of subscription revenue. AI-heavy platforms may cost more. Development and maintenance is set at 33.3% of setup-fee revenue each year.\n\nMain assumption to validate: acquisition efficiency. Sales and marketing per new subscription moves from $448 in Year 1 to $207 in Year 5, which requires referrals, a repeatable sales process and effective digital campaigns.\n\nExcluded unless covered by the budgets above: founder compensation, sales commissions, financing costs and taxes. Startup funding needs require a monthly cash-flow forecast, because expenses can occur before customer payments arrive. Conservative and Growth scenarios are illustrative variations (new subscriptions ×0.7 with 15% cancellations, and ×1.25 with 8% cancellations).",
+    "chart": [
+     "$0",
+     "$1.00M",
+     "$2.00M",
+     "$3.00M",
+     "$4.00M",
+     "$5.00M",
+     "22.1%",
+     "58.0%",
+     "65.5%",
+     "72.1%",
+     "76.0%",
+     "Year 1",
+     "Year 2",
+     "Year 3",
+     "Year 4",
+     "Year 5"
+    ]
+   }
+  },
+  "gm_y5cust10000": {
+   "kpi": {
+    "Five-year check revenue": {
+     "v": "$28,899,000",
+     "s": "44,460,000 checks"
+    },
+    "Gross profit after check cost": {
+     "v": "$28,009,800",
+     "s": "96.9% of revenue"
+    },
+    "Digital marketing, five years": {
+     "v": "$360,000",
+     "s": "1.2% of revenue"
+    },
+    "Remaining before other costs": {
+     "v": "$27,649,800",
+     "s": "95.7% of revenue"
+    }
+   },
+   "tables": {
+    "tInputs": {
+     "ASSUMPTION": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Average active business customers": [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "Average checks per customer / month": [
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "Digital marketing budget / month": [
+      "$",
+      "$",
+      "$",
+      "$",
+      "$"
+     ],
+     "Other operating expenses / year (optional)": [
+      "$",
+      "$",
+      "$",
+      "$",
+      "$"
+     ]
+    },
+    "tProj": {
+     "FINANCIAL MEASURE": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Average active customers": [
+      "100",
+      "700",
+      "7,000",
+      "12,000",
+      "10,000"
+     ],
+     "Checks per customer / month": [
+      "100",
+      "100",
+      "125",
+      "125",
+      "125"
+     ],
+     "Digital checks sold": [
+      "120,000",
+      "840,000",
+      "10,500,000",
+      "18,000,000",
+      "15,000,000"
+     ],
+     "Average checks / month": [
+      "10,000",
+      "70,000",
+      "875,000",
+      "1,500,000",
+      "1,250,000"
+     ],
+     "Revenue at $0.65 / check": [
+      "$78,000",
+      "$546,000",
+      "$6,825,000",
+      "$11,700,000",
+      "$9,750,000"
+     ],
+     "Annual revenue growth": [
+      "—",
+      "600%",
+      "1150%",
+      "71%",
+      "−17%"
+     ],
+     "Average monthly revenue": [
+      "$6,500",
+      "$45,500",
+      "$568,750",
+      "$975,000",
+      "$812,500"
+     ],
+     "Direct cost at $0.02 / check": [
+      "$2,400",
+      "$16,800",
+      "$210,000",
+      "$360,000",
+      "$300,000"
+     ],
+     "Gross profit": [
+      "$75,600",
+      "$529,200",
+      "$6,615,000",
+      "$11,340,000",
+      "$9,450,000"
+     ],
+     "Gross margin": [
+      "96.9%",
+      "96.9%",
+      "96.9%",
+      "96.9%",
+      "96.9%"
+     ],
+     "Digital marketing expense": [
+      "$24,000",
+      "$36,000",
+      "$60,000",
+      "$90,000",
+      "$150,000"
+     ],
+     "Marketing as % of revenue": [
+      "30.8%",
+      "6.6%",
+      "0.9%",
+      "0.8%",
+      "1.5%"
+     ],
+     "Remaining after direct cost and marketing": [
+      "$51,600",
+      "$493,200",
+      "$6,555,000",
+      "$11,250,000",
+      "$9,300,000"
+     ],
+     "Remaining as % of revenue": [
+      "66.2%",
+      "90.3%",
+      "96.0%",
+      "96.2%",
+      "95.4%"
+     ],
+     "Marketing per added customer": [
+      "$240",
+      "$60",
+      "$10",
+      "$18",
+      "—"
+     ],
+     "Customers needed to cover marketing": [
+      "32",
+      "48",
+      "64",
+      "96",
+      "159"
+     ]
+    },
+    "tPlan": {
+     "YEAR": [
+      "MONTHLY BUDGET",
+      "ANNUAL BUDGET",
+      "MAIN OBJECTIVE",
+      "SALES AND MARKETING FOCUS"
+     ],
+     "Year 1": [
+      "$2,000",
+      "$24,000",
+      "Validate demand and secure initial customers",
+      "Test targeted search ads, build landing pages, publish demonstrations, and measure paying-customer acquisition. Founder-led demos and outreach to small businesses, accountants and bookkeepers."
+     ],
+     "Year 2": [
+      "$3,000",
+      "$36,000",
+      "Build a repeatable sales process",
+      "Expand successful campaigns, retarget visitors, introduce customer referrals, and reach accountants and bookkeepers."
+     ],
+     "Year 3": [
+      "$5,000",
+      "$60,000",
+      "Increase customer volume and usage",
+      "Grow SEO, educational content and referral campaigns. Target businesses with recurring vendor payments; develop multi-business accounts."
+     ],
+     "Year 4": [
+      "$7,500",
+      "$90,000",
+      "Expand distribution",
+      "Target higher-volume businesses, develop partner-led campaigns, reseller relationships and software integrations."
+     ],
+     "Year 5": [
+      "$12,500",
+      "$150,000",
+      "Scale retention and partnerships",
+      "Scale channels with proven returns, automate onboarding, improve retention, and offer volume plans with minimum commitments."
+     ]
+    },
+    "tTotals": {
+     "MEASURE": [
+      "FIVE-YEAR TOTAL",
+      "% OF REVENUE"
+     ],
+     "Revenue": [
+      "$28,899,000",
+      "100.0%"
+     ],
+     "Direct check costs": [
+      "$889,200",
+      "3.1%"
+     ],
+     "Gross profit": [
+      "$28,009,800",
+      "96.9%"
+     ],
+     "Digital marketing": [
+      "$360,000",
+      "1.2%"
+     ],
+     "Remaining before other operating expenses and taxes": [
+      "$27,649,800",
+      "95.7%"
+     ]
+    },
+    "tCustomer": {
+     "50": [
+      "$32.50",
+      "$390",
+      "$378"
+     ],
+     "100": [
+      "$65.00",
+      "$780",
+      "$756"
+     ],
+     "250": [
+      "$162.50",
+      "$1,950",
+      "$1,890"
+     ],
+     "500": [
+      "$325.00",
+      "$3,900",
+      "$3,780"
+     ],
+     "CHECKS / MONTH": [
+      "MONTHLY REVENUE",
+      "ANNUAL REVENUE",
+      "ANNUAL GROSS PROFIT"
+     ],
+     "1,000": [
+      "$650.00",
+      "$7,800",
+      "$7,560"
+     ]
+    }
+   },
+   "inputs": {
+    "price": "0.65",
+    "cost": "0.02",
+    "in-cust-0": "100",
+    "in-cust-1": "700",
+    "in-cust-2": "7000",
+    "in-cust-3": "12000",
+    "in-cust-4": "10000",
+    "in-cpm-0": "100",
+    "in-cpm-1": "100",
+    "in-cpm-2": "125",
+    "in-cpm-3": "125",
+    "in-cpm-4": "125",
+    "in-mkt-0": "2000",
+    "in-mkt-1": "3000",
+    "in-mkt-2": "5000",
+    "in-mkt-3": "7500",
+    "in-mkt-4": "12500",
+    "in-other-0": "0",
+    "in-other-1": "0",
+    "in-other-2": "0",
+    "in-other-3": "0",
+    "in-other-4": "0"
+   },
+   "text": {
+    "#micr": "PRICE $0.65 : COST $0.02 : KEEP $0.63",
+    "#notes": "Pricing. Customers pay $0.65 per digital check with no monthly subscription or setup fee. Each check costs $0.02 to produce, leaving $0.63 (96.9% gross margin) before marketing and other costs.\n\nNot net profit. The remaining amount must also cover any staff, software maintenance, hosting, customer support, payment processing, administration and taxes not already included in the per-check cost.\n\nCustomers required. Year 1 needs about 100 average active customers printing 100 checks a month; Year 5 needs about 10,000 printing 125. Revenue grows at 234% a year on average over the period. Increase marketing only when campaigns bring in customers whose check usage supports the cost.",
+    ".notes": "Pricing. Customers pay $0.65 per digital check with no monthly subscription or setup fee. Each check costs $0.02 to produce, leaving $0.63 (96.9% gross margin) before marketing and other costs.\n\nNot net profit. The remaining amount must also cover any staff, software maintenance, hosting, customer support, payment processing, administration and taxes not already included in the per-check cost.\n\nCustomers required. Year 1 needs about 100 average active customers printing 100 checks a month; Year 5 needs about 10,000 printing 125. Revenue grows at 234% a year on average over the period. Increase marketing only when campaigns bring in customers whose check usage supports the cost.",
+    ".check .unit": "CUSTOMER PRICE\n$\nOUR COST\n$\nGROSS PROFIT / CHECK\n$0.63\nGROSS MARGIN\n96.9%",
+    "chart": [
+     "$0",
+     "$2.5M",
+     "$5.0M",
+     "$7.5M",
+     "$10.0M",
+     "$12.5M",
+     "$78K",
+     "66.2%",
+     "Year 1",
+     "$546K",
+     "90.3%",
+     "Year 2",
+     "$6.8M",
+     "96.0%",
+     "Year 3",
+     "$11.7M",
+     "96.2%",
+     "Year 4",
+     "$9.8M",
+     "95.4%",
+     "Year 5"
+    ]
+   }
+  },
+  "zsi_fee05": {
+   "kpi": {
+    "Five-year ZSI PAY fee revenue": {
+     "v": "$3,600,000",
+     "s": "before operating expenses"
+    },
+    "Online payments processed": {
+     "v": "$720.0M",
+     "s": "$720,000,000 over five years"
+    },
+    "Merchants at end of Year 5": {
+     "v": "900",
+     "s": "300 restaurants · 600 e-commerce"
+    },
+    "Monthly revenue at full capacity": {
+     "v": "$120,000",
+     "s": "$1,440,000 a year once all are active"
+    }
+   },
+   "tables": {
+    "tProj": {
+     "REVENUE DRIVER": [
+      "YEAR 1",
+      "YEAR 2",
+      "YEAR 3",
+      "YEAR 4",
+      "YEAR 5"
+     ],
+     "Restaurants at year-end": [
+      "60",
+      "120",
+      "180",
+      "240",
+      "300"
+     ],
+     "E-commerce businesses at year-end": [
+      "120",
+      "240",
+      "360",
+      "480",
+      "600"
+     ],
+     "Average active restaurants during year": [
+      "30",
+      "90",
+      "150",
+      "210",
+      "270"
+     ],
+     "Average active e-commerce during year": [
+      "60",
+      "180",
+      "300",
+      "420",
+      "540"
+     ],
+     "Restaurant online payment volume": [
+      "$7,200,000",
+      "$21,600,000",
+      "$36,000,000",
+      "$50,400,000",
+      "$64,800,000"
+     ],
+     "E-commerce online payment volume": [
+      "$21,600,000",
+      "$64,800,000",
+      "$108,000,000",
+      "$151,200,000",
+      "$194,400,000"
+     ],
+     "Total payment volume": [
+      "$28,800,000",
+      "$86,400,000",
+      "$144,000,000",
+      "$201,600,000",
+      "$259,200,000"
+     ],
+     "Restaurant fee revenue at 0.5%": [
+      "$36,000",
+      "$108,000",
+      "$180,000",
+      "$252,000",
+      "$324,000"
+     ],
+     "E-commerce fee revenue at 0.5%": [
+      "$108,000",
+      "$324,000",
+      "$540,000",
+      "$756,000",
+      "$972,000"
+     ],
+     "Total ZSI PAY revenue": [
+      "$144,000",
+      "$432,000",
+      "$720,000",
+      "$1,008,000",
+      "$1,296,000"
+     ],
+     "Annual revenue growth": [
+      "—",
+      "200%",
+      "66.7%",
+      "40%",
+      "28.6%"
+     ],
+     "Average monthly revenue": [
+      "$12,000",
+      "$36,000",
+      "$60,000",
+      "$84,000",
+      "$108,000"
+     ],
+     "Restaurant share of revenue": [
+      "25%",
+      "25%",
+      "25%",
+      "25%",
+      "25%"
+     ],
+     "E-commerce share of revenue": [
+      "75%",
+      "75%",
+      "75%",
+      "75%",
+      "75%"
+     ]
+    },
+    "tTotals": {
+     "MEASURE": [
+      "AMOUNT"
+     ],
+     "Total online payments processed over five years": [
+      "$720,000,000"
+     ],
+     "Restaurant payments": [
+      "$180,000,000"
+     ],
+     "E-commerce payments": [
+      "$540,000,000"
+     ],
+     "Total ZSI PAY fee revenue over five years": [
+      "$3,600,000"
+     ],
+     "From restaurants": [
+      "$900,000 · 25%"
+     ],
+     "From e-commerce": [
+      "$2,700,000 · 75%"
+     ],
+     "Monthly revenue once all 900 merchants are active": [
+      "$120,000"
+     ],
+     "Annual revenue with all 900 active for a full year": [
+      "$1,440,000"
+     ]
+    },
+    "tMerchant": {
+     "ONLINE SALES / MONTH": [
+      "FEE / MONTH",
+      "FEE / YEAR"
+     ],
+     "$5,000": [
+      "$25.00",
+      "$300"
+     ],
+     "$10,000": [
+      "$50.00",
+      "$600"
+     ],
+     "$20,000 restaurant avg": [
+      "$100.00",
+      "$1,200"
+     ],
+     "$30,000 e-commerce avg": [
+      "$150.00",
+      "$1,800"
+     ],
+     "$50,000": [
+      "$250.00",
+      "$3,000"
+     ],
+     "$100,000": [
+      "$500.00",
+      "$6,000"
+     ]
+    }
+   },
+   "inputs": {
+    "rate": "0.5",
+    "in-restSales": "20000",
+    "in-restNew-0": "60",
+    "in-restNew-1": "60",
+    "in-restNew-2": "60",
+    "in-restNew-3": "60",
+    "in-restNew-4": "60",
+    "in-ecomSales": "30000",
+    "in-ecomNew-0": "120",
+    "in-ecomNew-1": "120",
+    "in-ecomNew-2": "120",
+    "in-ecomNew-3": "120",
+    "in-ecomNew-4": "120",
+    "churn": "0",
+    "passCost": "0"
+   },
+   "text": {
+    "#der-rest": "ZSI PAY revenue per business: $100.00 / month · $1,200 / year",
+    "#der-ecom": "ZSI PAY revenue per business: $150.00 / month · $1,800 / year",
+    ".fee-per": "$5.00\nfor every $1,000 processed",
+    "#feeLine": "ZSI PAY keeps the full fee; processor and card-network charges are paid separately.",
+    "#notes": "How revenue is earned. ZSI PAY charges 0.5% of online sales processed, which is $5.00 for every $1,000. Only online sales processed through ZSI PAY count.\n\nAssumptions. Restaurants process $20,000 and e-commerce businesses $30,000 in online sales a month, constant over time. Merchants join evenly through each year, and none leave.\n\nGross fee revenue. These figures are before operating expenses. They assume ZSI PAY keeps the full fee, with processor and card-network charges paid separately. If those charges come out of the fee, enter them in the optional setting to see retained revenue.",
+    ".notes": "How revenue is earned. ZSI PAY charges 0.5% of online sales processed, which is $5.00 for every $1,000. Only online sales processed through ZSI PAY count.\n\nAssumptions. Restaurants process $20,000 and e-commerce businesses $30,000 in online sales a month, constant over time. Merchants join evenly through each year, and none leave.\n\nGross fee revenue. These figures are before operating expenses. They assume ZSI PAY keeps the full fee, with processor and card-network charges paid separately. If those charges come out of the fee, enter them in the optional setting to see retained revenue.",
+    "chart": [
+     "$0",
+     "$500K",
+     "$1.00M",
+     "$1.50M",
+     "$144K",
+     "start",
+     "Year 1",
+     "$432K",
+     "+200%",
+     "Year 2",
+     "$720K",
+     "+66.7%",
+     "Year 3",
+     "$1.01M",
+     "+40%",
+     "Year 4",
+     "$1.30M",
+     "+28.6%",
+     "Year 5"
+    ]
+   }
+  }
+ }
+}
