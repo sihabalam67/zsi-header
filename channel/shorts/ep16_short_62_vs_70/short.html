@@ -1,0 +1,120 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "Social Security at 62 vs 70" (Dec 5, 2026; parent ep16_social_security). Paper look of the long video, 1080x1920.
+     Devices: Two Doors (62 red / 70 green), Coin Columns (checks by 75 and 90), Crossing Lines (break-even flag).
+     Every number is read from timeline.json (written by voice.py from data/ep16_numbers.json). -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+@font-face{font-family:B;src:url(file:///home/user/zsi-header/studio/assets/fonts/BebasNeue-400.ttf)}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF6EC"/><stop offset="1" stop-color="#ECE4D2"/></linearGradient>
+ <radialGradient id="coin" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFF4B8"/><stop offset=".4" stop-color="#FFD54A"/><stop offset="1" stop-color="#D98C0C"/></radialGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="6" dy="8" stdDeviation="0" flood-color="#2a241c" flood-opacity=".22"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null, NU=null;
+const INK='#222430', RED='#D43E38', BLUE='#2264D2', GREEN='#109260', GOLD='#CC8000', SOFT='#76726A';
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const spring=(t,a,w=14)=>{const u=t-a;if(u<=0)return 0;return 1-(1+w*u)*Math.exp(-w*u);};
+const money=v=>'$'+Math.round(v).toLocaleString('en-US');
+function big(x,y,txt,size,col,k,fam='B'){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y+30*(1-k))})" opacity="${f(k)}"><text text-anchor="middle" font-size="${size}" fill="${col}" font-family="${fam}" style="font-family:${fam};font-weight:400">${txt}</text></g>`; }
+function pill(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60, s=.85+.15*k;
+  return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" opacity="${f(k)}" filter="url(#sh)"><rect x="${f(-w/2)}" y="${f(-size*.85)}" width="${f(w)}" height="${f(size*1.45)}" rx="${f(size*.7)}" fill="${bg}"/><text text-anchor="middle" y="${f(size*.14)}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.2) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?'#FFD21F':'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(980/(n*.66)));
+  return `<text x="540" y="1450" text-anchor="middle" font-size="${fs}" stroke="${INK}" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+// a door: x,y = bottom centre; open 0..1; amount under it
+function door(x,y,w,h,col,dark,age,amount,k,open=0,coins=0){ if(k<=0) return ''; y+=40*(1-k); let g=`<g opacity="${f(k)}" filter="url(#sh)">`;
+  g+=`<rect x="${f(x-w/2-16)}" y="${f(y-h-16)}" width="${f(w+32)}" height="${f(h+16)}" rx="12" fill="${dark}"/>`;
+  g+=`<rect x="${f(x-w/2)}" y="${f(y-h)}" width="${f(w)}" height="${f(h)}" rx="8" fill="#FFF4C2"/>`;
+  for(let i=0;i<coins;i++) g+=`<ellipse cx="${f(x-w*.22+(i%3)*w*.22)}" cy="${f(y-34-Math.floor(i/3)*44)}" rx="${f(w*.12)}" ry="${f(w*.05)}" fill="url(#coin)" stroke="#8a5a08" stroke-width="3"/>`;
+  const pw=w*(1-.78*open);
+  g+=`<rect x="${f(x-w/2)}" y="${f(y-h)}" width="${f(pw)}" height="${f(h)}" rx="8" fill="${col}" stroke="${dark}" stroke-width="6"/>`;
+  if(pw>60){ g+=`<rect x="${f(x-w/2+pw*.15)}" y="${f(y-h+30)}" width="${f(pw*.7)}" height="${f(h*.36)}" rx="8" fill="none" stroke="#ffffff66" stroke-width="5"/><rect x="${f(x-w/2+pw*.15)}" y="${f(y-h*.52)}" width="${f(pw*.7)}" height="${f(h*.4)}" rx="8" fill="none" stroke="#ffffff66" stroke-width="5"/>`; }
+  g+=`<circle cx="${f(x-w/2+pw*.84)}" cy="${f(y-h*.48)}" r="12" fill="#FFD21F"/>`;
+  g+=`<rect x="${f(x-70)}" y="${f(y-h-100)}" width="140" height="74" rx="14" fill="#FFFDF6" stroke="${col}" stroke-width="6"/><text x="${f(x)}" y="${f(y-h-40)}" text-anchor="middle" font-size="68" fill="${col}" font-family="B" style="font-family:B;font-weight:400">${age}</text>`;
+  if(amount) g+=`<text x="${f(x)}" y="${f(y+90)}" text-anchor="middle" font-size="96" fill="${INK}" font-family="B" style="font-family:B;font-weight:400">${amount}</text><text x="${f(x)}" y="${f(y+130)}" text-anchor="middle" font-size="30" fill="${SOFT}">A MONTH</text>`;
+  return g+'</g>'; }
+function column(x,base,h,col,k,label){ if(k<=0) return ''; let g=''; const hh=h*eout(k), n=Math.max(1,Math.floor(hh/18));
+  for(let i=0;i<n;i++) g+=`<ellipse cx="${f(x)}" cy="${f(base-i*18)}" rx="90" ry="22" fill="${col}" stroke="#2a241c" stroke-width="3"/>`;
+  g+=`<ellipse cx="${f(x)}" cy="${f(base-n*18)}" rx="90" ry="22" fill="url(#coin)" stroke="#2a241c" stroke-width="3"/>`;
+  if(label) g+=big(x,base-n*18-50,label,84,INK,clamp(k*1.5));
+  return `<g filter="url(#sh)">${g}</g>`; }
+function frame(t){
+  const L=TL.lines.map(l=>l.start), E_=TL.lines.map(l=>l.start+l.dur), b62=NU.b62, b67=NU.b67, b70=NU.b70;
+  let g=`<rect width="1080" height="1920" fill="url(#paper)"/>`;
+  const cur=L.filter(s=>t>=s-.05).length-1;
+  if(cur<=0 || cur>=9){ // HOOK and LOOP: two doors, +$1,080
+    const loop=cur>=9;
+    g+=door(300,1060,250,430,RED,'#7a1a16','62',money(b62),1,0,0);
+    g+=door(780,1060,250,430,GREEN,'#0b5a37','70',money(b70),1,.75+.05*Math.sin(t*3),9);
+    g+=pill(540,300,loop?'62 OR 70?':'+$1,080 A MONTH',loop?86:78,'#fff',loop?INK:GREEN,loop?clamp(spring(t,L[9])):1);
+    g+=`<text x="540" y="430" text-anchor="middle" font-size="44" fill="${SOFT}">same person · same work history</text>`;
+  } else if(cur===1){ // the base check at 67
+    const k=spring(t,L[1]);
+    g+=door(540,1060,300,480,BLUE,'#0f2f7a','67',money(lerp(0,b67,eout(seg(t,L[1]+.2,L[1]+1.2)))),k);
+    g+=pill(540,300,'FULL CHECK AT 67',70,'#fff',BLUE,k);
+    g+=pill(540,420,'MADE-UP EXAMPLE',44,'#fff',SOFT,clamp(spring(t,L[1]+1.5)));
+  } else if(cur===2){ // -30% at 62
+    const k=seg(t,L[2]+.6,L[2]+1.6);
+    g+=door(540,1060,300,480,RED,'#7a1a16','62',money(lerp(b67,b62,eout(k))),1);
+    g+=pill(540,300,'CLAIM AT 62',70,'#fff',RED,1);
+    g+=big(870,560,'-30%',170,RED,clamp(spring(t,L[2]+.4)));
+    g+=pill(540,420,'FOR LIFE',52,'#fff',INK,clamp(spring(t,E_[2]-1.2)));
+  } else if(cur===3){ // +8% a year to 70
+    const k=seg(t,L[3]+.8,L[3]+2.2);
+    g+=door(540,1060,300,480,GREEN,'#0b5a37','70',money(lerp(b67,b70,eout(k))),1,.6*eout(k),9);
+    g+=pill(540,300,'WAIT UNTIL 70',70,'#fff',GREEN,1);
+    for(let i=0;i<3;i++) g+=pill(880,540+i*110,'+8%',56,'#fff',GREEN,clamp(spring(t,L[3]+.8+.45*i)));
+  } else if(cur<=6){ // coin columns: count the checks, by 75, by 90
+    const age=cur===6?90:75, tab=age===90?NU.t90:NU.t75;
+    g+=pill(540,300,cur===4?'COUNT THE CHECKS':'BY AGE '+age,cur===4?72:84,'#fff',INK,1);
+    const t0=cur===4?L[4]+.6:L[cur]+.2, k=seg(t,t0,t0+1.2), vmax=NU.t90['70'];
+    const v62=cur===4?0:tab['62'], v70=cur===4?0:tab['70'];
+    const h62=cur===4?120:560*v62/vmax, h70=cur===4?70:560*v70/vmax;
+    g+=column(320,1150,h62,'#E9A39F',k,'');
+    g+=column(760,1150,h70,'#8FD3B1',k,'');
+    if(cur!==4){ g+=big(320,1150-h62*eout(k)-60,money(v62*eout(k)),76,RED,clamp(k*1.5)); g+=big(760,1150-h70*eout(k)-60,money(v70*eout(k)),76,GREEN,clamp(k*1.5)); }
+    g+=`<text x="320" y="1250" text-anchor="middle" font-size="48" fill="${RED}">CLAIM 62</text><text x="760" y="1250" text-anchor="middle" font-size="48" fill="${GREEN}">CLAIM 70</text>`;
+    if(cur===5) g+=pill(540,440,'62 AHEAD +'+money(NU.t75['62']-NU.t75['70']),56,'#fff',RED,clamp(spring(t,L[5]+1.6)));
+    if(cur===6) g+=pill(540,440,'70 AHEAD +'+money(NU.t90['70']-NU.t90['62']),56,'#fff',GREEN,clamp(spring(t,L[6]+1.6)));
+  } else if(cur===7){ // crossing lines: cumulative checks, ages 62..90
+    const x0=140,x1=960,y0=560,y1=1160, X=a=>x0+(x1-x0)*(a-62)/28, Y=v=>y1-(y1-y0)*v/NU.t90['70'];
+    const k=eout(seg(t,L[7]+.1,E_[7]-.3)), aEnd=62+28*k;
+    g+=pill(540,300,'TOTAL CHECKS, AGE 62 TO 90',54,'#fff',INK,1);
+    g+=`<line x1="${x0}" y1="${y1}" x2="${x1}" y2="${y1}" stroke="${INK}" stroke-width="5"/>`;
+    for(const a of [62,70,80,90]) g+=`<text x="${f(X(a))}" y="${y1+60}" text-anchor="middle" font-size="44" fill="${SOFT}">${a}</text>`;
+    const path=(s,b)=>{let p=[];for(let a=62;a<=aEnd+1e-6;a+=.25){p.push(`${f(X(a))} ${f(Y(b*Math.max(0,(a-s)*12)))}`);}return p.length>1?'M'+p.join(' L'):'';};
+    g+=`<path d="${path(62,b62)}" stroke="${RED}" stroke-width="14" fill="none" stroke-linecap="round"/>`;
+    g+=`<path d="${path(70,b70)}" stroke="${GREEN}" stroke-width="14" fill="none" stroke-linecap="round"/>`;
+    if(aEnd>=NU.be){ const kx=clamp(spring(t,L[7]+(E_[7]-L[7])*.6)), cx=X(NU.be), cy=Y(b62*(NU.be-62)*12);
+      g+=`<circle cx="${f(cx)}" cy="${f(cy)}" r="${f(22*kx)}" fill="#FFD21F" stroke="${INK}" stroke-width="5"/>`;
+      g+=pill(cx-60,cy-110,'EVEN AT ~80 + 4 MO',46,'#fff',INK,kx); }
+  } else if(cur===8){ // hourglass
+    const k=clamp(spring(t,L[8]+.1,10)), sway=Math.sin(t*2)*6;
+    g+=pill(540,300,'HOW LONG WILL YOU COLLECT?',54,'#fff',INK,1);
+    g+=`<g transform="translate(540 820) rotate(${f(sway)}) scale(${f(k)})" filter="url(#sh)"><path d="M-170 -300 H170 L20 0 L170 300 H-170 L-20 0 Z" fill="#FFF4C2" stroke="${INK}" stroke-width="12" stroke-linejoin="round"/>`+
+       `<path d="M${f(-110+60*seg(t,L[8],E_[8]))} -240 H${f(110-60*seg(t,L[8],E_[8]))} L0 -20 Z" fill="${GOLD}"/><path d="M-120 280 H120 L0 ${f(280-200*seg(t,L[8],E_[8]))} Z" fill="${GOLD}"/></g>`;
+    g+=big(540,1250,'NOBODY KNOWS',110,RED,clamp(spring(t,E_[8]-1.6)));
+  }
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:180,y:1700,r:110,t,mood:cur===2?'worried':(cur===6?'shocked':'happy'),mouth:TL.mouth[fr],blink:(t%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=captions(t);
+  g+=`<text x="540" y="1862" text-anchor="middle" font-size="24" fill="${SOFT}">SSA rules: 20 CFR 404.410, 404.313 · made-up $2,000 example</text>`;
+  g+=`<text x="540" y="1896" text-anchor="middle" font-size="24" fill="${SOFT}">no COLA, interest or taxes · education only, not advice</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;NU=tl.nums;NU.t75=tl.nums.t75;NU.t90=tl.nums.t90;}; window.frame=frame;
+</script></body></html>
