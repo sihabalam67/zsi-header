@@ -48,6 +48,9 @@ def voice_id():
     """Cache key prefix: changes whenever the voice or its settings change."""
     if VOICE_ENGINE == 'kokoro':
         return VOICE
+    if VOICE_ENGINE == 'elevenlabs':  # hash only, never the raw voice id
+        vid = hashlib.md5(os.environ.get('ELEVENLABS_VOICE_ID', '').encode()).hexdigest()[:8]
+        return f"elevenlabs-{vid}-{os.environ.get('ELEVENLABS_MODEL', 'eleven_multilingual_v2')}"
     return f'chatterbox-{CB_EXAG}-{CB_CFG}-{CB_TEMPO}'
 KENNEY = os.path.join(STUDIO, 'assets', 'audio', 'kenney')
 KENNEY_SFX = {'pop': 'drop_002', 'ding': 'confirmation_002', 'down': 'minimize_005', 'tick': 'tick_002'}
@@ -661,10 +664,18 @@ def tts_chatterbox(text, seed=0, _retry=True, exag=None, ref=None, cfg=None):
     return (a / peak * 0.9 if peak > 0 else a).astype(np.float32)
 
 
+_EL_CHARS = 0
+
+
 def tts_elevenlabs(text, seed=0, exag=None):
     """The owner's cloned voice via the ElevenLabs API. Key: ELEVENLABS_API_KEY, or a network secret on
     api.elevenlabs.io (the proxy fills in the xi-api-key header). Voice: ELEVENLABS_VOICE_ID. Returns mono float32 at SR."""
     import json as _j, urllib.request as _u
+    global _EL_CHARS
+    _EL_CHARS += len(text)
+    cap = int(os.environ.get('ELEVENLABS_CHAR_BUDGET', '0') or 0)
+    if cap and _EL_CHARS > cap:
+        sys.exit(f'ElevenLabs character budget {cap} reached in this run; stopping before spending more')
     vid = os.environ['ELEVENLABS_VOICE_ID']
     body = {'text': text, 'model_id': os.environ.get('ELEVENLABS_MODEL', 'eleven_multilingual_v2'), 'seed': seed,
             'voice_settings': {'stability': 0.35 if exag else 0.5, 'similarity_boost': 0.85,
