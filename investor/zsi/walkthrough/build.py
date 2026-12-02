@@ -166,7 +166,7 @@ def plan():
                 c['captions'].append({'s': round(v0 + chunk[0]['s'], 3), 'e': round(v0 + chunk[-1]['e'], 3),
                                       'text': ' '.join(w['w'] for w in chunk)})
             lt = v0 + dur + GAP + ln['post']
-        c['dur'] = round(lt + CH_GAP, 3)
+        c['dur'] = round(np.ceil((lt + CH_GAP) * FPS) / FPS, 4)  # whole frames, so video and audio never drift
         c['events'].sort(key=lambda e: e['t'])
         # captions: hold each until the next one starts (if close), never past it
         caps = c['captions']

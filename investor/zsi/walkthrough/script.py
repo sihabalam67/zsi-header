@@ -161,10 +161,10 @@ CHAPTERS = {
 # state each chapter starts from (its first frame); chapters render independently
 SETUP = {
     1: dict(tab='overview', cursor=(1500, 760)),
-    2: dict(tab='overview', cursor=(1500, 760)),
-    3: dict(tab='overview', cursor=(1240, 300)),
-    4: dict(tab='overview', scroll=('top', 1700), cursor=(1000, 600)),
-    5: dict(tab='saas', cursor=(700, 300)),
+    2: dict(tab='overview', cursor=(1060, 480)),
+    3: dict(tab='overview', cursor=(1300, 340)),
+    4: dict(tab='overview', scroll={'top': 99999}, cursor=(1000, 600)),
+    5: dict(tab='saas', cursor=(980, 300)),
     6: dict(tab='goldenmark', cursor=(1440, 380)),
     7: dict(tab='zsipay', cursor=(1440, 380)),
     8: dict(tab='misc', cursor=(1300, 220)),
@@ -205,20 +205,21 @@ misc_dev = pct_in(find(ov_notes, r'minus the [\d.]+% development cost'))
 
 LINES = [
     # ---------------------------------------------------------------- 1 cold open
-    L(1, "This is the ZSI.Ai Proposal Calculator, live in a web browser, exactly as an investor sees it.",
-      [hover('top', '#tab-overview', at=0.6, dur=1.4)], pre=0.6),
+    L(2, "This is the ZSI.Ai Proposal Calculator, live in a web browser, exactly as an investor sees it.",
+      [hl(None), zm(None, dur=1.4), hover('top', '#tab-overview', at=0.6, dur=1.4)], pre=0.8),
     L(1, f"Across four revenue streams and five years, it projects {M(c5y)} in combined revenue.",
-      [zm('top', '#kpis', at=0.0, maxs=1.45), hl('top', ov_kpi(0), at='w:projects'), hover('top', ov_kpi(0) + ' .v', at='w:projects')]),
+      [zm('top', '#kpis', at=-0.3, maxs=1.45, dur=2.2), hl('top', ov_kpi(0), at='w:projects'), hover('top', ov_kpi(0) + ' .v', at='w:projects')],
+      pre=0.5),
     L(1, f"In Year 5 alone, {M(y5)}, about {M(per_month)} a month.",
       [hl('top', ov_kpi(1)), hover('top', ov_kpi(1) + ' .v')]),
     L(1, f"And a combined bottom line of {M(bot)}, as a best case.",
-      [hl('top', ov_kpi(2)), hover('top', ov_kpi(2) + ' .v')]),
-    L(1, "Let me walk you through every part of it, and show you exactly where each number comes from.",
-      [hl(None, at='p:0.4'), zm(None, at='p:0.4')], post=0.6),
+      [hl('top', ov_kpi(2)), hover('top', ov_kpi(2) + ' .v')], post=0.8),
+    L(2, "Let me walk you through every part of it, and show you exactly where each number comes from.",
+      []),
 
     # ---------------------------------------------------------------- 2 how it works
     L(2, "First, how to find your way around. Across the top are five tabs.",
-      [hover('top', '.brand', dur=1.2), hl('top', 'nav.tabs', at='w:Across'), hover('top', '#tab-overview', at='w:Across')], pre=0.8),
+      [hover('top', '.brand', dur=1.2), hl('top', 'nav.tabs', at='w:Across'), zm('top', 'nav.tabs', at='w:Across', maxs=1.8, pad=60), hover('top', '#tab-overview', at='w:Across')], pre=0.8),
     L(2, "Overview brings everything together. The other four are the revenue streams: SaaS Platforms, GoldenMark Money, ZSI PAY, and Miscellaneous.",
       [hl('top', '#tab-overview'), hl('top', '#tab-saas', at='w:SaaS'), hover('top', '#tab-saas', at='w:SaaS', dur=0.5),
        hl('top', '#tab-goldenmark', at='w:GoldenMark'), hover('top', '#tab-goldenmark', at='w:GoldenMark', dur=0.5),
@@ -226,7 +227,7 @@ LINES = [
        hl('top', '#tab-misc', at='w:Miscellaneous.'), hover('top', '#tab-misc', at='w:Miscellaneous.', dur=0.5)]),
     L(2, "Each of those tabs is a full calculator. Change an assumption, and every number that depends on it updates instantly. "
          "Changes stay in your own browser only, and a Reset to proposal button brings the defaults back.",
-      [hl(None), hover('top', '#kpis .kpi>>3', dur=1.2)]),
+      [hl(None), zm(None, dur=1.2), hover('top', '#kpis .kpi>>3', dur=1.2)]),
     L(2, "Before any numbers, the page explains four words in plain English.",
       [zm('top', '.explain', maxs=1.5), hl('top', '.explain h2')]),
     L(2, "Revenue: all the money customers pay us.", [hl('top', '.defs > div>>0'), hover('top', '.defs > div>>0')]),
@@ -300,16 +301,16 @@ LINES = [
       [hl(S, 'main > header h1'), hover(S, 'main > header h1')]),
         L(4, f"On the left are the inputs; everything else is calculated from them. Pricing: {X('$' + IN(S, 'in-price'))} a month per subscription, plus a one-time setup fee of {X('$' + IN(S, 'in-setup'))}. "
          f"So a new subscription's first full year is worth {X(s_first_year)}.",
-      [hl(S, 'aside.panel'), hover(S, '.panel-head h2'), zm(S, 'aside.panel', at='w:Pricing:', maxs=1.35, pad=30), hl(S, '#grp-0', at='w:Pricing:'), hover(S, '#in-price', at='w:Pricing:'), hover(S, '#in-setup', at='w:setup')]),
+      [hl(S, 'aside.panel'), hover(S, '.panel-head h2'), zm(S, '#grp-0', at='w:Pricing:', maxs=1.8, pad=40), hl(S, '#grp-0', at='w:Pricing:'), hover(S, '#in-price', at='w:Pricing:'), hover(S, '#in-setup', at='w:setup')]),
     L(4, f"Customer growth: {P(IN(S, 'in-churn') + '%')} of subscriptions are cancelled each year, and new paid subscriptions rise from "
          f"{X(IN(S, 'in-newSubs-0'))} in Year 1 to {X(IN(S, 'in-newSubs-4'))} in Year 5.",
-      [hl(S, '#grp-1'), hover(S, '#in-churn'), hover(S, '#in-newSubs-0', at='w:rise'), hover(S, '#in-newSubs-4', at='w:Year#2', dur=1.2)]),
+      [zm(S, '#grp-1', maxs=1.8, pad=40), hl(S, '#grp-1'), hover(S, '#in-churn'), hover(S, '#in-newSubs-0', at='w:rise'), hover(S, '#in-newSubs-4', at='w:Year#2', dur=1.2)]),
     L(4, f"Two more groups fold open. Sales and marketing: each salesperson costs {X('$' + IN(S, 'in-staffCost'))} a year, "
          f"plus a digital marketing budget and travel.",
-      [hl(None), click(S, '#grp-2 > summary', at=0.0), hl(S, '#grp-2', at=1.4), hover(S, '#in-staffCost', at='w:salesperson')]),
+      [hl(None), click(S, '#grp-2 > summary', at=0.0), hl(S, '#grp-2', at=1.4), zm(S, '#grp-2', at=1.0, maxs=1.6, pad=40), hover(S, '#in-staffCost', at='w:salesperson')]),
     L(4, f"Operations: hosting and support at {X('$' + IN(S, 'in-host'))} per subscription per month, card processing at "
          f"{P(IN(S, 'in-proc') + '%')} of revenue, development, and administration.",
-      [click(S, '#grp-2 > summary', at=0.0), click(S, '#grp-3 > summary', at=1.0), hl(S, '#grp-3', at=2.2),
+      [click(S, '#grp-2 > summary', at=0.0), click(S, '#grp-3 > summary', at=1.0), hl(S, '#grp-3', at=2.2), zm(S, '#grp-3', at=1.8, maxs=1.6, pad=40),
        hover(S, '#in-host', at='w:hosting'), hover(S, '#in-proc', at='w:card')]),
     L(4, f"Now the results. Five-year revenue: {M(KV(S, 'Five-year revenue'))}, from {X(find(KS(S, 'Five-year revenue'), r'[\d,]+'))} new subscriptions.",
       [click(S, '#grp-3 > summary', at=0.0), zm(None, at=0.3), zm(S, '#kpis', at=1.2, maxs=1.4), hl(S, '#kpis .kpi>>0', at=1.2),
@@ -343,7 +344,7 @@ LINES = [
        hl(S, '#notes p@@Excluded', at='w:Founder'), hover(S, '#notes p@@Excluded', at='w:Founder')], post=0.4),
     # demo 1: price
     L(4, f"Let's test it live. I'll raise the monthly price from {X('$' + IN(S, 'in-price'))} to {X('$100')}.",
-      [hl(None), zm(None, dur=1.0), scr(S, None, y=0, at=0.0, dur=1.6), zm(S, 'aside.panel', at=1.8, maxs=1.3, pad=30),
+      [hl(None), zm(None, dur=1.0), scr(S, None, y=0, at=0.0, dur=1.6), zm(S, '#grp-0', at=1.8, maxs=1.8, pad=40),
        hl(S, '#in-price', at=1.8), typ(S, '#in-price', '100', at='w:to')], post=1.6),
     L(4, f"Watch the top cards. Five-year revenue jumps to {M(DK('saas_price100', 'Five-year revenue'))}, and profit before tax to "
          f"{M(DK('saas_price100', 'Five-year profit before tax'))}. Most costs don't depend on price, so nearly all the extra revenue becomes profit.",
@@ -375,7 +376,7 @@ LINES = [
        hl(G, '.check .cell>>2', '.check .cell>>3', at='w:keep'), hover(G, '.check .cell>>2', at='w:keep')]),
     L(5, f"Below is the growth plan. Average active business customers grow from {X(g_cust[0])} in Year 1 to {X(g_cust[1])} in Year 2, then "
          f"{X(g_cust[2])}, {X(g_cust[3])}, and {X(g_cust[4])} in Year 5.",
-      [hl(None), zm(None, dur=1.0), zm(G, '#tInputs', at=0.8, maxs=1.25), hl(G, '#tInputs tr@@Average active', at=0.8),
+      [hl(None), zm(None, dur=1.0), zm(G, '#tInputs', at=0.8, maxs=1.5, pad=30), hl(G, '#tInputs tr@@Average active', at=0.8),
        hover(G, '#in-cust-0', at='w:from'), hover(G, '#in-cust-1', at='w:Year#2', dur=0.6),
        hover(G, '#in-cust-2', at='w:then', dur=0.5), hover(G, '#in-cust-3', at='p:0.8', dur=0.5), hover(G, '#in-cust-4', at='p:0.88', dur=0.5)]),
     L(5, f"Each customer sends {X(g_cpm[0])} checks a month at first, and {X(g_cpm[2])} from Year 3. Digital marketing grows from "
@@ -408,7 +409,7 @@ LINES = [
        hover(G, '#notes p@@Customers required', at='w:biggest')], post=0.4),
     # demo 2: Year 5 customers
     L(5, f"Let's see how much that matters. I'll change Year 5 customers from {X(g_cust[4])} to {X('10000')}.",
-      [hl(None), zm(None, dur=1.0), scr(G, None, y=0, at=0.0, dur=1.6), zm(G, '#tInputs', at=1.8, maxs=1.25), hl(G, '#in-cust-4', at=1.8),
+      [hl(None), zm(None, dur=1.0), scr(G, None, y=0, at=0.0, dur=1.6), zm(G, '#tInputs', at=1.8, maxs=1.5, pad=30), hl(G, '#in-cust-4', at=1.8),
        typ(G, '#in-cust-4', '10000', at='w:to')], post=1.6),
     L(5, f"Five-year check revenue drops from {M(KV(G, 'Five-year check revenue'))} to {M(DK('gm_y5cust10000', 'Five-year check revenue'))}. "
          f"This one input moves the whole proposal, so it's the number to watch most closely.",

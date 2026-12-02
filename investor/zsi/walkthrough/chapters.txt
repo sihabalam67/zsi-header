@@ -1,8 +1,8 @@
 0:00 Cold open
-0:43 How the calculator works
-1:57 The Overview, card by card
-5:31 SaaS Platforms
-10:08 GoldenMark Money
-13:03 ZSI PAY
-15:23 Miscellaneous
-16:04 The big picture, risks and next steps
+0:26 How the calculator works
+1:58 The Overview, card by card
+5:32 SaaS Platforms
+10:09 GoldenMark Money
+13:04 ZSI PAY
+15:24 Miscellaneous
+16:05 The big picture, risks and next steps
