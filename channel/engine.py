@@ -694,6 +694,31 @@ def tts_elevenlabs(text, seed=0, exag=None):
     return a if SR == 44100 else None
 
 
+def voice_post(a):
+    """The cloned ElevenLabs voice reads slowly (~110 wpm with pauses): cap silent gaps at EL_MAXPAUSE seconds and speed
+    up by EL_TEMPO (ffmpeg atempo keeps the pitch). Applied after the cache, so the raw API audio stays reusable."""
+    if VOICE_ENGINE != 'elevenlabs':
+        return a
+    import tempfile
+    maxp, tempo = float(os.environ.get('EL_MAXPAUSE', '0.25')), float(os.environ.get('EL_TEMPO', '1.2'))
+    hop = SR // 100
+    loud = np.array([np.abs(a[i:i + hop]).max() for i in range(0, len(a), hop)]) > 0.02
+    keep, run = [], 0
+    for k, on in enumerate(loud):
+        run = 0 if on else run + 1
+        if on or run <= maxp * 100:
+            keep.append(a[k * hop:(k + 1) * hop])
+    a = np.concatenate(keep) if keep else a
+    if abs(tempo - 1) > 0.01:
+        src, dst = tempfile.mktemp(suffix='.wav'), tempfile.mktemp(suffix='.wav')
+        sf.write(src, a, SR)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter:a', f'atempo={tempo}', dst], check=True)
+        a = sf.read(dst, dtype='float32')[0]
+        os.remove(src)
+        os.remove(dst)
+    return a.astype(np.float32)
+
+
 def speak(toks, min_coverage=0.9, exag=None):
     """Narrate one line: the owner's ElevenLabs voice or Chatterbox when enabled (Whisper-checked, a few tries),
     else or failing that Kokoro."""
@@ -1083,6 +1108,7 @@ def narrate(scenes, build_dir, min_coverage=0.85):
                 a = speak(toks, exag=CB_DRAMA if drama else None)
                 if len(FALLBACKS) == n_fb:  # never cache backup-voice audio under the main voice's key
                     np.save(cache, a)
+            a = voice_post(a)
             dur = len(a) / SR
             timed, cov = align(toks, word_times(a), dur)
             if cov < min_coverage:
