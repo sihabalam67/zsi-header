@@ -9,7 +9,7 @@ const URL = 'https://moosa-proposal-calculator.vercel.app/';
 const BUILD = path.join(__dirname, 'build');
 const TL = JSON.parse(fs.readFileSync(path.join(BUILD, 'timeline.json')));
 const FPS = TL.fps;
-const QR = fs.readFileSync(path.join(__dirname, '..', 'caps', 'qr_calculator.svg'), 'utf8').replace(/<\?xml[^>]*>/, '');
+const QR = fs.readFileSync(path.join(__dirname, 'qr_calculator.svg'), 'utf8').replace(/<\?xml[^>]*>/, '');
 
 // ------------------------------------------------------------------ in-page driver ---
 const DRIVER = (QR_SVG) => {
