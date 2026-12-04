@@ -1,0 +1,84 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+html,body{margin:0;background:#000;overflow:hidden} text{font-family:P;font-weight:900}</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"><defs>
+<radialGradient id="coin" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#FFE27A"/><stop offset=".6" stop-color="#F5B82E"/><stop offset="1" stop-color="#D98F12"/></radialGradient>
+<filter id="silver"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope="1.05" intercept=".08"/><feFuncG type="linear" slope="1.05" intercept=".1"/><feFuncB type="linear" slope="1.1" intercept=".16"/></feComponentTransfer></filter>
+<filter id="copper"><feColorMatrix type="hueRotate" values="-18"/><feComponentTransfer><feFuncG type="linear" slope=".78"/><feFuncB type="linear" slope=".7"/></feComponentTransfer></filter>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0b1020" flood-opacity=".35"/></filter>
+</defs><g id="root"></g></svg>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+const NAVY='#14213D',RED='#D7261E',YEL='#FFD21F';
+function big(x,y,t,s,c){return `<g filter="url(#sh)"><text x="${x}" y="${y}" text-anchor="middle" font-size="${s}" fill="${c}" stroke="#fff" stroke-width="${s*.14}" stroke-linejoin="round" paint-order="stroke">${t}</text></g>`;}
+function label(x,y,t,s,fg,bg){const w=t.length*s*.62+60;return `<g filter="url(#sh)"><rect x="${x-w/2}" y="${y-s*.85}" width="${w}" height="${s*1.4}" rx="${s*.35}" fill="${bg}"/><text x="${x}" y="${y+s*.12}" text-anchor="middle" font-size="${s}" fill="${fg}">${t}</text></g>`;}
+function cap(words,hi){return `<text x="540" y="1700" text-anchor="middle" font-size="76" stroke="#0b1020" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${words.map((w,i)=>`<tspan fill="${i===hi?YEL:'#fff'}">${w}</tspan>`).join(' ')}</text>`;}
+// room half: y0 top, night = dim
+function room(y0,h,wall,night){return `<rect y="${y0}" width="1080" height="${h}" fill="${night?'#24305E':wall}"/><rect y="${y0+h-170}" width="1080" height="170" fill="${night?'#1A2346':'#C98F55'}"/>`+
+ `<g transform="translate(860 ${y0+90})"><rect x="-90" y="0" width="180" height="200" rx="14" fill="${night?'#0E1533':'#BFE3FF'}" stroke="${NAVY}" stroke-width="8"/>${night?'<circle cx="35" cy="60" r="26" fill="#FFF3B0"/>':''}</g>`;}
+function crib(x,y,s=1){return `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-170" y="-40" width="340" height="120" rx="16" fill="#fff" stroke="${NAVY}" stroke-width="8"/>${[...Array(8)].map((_,i)=>`<line x1="${-150+i*43}" y1="-130" x2="${-150+i*43}" y2="-40" stroke="${NAVY}" stroke-width="7"/>`).join('')}<line x1="-170" y1="-130" x2="170" y2="-130" stroke="${NAVY}" stroke-width="10" stroke-linecap="round"/></g>`;}
+
+// flat cartoon people. kind: mom|dad|baby. o: mood happy|shocked|sleepy|cry, armL/armR degrees (0 right, 90 down), look
+function person(kind,x,y,o={}){
+  const P={mom:{h:330,skin:'#F2C29B',hair:'#5A2E1A',shirt:'#F06C9B',pants:'#C94F7C'},dad:{h:350,skin:'#E0A77A',hair:'#2B1E16',shirt:'#3E7CC9',pants:'#2C5C99'},baby:{h:150,skin:'#F6CDA8',hair:'#8A5A2B',shirt:'#FFE27A',pants:'#FFE27A'}}[kind];
+  const mood=o.mood||'happy', S=P.h/330, hr=kind==='baby'?50:58*S, by=-P.h, hy=by+hr;
+  const armL=o.armL??110, armR=o.armR??70, tw=kind==='baby'?88:110*S, th=kind==='baby'?70:150*S, ty=hy+hr*.95;
+  const sw=kind==='baby'?16:26*S, lg=kind==='baby'?34:110*S;
+  let g=`<g transform="translate(${x} ${y})">`;
+  g+=`<ellipse cx="0" cy="0" rx="${tw*.7}" ry="${tw*.12}" fill="#000" opacity=".18"/>`;
+  // hair back (mom long hair)
+  if(kind==='mom') g+=`<path d="M${-hr*1.05} ${hy} Q${-hr*1.25} ${hy+hr*1.5} ${-hr*.55} ${hy+hr*1.4} L${hr*.55} ${hy+hr*1.4} Q${hr*1.25} ${hy+hr*1.5} ${hr*1.05} ${hy} Z" fill="${P.hair}"/>`;
+  // legs
+  for(const sd of [-1,1]) g+=`<path d="M${sd*tw*.22} ${ty+th-6} L${sd*tw*.26} ${-sw*.4}" stroke="${P.pants}" stroke-width="${sw*1.25}" stroke-linecap="round"/><ellipse cx="${sd*tw*.3}" cy="${-sw*.3}" rx="${sw*.95}" ry="${sw*.5}" fill="${kind==='baby'?P.skin:'#fff'}" stroke="#2a1a10" stroke-width="3"/>`;
+  // arms
+  const arm=(sd,ang)=>{const ax=sd*tw*.46, ay=ty+sw*.6, A=ang*Math.PI/180, L=(kind==='baby'?60:120*S); const hx=ax+Math.cos(A)*L, hy=ay+Math.sin(A)*L;
+    return `<path d="M${ax} ${ay} Q${(ax+hx)/2+sd*8} ${(ay+hy)/2+10} ${hx} ${hy}" stroke="${P.shirt}" stroke-width="${sw}" fill="none" stroke-linecap="round"/><circle cx="${hx}" cy="${hy}" r="${sw*.62}" fill="${P.skin}" stroke="#2a1a10" stroke-width="3"/>`;};
+  g+=arm(-1,180-armL+90>360?armL:180-(armL-90)>0?armL:armL);
+  // torso
+  g+=`<rect x="${-tw/2}" y="${ty}" width="${tw}" height="${th}" rx="${tw*.32}" fill="${P.shirt}" stroke="#2a1a10" stroke-width="4"/>`;
+  if(kind==='mom') g+=`<circle cx="0" cy="${ty+th*.42}" r="${tw*.12}" fill="#fff" opacity=".85"/>`;
+  if(kind==='dad') g+=`<rect x="${-tw*.08}" y="${ty+8}" width="${tw*.16}" height="${th*.5}" rx="6" fill="#fff" opacity=".8"/>`;
+  g+=arm(1,armR);
+  // head
+  g+=`<circle cx="0" cy="${hy}" r="${hr}" fill="${P.skin}" stroke="#2a1a10" stroke-width="4"/>`;
+  g+=`<circle cx="${-hr*.98}" cy="${hy+hr*.1}" r="${hr*.2}" fill="${P.skin}" stroke="#2a1a10" stroke-width="3"/><circle cx="${hr*.98}" cy="${hy+hr*.1}" r="${hr*.2}" fill="${P.skin}" stroke="#2a1a10" stroke-width="3"/>`;
+  // hair front
+  if(kind==='mom') g+=`<path d="M${-hr*1.02} ${hy-hr*.05} Q${-hr*.9} ${hy-hr*1.25} 0 ${hy-hr*1.08} Q${hr*.95} ${hy-hr*1.2} ${hr*1.02} ${hy-hr*.05} Q${hr*.3} ${hy-hr*.75} ${-hr*1.02} ${hy-hr*.05} Z" fill="${P.hair}"/><circle cx="${hr*.15}" cy="${hy-hr*1.15}" r="${hr*.32}" fill="${P.hair}"/>`;
+  if(kind==='dad') g+=`<path d="M${-hr*1.0} ${hy-hr*.1} Q${-hr*.95} ${hy-hr*1.2} 0 ${hy-hr*1.1} Q${hr*.95} ${hy-hr*1.15} ${hr*1.0} ${hy-hr*.1} L${hr*.8} ${hy-hr*.5} Q0 ${hy-hr*.75} ${-hr*.8} ${hy-hr*.5} Z" fill="${P.hair}"/><path d="M${-hr*.85} ${hy+hr*.25} Q0 ${hy+hr*1.35} ${hr*.85} ${hy+hr*.25} Q${hr*.5} ${hy+hr*.75} 0 ${hy+hr*.72} Q${-hr*.5} ${hy+hr*.75} ${-hr*.85} ${hy+hr*.25} Z" fill="${P.hair}" opacity=".85"/>`;
+  if(kind==='baby') g+=`<path d="M-6 ${hy-hr} q10 -26 22 -6" stroke="${P.hair}" stroke-width="8" fill="none" stroke-linecap="round"/>`;
+  // face
+  const ey=hy-hr*.05, ex=hr*.36, er=hr*.11;
+  if(mood==='sleepy') g+=`<path d="M${-ex-er*1.4} ${ey} q${er*1.4} ${er*1.3} ${er*2.8} 0 M${ex-er*1.4} ${ey} q${er*1.4} ${er*1.3} ${er*2.8} 0" stroke="#2a1a10" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+  else if(mood==='cry') g+=`<path d="M${-ex-er*1.3} ${ey+er} l${er*2.6} ${-er*1.4} M${ex+er*1.3} ${ey+er} l${-er*2.6} ${-er*1.4}" stroke="#2a1a10" stroke-width="6" stroke-linecap="round"/><path d="M${-ex} ${ey+er*1.5} q-6 26 0 40" stroke="#6EC6FF" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M${ex} ${ey+er*1.5} q6 26 0 40" stroke="#6EC6FF" stroke-width="8" fill="none" stroke-linecap="round"/>`;
+  else { const r=mood==='shocked'?er*1.45:er; g+=`<circle cx="${-ex}" cy="${ey}" r="${r}" fill="#2a1a10"/><circle cx="${ex}" cy="${ey}" r="${r}" fill="#2a1a10"/><circle cx="${-ex+r*.35}" cy="${ey-r*.35}" r="${r*.35}" fill="#fff"/><circle cx="${ex+r*.35}" cy="${ey-r*.35}" r="${r*.35}" fill="#fff"/>`; }
+  if(kind!=='dad'&&mood!=='cry') g+=`<circle cx="${-hr*.6}" cy="${hy+hr*.32}" r="${hr*.14}" fill="#FF8FA3" opacity=".55"/><circle cx="${hr*.6}" cy="${hy+hr*.32}" r="${hr*.14}" fill="#FF8FA3" opacity=".55"/>`;
+  const my=hy+hr*.45;
+  if(mood==='shocked') g+=`<ellipse cx="0" cy="${my}" rx="${hr*.16}" ry="${hr*.22}" fill="#5a1a14"/>`;
+  else if(mood==='cry') g+=`<ellipse cx="0" cy="${my}" rx="${hr*.3}" ry="${hr*.26}" fill="#5a1a14"/>`;
+  else if(mood==='sleepy') g+=`<circle cx="0" cy="${my}" r="${hr*.08}" fill="#5a1a14"/>`;
+  else g+=`<path d="M${-hr*.3} ${my-hr*.05} q${hr*.3} ${hr*.32} ${hr*.6} 0" stroke="#5a1a14" stroke-width="5" fill="#fff" stroke-linecap="round"/>`;
+  return g+`</g>`;
+}
+function mom(x,y,o={}){return `<g filter="url(#sh)">${person('mom',x,y,o)}</g>`;}
+function dad(x,y,o={}){return `<g filter="url(#sh)">${person('dad',x,y,o)}</g>`;}
+function baby(x,y,o={}){const m={shocked:'cry',happy:'happy'}[o.mood||'happy']; return person('baby',x,y+40,{...o,mood:o.blink?'sleepy':m,armL:o.blink?100:150,armR:o.blink?80:30});}
+function clock(x,y,txt){return `<g transform="translate(${x} ${y})" filter="url(#sh)"><rect x="-120" y="-50" width="240" height="96" rx="20" fill="${NAVY}"/><text y="22" text-anchor="middle" font-size="62" fill="${YEL}">${txt}</text></g>`;}
+function tag(y,t,bg){return label(140,y,t,48,'#fff',bg);}
+function zz(x,y){return `<text x="${x}" y="${y}" font-size="70" fill="#fff" opacity=".9">z</text><text x="${x+40}" y="${y-50}" font-size="54" fill="#fff" opacity=".7">z</text><text x="${x+72}" y="${y-92}" font-size="40" fill="#fff" opacity=".5">z</text>`;}
+function waah(x,y){return label(x,y,'WAAH!',56,'#fff',RED);}
+function vac(x,y){return `<g transform="translate(${x} ${y})" filter="url(#sh)"><rect x="-70" y="-60" width="140" height="120" rx="30" fill="${RED}" stroke="${NAVY}" stroke-width="8"/><line x1="40" y1="-50" x2="140" y2="-260" stroke="${NAVY}" stroke-width="14" stroke-linecap="round"/><circle cx="-40" cy="64" r="18" fill="${NAVY}"/><circle cx="40" cy="64" r="18" fill="${NAVY}"/></g>`;}
+function lines(x,y){return [0,1,2].map(i=>`<path d="M${x+i*34} ${y-60} q22 60 0 120" stroke="#fff" stroke-width="8" fill="none" opacity="${.9-i*.25}"/>`).join('');}
+const H=860, T=80, B=T+H; // two halves: top 80..940, bottom 940..1800
+const SC=[
+()=>room(T,H,'#FFD9E4')+room(B,H,'#D6E8FF')+tag(T+70,'MOM',RED)+tag(B+70,'DAD',NAVY)+crib(560,T+700)+baby(560,T+640,{mood:'shocked'})+waah(560,T+400)+crib(560,B+700)+baby(560,B+640,{mood:'shocked'})+waah(560,B+400)+label(540,60,'BEDTIME: MOM vs DAD',64,NAVY,YEL)+cap(['BEDTIME.','MOM','VS','DAD.'],0),
+()=>room(T,H,'#FFD9E4')+room(B,H,'#D6E8FF')+tag(T+70,'MOM',RED)+tag(B+70,'DAD',NAVY)+mom(320,T+780,{armL:160,armR:-60})+label(720,T+330,'BATH ✓',48,NAVY,'#fff')+label(720,T+420,'PAJAMAS ✓',48,NAVY,'#fff')+label(720,T+510,'STORY #4...',48,NAVY,'#fff')+clock(720,T+640,'7:45')+dad(330,B+780,{mood:'happy'})+crib(760,B+700,.8)+baby(760,B+650,{mood:'shocked'})+clock(760,B+300,'7:00')+cap(['STORY','NUMBER','FOUR...'],2),
+()=>room(T,H,'#FFD9E4',1)+room(B,H,'#D6E8FF')+tag(T+70,'MOM',RED)+tag(B+70,'DAD',NAVY)+crib(560,T+700)+baby(560,T+640,{blink:true})+zz(640,T+470)+mom(250,T+780,{armL:200,armR:-100,look:[1,0]})+label(560,T+300,'SHHH...',56,'#fff',NAVY)+dad(330,B+780,{mood:'shocked',armL:250,armR:-110})+crib(760,B+700,.8)+baby(760,B+650,{mood:'shocked'})+waah(760,B+330)+cap(['SHE','FINALLY','SLEEPS.'],2),
+()=>room(T,H,'#FFD9E4',1)+room(B,H,'#D6E8FF')+tag(T+70,'MOM',RED)+tag(B+70,'DAD',NAVY)+mom(820,T+780,{mood:'shocked',armL:250,armR:-110})+label(560,T+260,'*CREAK*',64,NAVY,YEL)+crib(400,T+700)+baby(400,T+640,{mood:'shocked'})+waah(400,T+420)+dad(330,B+780,{mood:'happy',armL:200,armR:-150})+`<g transform="translate(420 ${B+300})"><circle r="56" fill="${YEL}" stroke="${NAVY}" stroke-width="8"/><rect x="-22" y="52" width="44" height="34" rx="6" fill="${NAVY}"/></g>`+label(700,B+300,'IDEA',56,NAVY,YEL)+cap(['ONE','FLOOR','CREAK.'],1),
+()=>room(T,H,'#FFD9E4',1)+room(B,H,'#D6E8FF')+tag(T+70,'MOM',RED)+tag(B+70,'DAD',NAVY)+mom(300,T+780,{mood:'shocked'})+crib(760,T+700,.8)+baby(760,T+650,{mood:'shocked'})+dad(280,B+780,{armL:120,armR:-40})+vac(560,B+720)+lines(640,B+560)+label(620,B+330,'VRRRRRRR',64,'#fff',RED)+crib(880,B+700,.6)+baby(880,B+665,{blink:true})+zz(900,B+520)+cap(['HE','GRABS','THE','VACUUM.'],3),
+()=>room(T,H,'#FFD9E4',1)+room(B,H,'#D6E8FF',1)+tag(T+70,'MOM',RED)+tag(B+70,'DAD',NAVY)+mom(540,T+780,{mood:'shocked',armL:250,armR:-110})+label(540,T+300,'...WHAT?',72,NAVY,YEL)+dad(300,B+780,{armL:200,armR:-150})+clock(300,B+300,'7:02')+crib(760,B+700,.8)+baby(760,B+655,{blink:true})+zz(820,B+500)+cap(['SEVEN','OH','TWO.','ASLEEP.'],3),
+()=>room(T,H*2,'#24305E',1)+mom(260,T+1100,{armL:120,armR:-40})+vac(430,T+1040)+dad(820,T+1100,{armL:120,armR:-40})+`<g transform="scale(-1 1) translate(-1080 0)">${vac(430,T+1040)}</g>`+crib(540,T+1560)+baby(540,T+1500,{blink:true})+zz(600,T+1330)+label(540,T+300,'NEW HOUSE RULE',72,NAVY,YEL)+cap(['GIVE','ME','THAT.'],0),
+()=>room(T,H*2,'#24305E',1)+dad(540,T+1100,{mood:'shocked',armL:250,armR:-110})+vac(760,T+1040)+label(760,T+800,'BATTERY 0%',52,'#fff',RED)+crib(540,T+1560)+baby(540,T+1500,{mood:'shocked'})+waah(540,T+1250)+label(540,T+300,'...UH OH',80,NAVY,YEL)+cap(['CLICK.','UH','OH.'],0)
+];
+window.frame=i=>{document.getElementById('root').innerHTML=`<rect width="1080" height="1920" fill="#0b1020"/>`+SC[i]()+`<rect y="${B-4}" width="1080" height="8" fill="#0b1020"/>`;};
+</script></body></html>
