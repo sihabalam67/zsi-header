@@ -5,6 +5,12 @@ make same-day videos on what's live today, no week-ahead schedules." This file i
 "2 long videos a week" rule in RESET_PLAN.md (the English channel plan there still stands as a later option).
 
 ## VOICE (owner's order, Dec 2, 2026): every video and Short is narrated in the OWNER'S OWN cloned voice
+- Dec 4 voice upgrade (owner: "use whatever is best"): the clone is an INSTANT clone from 1 sample. Engine now asks
+  ElevenLabs for native speed (EL_SPEED, default 1.12) and no longer speeds audio up afterwards (EL_TEMPO default 1.0).
+  VOICE TEST, next 6 Shorts: alternate eleven_multilingual_v2 (default) and eleven_v3 (run voice.py with
+  ELEVENLABS_MODEL=eleven_v3); record "voice": "v2"/"v3" for each in channel/out/styles.json and compare swipe-away %,
+  kept@30s and avg view % in the Thursday report; keep the winner. The real fix is a Professional Voice Clone
+  (owner records 30+ min); when the owner swaps ELEVENLABS_VOICE_ID, the cache key changes automatically.
 - ElevenLabs voice "Md Sihab" (cloned), Pro plan: 610,000 characters/month, resets on the 2nd. engine.py uses it
   automatically when ELEVENLABS_VOICE_ID is set (key: ELEVENLABS_API_KEY; both live in the Default environment, never print them).
   Check at the start of a run: `python3 -c "import os;print(bool(os.environ.get('ELEVENLABS_VOICE_ID')))"`. If False, this

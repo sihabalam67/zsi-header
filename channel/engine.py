@@ -50,7 +50,7 @@ def voice_id():
         return VOICE
     if VOICE_ENGINE == 'elevenlabs':  # hash only, never the raw voice id
         vid = hashlib.md5(os.environ.get('ELEVENLABS_VOICE_ID', '').encode()).hexdigest()[:8]
-        return f"elevenlabs-{vid}-{os.environ.get('ELEVENLABS_MODEL', 'eleven_multilingual_v2')}"
+        return f"elevenlabs-{vid}-{os.environ.get('ELEVENLABS_MODEL', 'eleven_multilingual_v2')}-s{os.environ.get('EL_SPEED', '1.12')}"
     return f'chatterbox-{CB_EXAG}-{CB_CFG}-{CB_TEMPO}'
 KENNEY = os.path.join(STUDIO, 'assets', 'audio', 'kenney')
 KENNEY_SFX = {'pop': 'drop_002', 'ding': 'confirmation_002', 'down': 'minimize_005', 'tick': 'tick_002'}
@@ -679,7 +679,9 @@ def tts_elevenlabs(text, seed=0, exag=None):
     vid = os.environ['ELEVENLABS_VOICE_ID']
     body = {'text': text, 'model_id': os.environ.get('ELEVENLABS_MODEL', 'eleven_multilingual_v2'), 'seed': seed,
             'voice_settings': {'stability': 0.35 if exag else 0.5, 'similarity_boost': 0.85,
-                               'style': 0.35 if exag else 0.15, 'use_speaker_boost': True}}
+                               'style': 0.35 if exag else 0.15, 'use_speaker_boost': True,
+                               # Dec 4: native speed instead of an ffmpeg speed-up afterwards (that left a robotic edge)
+                               'speed': float(os.environ.get('EL_SPEED', '1.12'))}}
     req = _u.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=pcm_44100',
                      data=_j.dumps(body).encode(), method='POST',
                      headers={'Content-Type': 'application/json',
@@ -700,7 +702,7 @@ def voice_post(a):
     if VOICE_ENGINE != 'elevenlabs':
         return a
     import tempfile
-    maxp, tempo = float(os.environ.get('EL_MAXPAUSE', '0.25')), float(os.environ.get('EL_TEMPO', '1.2'))
+    maxp, tempo = float(os.environ.get('EL_MAXPAUSE', '0.25')), float(os.environ.get('EL_TEMPO', '1.0'))
     hop = SR // 100
     loud = np.array([np.abs(a[i:i + hop]).max() for i in range(0, len(a), hop)]) > 0.02
     keep, run = [], 0
