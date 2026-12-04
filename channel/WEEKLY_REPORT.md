@@ -37,3 +37,18 @@
 - Shorts bring views but few subscribers (0-1 each). Keep them as doors to long videos (link in description).
 - Decisions: alternate market-news and story/explainer long videos; 2-3 Shorts per story; no thumbnail swaps in the
   first 3 days.
+
+## Week of Nov 26 - Dec 3, 2026 (Thursday report, written Fri Dec 4)
+- Channel: 67.8 long-video watch hours of 4,000. 28 days: Shorts feed 2,456 views (but only 209 min), home feed
+  1,423 views / 870 min, related videos 958 views / 3,010 min (the watch-time engine), search 228.
+  Countries: Japan 726 views (Shorts, 75 min), US 684 views / 1,627 min.
+- Long videos still led by Gold (1,676 views, 6 subs). No new long video went public this week except the
+  Nov 30 crash-erased (12 views): Monday market recaps with no fresh shock do not get a browse burst.
+- Shorts this week: sx15 dollar-per-second A 80 views in 2 days, sx16 envelopes 27 in day 1, ep15 Short 29,
+  Cyber Monday 5 (holiday-day Shorts flop). Shorts still bring ~0 subscribers each.
+- ep10-ep12 after the Nov 24 v4 thumbnails: ep10 218 -> 229, ep11 74 -> 80, ep12 309 -> 313 in 8 days
+  (about 1 view/day each). The new thumbnails did not revive old news videos: news videos live off their
+  first 3 days, so thumbnail rescue is only worth it inside that window.
+- Decisions: keep Shorts first (cheap, steady views) but every Short must point at a long video or the next
+  one; long videos only on genuinely fresh news (2-3/week) plus evergreen how-to explainers like ep16
+  (Social Security at 62, Sat Dec 5). All narration now in the owner's cloned voice (disclosed).
