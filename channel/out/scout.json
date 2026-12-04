@@ -1,243 +1,363 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "results": [
   {
-   "topic": "stock market today",
-   "demand": 52942,
-   "top": 167300,
-   "small": 3,
-   "score": 63530,
-   "examples": [
-    {
-     "title": "Market Crash Ka Asli Sach: Bechne Ki Galti Mat Karna!",
-     "channel": "Abhishek Kar",
-     "subs": 2160000,
-     "vpd": 167300,
-     "minutes": 7.4
-    },
-    {
-     "title": "Can the US Economy Withstand a Stock Market Crash?",
-     "channel": "TLDR News Global",
-     "subs": 1200000,
-     "vpd": 104741,
-     "minutes": 8.5
-    },
-    {
-     "title": "What Wall Street\u2019s Latest Move Means For Nvidia ",
-     "channel": "Next Trillion ",
-     "subs": 4100,
-     "vpd": 72981,
-     "minutes": 15.4
-    }
-   ]
-  },
-  {
-   "topic": "bitcoin crash",
-   "demand": 43839,
-   "top": 1042295,
+   "topic": "job market",
+   "demand": 40614,
+   "top": 235348,
    "small": 2,
-   "score": 49684,
+   "score": 46029,
    "examples": [
     {
-     "title": "Trump family\u2019s crypto firm rocked by token meltdown",
-     "channel": "CNN",
-     "subs": 20100000,
-     "vpd": 1042295,
-     "minutes": 12.4
+     "title": "The AI Bubble Has Popped, and It's Worse Than We Thought",
+     "channel": "Economy Media",
+     "subs": 142000,
+     "vpd": 235348,
+     "minutes": 10.1
     },
     {
-     "title": "The Biggest Crypto Heist in History | Binance Hack",
-     "channel": "Zem TV",
-     "subs": 6140000,
-     "vpd": 177048,
-     "minutes": 17.0
-    },
-    {
-     "title": "Trump CRYPTO CRASHES As His Family Cashes In",
-     "channel": "Breaking Points",
-     "subs": 2140000,
-     "vpd": 164579,
-     "minutes": 13.8
-    }
-   ]
-  },
-  {
-   "topic": "stock market rally",
-   "demand": 38081,
-   "top": 224565,
-   "small": 3,
-   "score": 45697,
-   "examples": [
-    {
-     "title": "India\u2019s Stock Rally Was \u2018Frustrating\u2019 Xi Jinping | The Palki Sharma Show",
+     "title": "Your Degree Isn\u2019t Enough Anymore: How to Get Hired in AI Era | The Palki Sharma Show | IGR",
      "channel": "India Global Review",
-     "subs": 997000,
-     "vpd": 224565,
-     "minutes": 5.4
+     "subs": 1000000,
+     "vpd": 195303,
+     "minutes": 5.5
     },
     {
-     "title": "Jensen Testimony Shocker? Tech Rally, Santa Clause Rally, Warning Signs SURGE!",
-     "channel": "Verified Investing",
-     "subs": 143000,
-     "vpd": 130041,
-     "minutes": 17.2
-    },
-    {
-     "title": "What Wall Street\u2019s Latest Move Means For Nvidia ",
-     "channel": "Next Trillion ",
-     "subs": 4100,
-     "vpd": 72981,
-     "minutes": 15.4
-    }
-   ]
-  },
-  {
-   "topic": "gold price",
-   "demand": 40709,
-   "top": 194734,
-   "small": 0,
-   "score": 40709,
-   "examples": [
-    {
-     "title": "Don\u2019t Buy Gold Without Watching This!",
-     "channel": "Zero1 by Zerodha",
-     "subs": 872000,
-     "vpd": 194734,
-     "minutes": 10.2
-    },
-    {
-     "title": "Gold Rate Today 02 December 2026 | Aaj Ka Sone Ka Bhav | 22K 24K Gold Price Today | Silver Rate",
-     "channel": "Gold update India",
-     "subs": 1960000,
-     "vpd": 72026,
-     "minutes": 8.2
-    },
-    {
-     "title": "Gold price Kami anathunala we purchased Gold Again \ud83d\udd25\ud83d\ude07  expect the unexpected \ud83d\ude01#agvlogs #goldprice ",
-     "channel": "AG Vlog's",
-     "subs": 1870000,
-     "vpd": 57746,
-     "minutes": 16.1
-    }
-   ]
-  },
-  {
-   "topic": "gas prices",
-   "demand": 21193,
-   "top": 283840,
-   "small": 1,
-   "score": 22606,
-   "examples": [
-    {
-     "title": "5 Big Changes From December 1st - Aadhar Update | Gas Cylinder | SBI, ICICI, RBL Credit Card Changes",
-     "channel": "Kowshik Maridi",
-     "subs": 822000,
-     "vpd": 283840,
-     "minutes": 9.1
-    },
-    {
-     "title": "The Only Economic Variable That Matters (to most people)",
-     "channel": "How Money Works",
-     "subs": 1770000,
-     "vpd": 199117,
-     "minutes": 13.6
-    },
-    {
-     "title": "Jim Jordan HUMILIATED As CNN Plays His Own Words Back To Him",
-     "channel": "The Damage Report",
-     "subs": 1390000,
-     "vpd": 64774,
-     "minutes": 8.2
-    }
-   ]
-  },
-  {
-   "topic": "oil prices",
-   "demand": 21744,
-   "top": 113663,
-   "small": 0,
-   "score": 21744,
-   "examples": [
-    {
-     "title": "Iraq threatens OPEC unity as oil dispute with Saudi Arabia deepens | DW News",
-     "channel": "DW News",
-     "subs": 6520000,
-     "vpd": 113663,
-     "minutes": 15.1
-    },
-    {
-     "title": "Yemen's Houthis attack Saudi Arabia's largest oil refinery | BBC News",
-     "channel": "BBC News",
-     "subs": 20300000,
-     "vpd": 101083,
-     "minutes": 11.2
-    },
-    {
-     "title": "YILIN SON B\u00dcY\u00dcK HESAPLA\u015eMASI! ALTIN, DOLAR, PETROL,BTC VE BORSALARDA ARALIK SENARYOSU?",
-     "channel": "Tuna KAYA",
-     "subs": 337000,
-     "vpd": 43318,
-     "minutes": 13.3
+     "title": "Americans Are Losing Jobs They Can\u2019t Replace",
+     "channel": "Michael Bordenaro",
+     "subs": 416000,
+     "vpd": 97817,
+     "minutes": 18.8
     }
    ]
   },
   {
    "topic": "layoffs",
-   "demand": 18023,
-   "top": 56419,
-   "small": 3,
-   "score": 21628,
+   "demand": 24018,
+   "top": 66848,
+   "small": 4,
+   "score": 30423,
    "examples": [
     {
-     "title": "America's Ghost Town Crisis: Jobs Disappear Amid Mass Layoffs, 8 Cities 'Shrink' | Firstpost America",
-     "channel": "Firstpost",
-     "subs": 9870000,
-     "vpd": 56419,
-     "minutes": 5.8
+     "title": "\ud83d\udea8Crise feia na Globo! Demiss\u00f5es, corte da festa de fim ano, peru de natal e ALERTA para 2027 dif\u00edcil",
+     "channel": "Ergaro TV",
+     "subs": 209000,
+     "vpd": 66848,
+     "minutes": 10.2
     },
     {
-     "title": "Your Life in America If You're Still Working at 65 \u2014 What NOBODY Says",
-     "channel": "The Nest Egg Decoded",
-     "subs": 6080,
-     "vpd": 35247,
-     "minutes": 19.3
+     "title": "AGORA MEIO-DIA ACABOU DE ACONTECER- Crise na Globo demiss\u00f5es em v\u00e1rios setores",
+     "channel": "Vlog do Lisboa",
+     "subs": 1060000,
+     "vpd": 56242,
+     "minutes": 17.9
     },
     {
-     "title": "Hyderabad Real Estate Shock! 40,000 Houses Vacant Due to IT Layoff Fears? | SV Chalapathi Rao",
-     "channel": "SumanTV Motivation Life",
-     "subs": 152000,
-     "vpd": 30040,
-     "minutes": 13.8
+     "title": "How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies.",
+     "channel": "AI News & Strategy Daily | Nate B Jones",
+     "subs": 330000,
+     "vpd": 46770,
+     "minutes": 17.2
     }
    ]
   },
   {
-   "topic": "Fed rate cut December",
-   "demand": 27,
-   "top": 4056,
-   "small": 15,
-   "score": 54,
+   "topic": "cost of living",
+   "demand": 17989,
+   "top": 109484,
+   "small": 3,
+   "score": 21587,
    "examples": [
+    {
+     "title": "'My High Street is disappearing!' Brits attack Labour over immigration and cost of living 'betrayal'",
+     "channel": "Reform UK",
+     "subs": 152000,
+     "vpd": 109484,
+     "minutes": 5.7
+    },
+    {
+     "title": "How I Survive In NYC Making $2,300 A Month Busking | The Pay Check",
+     "channel": "Business Insider",
+     "subs": 10600000,
+     "vpd": 78578,
+     "minutes": 13.3
+    },
+    {
+     "title": "The Average Nigerian Doesn\u2019t Understand The Meaning Of Inflation \u2014 Omoregie",
+     "channel": "Arise News",
+     "subs": 1270000,
+     "vpd": 49454,
+     "minutes": 11.9
+    }
+   ]
+  },
+  {
+   "topic": "gas prices",
+   "demand": 17870,
+   "top": 443650,
+   "small": 1,
+   "score": 19061,
+   "examples": [
+    {
+     "title": "Steigende Heizkosten: Was jetzt auf Haushalte zukommt",
+     "channel": "ZDFheute Nachrichten",
+     "subs": 1910000,
+     "vpd": 443650,
+     "minutes": 13.3
+    },
+    {
+     "title": "5 Big Changes From December 1st - Aadhar Update | Gas Cylinder | SBI, ICICI, RBL Credit Card Changes",
+     "channel": "Kowshik Maridi",
+     "subs": 824000,
+     "vpd": 203656,
+     "minutes": 9.1
+    },
+    {
+     "title": "\ud83d\udea8Wartime Trump Delivers SHOCK Republican Landslide Victory in BLUE State as Gas Prices COLLAPSE\u2026",
+     "channel": "Benny Johnson",
+     "subs": 6110000,
+     "vpd": 179247,
+     "minutes": 9.2
+    }
+   ]
+  },
+  {
+   "topic": "paycheck",
+   "demand": 8995,
+   "top": 78579,
+   "small": 11,
+   "score": 15591,
+   "examples": [
+    {
+     "title": "How I Survive In NYC Making $2,300 A Month Busking | The Pay Check",
+     "channel": "Business Insider",
+     "subs": 10600000,
+     "vpd": 78579,
+     "minutes": 13.3
+    },
+    {
+     "title": "Nikema Williams Leaves Bessent's Paycheck Spin in PIECES to His Face",
+     "channel": "Brend Teward",
+     "subs": 531,
+     "vpd": 35389,
+     "minutes": 10.0
+    },
+    {
+     "title": "I'm 56 and Unemployed. YouTube Sent Me My First Paycheck.",
+     "channel": "Jeff Wade ",
+     "subs": 16100,
+     "vpd": 28423,
+     "minutes": 14.6
+    }
+   ]
+  },
+  {
+   "topic": "unemployment",
+   "demand": 9251,
+   "top": 164851,
+   "small": 6,
+   "score": 12951,
+   "examples": [
+    {
+     "title": "EM 1 M\u00caS, 2 MILH\u00d5ES DE DESEMPREGADOS #RICARDOFELTRIN",
+     "channel": "Ricardo Feltrin",
+     "subs": 790000,
+     "vpd": 164851,
+     "minutes": 11.8
+    },
+    {
+     "title": "Americans Are Losing Jobs They Can\u2019t Replace",
+     "channel": "Michael Bordenaro",
+     "subs": 416000,
+     "vpd": 97816,
+     "minutes": 18.8
+    },
+    {
+     "title": "\u201cHay d\u00edas en que nos vamos a dormir con hambre\u201d: Un mill\u00f3n de desempleados en tres historias",
+     "channel": "Teletrece",
+     "subs": 3090000,
+     "vpd": 70101,
+     "minutes": 5.4
+    }
+   ]
+  },
+  {
+   "topic": "jobs report",
+   "demand": 11243,
+   "top": 73426,
+   "small": 1,
+   "score": 11993,
+   "examples": [
+    {
+     "title": "How AI Data Centers Are Causing A Shortage Of Construction Workers And Raising Prices",
+     "channel": "CNBC",
+     "subs": 4180000,
+     "vpd": 73426,
+     "minutes": 14.4
+    },
+    {
+     "title": "61 Democrats Join the GOP to Kneecap Their OWN AGENDA by Passing BAAJA",
+     "channel": "The Humanist Report",
+     "subs": 795000,
+     "vpd": 71070,
+     "minutes": 18.8
+    },
+    {
+     "title": "Institutional Money Dump Into Retail? Jobs Report, Fed Decision, Stocks, Gold, Silver, Bitcoin",
+     "channel": "Verified Investing",
+     "subs": 143000,
+     "vpd": 37928,
+     "minutes": 17.4
+    }
+   ]
+  },
+  {
+   "topic": "christmas spending",
+   "demand": 5207,
+   "top": 13192,
+   "small": 8,
+   "score": 7984,
+   "examples": [
+    {
+     "title": "spending 1.3 million on xmas deco//nanyuki vlog//roadtrip",
+     "channel": "Nebz and Nyathira",
+     "subs": 176000,
+     "vpd": 13192,
+     "minutes": 15.3
+    },
+    {
+     "title": "You Won\u2019t Believe What Aluminum Foil Can Do to a Dollar Tree Frame!",
+     "channel": "A Dose of Daily Fun",
+     "subs": 518000,
+     "vpd": 9090,
+     "minutes": 8.4
+    },
+    {
+     "title": "The Hunt for the Perfect Christmas Decor | Vlogmas Day 2 ",
+     "channel": "Designing The Dream",
+     "subs": 29200,
+     "vpd": 9032,
+     "minutes": 18.6
+    }
+   ]
+  },
+  {
+   "topic": "mortgage rates",
+   "demand": 2284,
+   "top": 11553,
+   "small": 12,
+   "score": 4111,
+   "examples": [
+    {
+     "title": "Bauzinsen Dezember 2026 | Analyse & Prognose",
+     "channel": "Baufi Lab",
+     "subs": 48400,
+     "vpd": 11553,
+     "minutes": 8.6
+    },
+    {
+     "title": "Bauzinsen 2026: Kommt der Zinsrutsch noch \u2013 oder steuern wir auf 5 % zu?",
+     "channel": "Baufinanzierung einfach erkl\u00e4rt",
+     "subs": 16000,
+     "vpd": 4906,
+     "minutes": 9.5
+    },
+    {
+     "title": "Redfin predicts no mortgage rate relief in 2027",
+     "channel": "KING 5 Seattle",
+     "subs": 620000,
+     "vpd": 3534,
+     "minutes": 6.0
+    }
+   ]
+  },
+  {
+   "topic": "holiday shopping budget",
+   "demand": 2101,
+   "top": 27091,
+   "small": 9,
+   "score": 3362,
+   "examples": [
+    {
+     "title": "2026 holiday gift ideas for EVERYONE you know \ud83c\udf80\ud83c\udf84(what my teen boys want)",
+     "channel": "Frugal Fit Mom",
+     "subs": 695000,
+     "vpd": 27091,
+     "minutes": 19.9
+    },
+    {
+     "title": "ANTEPRIMA VOLANTINO MD DAL 15/12/2026 \ud83c\udf84 NATALE A PICCOLI PREZZI! OFFERTE DA NON PERDERE! #md",
+     "channel": "Smart Catalog",
+     "subs": 9090,
+     "vpd": 6343,
+     "minutes": 9.4
+    },
+    {
+     "title": "Vlogmas Day 2| Shopping For Christmas Decorations On A BUDGET ",
+     "channel": "Lasheeka Brown",
+     "subs": 21500,
+     "vpd": 3583,
+     "minutes": 10.0
+    }
+   ]
+  },
+  {
+   "topic": "raise 2027",
+   "demand": 1602,
+   "top": 83849,
+   "small": 9,
+   "score": 2563,
+   "examples": [
+    {
+     "title": "Social Security Changes in January for Anyone Born Before 1967",
+     "channel": "Real Estate Ninja",
+     "subs": 108000,
+     "vpd": 83849,
+     "minutes": 5.2
+    },
+    {
+     "title": "Social Security Increased Payment Dates and 2027 Changes You MUST Know",
+     "channel": "The TEC Show",
+     "subs": 407000,
+     "vpd": 7050,
+     "minutes": 19.1
+    },
+    {
+     "title": "Emerytura za stycze\u0144 przyjdzie w grudniu. ZUS, rz\u0105d i podwy\u017cka 2027",
+     "channel": "Helpfind",
+     "subs": 6430,
+     "vpd": 6044,
+     "minutes": 7.4
+    }
+   ]
+  },
+  {
+   "topic": "fed rate cut",
+   "demand": 75,
+   "top": 26135,
+   "small": 14,
+   "score": 145,
+   "examples": [
+    {
+     "title": "HUGE! The Fed Might Hand You the Opportunity of a Lifetime",
+     "channel": "Real Estate Ninja",
+     "subs": 108000,
+     "vpd": 26135,
+     "minutes": 6.9
+    },
+    {
+     "title": "The UNTHINKABLE Is About to Happen to the US Market in December! (FED WARNING?)",
+     "channel": "The Capital Files",
+     "subs": 22,
+     "vpd": 2599,
+     "minutes": 9.3
+    },
     {
      "title": "Fed Rate Hike December 2026: What Happens Next?",
      "channel": "Chart Origins",
-     "subs": 2900,
-     "vpd": 4056,
+     "subs": 3420,
+     "vpd": 2195,
      "minutes": 9.7
-    },
-    {
-     "title": "Why the Fed Is Suddenly Raising Rates Again",
-     "channel": "Finance Explained",
-     "subs": 679,
-     "vpd": 3826,
-     "minutes": 10.7
-    },
-    {
-     "title": "Big reversal in GOLD ? What will happen in FED RATE  9th December | FED RATE DECISION ",
-     "channel": "FOREXWITHSANDEEPOFFICIAL",
-     "subs": 4460,
-     "vpd": 101,
-     "minutes": 6.0
     }
    ]
   }

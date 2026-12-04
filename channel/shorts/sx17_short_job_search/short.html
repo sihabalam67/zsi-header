@@ -1,0 +1,100 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "27 Weeks to Find a Job" (Dec 4, 2026). Penny Storybook, 1080x1920, corkboard job-board look (new vs sx16 kraft desk).
+     Devices: Week Wall, Year-Ago Bars, Two-Gauge Split, Savings Jar. Numbers: BLS Nov 2026 jobs report + FRED UEMPMEAN. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C98F55"/><stop offset="1" stop-color="#A86F3A"/></linearGradient>
+ <pattern id="cork" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="5" cy="7" r="2" fill="#8E5A2A" opacity=".45"/><circle cx="17" cy="15" r="1.6" fill="#E3B27A" opacity=".5"/><circle cx="11" cy="21" r="1.3" fill="#7A4A20" opacity=".4"/></pattern>
+ <linearGradient id="kraft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3DDB3"/><stop offset="1" stop-color="#DDBB82"/></linearGradient>
+ <linearGradient id="cash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BFE8B0"/><stop offset="1" stop-color="#6FB65A"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#06140f" flood-opacity=".4"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const money=v=>'$'+Math.round(v).toLocaleString('en-US');
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="#fff" stroke-width="${size*.14}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?'#FFD21F':'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="#2a1606" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+
+const NAVY='#14213D', RED='#D7261E', YEL='#FFD21F';
+function pin(x,y){return `<circle cx="${f(x)}" cy="${f(y)}" r="11" fill="${RED}" stroke="#7a0f0a" stroke-width="3"/>`;}
+function note(x,y,w,txt,col,rot,k,fs){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) rotate(${rot}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-w/2}" width="${w}" height="${w}" fill="${col}"/>${pin(0,-w/2+16)}<text y="${f(w*.12)}" text-anchor="middle" font-size="${fs||w*.32}" fill="${NAVY}">${txt}</text></g>`;}
+// 28 weekly notes, 7 per row; crossed = how many weeks have been crossed off (can be fractional)
+function weekWall(crossed,y0,k=1){ let g=''; const cw=136, x0=540-cw*3;
+  for(let i=0;i<28;i++){ const c=i%7, r=Math.floor(i/7), x=x0+c*cw, y=y0+r*cw*1.02, rot=((i*37)%7)-3;
+    const a=clamp(k*30-i*.6); if(a<=0) continue;
+    g+=note(x,y,108,'WK '+(i+1),'#FFF3B0',rot,eout(a),30);
+    const xk=clamp(crossed-i); if(xk>0){ const L=46; g+=`<g transform="translate(${f(x)} ${f(y+6)}) rotate(${rot})"><line x1="${-L}" y1="${-L}" x2="${f(-L+2*L*clamp(xk*2))}" y2="${f(-L+2*L*clamp(xk*2))}" stroke="${RED}" stroke-width="12" stroke-linecap="round"/>`+(xk>.5?`<line x1="${L}" y1="${-L}" x2="${f(L-2*L*clamp(xk*2-1))}" y2="${f(-L+2*L*clamp(xk*2-1))}" stroke="${RED}" stroke-width="12" stroke-linecap="round"/>`:'')+`</g>`; } }
+  return g; }
+function gauge(cx,cy,title,val,col,arrow,k){ if(k<=0) return ''; return `<g transform="translate(${cx} ${cy}) scale(${f(k)})" filter="url(#sh)"><rect x="-230" y="-230" width="460" height="460" rx="40" fill="#fff" stroke="${NAVY}" stroke-width="8"/><rect x="-230" y="-230" width="460" height="110" rx="40" fill="${col}"/><rect x="-230" y="-150" width="460" height="30" fill="${col}"/><text y="-155" text-anchor="middle" font-size="46" fill="#fff">${title}</text><text y="70" text-anchor="middle" font-size="140" fill="${NAVY}">${val}</text><text y="190" text-anchor="middle" font-size="60" fill="${col}">${arrow}</text></g>`;}
+function frame(t){
+  const L=TL.lines.map(l=>l.start); let g=`<rect width="1080" height="1920" fill="url(#desk)"/><rect width="1080" height="1920" fill="url(#cork)"/>`;
+  if(t<L[2]-.05){ // HOOK + line 1: the week wall gets crossed off
+    g+=big(540,250,'27 WEEKS',150,NAVY,1+.05*Math.sin(t*6));
+    g+=label(540,385,t<L[1]?'JUST TO FIND A JOB':'THE AVERAGE JOB HUNT',62,'#fff',RED,clamp(pop(t,.5)));
+    g+=weekWall(27.4*eout(seg(t,.3,L[2]-.6)),660,seg(t,0,1));
+  } else if(t<L[3]-.05){ // 27.4 weeks = 6+ months: weeks regroup into month calendar pages
+    const k=eout(seg(t,L[2]+.3,L[2]+2.2));
+    g+=label(540,250,'27.4 WEEKS',96,NAVY,YEL,1);
+    const mons=['MONTH 1','MONTH 2','MONTH 3','MONTH 4','MONTH 5','MONTH 6','+'];
+    for(let i=0;i<7;i++){ const x=230+(i%3)*310, y=640+Math.floor(i/3)*330, a=clamp(k*7-i);
+      g+=note(x,y,i<6?250:150,mons[i],i<6?'#fff':'#FFB3A8',((i*29)%7)-3,eout(a),i<6?44:90); }
+    g+=big(540,1330,'= 6+ MONTHS',110,YEL,clamp(pop(t,L[2]+2.4)));
+  } else if(t<L[4]-.05){ // year-ago bars
+    const k1=eout(seg(t,L[3]+.2,L[3]+1.2)), k2=eout(seg(t,L[3]+1.4,L[3]+2.6)), H=26;
+    g+=label(540,250,'AVERAGE WEEKS OUT OF WORK',54,'#fff',NAVY,1);
+    g+=`<rect x="140" y="${f(1150-23.1*H*k1)}" width="320" height="${f(23.1*H*k1)}" rx="20" fill="#9FB4D8"/><rect x="620" y="${f(1150-27.4*H*k2)}" width="320" height="${f(27.4*H*k2)}" rx="20" fill="${RED}"/>`;
+    g+=`<text x="300" y="1215" text-anchor="middle" font-size="48" fill="#fff">NOV 2025</text><text x="780" y="1215" text-anchor="middle" font-size="48" fill="#fff">NOV 2026</text>`;
+    if(k1>.3) g+=big(300,f(1110-23.1*H*k1),'23.1',90,NAVY,k1);
+    if(k2>.3) g+=big(780,f(1110-27.4*H*k2),'27.4',90,RED,k2);
+    g+=label(780,f(1150-27.4*H-170),'+1 MONTH, NO PAY',48,NAVY,YEL,clamp(pop(t,L[3]+2.8)));
+  } else if(t<L[5]-.05){ // longest since Dec 2021: a ribbon timeline 2021..2026 with a marker running back
+    const k=eout(seg(t,L[4]+.2,L[4]+1.8)), x0=140, x1=940, xr=lerp(x1,x0,k);
+    g+=label(540,250,'LONGEST WAIT SINCE',70,'#fff',NAVY,1);
+    g+=`<rect x="${x0}" y="860" width="${x1-x0}" height="24" rx="12" fill="#fff"/>`;
+    ['2021','2022','2023','2024','2025','2026'].forEach((y,i)=>{const x=x0+i*(x1-x0)/5; g+=`<circle cx="${x}" cy="872" r="16" fill="${NAVY}"/><text x="${x}" y="950" text-anchor="middle" font-size="40" fill="#fff">${y}</text>`;});
+    g+=`<line x1="${f(xr)}" y1="872" x2="${x1}" y2="872" stroke="${RED}" stroke-width="24" stroke-linecap="round"/>`;
+    g+=note(f(xr),720,150,'?',YEL,-4,1,90);
+    if(k>.98) g+=big(540,1150,'DEC 2021',150,YEL,clamp(pop(t,L[4]+1.9)));
+  } else if(t<L[8]-.05){ // the strange part: two gauges, then 'harder to land'
+    g+=label(540,250,L[7]<=t?'HARDER TO LAND':'THE STRANGE PART',76,'#fff',RED,clamp(pop(t,t<L[7]?L[5]:L[7])));
+    g+=gauge(540,t<L[6]?780:610,'UNEMPLOYMENT','4.0%','#2E7D4F','▼ DIPPED',clamp(pop(t,L[5]+.3))*(t<L[7]?1:.8));
+    if(t>=L[6]) g+=gauge(540,1110,'NEW JOBS','−6K',RED,'vs OCTOBER',clamp(pop(t,L[6]+.3))*(t<L[7]?1:.8));
+    if(t>=L[7]){ const k=eout(seg(t,L[7]+.3,L[7]+1.5)); g+=`<g transform="translate(${f(lerp(-200,880,k))} 900)" filter="url(#sh)">${note(0,0,170,'JOB','#fff',4,1,56)}</g>`; }
+  } else if(t<L[9]-.05){ // savings jar with six months
+    const k=eout(seg(t,L[8]+.3,L[8]+3.5)), n=Math.min(6,Math.floor(k*6.999));
+    g+=label(540,250,'6 MONTHS OF BILLS',80,NAVY,YEL,1);
+    g+=`<g filter="url(#sh)"><rect x="300" y="470" width="480" height="90" rx="20" fill="#7a4a20"/><path d="M330 560 Q300 600 300 660 L300 1180 Q300 1240 360 1240 L720 1240 Q780 1240 780 1180 L780 660 Q780 600 750 560 Z" fill="#DDF3FF" fill-opacity=".55" stroke="#fff" stroke-width="10"/></g>`;
+    for(let i=0;i<n;i++) g+=`<g transform="translate(540 ${1170-i*90})"><rect x="-200" y="-38" width="400" height="76" rx="12" fill="url(#cash)" stroke="#3E7A32" stroke-width="4"/><text y="18" text-anchor="middle" font-size="44" fill="#1d4a2a">MONTH ${i+1}</text></g>`;
+    if(t>L[8]+3.6) g+=label(540,1330,'= THE AVERAGE WAIT',60,'#fff',RED,clamp(pop(t,L[8]+3.6)));
+  } else { // loop: back to the wall, question
+    g+=label(540,250,'HOW MANY MONTHS',80,'#fff',RED,clamp(pop(t,L[9])));
+    g+=label(540,380,'COULD YOU LAST?',80,NAVY,YEL,clamp(pop(t,L[9]+.3)));
+    g+=weekWall(27.4*(1-eout(seg(t,L[9]+.5,TL.total-.3))),660,1);
+  }
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:t>=L[3]&&t<L[8]?'worried':'happy',mouth:TL.mouth[fr],blink:(t%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=captions(t);
+  g+=`<text x="540" y="1890" text-anchor="middle" font-size="22" fill="#2a1606">Source: BLS jobs report (Nov 2026) · FRED · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

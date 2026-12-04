@@ -3,7 +3,7 @@
 
     python3 channel/tools/originality.py channel/stories/s04_script.py
 Flags spoken lines that are near-copies (>= 0.8 similar) of lines in earlier scripts, and prints the share of
-our titles that use the same shape as the new title. Fail (exit 1) if > 3 copied lines or the title shape is
+our titles that use the same shape as the new title. Fail (exit 1) on any copied line (tightened Dec 4, 2026 after the risk audit) or the title shape is
 already on >= 40% of our videos. A shared intro/outro line is allowed (listed in ALLOWED).
 """
 import ast
@@ -77,7 +77,7 @@ def main(new):
     if t and titles:
         share = sum(shape(x) == shape(t) for x in titles) / len(titles)
         print(f'title shape "{shape(t)}" on {share:.0%} of {len(titles)} titles  ({t})')
-    ok = len(copied) <= 3 and share < .4
+    ok = len(copied) == 0 and share < .4
     print('ORIGINALITY', 'PASS' if ok else 'FAIL', f'({len(copied)} copied lines)')
     return 0 if ok else 1
 

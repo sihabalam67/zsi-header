@@ -49,7 +49,7 @@ https://claude.ai/artifact/QpErtvBZgo9XZvtmFaG4Hp
 | Tue Nov 17 | Short | 2 PM: America's gold on the books at $42.22 an ounce | https://youtu.be/pNM3tFW7_pM |
 | Wed Nov 18 | Short | 2 PM: Central banks bought 321 tonnes | https://youtu.be/N7KNTf9Xa-0 |
 | Wed Nov 25 | Short | 2:30 PM: $1,000 in a Cookie Jar for 30 Years | https://youtu.be/IrSCC3UurS0 |
-| Wed Dec 9 | Story | 12 PM: Same Salary. 10 Years Later, One Has $126,766. (moved from Nov 27: too close to story #1's plot) | https://youtu.be/Zx821nqQL9w |
+| ~~Wed Dec 9~~ UNSCHEDULED Dec 4 | Story | (kept private: Dec 4 risk audit, 3rd "the saver wins" plot; rewrite with a new plot before it airs) Same Salary. 10 Years Later, One Has $126,766. (moved from Nov 27: too close to story #1's plot) | https://youtu.be/Zx821nqQL9w |
 | Wed Nov 25 | Short | 7 PM: Thanksgiving Dinner for 10 Costs $58.63 | https://youtu.be/r-lsh1uzNiM |
 | Fri Nov 27 | Long | 2 PM: Why Nvidia's 37% Crash Hits Your 401(k) | https://youtu.be/FwrWmdqJViY |
 | Fri Nov 27 | Short | 5 PM: You Own Nvidia (Even If You Never Bought It) | https://youtu.be/5uLs4C5RZsg |

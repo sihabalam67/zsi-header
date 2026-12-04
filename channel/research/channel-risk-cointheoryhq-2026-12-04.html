@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Channel Risk Audit: Coin Theory</title>
+<style>
+:root{--bg:#fff;--fg:#1c1c1c;--mut:#666;--line:#e3e3e3;--low:#0c8a4d;--med:#c26a00;--high:#d42a2a}
+@media(prefers-color-scheme:dark){:root{--bg:#0f0f0f;--fg:#f1f1f1;--mut:#9a9a9a;--line:#2b2b2b;--low:#3ddc97;--med:#ffa400;--high:#ff4e42}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:32px 16px 72px}
+a{color:inherit}
+h1{font-size:24px;margin:0}
+h2{font-size:19px;margin:44px 0 6px}
+h3{font-size:13px;margin:16px 0 0;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+.mut{color:var(--mut)}
+.center{text-align:center}
+.low{--c:var(--low)}.med{--c:var(--med)}.high{--c:var(--high)}
+.gauges{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin:40px 0 24px;text-align:center}
+.gauge{position:relative;width:200px;font-weight:600}
+.gauge svg{display:block;width:132px;margin:0 auto 8px;transform:rotate(-90deg)}
+.gauge circle{fill:none;stroke:var(--line);stroke-width:8}
+.gauge .arc{stroke:var(--c);fill:color-mix(in srgb,var(--c) 12%,transparent)}
+.gauge b{position:absolute;top:0;left:0;width:100%;line-height:132px;font-size:44px;color:var(--c)}
+.legend{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;font-size:13px}
+.legend i,.row i{flex:none;display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c)}
+.big{font-size:19px;max-width:660px;margin:24px auto 8px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 44px}
+.row{border-bottom:1px solid var(--line)}
+div.row,.row>summary{display:flex;align-items:center;gap:12px;padding:13px 0}
+.row>summary{cursor:pointer;list-style:none}
+.row>summary::-webkit-details-marker{display:none}
+.row>summary::after{content:"+";color:var(--mut);width:12px;text-align:center}
+.row[open]>summary::after{content:"\2212"}
+.row span{flex:1}
+.row b{color:var(--c)}
+.row small{display:block;font-size:13px;color:var(--mut)}
+.proof{padding:0 24px 18px 22px}
+.proof p{margin:6px 0}
+.vids{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0}
+.vids a{width:200px;font-size:13px;line-height:1.35;text-decoration:none}
+.vids img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;margin-bottom:6px;background:var(--line)}
+blockquote{margin:10px 0;padding-left:12px;border-left:3px solid var(--line);color:var(--mut)}
+ol{padding-left:22px}
+li{margin:12px 0}
+table{border-collapse:collapse;width:100%;margin-top:24px}
+td,th{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+
+<h1>Channel Risk Audit: <a href="https://www.youtube.com/@cointheoryhq">Coin Theory</a></h1>
+<p class="mut">December 4, 2026 · checked against <a href="https://support.google.com/youtube/answer/1311392?hl=en">YouTube's channel monetization policies</a> (live page, read today; no changes since the Nov 24 run) · guidelines check only, run without TubeLab · previous run: <a href="channel-risk-cointheoryhq.html">Nov 24, 2026</a> (demonetization 60, termination not scored)</p>
+
+<div class="gauges">
+  <div class="gauge high"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54"/><circle class="arc" cx="60" cy="60" r="54" pathLength="100" stroke-dasharray="60 100"/></svg><b>60</b>Demonetization risk</div>
+  <div class="gauge low"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54"/><circle class="arc" cx="60" cy="60" r="54" pathLength="100" stroke-dasharray="0 100"/></svg><b>n/a</b>Termination risk</div>
+</div>
+<div class="legend"><span class="low"><i></i> 0–29 low</span><span class="med"><i></i> 30–59 medium</span><span class="high"><i></i> 60–100 high</span></div>
+<p class="big center">Unchanged at 60: 9 of our 63 public or scheduled videos (14%) repeat an earlier video's plot or calculation, and 4 of them are among the newest 10, including the third "same money, the saver wins" story still scheduled for Dec 9.</p>
+<p class="mut center">Higher is riskier. The highest signal sets each score. A low score means no signal was found, not that the channel is safe.</p>
+<p class="mut center">Termination risk is not scored. It rests on what happened to similar channels, and that needs TubeLab: terminated channels vanish from YouTube and ad status is not public. The demonetization score rests on the guidelines alone.</p>
+
+<h2>Since Nov 24</h2>
+<p><strong>Better.</strong> The new market and explainer videos (ep14 Nvidia, ep15 Crash Erased, ep16 Social Security) each pass <code>channel/tools/originality.py</code> with 0 copied lines and have their own chapter lists. The "[number claim]. [short question]?" title shape fell from 46% to 35% of all titles (22 of 63) and is on 3 of the newest 10. The About text now has a "How we make the videos" paragraph. From ep16 (Dec 5), narration is an AI clone of the creator's own voice, and the description says so.</p>
+<p><strong>Not fixed.</strong> ep11 and ep12 are still public as they were. Story 3 (s03) went public Nov 29 with the same plot, and story 2 (s02_salary_v2) is still scheduled for Dec 9. It <em>fails</em> our own originality gate today (4 copied lines). New repeats showed up in Shorts: the Cyber Monday Short repeats the credit-card minimum-payment calculation from an earlier Short, and the two story Shorts repeat the jar-versus-market and "most money comes at the end" points.</p>
+
+<h2>Signals</h2>
+<div class="cols">
+  <div>
+    <h3>Demonetization</h3>
+    <div class="row low"><i></i><span>Similar channels terminated or demonetized<small>not checked: needs TubeLab (paid, not connected)</small></span><b>n/a</b></div>
+    <div class="row high"><i></i><span>Guidelines<small>1 of 4 sections failed</small></span><b>60</b></div>
+  </div>
+  <div>
+    <h3>Termination</h3>
+    <div class="row low"><i></i><span>Similar channels terminated<small>not checked: needs TubeLab (paid, not connected)</small></span><b>n/a</b></div>
+  </div>
+</div>
+
+<h2>Guidelines check</h2>
+<p class="mut">What was checked: all 63 public or scheduled uploads (titles and descriptions from the YouTube Data API), the 28-day stats (<code>youtube/stats.py 28</code>) and retention (<code>youtube/learn.py</code>), the chapter lists of ep10 to ep16, the originality gate run on ep14, ep15, ep16, s02 and s03, the descriptions of every Short since Nov 24, the live thumbnails of the videos cited and the live About text. The private first cut of "Same Salary" (TPoQ-Aiiw8c) is left out of the counts. "Quality principles for kids and family content" was skipped: the channel is set to not made for kids.</p>
+
+<details class="row high" open>
+  <summary><i></i><span>Generic or Repetitive Content</span><b>60</b></summary>
+  <div class="proof">
+    <p><strong>Stories.</strong> Grandpa (s01, Nov 25), the Janitor (s03, Nov 29) and Same Salary (s02_salary_v2, scheduled Dec 9) are one plot: people get the same money, one keeps it safe or spends it, one invests through the crashes, and the patient one wins. All three open with "I'm Penny. These people are made up. Every number is real." The originality gate finds the same "stay with me, that one tap is worth thousands" line and the same subscribe line in s01 and s02, and s03 repeats the compounding line from the Same $200 Short word for word. The two Shorts cut from these stories repeat it again: the Cookie Jar Short is the jar-versus-S&amp;P calculation already in "Same $200 a Month" and "$5 a Day", and the Janitor Short's "76% of the final amount showed up in the last 10 years" is "$5 a Day"'s "the last ten years add more than the first twenty".</p>
+    <p><strong>Shorts.</strong> "Your $1,000 Cyber Monday Cart Could Cost $1,577" (Nov 30) is the same low-payment payoff calculation as "Pay the Minimum on $5,000? That's 19 Years" (Nov 4), with the amount and the holiday swapped.</p>
+    <p><strong>Market updates.</strong> ep11 (Fear Index) and ep12 (Nasdaq week) still copy ep10's chapters and passages, as found on Nov 24. The new market videos do not: ep14 and ep15 pass the gate with 0 copied lines and have their own chapters. Watch one repeat entry: a "drops since 1950" history chapter is in ep10, ep12, ep14 and ep15. It uses different data each time, so it is not counted.</p>
+    <p><strong>Count.</strong> 9 of 63 videos run into it (14%: more than two and over a tenth, so 60): sx05, ep11, ep12, s01, the Cookie Jar Short, s03, the Janitor Short, sx14 Cyber Monday and s02_salary_v2. The newest 10 have 4 (40%); the older 53 have 5 (9%). The newest rate is not under half the older one, so the score was not lowered. If s02_salary_v2 is pulled and the next uploads are clean, the newest 10 fall to 0 repeats and the section drops to 30.</p>
+    <p><strong>Titles (watch, not counted).</strong> "[number claim]. [short question or Here's ...]" is on 22 of 63 titles (35%, down from 46%) and 3 of the newest 10. It is still on 10 of 19 long videos (53%).</p>
+    <div class="vids">
+      <a href="https://www.youtube.com/watch?v=Ug5gOlHXzH0"><img src="https://i.ytimg.com/vi/Ug5gOlHXzH0/mqdefault.jpg" alt="">The Poorest Man in Town Left $2 Million. How? · 3 views, 0.1x median, Nov 29</a>
+      <a href="https://www.youtube.com/watch?v=o0-ZXEnRyDg"><img src="https://i.ytimg.com/vi/o0-ZXEnRyDg/mqdefault.jpg" alt="">Grandpa Gave 3 Kids $1,000. Who Won? · 12 views, 0.3x median, Nov 25</a>
+      <a href="https://www.youtube.com/watch?v=QmaOH-yVyz8"><img src="https://i.ytimg.com/vi/QmaOH-yVyz8/mqdefault.jpg" alt="">Your $1,000 Cyber Monday Cart Could Cost $1,577 · 5 views, 0.1x median, Nov 30</a>
+    </div>
+    <p class="mut">Also counted: <a href="https://www.youtube.com/watch?v=Zx821nqQL9w">Same Salary. 10 Years Later, One Has $126,766.</a> (private, scheduled Dec 9), <a href="https://www.youtube.com/watch?v=qB4_NTxUJ7s">Pay the Minimum on $5,000? That's 19 Years</a> (the earlier Short it repeats), <a href="https://www.youtube.com/watch?v=f8OkPpAPeRg">Fear Index Hits 37</a>, <a href="https://www.youtube.com/watch?v=w8y0rEUenp4">The Nasdaq's Worst Week Since 2020</a>.</p>
+    <blockquote>"Videos where characters are put in the same situation over and over again with the same outcome (i.e., using a highly similar storyline template across multiple videos)"</blockquote>
+    <blockquote>"AI-generated content made with generic or unoriginal templates giving the impression of mass production without adding the creator’s original, authentic insights or perspective"</blockquote>
+    <p>Allowed, from the same section: "Same intro and outro for your videos, but the bulk of your content is different." Penny as host and the sourced numbers are fine. The same plot, the same calculations and the same lines are not.</p>
+    <p><strong>Fix:</strong> Unschedule Same Salary (Dec 9) and rewrite it with a plot where saving is not the answer. Give every future story its own plot type, lesson and ending. Never reuse a calculation an earlier Short already did. Rewrite or unlist ep11 and ep12. Make the originality gate fail at 1 copied line, not 4, and add a check for reused calculations and plots.</p>
+  </div>
+</details>
+
+<details class="row low">
+  <summary><i></i><span>AI Personas Related to Sensitive Topics</span><b>0</b></summary>
+  <div class="proof">
+    <p>Watch closely, and more so now. Finance is a named topic, and ep16 (Dec 5) gives the most direct guidance yet ("4 questions before you press the button" on when to claim Social Security). From ep16 on, narration is an AI clone of the creator's own voice, and the description says "Narrated with an AI clone of the creator's own voice." No video presents itself as a human expert: Penny is a cartoon coin, the stories say the people are made up, and every video says "education only, not financial advice". No video counts, so the score is 0. The gap: the cloned voice belongs to a real person, but no video or About line says who that person is. The About text still says only "Hosted by Penny" and "voices are made with AI tools". A reviewer cannot tell a real creator stands behind the advice.</p>
+    <blockquote>"AI-generated podcast hosts offering financial guidance, investment tips, or wealth management advice"</blockquote>
+    <p class="mut">The altered-content setting cannot be read through the API. The ep16 upload kits set it on; check it in Studio for ep16 and its Short before they go live on Dec 5.</p>
+  </div>
+</details>
+
+<details class="row low">
+  <summary><i></i><span>Reused content</span><b>0</b></summary>
+  <div class="proof">
+    <p>Code-drawn animation over our own scripts, built from data we download and recompute (FRED, BLS, Treasury, Yahoo). Only "$100 in 1962 = $1,112 Today (Real 1962 Footage)" (1,204 views) uses outside footage (public-domain Prelinger Archives) under our own narration and data. One video is below the threshold, so the score is 0.</p>
+  </div>
+</details>
+
+<details class="row low">
+  <summary><i></i><span>Unsatisfying or Off-putting Content</span><b>0</b></summary>
+  <div class="proof">
+    <p>Each video has a clear storyline and sourced numbers. The newest titles are calmer than the Nov 20-21 run ("Claim Social Security at 62? Do the Math First", "100 Envelopes = $5,050. Here's the Catch"). Interchangeable videos are counted above, not twice.</p>
+  </div>
+</details>
+
+<h2>What happened to similar channels</h2>
+<p>Not checked. This run had no TubeLab access (paid, not connected), and without it there is no evidence about similar channels: terminated channels vanish from YouTube and ad status is not public. Neither score includes this signal.</p>
+
+<h2>What already shows real people behind the channel</h2>
+<p>Partly. The About text now explains how the videos are made ("every script is written from scratch ... The characters, animation and voices are made with AI tools"), but that paragraph appears twice in a row, and it names no person. From Dec 5 the narration is the creator's own cloned voice, disclosed in each description. No real presenter appears on camera in any video. The policy says reviewers check the About section, and "If we cannot tell that the content is yours, it may be subject to our reused content policy."</p>
+
+<h2>Actions to reduce risk</h2>
+<ol>
+  <li><strong>Unschedule "Same Salary" (Dec 9) and give it a new plot</strong><br><span class="mut">It is the third "same money, the saver wins" story and fails our own originality gate with 4 copied lines; pulling it is the fastest way to stop the newest videos repeating.</span></li>
+  <li><strong>Keep the next 10 uploads free of repeated plots and calculations</strong><br><span class="mut">The section drops from 60 to 30 once the newest 10 repeat at under half the older rate; no more jar-versus-market, saver-wins or minimum-payment Shorts, and tighten the originality gate to fail on 1 copied line.</span></li>
+  <li><strong>Name the creator in the About text</strong><br><span class="mut">Say who researches, writes and checks the videos, that Penny is narrated with an AI clone of that person's voice, and remove the duplicated paragraph, so a reviewer can see a real person behind the money guidance.</span></li>
+  <li><strong>Add a real presenter on camera</strong><br><span class="mut">One short video where the creator presents the channel and shows how a video is made; nothing on the channel yet shows a person.</span></li>
+</ol>
+</main>
+</body>
+</html>
