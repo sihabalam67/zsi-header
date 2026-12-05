@@ -203,3 +203,11 @@ so score = plays ÷ the account's median.
 - Top 40 length **68 s** vs 60 s for the rest; best hours (ET) **2 PM (9 of 40)**, 7 PM (6); days flat.
 - Captions end with a question ("Do you agree or disagree? Let me know"), so meta_post.py now adds the launch question.
 Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Shorts; allow 60-80 s versions for Reels.
+
+### Dec 5 daily note (Shorts feed)
+- Shorts after 1-2 days: sx15 dollar-per-second A 90, sx16 envelopes 30, sx17 jobs-report 2 views in 21 h
+  (processed, public, not made for kids, 53 s: nothing technical). The Shorts feed did not test sx17 at all.
+  Likely causes: a dry news-number hook ("27 weeks") with no visual surprise in frame 1, a 52 s length, and the first
+  Short on the slower clone voice. Next Shorts: hook frame must show a surprising picture, not a label; keep 25-40 s;
+  the v2/v3 voice test (DAILY_PRODUCTION VOICE) starts with the next Short.
+- No production today: ep16 long (12 PM ET) and its Short (3 PM ET) were already scheduled.
