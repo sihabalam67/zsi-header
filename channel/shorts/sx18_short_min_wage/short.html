@@ -1,0 +1,87 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "1968 Minimum Wage = $15.53 Today" (Dec 6, 2026). Penny Storybook, retro 1968 diner look (new vs sx17 corkboard).
+     Devices: Time-Machine Odometer, Shrinking Bill, Two Paychecks. Numbers: FRED FEDMINNFRWG + CPIAUCNS. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F8A8A"/><stop offset="1" stop-color="#136B6B"/></linearGradient>
+ <pattern id="checks" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#F7EBD3"/><rect x="60" y="60" width="60" height="60" fill="#F7EBD3"/><rect x="60" width="60" height="60" fill="#2B2B2B"/><rect y="60" width="60" height="60" fill="#2B2B2B"/></pattern>
+ <linearGradient id="kraft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3DDB3"/><stop offset="1" stop-color="#DDBB82"/></linearGradient>
+ <linearGradient id="cash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BFE8B0"/><stop offset="1" stop-color="#6FB65A"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#06140f" flood-opacity=".4"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const money=v=>'$'+Math.round(v).toLocaleString('en-US');
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="#fff" stroke-width="${size*.14}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?'#FFD21F':'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="#0d3b3b" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+
+const ORG='#F28C28', CRM='#F7EBD3', INK='#2B2B2B', RED='#D7261E', YEL='#FFD21F';
+function tagp(x,y,txt,s,col,rot){ return `<g transform="translate(${f(x)} ${f(y)}) rotate(${f(rot)}) scale(${f(s)})" filter="url(#sh)"><path d="M-230 -110 L170 -110 L250 0 L170 110 L-230 110 Z" fill="${col}" stroke="${INK}" stroke-width="10"/><circle cx="175" cy="0" r="22" fill="${CRM}" stroke="${INK}" stroke-width="8"/><text x="-30" y="52" text-anchor="middle" font-size="150" fill="${INK}">${txt}</text></g>`; }
+function odo(x,y,year){ const d=String(year).split(''); let g=`<g transform="translate(${x} ${y})" filter="url(#sh)"><rect x="-250" y="-95" width="500" height="190" rx="26" fill="${INK}"/>`;
+  d.forEach((c,i)=>{ g+=`<rect x="${-225+i*115}" y="-72" width="100" height="144" rx="12" fill="${CRM}"/><text x="${-175+i*115}" y="48" text-anchor="middle" font-size="120" fill="${INK}">${c}</text>`; }); return g+`</g>`; }
+function bill(x,y,s,txt){ return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)"><rect x="-260" y="-120" width="520" height="240" rx="18" fill="#BFE8B0" stroke="#3E7A32" stroke-width="10"/><rect x="-220" y="-85" width="440" height="170" rx="12" fill="none" stroke="#3E7A32" stroke-width="5"/><circle r="62" fill="#9FD28E" stroke="#3E7A32" stroke-width="6"/><text y="34" text-anchor="middle" font-size="96" fill="#1d4a2a">${txt}</text></g>`; }
+function quarter(x,y,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><circle r="80" fill="#C9D2DC" stroke="#7C8896" stroke-width="10"/><circle r="62" fill="none" stroke="#7C8896" stroke-width="4"/><text y="22" text-anchor="middle" font-size="62" fill="#4A5563">25¢</text></g>`; }
+function frame(t){
+  const L=TL.lines.map(l=>l.start); let g=`<rect width="1080" height="1920" fill="url(#desk)"/><rect y="1180" width="1080" height="740" fill="url(#checks)" opacity=".9"/><rect y="1165" width="1080" height="30" fill="${RED}"/>`;
+  if(t<L[1]-.05){ // HOOK: 1968 price tag swings in
+    g+=odo(540,300,1968);
+    g+=tagp(540,720,'$1.60',clamp(pop(t,.15)),ORG,Math.sin(t*3)*6*Math.exp(-t*.6));
+    g+=label(540,980,'MINIMUM WAGE, 1968',62,CRM,INK,clamp(pop(t,.9)));
+  } else if(t<L[2]-.05){ // time machine: odometer rolls, tag grows to 15.53
+    const k=eout(seg(t,L[1]+.2,L[1]+2.2)), yr=Math.round(lerp(1968,2026,k)), v=lerp(1.60,15.53,k);
+    g+=odo(540,300,yr);
+    g+=tagp(540,720,'$'+v.toFixed(2),1+.25*k,lerp(0,1,k)>.98?YEL:ORG,0);
+    g+=label(540,1000,'SAME PAY, TODAY\'S DOLLARS',54,CRM,INK,clamp(pop(t,L[1]+.4)));
+  } else if(t<L[3]-.05){ // 7.25, stuck since 2009
+    g+=label(540,250,'FEDERAL MINIMUM NOW',60,CRM,INK,1);
+    g+=tagp(540,640,'$7.25',clamp(pop(t,L[2]+.1)),'#E6E1D6',-4+Math.sin(t*24)*(t>L[2]+2.2&&t<L[2]+3?2:0));
+    const k=clamp(pop(t,L[2]+2.0)); if(k>0) g+=`<g transform="translate(540 960) scale(${f(k)})" filter="url(#sh)"><rect x="-80" y="-30" width="160" height="130" rx="18" fill="${RED}" stroke="${INK}" stroke-width="8"/><path d="M-50 -30 v-40 a50 50 0 0 1 100 0 v40" fill="none" stroke="${INK}" stroke-width="16"/><text y="60" text-anchor="middle" font-size="44" fill="#fff">2009</text></g>`;
+  } else if(t<L[4]-.05){ // shrinking bill -> 3 quarters
+    const k=eout(seg(t,L[3]+.4,L[3]+1.8));
+    g+=label(540,250,'$7.25 IN 1968 MONEY',60,CRM,INK,1);
+    if(k<1) g+=bill(540,720,1-.85*k,'$7.25');
+    for(let i=0;i<3;i++) g+=quarter(380+i*160,720,clamp(pop(t,L[3]+1.6+i*.3)));
+    if(t>L[3]+2.4) g+=big(540,1000,'= 75¢',140,YEL,clamp(pop(t,L[3]+2.4)));
+  } else if(t<L[5]-.05){ // two paychecks
+    const k1=eout(seg(t,L[4]+.2,L[4]+1.4)), k2=eout(seg(t,L[4]+1.4,L[4]+2.8)), Hm=700, base=1100;
+    g+=label(540,230,'ONE FULL-TIME YEAR',62,CRM,INK,1);
+    g+=`<rect x="150" y="${f(base-Hm*15080/32302*k1)}" width="330" height="${f(Hm*15080/32302*k1)}" rx="20" fill="#E6E1D6" stroke="${INK}" stroke-width="6"/><rect x="600" y="${f(base-Hm*k2)}" width="330" height="${f(Hm*k2)}" rx="20" fill="${ORG}" stroke="${INK}" stroke-width="6"/>`;
+    if(k1>.3) g+=big(315,f(base-Hm*15080/32302*k1-36),'$15,080',70,INK,k1);
+    if(k2>.3) g+=big(765,f(base-Hm*k2-36),'$32,302',70,INK,k2);
+    g+=`<rect x="140" y="1110" width="800" height="62" rx="14" fill="${INK}"/><text x="315" y="1155" text-anchor="middle" font-size="40" fill="${CRM}">TODAY</text><text x="765" y="1155" text-anchor="middle" font-size="40" fill="${CRM}">1968 PAY</text>`;
+  } else if(t<L[6]-.05){ // 2x
+    g+=big(540,620,'2×',360,YEL,clamp(pop(t,L[5]+.2)));
+    g+=label(540,900,'THE 1968 PAYCHECK',66,CRM,INK,clamp(pop(t,L[5]+.6)));
+    g+=big(540,1080,'$15.53 vs $7.25',72,INK,clamp(pop(t,L[5]+1.2)));
+  } else { // loop: question + tag back at 1968
+    g+=odo(540,300,1968);
+    g+=tagp(540,720,'$?.??',1,ORG,Math.sin(t*3)*5);
+    g+=label(540,1000,'YOUR FIRST JOB PAID?',64,'#fff',RED,clamp(pop(t,L[6])));
+  }
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:t>=L[2]&&t<L[5]?'worried':'happy',mouth:TL.mouth[fr],blink:(t%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=captions(t);
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="22" fill="${CRM}">Source: FRED (federal minimum wage, CPI-U) · Oct 2026 dollars · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

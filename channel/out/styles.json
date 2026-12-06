@@ -133,5 +133,26 @@
    "Crossing Lines"
   ],
   "format": "short from explainer"
+ },
+ "sx18_short_min_wage": {
+  "look": "retro-diner",
+  "family": "Penny Storybook",
+  "devices": [
+   "Time-Machine Odometer",
+   "Shrinking Bill",
+   "Two Paychecks"
+  ],
+  "voice": "v3"
+ },
+ "sx17_short_job_search": {
+  "look": "corkboard",
+  "family": "Penny Storybook",
+  "devices": [
+   "Week Wall",
+   "Year-Ago Bars",
+   "Two-Gauge Split",
+   "Savings Jar"
+  ],
+  "voice": "v2-raw"
  }
 }
