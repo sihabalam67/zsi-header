@@ -67,5 +67,6 @@ thin air" plus one trending topic. WEEK1.md and WEEK2.md are the original plans 
 | Wed Dec 2 | Short | 12 PM: You Get $1 Every Second. How Long to a Billion? (viral test, variant A; B on IG/FB, C on TikTok) | https://youtu.be/po8D_KOR_H0 |
 | Thu Dec 3 | Short | 7:30 AM: 100 Envelopes = $5,050. Here's the Catch | https://youtu.be/SnZbZvsKe88 |
 | Fri Dec 4 | Short | 3 PM: Lose Your Job Now? 27 Weeks to Find One (Nov jobs report) | https://youtu.be/0rSU7ycDqec |
+| Sun Dec 6 | Short | 2 PM: 1968 Minimum Wage = $15.53 Today (v3 voice test) | https://youtu.be/87vtUWMSfBQ |
 | Sat Dec 5 | Long | 12 PM: Claim Social Security at 62? Do the Math First | https://youtu.be/GrRygVcEjWs |
 | Sat Dec 5 | Short | 3 PM: Social Security at 62 vs 70: $1,080 a Month Apart | https://youtu.be/0pXShpZs6N8 |
