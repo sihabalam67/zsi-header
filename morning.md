@@ -1,38 +1,31 @@
-# Weekly brief: Monday 2026-11-30
+# Weekly brief: Monday 2026-12-07
 
 ## The week in 3 lines
-1. **Last Monday's run (Nov 23) didn't happen on time.** It reached this session 7 days late, so I folded it into today's run.
-2. Scanned 25 businesses; almost all are new this week. **9 new businesses** passed the filter, and **3 are STEAL-READY**: Tangible, LEELO and Antwork.
-3. Steal sheet: `sheets/2026-11-30-tangible.md`
+1. Scanned 25 businesses; all pages opened. **6 new businesses** passed the filter, and **3 are STEAL-READY**: Pokey, Naviboss and Detent.
+2. The cloud machine was replaced since last week. Nothing was lost (everything was on GitHub), and the scan script now lives in the repo (`scout-tools/`).
+3. Steal sheet: `sheets/2026-12-07-pokey.md`
 
 ## New winners
-**1. Tangible: 22/25 STEAL-READY**: $5,833 in 30 days, paid on 26/30 days (Stripe). Turns phone photos into a printed photo book with AI layout, from €14.99. Climbing 4 months in a row.
-WHY THIS COULD FAIL: physical printing and shipping eat margin, big rivals (Popsa, Chatbooks), November may be a holiday spike, and it's Spain-only so far.
+**1. Pokey: 20/25 STEAL-READY**: $2,535 in 30 days, paid on 27/30 days (Polar). A $4.99 Mac app that turns your cursor into a tapping tiny hand for screen shares.
+WHY THIS COULD FAIL: it rides a meme; November was one viral video and December is already down; it's easy to copy.
 
-**2. LEELO LTD: 19/25 STEAL-READY**: $3,367 in 30 days, paid on 26/30 days (Stripe). Text-to-speech SaaS, $19–$299/mo.
-WHY THIS COULD FAIL: a crowded text-to-speech market with giants, and only one strong month so far.
+**2. Naviboss: 19/25 STEAL-READY**: $9,527 in 30 days, paid on **30/30** days (Dodo Payments), 117 subscribers. A voyage planner for ship officers. Boring and steady.
+WHY THIS COULD FAIL: a deep maritime niche you don't know, and route mistakes carry real-world risk.
 
-**3. Antwork: 18/25 STEAL-READY**: $1,923 in 30 days, paid on 19/30 days (Stripe). Your AI writes posts; Antwork publishes to 12 social networks. $19–$89/mo.
-WHY THIS COULD FAIL: crowded scheduler market, and social-network API changes can break it.
+**3. Detent: 18/25 STEAL-READY**: $1,292 in 30 days, paid on 11/30 days (Dodo Payments). React UI kit for AI apps, free core plus $99 lifetime Pro.
+WHY THIS COULD FAIL: free component kits are everywhere, and one-time sales need constant traffic.
 
-**4–6. Woday 17, Lowdeo 17, Mirage 17.**
-- **Woday** made $16,134, but the founder has 26.7k X followers, so it's audience-driven.
-- **Lowdeo** is AI video clipping, like Scalereach.
-- **Mirage** turns your app into a landing-page demo.
+**4–6.** Bridgly 16 (social-data API, terms-of-service risk), WinkLingo 13 (movie-clip search, copyright risk), Bemoa Home 10 (furniture, site blocked us, 45% from one day).
 
-**Fake numbers caught:**
-- **Wysera** shows $18,250, but $18,000 of it is a single payment.
-- **posts.design** got $2,400 on Nov 13, the same amount on the same day as pawr last week, so it's possibly one buyer.
-- **Reelpay** has only 3 payments.
+**Updates on earlier winners:** LEELO is up to $5,071 (paid on 28/30 days). Mirage is at $4,630.
 
 ## Steal sheet in 5 lines
-- Tangible: AI phone-photo → printed book, €14.99–€39.99, paid via Stripe, delivered in 7–10 days.
-- Proof: paid on 26/30 days, climbing 4 months, founder has 230 followers.
-- Demand is proven by a big existing market (Popsa, Chatbooks, Journi).
-- Your twist: one-moment books (baby, pet, trip), short-video demos, digital-first with print upsell.
-- Biggest risk: physical product costs, and a possible holiday spike.
+- Pokey: $4.99 one-time Mac cursor app, 14-day refund, license key by email.
+- Proof: paid on 27/30 days, founder has 79 followers; one ~35k-view video kicked it off.
+- Demand: people's reactions on its site ("I need this.").
+- Your twist: **a Windows version**. You already have the Windows app base in OnAir Dock; add a free tier, sell with funny short videos.
+- Biggest risk: it's a fading meme, and it's easy to copy.
 
 ## Waiting for your answer
-- **OnAir Dock:** still waiting on your Windows test screenshot.
-- Tangible is a **physical** product (printing and shipping). Should physical products go on the no-list?
-- Last week's Chart Scanner question: trading apps on the no-list, yes or no?
+- **OnAir Dock** Windows test: still waiting. A Pokey-style tapping cursor could be a fun extra feature for it.
+- No-list questions still open: trading apps? physical products?

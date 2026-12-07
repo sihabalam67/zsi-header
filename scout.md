@@ -1801,3 +1801,358 @@ Re-opened all 9 in-range .md pages; every 30-day figure matched, and all 9 sites
 - **Tangible:** a physical product means print costs, shipping delays and reprints for damaged books eat the margin. Big players (Popsa, Chatbooks, Journi, Once Upon) already own "photo book from your phone". November may be a holiday-gift spike that drops in January. It's Spain-only today.
 - **LEELO:** text-to-speech is a crowded market with ElevenLabs-class giants, and one jump month isn't a trend yet.
 - **Antwork:** social schedulers are a crowded field, and API access to 12 networks can break whenever a platform changes its rules.
+
+## 2026-12-07 run (weekly)
+Source: https://trustmrr.com/api/ai/discovery → `fastestGrowingStartups` (25). All 25 .md pages opened (HTTP 200) on 2026-12-07 ~08:50 ET. 11 of 25 are new since 2026-11-30. Parsed with `scout-tools/scout_parse.py` (now kept in the repo).
+
+### Bemoa Home (`bemoa-home`)
+- TrustMRR: https://trustmrr.com/startup/bemoa-home · md: https://trustmrr.com/startup/bemoa-home.md
+- Site: https://bemoahome.com/ | stealthMode: false
+- Payment provider: Shopify (OAuth connection) | last synced 2026-12-06T07:41:32.387Z
+- Revenue section: 24 hours $0.00 / 7 days $2,565 / 30 days $8,086 / 3 months $8,087 / 12 months $8,087 / All time $8,087
+- Snapshot line: $8,086
+- Daily (last 30): paid days 6/30 · biggest day $3,669.00 on 2026-11-27 = 45% of daily total
+- Monthly timeline: 2026-11 $6,055 · 2026-12 $2,032
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): One-time purchase: €339 to €1,790 per piece. Pay in 3 with Klarna.
+- Channels (TrustMRR): Facebook, Instagram, Meta Ads, Pinterest
+- Founder X followers: 0
+
+### Anonymous startup (`private-enterprise-82`)
+- TrustMRR: https://trustmrr.com/startup/private-enterprise-82 · md: https://trustmrr.com/startup/private-enterprise-82.md
+- Site: none listed | stealthMode: true
+- Payment provider: Stripe (API key) | last synced 2026-12-07T06:05:22.513Z
+- Revenue section: 24 hours $0.00 / 7 days $147 / 30 days $964 / 3 months $964 / 12 months $964 / All time $964
+- Snapshot line: $964
+- Daily (last 30): paid days 9/30 · biggest day $409.00 on 2026-11-26 = 42% of daily total
+- Monthly timeline: 2026-10 $0.50 · 2026-11 $817 · 2026-12 $147
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### outclass.design (`outclass`)
+- TrustMRR: https://trustmrr.com/startup/outclass · md: https://trustmrr.com/startup/outclass.md
+- Site: https://outclass.design/ | stealthMode: false
+- Payment provider: razorpay (API key) | last synced 2026-12-06T18:34:43.728Z
+- Revenue section: 24 hours $0.00 / 7 days $13.50 / 30 days $13.50 / 3 months $13.51 / 12 months $13.51 / All time $13.51
+- Snapshot line: $13.50
+- Daily (last 30): paid days 2/30 · biggest day $9.00 on 2026-12-02 = 67% of daily total
+- Monthly timeline: 2026-11 $0.01 · 2026-12 $13.50
+- MRR / active subscriptions: $9.00 / 1
+- Pricing (founder text): Free — $0/month Pro — $9/month ($99/year) Team — $20/seat/month (minimum 2 seats).
+- Channels (TrustMRR): empty
+- Founder X followers: 28
+
+### ReviewLabs (`reviewlabs-space`)
+- TrustMRR: https://trustmrr.com/startup/reviewlabs-space · md: https://trustmrr.com/startup/reviewlabs-space.md
+- Site: https://reviewlabs.space/ | stealthMode: false
+- Payment provider: razorpay (API key) | last synced 2026-12-07T12:11:29.626Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $637 / 3 months $637 / 12 months $637 / All time $637
+- Snapshot line: $637
+- Daily (last 30): paid days 2/30 · biggest day $637.00 on 2026-11-21 = 100% of daily total
+- Monthly timeline: 2026-10 $0.84 · 2026-11 $637
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): Creator: ₹799/month or ₹7,990/year; Pro: ₹1,999/month or ₹19,990/year. GST included; 0% platform fee, with Razorpay payment charges passed through at cost. Yearly plans include 2 months free.
+- Channels (TrustMRR): Content marketing, Blog, SEO, Facebook, Instagram, Meta Ads, Email marketing
+- Founder X followers: 2
+
+### Detent (`detent`)
+- TrustMRR: https://trustmrr.com/startup/detent · md: https://trustmrr.com/startup/detent.md
+- Site: https://detentui.com/ | stealthMode: false
+- Payment provider: Dodo Payments (API key) | last synced 2026-12-06T18:54:31.643Z
+- Revenue section: 24 hours $104 / 7 days $322 / 30 days $1,292 / 3 months $1,294 / 12 months $1,294 / All time $1,294
+- Snapshot line: $1,292
+- Daily (last 30): paid days 11/30 · biggest day $198.00 on 2026-11-18 = 15% of daily total
+- Monthly timeline: 2026-11 $972 · 2026-12 $322
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): Free (21 components, 5 blocks, MIT). Pro: $99 one-time, lifetime updates, unlimited projects
+- Channels (TrustMRR): SEO, X / Twitter, Blog
+- Founder X followers: 561
+
+### Clawdi (`clawdi`)
+- TrustMRR: https://trustmrr.com/startup/clawdi · md: https://trustmrr.com/startup/clawdi.md
+- Site: https://www.clawdi.ai/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-06T21:23:57.915Z
+- Revenue section: 24 hours $78.30 / 7 days $393 / 30 days $439,343 / 3 months $443,729 / 12 months $479,912 / All time $479,912
+- Snapshot line: $439,343
+- Daily (last 30): paid days 24/30 · biggest day $437,760.00 on 2026-11-17 = 100% of daily total
+- Monthly timeline: 2026-09 $2,925 · 2026-10 $1,913 · 2026-11 $439,463 · 2026-12 $334
+- MRR / active subscriptions: $1,780 / 56
+- Pricing (founder text): Freemium: $0/mo, Pro: $29/mo, Max: $99/mo
+- Channels (TrustMRR): empty
+- Founder X followers: 14,526
+
+### Mirage (`mirage`)
+- TrustMRR: https://trustmrr.com/startup/mirage · md: https://trustmrr.com/startup/mirage.md
+- Site: https://usemirage.io/ | stealthMode: false
+- Payment provider: Dodo Payments (API key) | last synced 2026-12-06T22:35:02.483Z
+- Revenue section: 24 hours $0.00 / 7 days $1,902 / 30 days $4,630 / 3 months $4,695 / 12 months $5,345 / All time $5,345
+- Snapshot line: $4,630
+- Daily (last 30): paid days 17/30 · biggest day $800.00 on 2026-12-05 = 17% of daily total
+- Monthly timeline: 2026-09 $86.16 · 2026-10 $20.00 · 2026-11 $2,808 · 2026-12 $1,822
+- MRR / active subscriptions: $135 / 6
+- Pricing (founder text): Free: $0/mo, Pro: $20/mo, Scale: $29/mo
+- Channels (TrustMRR): Reddit, Pinterest, X / Twitter, Product Hunt
+- Founder X followers: 46
+
+### Polish Perfect (`polish-perfect`)
+- TrustMRR: https://trustmrr.com/startup/polish-perfect · md: https://trustmrr.com/startup/polish-perfect.md
+- Site: https://polishperfect.co/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-06T23:02:54.098Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $100 / 3 months $101 / 12 months $101 / All time $101
+- Snapshot line: $100
+- Daily (last 30): paid days 1/30 · biggest day $100.00 on 2026-11-24 = 100% of daily total
+- Monthly timeline: 2026-10 $0.50 · 2026-11 $100
+- MRR / active subscriptions: $16.69 / 3
+- Pricing (founder text): Free to claim & manage
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### Faceless Vidz (`faceless-vidz`)
+- TrustMRR: https://trustmrr.com/startup/faceless-vidz · md: https://trustmrr.com/startup/faceless-vidz.md
+- Site: https://www.facelessvidz.com/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-06T17:01:50.772Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $37,003 / 3 months $37,588 / 12 months $44,449 / All time $44,449
+- Snapshot line: $37,018
+- Daily (last 30): paid days 12/30 · biggest day $13,249.00 on 2026-11-27 = 36% of daily total
+- Monthly timeline: 2026-08 $369 · 2026-09 $373 · 2026-10 $228 · 2026-11 $37,042
+- MRR / active subscriptions: $161 / 12
+- Pricing (founder text): $15/mo (Starter) to $99/mo (Studio), 4 tiers, plus one-off credit packs. 3-month plans available.
+- Channels (TrustMRR): SEO, Instagram, TikTok, YouTube, Affiliate
+- Founder X followers: 0
+
+### WinkLingo (`winklingo`)
+- TrustMRR: https://trustmrr.com/startup/winklingo · md: https://trustmrr.com/startup/winklingo.md
+- Site: https://winklingo.com/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-07T00:40:36.810Z
+- Revenue section: 24 hours $0.00 / 7 days $430 / 30 days $1,070 / 3 months $1,083 / 12 months $1,088 / All time $1,093
+- Snapshot line: $1,070
+- Daily (last 30): paid days 10/30 · biggest day $270.00 on 2026-11-29 = 25% of daily total
+- Monthly timeline: 2026-02 $2.42 · 2026-10 $7.98 · 2026-11 $745 · 2026-12 $330
+- MRR / active subscriptions: $21.31 / 4
+- Pricing (founder text): Freemium: free daily clip search, phrase pages, and movie monologues; Pro monthly/yearly subscriptions and Founder Lifetime membership for unlimited d
+- Channels (TrustMRR): SEO, Content marketing, X / Twitter, YouTube, Reddit
+- Founder X followers: 6,177
+
+### Lowdeo (`lowdeo`)
+- TrustMRR: https://trustmrr.com/startup/lowdeo · md: https://trustmrr.com/startup/lowdeo.md
+- Site: https://lowdeo.com/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-06T18:22:32.716Z
+- Revenue section: 24 hours $0.00 / 7 days $15.00 / 30 days $1,747 / 3 months $1,763 / 12 months $1,763 / All time $1,763
+- Snapshot line: $1,747
+- Daily (last 30): paid days 18/30 · biggest day $376.00 on 2026-11-18 = 22% of daily total
+- Monthly timeline: 2026-10 $16.52 · 2026-11 $1,732 · 2026-12 $15.00
+- MRR / active subscriptions: $1,419 / 53
+- Pricing (founder text): Creator from $15/month, Professional from $20/month, Business on request. 50% off yearly.
+- Channels (TrustMRR): Instagram
+- Founder X followers: 0
+
+### Fyslide (`fyslide`)
+- TrustMRR: https://trustmrr.com/startup/fyslide · md: https://trustmrr.com/startup/fyslide.md
+- Site: https://fyslide.com/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-07T12:11:48.253Z
+- Revenue section: 24 hours $0.00 / 7 days $49.00 / 30 days $99.47 / 3 months $100 / 12 months $100 / All time $100
+- Snapshot line: $99.47
+- Daily (last 30): paid days 3/30 · biggest day $49.00 on 2026-11-27 = 49% of daily total
+- Monthly timeline: 2026-11 $51.45 · 2026-12 $49.00
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): One-time lifetime license, from $49 (price rises as licenses sell)
+- Channels (TrustMRR): SEO, Blog, X / Twitter, Cold email, Forums, Product Hunt, Hacker News, Word of mouth, Reddit
+- Founder X followers: 1,556
+
+### Qoest (`qoest`)
+- TrustMRR: https://trustmrr.com/startup/qoest · md: https://trustmrr.com/startup/qoest.md
+- Site: https://qoest.lemonsqueezy.com/ | stealthMode: false
+- Payment provider: Lemon Squeezy (API key) | last synced 2026-03-19T21:12:53.542Z | **Primary payment provider API credential: Lemon Squeezy API key expired; expiration time unavailable**
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $771 / 3 months $0.00 / 12 months $1,401 / All time $3,520
+- Snapshot line: $771 **STALE:** last synced 2026-03-19 and the key has expired, so this figure is from March
+- Daily (last 30): paid days 0/30
+- Monthly timeline: 2025-12 $309 · 2026-01 $321 · 2026-02 $337 · 2026-03 $434
+- MRR / active subscriptions: $4,274 / 20
+- Pricing (founder text): $1.00 - $1,499.00
+- Channels (TrustMRR): empty
+- Founder X followers: 395
+
+### HARRY THE BLAZE (`razorpay-business-20`)
+- TrustMRR: https://trustmrr.com/startup/razorpay-business-20 · md: https://trustmrr.com/startup/razorpay-business-20.md
+- Site: https://www.harrytheblaze.site/ | stealthMode: false
+- Payment provider: razorpay (API key) | last synced 2026-12-07T12:29:21.674Z
+- Revenue section: 24 hours $2.15 / 7 days $30.58 / 30 days $361 / 3 months $388 / 12 months $628 / All time $628
+- Snapshot line: $361
+- Daily (last 30): paid days 28/30 · biggest day $63.43 on 2026-11-13 = 18% of daily total
+- Monthly timeline: 2026-09 $13.97 · 2026-10 $13.84 · 2026-11 $335 · 2026-12 $25.19
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): 299
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### ATELIER NUAGE (`atelier-nuage`)
+- TrustMRR: https://trustmrr.com/startup/atelier-nuage · md: https://trustmrr.com/startup/atelier-nuage.md
+- Site: https://www.linkedin.com/company/42827803 | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-06T20:15:05.372Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $0.00 / 3 months $40,666 / 12 months $41,842 / All time $1,145,045
+- Snapshot line: $0.00
+- Daily (last 30): paid days 0/30
+- Monthly timeline: 2026-06 $99.63 · 2026-07 $98.74 · 2026-08 $109 · 2026-09 $40,675
+- MRR / active subscriptions: $12,292 / 731
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 752
+
+### Bridgly (`bridgly`)
+- TrustMRR: https://trustmrr.com/startup/bridgly · md: https://trustmrr.com/startup/bridgly.md
+- Site: https://bridgly.app/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-06T23:35:42.916Z
+- Revenue section: 24 hours $20.00 / 7 days $270 / 30 days $1,055 / 3 months $1,070 / 12 months $1,080 / All time $1,080
+- Snapshot line: $1,055
+- Daily (last 30): paid days 16/30 · biggest day $355.00 on 2026-11-20 = 34% of daily total
+- Monthly timeline: 2026-08 $5.00 · 2026-10 $10.00 · 2026-11 $820 · 2026-12 $240
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): Pay as you go: $2.00/1,000 credits, Growth: $50/30,000 credits, Scale: $300/300,000 credits
+- Channels (TrustMRR): Blog, Content marketing, SEO, LinkedIn, Reddit, X / Twitter, Cold email, Email marketing, Hacker News, Product Hunt
+- Founder X followers: 211
+
+### Naviboss (`naviboss`)
+- TrustMRR: https://trustmrr.com/startup/naviboss · md: https://trustmrr.com/startup/naviboss.md
+- Site: none listed | stealthMode: false
+- Payment provider: Dodo Payments (API key) | last synced 2026-12-07T12:23:38.680Z
+- Revenue section: 24 hours $288 / 7 days $2,172 / 30 days $9,527 / 3 months $9,673 / 12 months $9,673 / All time $9,673
+- Snapshot line: $9,527
+- Daily (last 30): paid days 30/30 · biggest day $1,215.00 on 2026-11-25 = 13% of daily total
+- Monthly timeline: 2026-09 $0.00 · 2026-10 $134 · 2026-11 $7,607 · 2026-12 $1,932
+- MRR / active subscriptions: $772 / 117
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### GetDates.ai (`getdates-ai`)
+- TrustMRR: https://trustmrr.com/startup/getdates-ai · md: https://trustmrr.com/startup/getdates-ai.md
+- Site: https://getdates.ai/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-06T20:36:56.278Z
+- Revenue section: 24 hours $0.00 / 7 days $58.00 / 30 days $584 / 3 months $651 / 12 months $1,291 / All time $1,723
+- Snapshot line: $584
+- Daily (last 30): paid days 5/30 · biggest day $468.00 on 2026-11-12 = 80% of daily total
+- Monthly timeline: 2026-09 $67.00 · 2026-10 $9.00 · 2026-11 $526 · 2026-12 $58.00
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): One-time payment: Starter pack (100 photos) $29; Creator pack (500 photos) $99; Lifetime (1,000 new photos monthly for life) $1,999.
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### PicturaLabs (`picturalabs`)
+- TrustMRR: https://trustmrr.com/startup/picturalabs · md: https://trustmrr.com/startup/picturalabs.md
+- Site: https://picturalabs.com/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-07T10:40:01.283Z
+- Revenue section: 24 hours $239 / 7 days $366 / 30 days $479 / 3 months $487 / 12 months $876 / All time $876
+- Snapshot line: $479
+- Daily (last 30): paid days 7/30 · biggest day $239.00 on 2026-12-07 = 50% of daily total
+- Monthly timeline: 2026-08 $141 · 2026-10 $8.46 · 2026-11 $192 · 2026-12 $287
+- MRR / active subscriptions: $141 / 9
+- Pricing (founder text): $9/month Light, $19/month Pro, and $35/month Max. Print orders are priced separately based on size, paper, frame, and delivery destination.
+- Channels (TrustMRR): empty
+- Founder X followers: 271
+
+### Pokey (`pokey`)
+- TrustMRR: https://trustmrr.com/startup/pokey · md: https://trustmrr.com/startup/pokey.md
+- Site: https://pokeyapp.com/ | stealthMode: false
+- Payment provider: Polar (API key) | last synced 2026-12-06T18:42:51.431Z
+- Revenue section: 24 hours $15.87 / 7 days $260 / 30 days $2,535 / 3 months $2,800 / 12 months $3,624 / All time $3,624
+- Snapshot line: $2,535
+- Daily (last 30): paid days 27/30 · biggest day $377.00 on 2026-11-15 = 15% of daily total
+- Monthly timeline: 2026-09 $249 · 2026-10 $45.81 · 2026-11 $2,330 · 2026-12 $209
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): $4.99 one-time payment
+- Channels (TrustMRR): X / Twitter, YouTube
+- Founder X followers: 79
+
+### PeakPad (`peakpad`)
+- TrustMRR: https://trustmrr.com/startup/peakpad · md: https://trustmrr.com/startup/peakpad.md
+- Site: https://peakpad.app/ | stealthMode: false
+- Payment provider: Dodo Payments (API key) | last synced 2026-12-06T23:50:59.573Z
+- Revenue section: 24 hours $5.19 / 7 days $57.35 / 30 days $521 / 3 months $531 / 12 months $531 / All time $531
+- Snapshot line: $521
+- Daily (last 30): paid days 21/30 · biggest day $113.00 on 2026-11-20 = 22% of daily total
+- Monthly timeline: 2026-10 $5.70 · 2026-11 $473 · 2026-12 $52.16
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): One-time payment of $4 for a lifetime license with free updates. Launch price for the first 100 downloads, then the price goes up. $14.99
+- Channels (TrustMRR): X / Twitter
+- Founder X followers: 23
+
+### Skillmaxing (`skillmaxing`)
+- TrustMRR: https://trustmrr.com/startup/skillmaxing · md: https://trustmrr.com/startup/skillmaxing.md
+- Site: https://skillmaxing.in/ | stealthMode: false
+- Payment provider: Dodo Payments (API key) | last synced 2026-10-17T06:21:07.762Z | **Primary payment provider API credential: Dodo Payments API key expired at 2026-10-17T12:20:41.641Z**
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $456 / 3 months $465 / 12 months $465 / All time $465
+- Snapshot line: $456
+- Daily (last 30): paid days 0/30
+- Monthly timeline: 2026-09 $465
+- MRR / active subscriptions: $15.64 / 3
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 56
+
+### posts.design (`posts`)
+- TrustMRR: https://trustmrr.com/startup/posts · md: https://trustmrr.com/startup/posts.md
+- Site: https://posts.design/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-07T09:58:03.300Z
+- Revenue section: 24 hours $149 / 7 days $610 / 30 days $4,368 / 3 months $4,464 / 12 months $4,600 / All time $5,397
+- Snapshot line: $4,368
+- Daily (last 30): paid days 16/30 · biggest day $2,400.00 on 2026-11-13 = 55% of daily total
+- Monthly timeline: 2026-09 $6.00 · 2026-10 $54.00 · 2026-11 $4,128 · 2026-12 $276
+- MRR / active subscriptions: $183 / 18
+- Pricing (founder text): $12/mo $99/yr $249/ltd
+- Channels (TrustMRR): empty
+- Founder X followers: 1,988
+
+### Prism Wallpapers (`prism-wallpapers`)
+- TrustMRR: https://trustmrr.com/startup/prism-wallpapers · md: https://trustmrr.com/startup/prism-wallpapers.md
+- Site: https://play.google.com/store/apps/details?id=com.hash.prism | stealthMode: false
+- Payment provider: RevenueCat (API key) | last synced 2026-12-06T21:44:03.566Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $39.99 / 3 months $40.83 / 12 months $70.21 / All time $70.21
+- Snapshot line: $39.99
+- Daily (last 30): paid days 1/30 · biggest day $39.99 on 2026-11-30 = 100% of daily total
+- Monthly timeline: 2026-09 $3.99 · 2026-10 $0.84 · 2026-11 $39.99 · 2026-12 $0.00
+- MRR / active subscriptions: $3.33 / 1
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 630
+
+### LEELO LTD (`leelo-ltd`)
+- TrustMRR: https://trustmrr.com/startup/leelo-ltd · md: https://trustmrr.com/startup/leelo-ltd.md
+- Site: https://www.leelo-ai.com/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-06T21:56:01.794Z
+- Revenue section: 24 hours $242 / 7 days $1,828 / 30 days $5,071 / 3 months $5,183 / 12 months $5,451 / All time $8,377
+- Snapshot line: $5,071
+- Daily (last 30): paid days 28/30 · biggest day $578.00 on 2026-11-30 = 11% of daily total
+- Monthly timeline: 2026-05 $268 · 2026-10 $36.50 · 2026-11 $3,897 · 2026-12 $1,250
+- MRR / active subscriptions: $436 / 17
+- Pricing (founder text): Free: $0/mo, Starter: $19/mo, Creator: $39/mo, Pro: $99/mo, Business: $299/mo, or pay once from $9.
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### Checker notes 2026-12-07 (weekly)
+Re-opened the 6 new in-range .md pages; every 30-day figure matched.
+**Sites:**
+- Naviboss: TrustMRR lists **no website**. Web search found https://naviboss.app/, which matches the description, so its site is marked as found by web search.
+- Bemoa Home (bemoahome.com): **did not open** (HTTP 403 to automated requests).
+- The other 4 opened.
+
+**Already listed, not re-added:** LEELO ($5,071, now 28/30 paid days), Mirage ($4,630), posts.design ($4,368), Lowdeo ($1,747).
+**Killed:**
+- Over the $20k cap: Clawdi ($439,343), Faceless Vidz ($37,003).
+- Anonymous: private-enterprise-82.
+- Expired keys: Qoest, Skillmaxing.
+- Under $1k: outclass, ReviewLabs, Polish Perfect, Fyslide, HARRY THE BLAZE ($361, 28 paid days), ATELIER NUAGE, GetDates.ai, PicturaLabs, PeakPad, Prism Wallpapers.
+
+**Scores** (paid days / growth / fit with code+design+content / demand / sell alone):
+- **Pokey** 5/2/5/3/5 = **20 STEAL-READY**. A $4.99 Mac cursor app that turns your pointer into a tapping tiny hand for screen shares. Paid 27/30 days, biggest day 15%. Monthly: Sep $249, Oct $46, Nov $2,330, Dec $209 (7 days), so it's spiky. The founder has 79 X followers; the spark was a ~35k-view video per its Product Hunt post.
+- **Naviboss** 5/4/2/4/4 = **19 STEAL-READY**. A browser voyage planner for ship officers (distance, ETA, canals, piracy/ECA zones, ECDIS export). Paid **30/30** days, 117 subscriptions, $772 MRR. Monthly: Oct $134, Nov $7,607, Dec $1,932 after 7 days. The founder has 0 followers. Fit is only 2 (needs maritime domain knowledge and route data). This is the **boring and steady** pick.
+- **Detent** 3/3/5/3/4 = **18 STEAL-READY**. React UI components for AI products: free MIT core plus $99 lifetime Pro. Paid 11/30 days.
+- Bridgly 4/2/4/3/3 = 16. A social-media data API (LinkedIn, X, Reddit…), with scraping terms-of-service risk.
+- WinkLingo 3/2/3/3/2 = 13. A movie-quote clip search; the founder has 6.2k followers, and copyright risk on 200M clips.
+- Bemoa Home 2/2/1/3/2 = 10. DTC furniture: physical, Meta ads, 45% from one day, and the site did not open.
+
+**WHY THIS COULD FAIL**
+- **Pokey:** a one-trend novelty (the "tiny hand" meme). November looks like one viral video, December is already down, it's macOS-only, and it's easy to copy.
+- **Naviboss:** a niche you don't know; route errors carry real-world risk (it says "not for navigation"); and sales to ship crews need maritime credibility.
+- **Detent:** shadcn-style free component kits are everywhere, and one-time $99 sales need constant new traffic.

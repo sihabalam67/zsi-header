@@ -3,6 +3,14 @@
 One line each: name | site | TrustMRR link | 30-day revenue | checked via | channels or "empty" | date | score/25 | paid days
 Newest date on top.
 
+## 2026-12-07 (weekly)
+Pokey | https://pokeyapp.com/ | https://trustmrr.com/startup/pokey | $2,535 | checked via Polar (https://trustmrr.com/startup/pokey.md) | X / Twitter, YouTube (TrustMRR); Product Hunt (web search) | 2026-12-07 | 20/25 STEAL-READY | paid days 27/30
+Naviboss | https://naviboss.app/ (web search; none on TrustMRR) | https://trustmrr.com/startup/naviboss | $9,527 | checked via Dodo Payments (https://trustmrr.com/startup/naviboss.md) | empty | 2026-12-07 | 19/25 STEAL-READY | paid days 30/30
+Detent | https://detentui.com/ | https://trustmrr.com/startup/detent | $1,292 | checked via Dodo Payments (https://trustmrr.com/startup/detent.md) | SEO, X / Twitter, Blog (TrustMRR) | 2026-12-07 | 18/25 STEAL-READY | paid days 11/30
+Bridgly | https://bridgly.app/ | https://trustmrr.com/startup/bridgly | $1,055 | checked via Stripe (https://trustmrr.com/startup/bridgly.md) | Blog, SEO, LinkedIn, Reddit, +6 more (TrustMRR) | 2026-12-07 | 16/25 | paid days 16/30
+WinkLingo | https://winklingo.com/ | https://trustmrr.com/startup/winklingo | $1,070 | checked via Stripe (https://trustmrr.com/startup/winklingo.md) | SEO, Content marketing, X, YouTube, Reddit (TrustMRR) | 2026-12-07 | 13/25 | paid days 10/30
+Bemoa Home | did not open | https://trustmrr.com/startup/bemoa-home | $8,086 | checked via Shopify (https://trustmrr.com/startup/bemoa-home.md) | Facebook, Instagram, Meta Ads, Pinterest (TrustMRR) | 2026-12-07 | 10/25 | paid days 6/30
+
 ## 2026-11-30 (weekly; covers the missed 2026-11-23 run too)
 Tangible | https://tangible.pics/ | https://trustmrr.com/startup/tangible | $5,833 | checked via Stripe (https://trustmrr.com/startup/tangible.md) | App store optimization, SEO, Blog, Email marketing, Referral program (TrustMRR) | 2026-11-30 | 22/25 STEAL-READY | paid days 26/30
 LEELO LTD | https://www.leelo-ai.com/ | https://trustmrr.com/startup/leelo-ltd | $3,367 | checked via Stripe (https://trustmrr.com/startup/leelo-ltd.md) | empty | 2026-11-30 | 19/25 STEAL-READY | paid days 26/30
