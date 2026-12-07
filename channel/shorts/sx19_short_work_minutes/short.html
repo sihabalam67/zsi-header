@@ -1,0 +1,99 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "Eggs Got CHEAPER Since 1980 (in minutes of work)" (Dec 7, 2026). Penny Storybook, grocery-aisle look (new vs sx18 diner).
+     Devices: Work Stopwatch, Then/Now shelf tags, House Hourglass. Numbers: FRED APU series, AHETPI, MSPUS. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9F6EE"/><stop offset="1" stop-color="#CFEBDA"/></linearGradient>
+ <pattern id="checks" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#F7EBD3"/><rect x="60" y="60" width="60" height="60" fill="#F7EBD3"/><rect x="60" width="60" height="60" fill="#2B2B2B"/><rect y="60" width="60" height="60" fill="#2B2B2B"/></pattern>
+ <linearGradient id="kraft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3DDB3"/><stop offset="1" stop-color="#DDBB82"/></linearGradient>
+ <linearGradient id="cash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BFE8B0"/><stop offset="1" stop-color="#6FB65A"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#06140f" flood-opacity=".4"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const money=v=>'$'+Math.round(v).toLocaleString('en-US');
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="#fff" stroke-width="${size*.14}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?'#FFD21F':'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="#0d3b3b" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+
+const ORG='#F28C28', CRM='#FFF8EA', INK='#22313A', RED='#D7261E', YEL='#FFD21F', GRN='#1E9E5A', TEAL='#0F6E6E';
+function sw(x,y,r,min,max,col,s){ // Work Stopwatch: hand at min/max of the dial, digits below
+  const a=-90+360*clamp(min/max); const rad=a*Math.PI/180; let ticks='';
+  for(let i=0;i<12;i++){const q=i*30*Math.PI/180;ticks+=`<line x1="${f(Math.cos(q)*r*.78)}" y1="${f(Math.sin(q)*r*.78)}" x2="${f(Math.cos(q)*r*.9)}" y2="${f(Math.sin(q)*r*.9)}" stroke="${INK}" stroke-width="8"/>`;}
+  const arc=min>0?`<path d="M0 0 L0 ${-r*.72} A${r*.72} ${r*.72} 0 ${min/max>.5?1:0} 1 ${f(Math.cos(rad)*r*.72)} ${f(Math.sin(rad)*r*.72)} Z" fill="${col}" opacity=".85"/>`:'';
+  return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)"><rect x="-34" y="${-r-62}" width="68" height="50" rx="10" fill="${INK}"/><circle r="${r}" fill="${CRM}" stroke="${INK}" stroke-width="16"/>${arc}${ticks}<line x2="${f(Math.cos(rad)*r*.8)}" y2="${f(Math.sin(rad)*r*.8)}" stroke="${RED}" stroke-width="12" stroke-linecap="round"/><circle r="18" fill="${INK}"/></g>`;
+}
+function stag(x,y,yr,txt,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="-210" y="-110" width="420" height="220" rx="18" fill="${col}" stroke="${INK}" stroke-width="8"/><rect x="-210" y="-110" width="420" height="62" rx="18" fill="${INK}"/><text y="-62" text-anchor="middle" font-size="44" fill="${CRM}">${yr}</text><text y="68" text-anchor="middle" font-size="96" fill="${INK}">${txt}</text></g>`; }
+function eggs(x,y,s){ let g=`<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)"><path d="M-300 -20 L300 -20 L270 120 L-270 120 Z" fill="#C9B79C" stroke="${INK}" stroke-width="10"/>`;
+  for(let r=0;r<2;r++) for(let i=0;i<6;i++) g+=`<ellipse cx="${-250+i*100}" cy="${-40-r*44}" rx="44" ry="54" fill="#FFF6E6" stroke="${INK}" stroke-width="7"/>`;
+  return g+`<path d="M-300 -20 L300 -20 L300 10 L-300 10 Z" fill="#B3A083" stroke="${INK}" stroke-width="8"/></g>`; }
+function bread(x,y,s){ return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)"><path d="M-170 100 L-170 -10 C-230 -40 -200 -130 -110 -130 L110 -130 C200 -130 230 -40 170 -10 L170 100 Z" fill="#E7A55A" stroke="${INK}" stroke-width="10"/><path d="M-120 -80 l40 40 M-30 -90 l40 40 M60 -90 l40 40" stroke="#B9732D" stroke-width="10" stroke-linecap="round"/></g>`; }
+function pump(x,y,s){ return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)"><rect x="-110" y="-160" width="220" height="320" rx="20" fill="${RED}" stroke="${INK}" stroke-width="10"/><rect x="-75" y="-120" width="150" height="90" rx="10" fill="${CRM}" stroke="${INK}" stroke-width="6"/><text y="-60" text-anchor="middle" font-size="44" fill="${INK}">GAS</text><path d="M110 -60 C190 -60 190 60 150 100" fill="none" stroke="${INK}" stroke-width="14"/><rect x="-140" y="150" width="280" height="30" rx="8" fill="${INK}"/></g>`; }
+function house(x,y,s){ return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)"><path d="M-200 -10 L0 -190 L200 -10 Z" fill="${RED}" stroke="${INK}" stroke-width="10" stroke-linejoin="round"/><rect x="-160" y="-10" width="320" height="200" fill="${CRM}" stroke="${INK}" stroke-width="10"/><rect x="-40" y="70" width="80" height="120" fill="${TEAL}" stroke="${INK}" stroke-width="8"/><rect x="-130" y="30" width="60" height="60" fill="#9ED3F0" stroke="${INK}" stroke-width="7"/><rect x="70" y="30" width="60" height="60" fill="#9ED3F0" stroke="${INK}" stroke-width="7"/></g>`; }
+function shelves(){ let g=''; for(const y of [470,860]) g+=`<rect x="0" y="${y}" width="1080" height="22" fill="#B98A5A"/><rect x="0" y="${y+22}" width="1080" height="10" fill="#8B6440" opacity=".5"/>`; return g; }
+function frame(t){
+  const L=TL.lines.map(l=>l.start); let g=`<rect width="1080" height="1920" fill="url(#desk)"/>${shelves()}<rect y="1180" width="1080" height="740" fill="#F3E6CF"/><rect y="1165" width="1080" height="24" fill="${GRN}"/>`;
+  if(t<L[1]-.05){ // HOOK: eggs priced in MINUTES, stopwatch already at 8
+    g+=label(540,150,'1980',72,CRM,INK,1);
+    g+=sw(540,400,170,8*clamp(eout(seg(t,0,.8))),15,ORG,1);
+    g+=eggs(540,860,1.1);
+    g+=label(540,1060,'8 MINUTES OF WORK',66,'#fff',RED,clamp(pop(t,.02)));
+  } else if(t<L[2]-.05){ // today: hand sweeps back 8 -> 4.2
+    const k=eout(seg(t,L[1]+.2,L[1]+1.4)), m=lerp(8,4.2,k);
+    g+=label(540,150,'TODAY',72,CRM,GRN,1);
+    g+=sw(540,400,170,m,15,GRN,1);
+    g+=eggs(540,860,1.1);
+    g+=big(540,1070,m.toFixed(1)+' MIN',120,GRN,clamp(pop(t,L[1]+.1)));
+    if(t>L[1]+1.8) g+=label(540,1190,'HALF THE TIME',60,'#fff',INK,clamp(pop(t,L[1]+1.8)));
+  } else if(t<L[3]-.05){ // bread tags
+    g+=bread(540,350,1);
+    g+=stag(290,780,'1980','4.6 MIN','#FFE3C2',clamp(pop(t,L[2]+.2)));
+    g+=stag(790,780,'TODAY','3.4 MIN','#CFF0DA',clamp(pop(t,L[2]+1.6)));
+  } else if(t<L[4]-.05){ // gas tags
+    g+=pump(540,320,1);
+    g+=stag(290,780,'1980','10 MIN','#FFE3C2',clamp(pop(t,L[3]+.2)));
+    g+=stag(790,780,'TODAY','8.2 MIN','#CFF0DA',clamp(pop(t,L[3]+1.6)));
+  } else if(t<L[5]-.05){ // cheaper in work time
+    g+=eggs(300,420,.55); g+=bread(780,400,.7); g+=pump(540,700,.6);
+    g+=big(540,1060,'CHEAPER ↓',130,GRN,clamp(pop(t,L[4]+.3)));
+    g+=label(540,180,'IN MINUTES OF WORK',60,CRM,INK,1);
+  } else if(t<L[6]-.05){ // house 1980
+    g+=label(540,150,'1980',72,CRM,INK,1);
+    g+=house(540,520,1.15);
+    g+=big(540,1020,'9,600 HOURS',120,INK,clamp(pop(t,L[5]+.8)));
+  } else if(t<L[7]-.05){ // house today
+    g+=label(540,150,'TODAY',72,CRM,RED,1);
+    g+=house(540,520,1.15+.12*eout(seg(t,L[6],L[6]+.6)));
+    g+=big(540,1020,'12,100 HOURS',120,RED,clamp(pop(t,L[6]+.1)));
+    g+=label(540,1110,'+26% MORE WORK',54,'#fff',INK,clamp(pop(t,L[6]+.9)));
+  } else { // loop question
+    g+=eggs(250,600,.5); g+=house(830,560,.8);
+    g+=big(540,560,'or',110,INK,1);
+    g+=label(540,1050,'WHICH HURTS MORE?',70,'#fff',RED,clamp(pop(t,L[7]+.2)));
+  }
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:t>=L[5]&&t<L[7]?'worried':'happy',mouth:TL.mouth[fr],blink:(t%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=captions(t);
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="21" fill="${CRM}">Source: FRED/BLS avg prices, avg hourly pay (non-managers), median home price · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

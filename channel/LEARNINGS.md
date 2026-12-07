@@ -211,3 +211,9 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   Short on the slower clone voice. Next Shorts: hook frame must show a surprising picture, not a label; keep 25-40 s;
   the v2/v3 voice test (DAILY_PRODUCTION VOICE) starts with the next Short.
 - No production today: ep16 long (12 PM ET) and its Short (3 PM ET) were already scheduled.
+
+### Dec 7 daily note (channel-wide drop)
+- stats.py 3: the whole channel is near zero for 3 days, old videos too (Gold long 19 views, 1962 Short 2), not only the
+  clone-voice uploads. API status is clean (public, not made for kids, long uploads allowed). Owner asked to check
+  YouTube Studio for notices. Today's Short sx19 (eggs/bread/gas in minutes of work, 28 s, visual hook frame: a
+  stopwatch over an egg carton) follows the Dec 5 rules; compare its 48 h views with sx17/sx18 on Thursday.

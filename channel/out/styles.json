@@ -154,5 +154,15 @@
    "Savings Jar"
   ],
   "voice": "v2-raw"
+ },
+ "sx19_short_work_minutes": {
+  "look": "grocery-aisle",
+  "family": "Penny Storybook",
+  "devices": [
+   "Work Stopwatch",
+   "Then/Now Shelf Tags",
+   "House Hours"
+  ],
+  "voice": "v2-native"
  }
 }
