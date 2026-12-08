@@ -164,5 +164,14 @@
    "House Hours"
   ],
   "voice": "v2-native"
+ },
+ "sx20_short_beef": {
+  "look": "butcher-shop",
+  "family": "Penny Storybook",
+  "devices": [
+   "Butcher Scale",
+   "Then/Now Shelf Tags"
+  ],
+  "voice": "v3"
  }
 }
