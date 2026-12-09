@@ -70,5 +70,6 @@ thin air" plus one trending topic. WEEK1.md and WEEK2.md are the original plans 
 | Sun Dec 6 | Short | 2 PM: 1968 Minimum Wage = $15.53 Today (v3 voice test) | https://youtu.be/87vtUWMSfBQ |
 | Mon Dec 7 | Short | 2 PM: Eggs Got CHEAPER Since 1980 (in Work Time) (v2 native voice) | https://youtu.be/k8l5dDkQCWg |
 | Tue Dec 8 | Short | 2 PM: The ONE Grocery That Got Pricier Since 1984 (v3 voice) | https://youtu.be/E6MRzdY3PIc |
+| Wed Dec 9 | Short | 2 PM: 100 Households Share $100. The Top 1 Gets $32.50 (v2 native voice) | https://youtu.be/p1qYKZMPpVE |
 | Sat Dec 5 | Long | 12 PM: Claim Social Security at 62? Do the Math First | https://youtu.be/GrRygVcEjWs |
 | Sat Dec 5 | Short | 3 PM: Social Security at 62 vs 70: $1,080 a Month Apart | https://youtu.be/0pXShpZs6N8 |

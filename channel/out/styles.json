@@ -173,5 +173,14 @@
    "Then/Now Shelf Tags"
   ],
   "voice": "v3"
+ },
+ "sx21_short_100_households": {
+  "look": "town-hall",
+  "family": "Penny Storybook",
+  "devices": [
+   "100-Seat Grid",
+   "1989 vs Now Bars"
+  ],
+  "voice": "v2-native"
  }
 }

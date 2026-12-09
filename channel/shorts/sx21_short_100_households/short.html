@@ -1,0 +1,83 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "100 Households Share $100" (Dec 9, 2026). Penny Storybook, town-hall look (navy wall + wood floor, new).
+     Devices: 100-Seat Grid, Cash Piles, 1989 vs Now bars. Numbers: Fed DFA wealth shares via FRED. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1D2B4F"/><stop offset="1" stop-color="#2E3F6E"/></linearGradient>
+ <pattern id="checks" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="60" height="60" fill="#F7EBD3"/><rect x="60" y="60" width="60" height="60" fill="#F7EBD3"/><rect x="60" width="60" height="60" fill="#2B2B2B"/><rect y="60" width="60" height="60" fill="#2B2B2B"/></pattern>
+ <linearGradient id="kraft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3DDB3"/><stop offset="1" stop-color="#DDBB82"/></linearGradient>
+ <linearGradient id="cash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BFE8B0"/><stop offset="1" stop-color="#6FB65A"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#06140f" flood-opacity=".4"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const money=v=>'$'+Math.round(v).toLocaleString('en-US');
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="#fff" stroke-width="${size*.14}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?'#FFD21F':'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="#0d3b3b" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+
+const ORG='#F28C28', CRM='#FFF8EA', INK='#22313A', RED='#D7261E', YEL='#FFD21F', GRN='#1E9E5A', TEAL='#2BB3A6', GREY='#8C97B5', GOLD='#FFC531';
+const GC=i=>i==0?GOLD:i<10?ORG:i<50?TEAL:GREY, GRP=i=>i==0?0:i<10?1:i<50?2:3;
+function hs(x,y,s,col,op){ return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" opacity="${op}"><path d="M-22 -2 L0 -22 L22 -2 Z" fill="${col}" stroke="${INK}" stroke-width="3"/><rect x="-17" y="-2" width="34" height="24" fill="${col}" stroke="${INK}" stroke-width="3"/><rect x="-5" y="8" width="10" height="14" fill="${INK}"/></g>`; }
+function grid(t,hi,pulse){ let g=''; for(let i=0;i<100;i++){ const r=Math.floor(i/10), c=i%10, x=135+c*90, y=230+r*72; const on=hi===null||hi.includes(GRP(i)); const s=on&&pulse?1.35+.1*Math.sin(t*8):1.25; g+=hs(x,y,s,GC(i),on?1:.22);} return g; }
+function pile(x,y,amt,k,col){ // stack of bills, height ~ amount
+  const n=Math.max(1,Math.round(amt/2.5*k)); let g=`<g transform="translate(${x} ${y})" filter="url(#sh)">`;
+  for(let i=0;i<n;i++) g+=`<rect x="-120" y="${-i*16-30}" width="240" height="30" rx="6" fill="#9FD28E" stroke="#3E7A32" stroke-width="4"/>`;
+  return g+`</g>`; }
+function bars(x,lab,v1,v2,k){ const H=18; return `<g transform="translate(${x} 0)"><text x="0" y="300" text-anchor="middle" font-size="46" fill="${CRM}">${lab}</text>
+  <rect x="-150" y="${f(960-v1*H*k)}" width="130" height="${f(v1*H*k)}" rx="12" fill="${GREY}" stroke="${INK}" stroke-width="5"/><rect x="20" y="${f(960-v2*H*k)}" width="130" height="${f(v2*H*k)}" rx="12" fill="${lab==='TOP 1'?GOLD:TEAL}" stroke="${INK}" stroke-width="5"/>
+  <text x="-85" y="${f(940-v1*H*k)}" text-anchor="middle" font-size="40" fill="#fff">$${v1.toFixed(2)}</text><text x="85" y="${f(940-v2*H*k)}" text-anchor="middle" font-size="40" fill="#fff">$${v2.toFixed(2)}</text>
+  <text x="-85" y="1010" text-anchor="middle" font-size="36" fill="${CRM}">1989</text><text x="85" y="1010" text-anchor="middle" font-size="36" fill="${CRM}">NOW</text></g>`; }
+function frame(t){
+  const L=TL.lines.map(l=>l.start); let g=`<rect width="1080" height="1920" fill="url(#desk)"/><rect y="1180" width="1080" height="740" fill="#C98F55"/><path d="M0 1260H1080M0 1360H1080M0 1460H1080M0 1560H1080M0 1660H1080M0 1760H1080" stroke="#A9733F" stroke-width="6"/><rect y="1165" width="1080" height="24" fill="${GOLD}"/>`;
+  const amt=(v,k)=>'$'+(v*k).toFixed(2);
+  if(t<L[1]-.05){ // HOOK
+    g+=label(540,110,'100 HOUSEHOLDS · $100',60,INK,GOLD,1);
+    g+=grid(t,null,false);
+    g+=big(540,1050,'WHO GETS WHAT?',96,GOLD,1);
+  } else if(t<L[2]-.05){ const k=eout(seg(t,L[1]+.3,L[1]+2.2));
+    g+=label(540,110,'THE RICHEST 1',64,INK,GOLD,1); g+=grid(t,[0],true); g+=`<circle cx="135" cy="230" r="${f(55+8*Math.sin(t*6))}" fill="none" stroke="${GOLD}" stroke-width="10"/>`+label(420,232,'← JUST ONE',52,INK,GOLD,clamp(pop(t,L[1]+.3)));
+    g+=big(540,1060,amt(32.5,k),170,GOLD,clamp(pop(t,L[1]+.2)));
+  } else if(t<L[3]-.05){ const k=eout(seg(t,L[2]+.2,L[2]+1.6));
+    g+=label(540,110,'THE NEXT 9',64,'#fff',ORG,1); g+=grid(t,[1],true);
+    g+=big(540,1060,amt(36.4,k),170,ORG,clamp(pop(t,L[2]+.1)));
+  } else if(t<L[4]-.05){ const k=eout(seg(t,L[3]+.2,L[3]+1.6));
+    g+=label(540,110,'THE MIDDLE 40',64,INK,TEAL,1); g+=grid(t,[2],true);
+    g+=big(540,1060,amt(28.8,k),170,TEAL,clamp(pop(t,L[3]+.1)));
+  } else if(t<L[5]-.05){ const k=eout(seg(t,L[4]+1,L[4]+2.6));
+    g+=label(540,110,'THE BOTTOM 50',64,INK,'#fff',1); g+=grid(t,[3],true);
+    if(t>L[4]+1) g+=big(540,1060,amt(2.3,k),170,'#FF6B6B',clamp(pop(t,L[4]+1)));
+  } else if(t<L[6]-.05){ const k=eout(seg(t,L[5]+.2,L[5]+1.4)), k2=eout(seg(t,L[5]+3.6,L[5]+4.8));
+    g+=label(540,110,'1989 vs NOW',66,INK,GOLD,1);
+    g+=bars(290,'TOP 1',22.8,32.5,k); g+=k2>0?bars(790,'BOTTOM 50',3.5,2.3,k2):'';
+  } else { g+=label(540,110,'WHICH SEAT ARE YOU?',62,'#fff',RED,clamp(pop(t,L[6]+.1)));
+    g+=grid(t,null,false);
+    const i=Math.floor((t*4)%100), x=135+(i%10)*90, y=230+Math.floor(i/10)*72; g+=`<circle cx="${x}" cy="${y}" r="40" fill="none" stroke="#fff" stroke-width="8"/>`;
+    g+=big(540,1060,'?',200,GOLD,1);
+  }
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:t>=L[4]&&t<L[6]?'worried':'happy',mouth:TL.mouth[fr],blink:(t%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=captions(t);
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="21" fill="${CRM}">Source: Federal Reserve DFA via FRED, net worth shares, Q2 2026 · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

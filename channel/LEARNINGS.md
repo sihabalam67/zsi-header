@@ -223,3 +223,8 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   The "minutes of work, then vs now" frame + an object in frame 1 works better than a news number. Today's sx20 is its
   sequel twist (the one grocery that got pricier: ground beef 9.2 -> 12.4 min/lb), new butcher-shop look, v3 voice.
   No long video (rule 0d: no fresh news today).
+
+### Dec 9 daily note
+- Day-2 views: sx19 (v2) 32, sx20 (v3) 18 after ~21 h. Object-in-frame-1 everyday Shorts keep beating news-number Shorts.
+- Today's sx21 tests rule 0f's other format (one shocking split + "which seat are you?"): 100 households sharing $100,
+  Fed DFA shares, new town-hall look, 100-Seat Grid device, v2 voice. Tomorrow: November CPI (Dec 10) + Thursday report.
