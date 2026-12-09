@@ -17,6 +17,7 @@ export default async function handler(req, res) {
     for (const b of blobs) {
       const id = b.pathname.split('/')[1];
       counts[id] = (counts[id] || 0) + 1;
+      if (id.startsWith("livetest")) continue;
       if (!latest[id] || new Date(b.uploadedAt) > new Date(latest[id].uploadedAt)) latest[id] = b;
     }
     const records = await Promise.all(Object.values(latest).map(async (b) => {
