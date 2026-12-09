@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marvel Contracting · Operations Hub (Demo)</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231e40af'/><text x='16' y='22' font-size='16' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>M</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo-banner">
+  <span><b>Interactive demo</b> · sample data only · every button works, and changes are saved in your browser</span>
+  <button class="link-btn" data-action="reset-demo">Reset demo</button>
+</div>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-logo">M</div>
+      <div>
+        <div class="brand-name">Marvel Contracting</div>
+        <div class="brand-sub">Operations Hub</div>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="sidebar-foot">
+      <div class="sync-pill"><span class="dot green"></span> 5 of 6 apps connected</div>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn mobile-only" data-action="toggle-sidebar" aria-label="Menu">☰</button>
+      <div class="search">
+        <span class="search-ico">⌕</span>
+        <input id="globalSearch" placeholder="Search jobs, customers, workers, invoices…" autocomplete="off">
+        <div class="search-results" id="searchResults"></div>
+      </div>
+      <div class="top-actions">
+        <button class="btn primary hide-sm" data-action="new-job">+ New job</button>
+        <div class="bell-wrap">
+          <button class="icon-btn" data-action="toggle-notifs" aria-label="Notifications">🔔<span class="badge" id="notifCount"></span></button>
+          <div class="dropdown" id="notifPanel"></div>
+        </div>
+        <div class="user">
+          <div class="avatar">TY</div>
+          <div class="hide-sm">
+            <div class="user-name">Tiffany Yeung</div>
+            <select id="roleSelect" class="role-select" title="Preview what each role can see">
+              <option value="owner">Owner view</option>
+              <option value="office">Office staff view</option>
+              <option value="field">Field worker view</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main id="view" class="view"></main>
+  </div>
+</div>
+<div id="modalRoot"></div>
+<div id="drawerRoot"></div>
+<div id="toastRoot" class="toasts"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
