@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Answers · Marvel Contracting Discovery</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b1424'/><path d='M7 23V9l9 8 9-8v14' stroke='%23ff7a1a' stroke-width='3.2' fill='none' stroke-linejoin='round'/></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1424;--line:#e3e8f0;--ink:#0f172a;--ink2:#4b5768;--ink3:#8a96a8;--orange:#ff7a1a;--yellow:#ffc21a;--paper:#f4f6fa;--green:#16a34a}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,-apple-system,sans-serif;background:var(--paper);color:var(--ink)}
+.hz{height:8px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 16px,#111 16px 32px)}
+header{background:var(--navy);color:#fff;padding:20px 5vw;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background-image:linear-gradient(rgba(59,130,246,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(59,130,246,.07) 1px,transparent 1px);background-size:28px 28px}
+.mark{display:flex;gap:12px;align-items:center}
+.logo{width:42px;height:42px;border-radius:10px;background:var(--orange);display:grid;place-items:center}
+h1{font-family:"Barlow Condensed",sans-serif;font-size:26px;margin:0;letter-spacing:.04em;text-transform:uppercase}
+.sub{font-size:12.5px;color:#93a4c3}
+.hbtns{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn{border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);color:#fff;border-radius:10px;padding:9px 14px;font-weight:600;font-size:13px;cursor:pointer;text-decoration:none}
+.btn.o{background:var(--orange);border-color:var(--orange)}
+.live{display:flex;align-items:center;gap:7px;font-size:12.5px;color:#cbd5e1}
+.live i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pl 1.8s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+main{padding:26px 5vw 60px;max-width:1280px;margin:0 auto}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.rbtn{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 14px;cursor:pointer;text-align:left;font-size:13px}
+.rbtn.on{border-color:var(--orange);box-shadow:0 0 0 3px rgba(255,122,26,.12)}
+.rbtn b{display:block;font-size:14px}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi .l{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);font-weight:700}
+.kpi .v{font-family:"Barlow Condensed",sans-serif;font-size:28px;font-weight:800;margin-top:4px;line-height:1.05}
+.kpi.hot{background:linear-gradient(150deg,#fff4ec,#fff);border-color:#ffd2b0}
+.kpi.hot .v{color:#c2410c}
+.status{display:inline-flex;align-items:center;gap:6px;border-radius:20px;padding:3px 10px;font-size:12px;font-weight:700}
+.status.sub{background:#dcfce7;color:#15803d}.status.prog{background:#fef3c7;color:#b45309}
+.prog{height:8px;background:#e5eaf2;border-radius:6px;overflow:hidden;margin-top:8px}.prog i{display:block;height:100%;background:var(--orange)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;break-inside:avoid}
+.sec.full{grid-column:1/-1}
+.sec h3{font-family:"Barlow Condensed",sans-serif;font-size:21px;text-transform:uppercase;letter-spacing:.04em;margin:0 0 4px;display:flex;justify-content:space-between;align-items:center}
+.sec h3 small{font-family:Inter;font-size:12px;color:var(--ink3);letter-spacing:0;text-transform:none;font-weight:500}
+.ph{font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--orange);text-transform:uppercase}
+.qa{padding:10px 0;border-bottom:1px dashed var(--line)}
+.qa:last-child{border:0}
+.qa .q{font-size:12.5px;color:var(--ink3);margin-bottom:3px}
+.qa .a{font-size:14.5px;font-weight:550;line-height:1.5;white-space:pre-wrap}
+.qa .a.na{color:#c4ccd8;font-weight:400;font-style:italic}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:#f1f5f9;border-radius:8px;padding:4px 9px;font-size:13px;font-weight:550}
+.mx{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:8px}
+.mx h5{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.mx ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.7}
+.empty{background:#fff;border:2px dashed var(--line);border-radius:16px;padding:60px 20px;text-align:center;color:var(--ink2)}
+.empty h2{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-size:30px;margin:10px 0}
+.lock{max-width:420px;margin:12vh auto;background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;text-align:center}
+.lock input{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;margin:14px 0;font:inherit}
+.meta{font-size:12.5px;color:var(--ink3);margin-bottom:14px}
+.talk{background:var(--navy);color:#e2e8f0;border-radius:14px;padding:18px 20px;margin-bottom:16px}
+.talk h3{font-family:"Barlow Condensed",sans-serif;font-size:21px;text-transform:uppercase;letter-spacing:.04em;margin:0 0 8px;color:#fff}
+.talk ul{margin:0;padding-left:18px;line-height:1.75;font-size:14px}
+.talk b{color:var(--yellow)}
+@media (max-width:900px){.summary{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.mx{grid-template-columns:1fr}}
+@media print{header .hbtns,.picker{display:none}body{background:#fff}.sec,.kpi{border-color:#ddd}}
+</style>
+</head>
+<body>
+<div class="hz"></div>
+<header>
+  <div class="mark"><div class="logo"><svg width="24" height="20" viewBox="0 0 26 22"><path d="M2 20V3l11 9 11-9v17" stroke="#fff" stroke-width="3.6" fill="none" stroke-linejoin="round"/></svg></div>
+    <div><h1>Client answers</h1><div class="sub">Marvel Contracting · Discovery questionnaire · private</div></div></div>
+  <div class="hbtns"><span class="live"><i></i><span id="liveTxt">Live · refreshes every 15s</span></span>
+    <button class="btn" id="refresh">⟳ Refresh</button><button class="btn" id="csv">⬇ CSV</button><button class="btn o" onclick="print()">🖨 Print / PDF</button></div>
+</header>
+<main id="main"><div class="empty">Loading…</div></main>
+<script src="questions.js"></script>
+<script>
+(function () {
+  const Q = window.QUESTIONNAIRE;
+  const ALLQ = Q.flatMap((s) => s.questions.map((q) => Object.assign({ sec: s }, q)));
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const params = new URLSearchParams(location.search);
+  let key = params.get('key') || sessionStorage.getItem('mc_key') || '';
+  let data = [], sel = null;
+  const main = document.getElementById('main');
+  const ago = (iso) => { const s = (Date.now() - new Date(iso)) / 1000; return s < 60 ? 'just now' : s < 3600 ? Math.round(s / 60) + ' min ago' : s < 86400 ? Math.round(s / 3600) + ' h ago' : new Date(iso).toLocaleString(); };
+  const answered = (a, q) => { const v = a[q.id]; if (q.type === 'matrix') return v && Object.keys(v).length; if (Array.isArray(v)) return v.length; return v != null && String(v).trim() !== ''; };
+  function val(a, q) {
+    const v = a[q.id];
+    if (!answered(a, q)) return '<div class="a na">Not answered yet</div>';
+    const other = a[q.id + '__other'] ? ` <span class="chip" style="background:#fff4ec">Other: ${esc(a[q.id + '__other'])}</span>` : '';
+    if (q.type === 'matrix') {
+      return `<div class="mx">${q.cols.map((c, i) => `<div><h5 style="color:${['#c2410c', '#475569', '#94a3b8'][i]}">${esc(c)}</h5><ul>${q.rows.filter((r) => v[r] === c).map((r) => `<li>${esc(r)}</li>`).join('') || '<li style="list-style:none;color:#c4ccd8;margin-left:-18px">None</li>'}</ul></div>`).join('')}</div>`;
+    }
+    if (Array.isArray(v)) return `<div class="a chips">${v.map((x) => `<span class="chip">${esc(x)}</span>`).join('')}${other}</div>`;
+    return `<div class="a">${esc(v)}${other}</div>`;
+  }
+  function progress(a) { const qs = ALLQ.filter((q) => q.type !== 'textarea' || q.required); return Math.round(qs.filter((q) => answered(a, q)).length / qs.length * 100); }
+  function talkingPoints(a) {
+    const pts = [];
+    if (a.qbVersion) pts.push(a.qbVersion.includes('Desktop') || a.qbVersion.includes('Enterprise') ? `QuickBooks is <b>${esc(a.qbVersion)}</b>: integration is harder, so plan more budget or suggest moving to Online.` : `QuickBooks: <b>${esc(a.qbVersion)}</b>.`);
+    if (a.wechat) pts.push(a.wechat === 'Regular WeChat' ? 'They use <b>regular WeChat</b>, which can’t be automated. Explain WeCom / Official Account options.' : `WeChat: <b>${esc(a.wechat)}</b>.`);
+    if (a.whatsapp) pts.push(`WhatsApp: <b>${esc(a.whatsapp)}</b>. Business API setup and Meta approval are needed for automation.`);
+    if (a.trellis) pts.push(`Trellis = <b>${esc(a.trellis)}</b>. Confirm it has an API.`);
+    if (a.timeWasters && a.timeWasters.length) pts.push(`Top pains: <b>${a.timeWasters.map(esc).join(', ')}</b>. Lead the meeting with these.`);
+    if (a.priorities) { const must = Object.keys(a.priorities).filter((k) => a.priorities[k] === 'Must have'); if (must.length) pts.push(`<b>${must.length} must-have features</b>: ${must.slice(0, 6).map(esc).join(', ')}${must.length > 6 ? '…' : ''}.`); }
+    if (a.budget) pts.push(`Budget: <b>${esc(a.budget)}</b>${a.approach ? ' · ' + esc(a.approach) : ''}${a.launch ? ' · launch ' + esc(a.launch) : ''}.`);
+    if (a.vendors && a.vendors !== 'No, just you') pts.push(`Competition: <b>${esc(a.vendors)}</b>${a.vendorsNote ? ' (' + esc(a.vendorsNote) + ')' : ''}.`);
+    return pts;
+  }
+  function render() {
+    if (!data.length) { main.innerHTML = `<div class="empty"><div style="font-size:44px">📭</div><h2>No answers yet</h2><p>As soon as the client starts the questionnaire, answers appear here live, even before they press submit.</p><p style="font-size:13px;color:#8a96a8">Client link: <b>${location.origin}/</b></p></div>`; return; }
+    if (!sel || !data.find((r) => r.id === sel)) sel = data[0].id;
+    const r = data.find((x) => x.id === sel); const a = r.answers || {};
+    const pts = talkingPoints(a);
+    main.innerHTML = `
+      ${data.length > 1 ? `<div class="picker">${data.map((x) => `<button class="rbtn ${x.id === sel ? 'on' : ''}" data-id="${x.id}"><b>${esc((x.answers || {}).name || 'Anonymous')}</b>${x.status === 'submitted' ? '✅ Submitted' : '✍️ In progress'} · ${ago(x.savedAt)}</button>`).join('')}</div>` : ''}
+      <div class="meta">${r.status === 'submitted' ? '<span class="status sub">✓ Submitted</span>' : `<span class="status prog">✍️ In progress · step ${(r.step || 0) + 1} of ${Q.length}</span>`} &nbsp; Last saved ${ago(r.savedAt)} · ${r.saves || 1} autosaves</div>
+      <div class="summary">
+        <div class="kpi"><div class="l">Contact</div><div class="v" style="font-size:22px">${esc(a.name || '—')}</div><div style="font-size:12.5px;color:#4b5768">${esc(a.role || '')}${a.email ? ' · ' + esc(a.email) : ''}${a.phone ? ' · ' + esc(a.phone) : ''}</div></div>
+        <div class="kpi hot"><div class="l">Budget</div><div class="v">${esc(a.budget || '—')}</div><div style="font-size:12.5px;color:#9a3412">${esc(a.approach || '')}</div></div>
+        <div class="kpi"><div class="l">Timeline</div><div class="v" style="font-size:22px">${esc(a.launch || '—')}</div><div style="font-size:12.5px;color:#4b5768">Decision: ${esc(a.decisionTime || '—')}</div></div>
+        <div class="kpi"><div class="l">Completion</div><div class="v">${progress(a)}%</div><div class="prog"><i style="width:${progress(a)}%"></i></div></div>
+      </div>
+      ${pts.length ? `<div class="talk"><h3>🎯 Talking points for your meeting</h3><ul>${pts.map((p) => `<li>${p}</li>`).join('')}</ul></div>` : ''}
+      <div class="grid">${Q.map((s) => `<div class="sec ${s.id === 'features' || s.id === 'budget' ? 'full' : ''}"><div class="ph">${s.icon} ${esc(s.phase)}</div><h3>${esc(s.title)} <small>${s.questions.filter((q) => answered(a, q)).length}/${s.questions.length} answered</small></h3>
+        ${s.questions.map((q) => `<div class="qa"><div class="q">${esc(q.label)}</div>${val(a, q)}</div>`).join('')}</div>`).join('')}</div>`;
+  }
+  async function load(silent) {
+    try {
+      const res = await fetch('/api/responses?key=' + encodeURIComponent(key) + '&t=' + Date.now());
+      if (res.status === 401) return lock();
+      const j = await res.json(); data = j.responses || []; sessionStorage.setItem('mc_key', key);
+      render(); document.getElementById('liveTxt').textContent = 'Live · updated ' + new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit', second: '2-digit' });
+    } catch (e) { if (!silent) main.innerHTML = '<div class="empty">Could not load answers. Retrying…</div>'; }
+  }
+  function lock() {
+    main.innerHTML = `<div class="lock"><div style="font-size:40px">🔒</div><h2 style="font-family:'Barlow Condensed';text-transform:uppercase;margin:8px 0">Private page</h2><p style="color:#4b5768;font-size:14px">Enter the access key to view client answers.</p><input id="k" type="password" placeholder="Access key"><button class="btn o" id="kb" style="width:100%;padding:12px">View answers</button></div>`;
+    document.getElementById('kb').onclick = () => { key = document.getElementById('k').value.trim(); load(); };
+    document.getElementById('k').onkeydown = (e) => { if (e.key === 'Enter') document.getElementById('kb').click(); };
+  }
+  main.addEventListener('click', (e) => { const b = e.target.closest('[data-id]'); if (b) { sel = b.dataset.id; render(); } });
+  document.getElementById('refresh').onclick = () => load();
+  document.getElementById('csv').onclick = () => {
+    const rows = [['Response', 'Status', 'Saved', 'Section', 'Question', 'Answer']];
+    data.forEach((r) => ALLQ.forEach((q) => { const v = (r.answers || {})[q.id]; let s = v == null ? '' : q.type === 'matrix' ? Object.entries(v).map(([k, x]) => k + ': ' + x).join('; ') : Array.isArray(v) ? v.join('; ') : v; if ((r.answers || {})[q.id + '__other']) s += ' (Other: ' + r.answers[q.id + '__other'] + ')'; rows.push([(r.answers || {}).name || r.id, r.status, r.savedAt, q.sec.title, q.label, s]); }));
+    const csv = rows.map((r) => r.map((c) => '"' + String(c).replace(/"/g, '""') + '"').join(',')).join('\n');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = 'marvel-discovery-answers.csv'; a.click();
+  };
+  if (!key) lock(); else load();
+  setInterval(() => { if (key) load(true); }, 15000);
+})();
+</script>
+</body>
+</html>
