@@ -182,5 +182,14 @@
    "1989 vs Now Bars"
   ],
   "voice": "v2-native"
+ },
+ "sx22_short_gas_vs_cart": {
+  "look": "night gas station",
+  "family": "Penny Storybook",
+  "devices": [
+   "Flip-Digit Price Sign",
+   "Pump vs Cart Split"
+  ],
+  "voice": "v3"
  }
 }

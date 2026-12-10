@@ -52,3 +52,18 @@
 - Decisions: keep Shorts first (cheap, steady views) but every Short must point at a long video or the next
   one; long videos only on genuinely fresh news (2-3/week) plus evergreen how-to explainers like ep16
   (Social Security at 62, Sat Dec 5). All narration now in the owner's cloned voice (disclosed).
+
+## Week of Dec 3 - Dec 10, 2026 (stats.py 28, pulled Dec 10)
+- 28 days: ~4,300 views. Last 7 days: ~190 views, 0 new subscribers. Reach collapsed around Dec 1 and hit old videos too
+  (gold long: dozens/day -> ~5/day). API status is clean; owner asked to check Studio for notices.
+- **Subscribers come from long videos, not Shorts.** 28-day subs: Gold long 6, Nasdaq long 3, Banks/cash long 2, Stocks
+  long 1 = 12 of 13; all Shorts together = 1 (the $42.22 gold Short). Rule 7 says stop Shorts that bring no subscribers
+  after ~2 weeks: they have had 3. Decision: long videos come back as the main product on fresh-news days (market moves,
+  CPI, jobs) in the gold/Nasdaq format that earned the subs; Shorts continue daily but only as cheap reach tests.
+- RELATED_VIDEO (1,024 views, 3,264 min) is the watch-time engine, all from the long market videos.
+- Shorts this week (views after 1-3 days): sx17 jobs 2, sx18 min wage 8, sx19 eggs 32, sx20 beef 18, sx21 100 households 16.
+  Picture-first everyday Shorts beat news-number Shorts 2-16x, but none reached the 30-90 of mid-November.
+- Voice test (2 pairs): v2 native = sx19 32, sx21 16; v3 = sx18 8, sx20 18. Too small to call; v2 slightly ahead.
+  sx19 holds the best retention of the week (86% average viewed).
+- Next: a long video on the next genuine market/news move; owner decisions pending (voice/label A/B, Studio check,
+  Professional Voice Clone, Vercel reconnect for Meta).

@@ -228,3 +228,7 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - Day-2 views: sx19 (v2) 32, sx20 (v3) 18 after ~21 h. Object-in-frame-1 everyday Shorts keep beating news-number Shorts.
 - Today's sx21 tests rule 0f's other format (one shocking split + "which seat are you?"): 100 households sharing $100,
   Fed DFA shares, new town-hall look, 100-Seat Grid device, v2 voice. Tomorrow: November CPI (Dec 10) + Thursday report.
+
+### Dec 10 weekly lesson (overrides rule 0d's "Shorts first" for subscriber growth)
+- 28 days: long market videos earned 12 of 13 new subscribers and all of the RELATED_VIDEO watch time; Shorts earned 1.
+  Shorts stay daily for reach tests, but the next fresh market move gets a long video in the gold/Nasdaq format again.
