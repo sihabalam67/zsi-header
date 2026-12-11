@@ -191,5 +191,15 @@
    "Pump vs Cart Split"
   ],
   "voice": "v3"
+ },
+ "sx23_short_correction": {
+  "look": "mountain trail",
+  "family": "Penny Storybook",
+  "devices": [
+   "Mountain Trail (real daily closes)",
+   "Correction Rope",
+   "Two Hikers"
+  ],
+  "voice": "v2-native"
  }
 }
