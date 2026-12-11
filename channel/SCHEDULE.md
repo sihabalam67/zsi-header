@@ -75,3 +75,4 @@ thin air" plus one trending topic. WEEK1.md and WEEK2.md are the original plans 
 | Sat Dec 5 | Long | 12 PM: Claim Social Security at 62? Do the Math First | https://youtu.be/GrRygVcEjWs |
 | Sat Dec 5 | Short | 3 PM: Social Security at 62 vs 70: $1,080 a Month Apart | https://youtu.be/0pXShpZs6N8 |
 | Fri Dec 11 | Long | 2 PM: Stocks Are 9 Points From a Correction. Again. (S&P -2.91% on CPI day; live thumb B) | https://youtu.be/Nj0ohplKS8U |
+| Fri Dec 11 | Short | 4:30 PM: Stocks Hit the Correction Line. Again. (real daily-close trail, v2, links ep17) | https://youtu.be/ObXz_OerLkg |
