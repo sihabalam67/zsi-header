@@ -1,0 +1,296 @@
+{
+ "fetched": "2026-12-11T16:17:13+00:00",
+ "source": "FRED, Federal Reserve Bank of St. Louis",
+ "sources": {
+  "SP500": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2015-01-01",
+   "first": "2016-12-12",
+   "last": "2026-12-10",
+   "n": 2513
+  },
+  "NASDAQCOM": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2026-01-01",
+   "first": "2026-01-02",
+   "last": "2026-12-10",
+   "n": 237
+  },
+  "VIXCLS": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-01-01",
+   "first": "2026-01-02",
+   "last": "2026-12-10",
+   "n": 244
+  },
+  "DGS10": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-01",
+   "first": "2026-11-02",
+   "last": "2026-12-09",
+   "n": 26
+  },
+  "MORTGAGE30US": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-10-01",
+   "first": "2026-10-01",
+   "last": "2026-12-10",
+   "n": 11
+  },
+  "CPIAUCSL": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2025-09-01",
+   "first": "2025-09-01",
+   "last": "2026-11-01",
+   "n": 14
+  },
+  "CPIAUCNS": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS&cosd=2025-09-01",
+   "first": "2025-09-01",
+   "last": "2026-11-01",
+   "n": 14
+  },
+  "CUSR0000SETB01": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SETB01&cosd=2026-08-01",
+   "first": "2026-08-01",
+   "last": "2026-11-01",
+   "n": 4
+  },
+  "CUSR0000SAF11": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SAF11&cosd=2026-08-01",
+   "first": "2026-08-01",
+   "last": "2026-11-01",
+   "n": 4
+  }
+ },
+ "day": "2026-12-10",
+ "sp500": {
+  "prev_close": 7258.07,
+  "close": 7046.57,
+  "day_pct": -2.91,
+  "record_close": 7818.93,
+  "record_date": "2026-10-06",
+  "below_record_pct": -9.88,
+  "worse_days_2026": [
+   [
+    "2026-11-05",
+    -4.36
+   ],
+   [
+    "2026-11-20",
+    -3.7
+   ]
+  ],
+  "n_2026_trading_days": 237,
+  "low_since_record": {
+   "date": "2026-11-20",
+   "close": 6910.39,
+   "below_record_pct": -11.62
+  },
+  "correction_line": 7037.04
+ },
+ "nasdaq": {
+  "prev_close": 24063.38,
+  "close": 23334.34,
+  "day_pct": -3.03,
+  "record_close": 27599.89,
+  "record_date": "2026-10-06",
+  "below_record_pct": -15.45,
+  "worse_days_2026": [
+   [
+    "2026-06-05",
+    -4.18
+   ],
+   [
+    "2026-11-05",
+    -5.52
+   ],
+   [
+    "2026-11-20",
+    -5.28
+   ]
+  ],
+  "n_2026_trading_days": 237,
+  "low_since_record": {
+   "date": "2026-11-20",
+   "close": 22617.73,
+   "below_record_pct": -18.05
+  },
+  "correction_line": 24839.9
+ },
+ "vix": {
+  "close": 26.23,
+  "prev": 20.73,
+  "max_2026": [
+   "2026-11-20",
+   35.89
+  ]
+ },
+ "dgs10": {
+  "december": [
+   [
+    "2026-12-01",
+    5.06
+   ],
+   [
+    "2026-12-02",
+    5.07
+   ],
+   [
+    "2026-12-03",
+    5.08
+   ],
+   [
+    "2026-12-04",
+    5.01
+   ],
+   [
+    "2026-12-07",
+    5.01
+   ],
+   [
+    "2026-12-08",
+    5.01
+   ],
+   [
+    "2026-12-09",
+    4.92
+   ]
+  ],
+  "min": 4.92,
+  "max": 5.08,
+  "on_day": null
+ },
+ "mortgage30": {
+  "rows": [
+   [
+    "2026-11-19",
+    7.28
+   ],
+   [
+    "2026-11-25",
+    7.21
+   ],
+   [
+    "2026-12-03",
+    7.21
+   ],
+   [
+    "2026-12-10",
+    7.23
+   ]
+  ],
+  "on_day": 7.23
+ },
+ "cpi": {
+  "month": "November 2026",
+  "all_mm_sa": -0.08,
+  "all_yy_nsa": 3.7,
+  "gasoline_mm_sa": -8.6,
+  "food_home_mm_sa": 0.65,
+  "index": {
+   "CPIAUCSL": [
+    337.476,
+    337.196
+   ],
+   "CPIAUCNS": [
+    324.122,
+    336.04
+   ],
+   "gas": [
+    380.468,
+    347.809
+   ],
+   "food_home": [
+    322.535,
+    324.625
+   ]
+  }
+ },
+ "history": {
+  "series_start": "2016-12-12",
+  "note": "FRED SP500 keeps about 10 years of daily closes; a record means the highest close since the series starts.",
+  "episodes": [
+   {
+    "record_date": "2018-01-26",
+    "record_close": 2872.87,
+    "crossed_10": "2018-02-08",
+    "low_date": "2018-02-08",
+    "low_close": 2581.0,
+    "recovered": "2018-08-24",
+    "depth_pct": -10.2,
+    "days_to_low": 13,
+    "days_record_to_record": 210,
+    "months_record_to_record": 6.9,
+    "days_low_to_record": 197,
+    "months_low_to_record": 6.5,
+    "bear_20": false
+   },
+   {
+    "record_date": "2018-09-20",
+    "record_close": 2930.75,
+    "crossed_10": "2018-11-23",
+    "low_date": "2018-12-24",
+    "low_close": 2351.1,
+    "recovered": "2019-04-23",
+    "depth_pct": -19.8,
+    "days_to_low": 95,
+    "days_record_to_record": 215,
+    "months_record_to_record": 7.1,
+    "days_low_to_record": 120,
+    "months_low_to_record": 3.9,
+    "bear_20": false
+   },
+   {
+    "record_date": "2020-02-19",
+    "record_close": 3386.15,
+    "crossed_10": "2020-02-27",
+    "low_date": "2020-03-23",
+    "low_close": 2237.4,
+    "recovered": "2020-08-18",
+    "depth_pct": -33.9,
+    "days_to_low": 33,
+    "days_record_to_record": 181,
+    "months_record_to_record": 5.9,
+    "days_low_to_record": 148,
+    "months_low_to_record": 4.9,
+    "bear_20": true
+   },
+   {
+    "record_date": "2022-01-03",
+    "record_close": 4796.56,
+    "crossed_10": "2022-02-22",
+    "low_date": "2022-10-12",
+    "low_close": 3577.03,
+    "recovered": "2024-01-19",
+    "depth_pct": -25.4,
+    "days_to_low": 282,
+    "days_record_to_record": 746,
+    "months_record_to_record": 24.5,
+    "days_low_to_record": 464,
+    "months_low_to_record": 15.2,
+    "bear_20": true
+   },
+   {
+    "record_date": "2025-02-19",
+    "record_close": 6144.15,
+    "crossed_10": "2025-03-13",
+    "low_date": "2025-04-08",
+    "low_close": 4982.77,
+    "recovered": "2025-06-27",
+    "depth_pct": -18.9,
+    "days_to_low": 48,
+    "days_record_to_record": 128,
+    "months_record_to_record": 4.2,
+    "days_low_to_record": 80,
+    "months_low_to_record": 2.6,
+    "bear_20": false
+   },
+   {
+    "record_date": "2026-10-06",
+    "record_close": 7818.93,
+    "crossed_10": "2026-11-20",
+    "low_date": "2026-11-20",
+    "low_close": 6910.39,
+    "recovered": null,
+    "depth_pct": -11.6,
+    "days_to_low": 45,
+    "bear_20": false
+   }
+  ]
+ }
+}

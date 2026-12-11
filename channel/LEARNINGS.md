@@ -232,3 +232,13 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 ### Dec 10 weekly lesson (overrides rule 0d's "Shorts first" for subscriber growth)
 - 28 days: long market videos earned 12 of 13 new subscribers and all of the RELATED_VIDEO watch time; Shorts earned 1.
   Shorts stay daily for reach tests, but the next fresh market move gets a long video in the gold/Nasdaq format again.
+
+### Dec 11 daily note (ep17, back to the market-move lane)
+- ep17 "Stocks Are 9 Points From a Correction. Again." (Dec 10 = CPI day: S&P -2.91%, 9.53 pts above the 10% line; it
+  already closed 11.62% under its record on Nov 20). New title shape "[statement]. [one word]." (S2 | S0, 0 of 73), new
+  main family Crash Quake on a seismograph-lab skin of `bold`; evergreen core from FRED SP500 (5 healed 10%+ falls since
+  Dec 2016, 4.2-24.5 months record to record). Live thumbnail B (face reaction, red, face right).
+- Voice gotcha: a SHORT line containing {401(k)|four-oh-one-k} failed Whisper coverage 3 times (the 4 spoken tokens
+  don't match "401k"), wasting ~225 characters. Use "401(k)" only inside long lines, or say "retirement account".
+- Hook ran 87 s with the promise at 1:10 in the first draft; moved the promise to line 5 (~0:38) by reordering cached
+  lines (no re-voice). Check hook line timings in plan.json before the full render.

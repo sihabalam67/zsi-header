@@ -201,5 +201,22 @@
    "Two Hikers"
   ],
   "voice": "v2-native"
+ },
+ "ep17_correction_line": {
+  "look": "bold (seismograph-lab variant: graphite stage, cream recording tape, one red 10% line)",
+  "family": "Crash Quake",
+  "devices": [
+   "Seismo Tape",
+   "Receipt Printer (CPI lines)",
+   "Staircase + moving red line",
+   "Timeline Slam (ten-year chart with shaded falls)",
+   "Healing Bars",
+   "Coins as Data (Dana's 100 coins)",
+   "Distance-to-Line HUD anchor"
+  ],
+  "format": "news explainer",
+  "voice": "v2-native",
+  "title_shape": "S2 | S0",
+  "thumb_live": "B (face reaction, red, face right)"
  }
 }

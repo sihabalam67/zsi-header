@@ -1,0 +1,1180 @@
+1
+00:00:00,550 --> 00:00:02,410
+Nine points from a correction.
+
+2
+00:00:03,186 --> 00:00:03,866
+On Wednesday,
+
+3
+00:00:04,246 --> 00:00:09,086
+the S&P 500 fell 2.91% and closed
+
+4
+00:00:08,886 --> 00:00:11,366
+at 7,046.57.
+
+5
+00:00:12,177 --> 00:00:18,137
+Its record close was 7,818.93,
+
+6
+00:00:17,937 --> 00:00:20,037
+on October 6th.
+
+7
+00:00:20,357 --> 00:00:24,897
+Ten percent below that is 7,037.04.
+
+8
+00:00:25,477 --> 00:00:27,597
+That's the line people call a
+
+9
+00:00:27,397 --> 00:00:27,857
+correction.
+
+10
+00:00:28,637 --> 00:00:32,977
+So Wednesday's close sat just 9.53
+
+11
+00:00:32,777 --> 00:00:34,317
+points above it.
+
+12
+00:00:34,557 --> 00:00:36,777
+Here's what that means for your
+
+13
+00:00:36,577 --> 00:00:37,097
+money.
+
+14
+00:00:37,665 --> 00:00:38,825
+Stick with me,
+
+15
+00:00:38,865 --> 00:00:40,625
+and by the end you'll know
+
+16
+00:00:40,425 --> 00:00:42,565
+what a correction really is,
+
+17
+00:00:42,625 --> 00:00:44,825
+how often it has happened in
+
+18
+00:00:44,625 --> 00:00:45,865
+the last ten years,
+
+19
+00:00:46,165 --> 00:00:48,365
+how long each one took to
+
+20
+00:00:48,165 --> 00:00:48,645
+heal,
+
+21
+00:00:48,885 --> 00:00:50,725
+and what it means for an
+
+22
+00:00:50,525 --> 00:00:53,265
+ordinary 401(k).
+
+23
+00:00:53,065 --> 00:00:54,545
+Explained simply.
+
+24
+00:00:55,315 --> 00:00:56,915
+Now picture Dana,
+
+25
+00:00:56,715 --> 00:00:59,135
+a made-up nurse in Tulsa,
+
+26
+00:00:59,535 --> 00:01:02,575
+checking her 401(k) on her lunch
+
+27
+00:01:02,375 --> 00:01:02,875
+break.
+
+28
+00:01:03,295 --> 00:01:06,095
+If it held $100,000 on the
+
+29
+00:01:05,895 --> 00:01:08,195
+record day and simply tracked the
+
+30
+00:01:07,995 --> 00:01:08,615
+index,
+
+31
+00:01:09,015 --> 00:01:12,515
+the app now says about $90,100.
+
+32
+00:01:13,548 --> 00:01:15,728
+And here's the part most headlines
+
+33
+00:01:15,528 --> 00:01:16,528
+skip.
+
+34
+00:01:17,028 --> 00:01:18,488
+This isn't the first time.
+
+35
+00:01:18,628 --> 00:01:21,228
+On November 20th the index already
+
+36
+00:01:21,028 --> 00:01:22,608
+fell through that line,
+
+37
+00:01:22,408 --> 00:01:23,328
+then bounced.
+
+38
+00:01:23,908 --> 00:01:25,868
+Now it's back at the edge.
+
+39
+00:01:27,283 --> 00:01:29,703
+Here's every trading day since that
+
+40
+00:01:29,503 --> 00:01:30,623
+October record,
+
+41
+00:01:30,423 --> 00:01:32,383
+drawn like a seismograph.
+
+42
+00:01:32,663 --> 00:01:34,363
+Each spike down is a bad
+
+43
+00:01:34,163 --> 00:01:35,963
+day for the S&P.
+
+44
+00:01:36,553 --> 00:01:42,193
+Wednesday's 2.91% drop was the third-worst
+
+45
+00:01:41,993 --> 00:01:44,833
+day of 2026.
+
+46
+00:01:45,553 --> 00:01:47,013
+Only two were worse:
+
+47
+00:01:47,393 --> 00:01:48,573
+November 5th,
+
+48
+00:01:48,373 --> 00:01:50,673
+down 4.36%,
+
+49
+00:01:50,473 --> 00:01:52,413
+and November 20th,
+
+50
+00:01:52,213 --> 00:01:54,793
+down 3.7%.
+
+51
+00:01:55,297 --> 00:01:56,197
+The Nasdaq,
+
+52
+00:01:56,277 --> 00:01:58,517
+the index that's heavy in big
+
+53
+00:01:58,317 --> 00:01:59,557
+tech companies,
+
+54
+00:01:59,937 --> 00:02:02,577
+fell 3.03% the same day.
+
+55
+00:02:02,777 --> 00:02:06,617
+It's now 15.45% below its own
+
+56
+00:02:06,417 --> 00:02:07,657
+October record.
+
+57
+00:02:08,265 --> 00:02:09,745
+And the VIX,
+
+58
+00:02:09,545 --> 00:02:12,445
+often called the fear index,
+
+59
+00:02:12,645 --> 00:02:14,565
+which tracks how big a swing
+
+60
+00:02:14,365 --> 00:02:16,045
+traders expect,
+
+61
+00:02:15,845 --> 00:02:20,205
+jumped from 20.73 to 26.23.
+
+62
+00:02:20,948 --> 00:02:22,888
+So why did it fall?
+
+63
+00:02:23,248 --> 00:02:25,608
+Nobody can know every seller's reason,
+
+64
+00:02:25,408 --> 00:02:27,368
+and I won't pretend to.
+
+65
+00:02:27,748 --> 00:02:29,588
+What we know for sure is
+
+66
+00:02:29,388 --> 00:02:30,048
+the date.
+
+67
+00:02:30,388 --> 00:02:32,048
+It happened on the morning the
+
+68
+00:02:31,848 --> 00:02:34,188
+November inflation report came out.
+
+69
+00:02:35,583 --> 00:02:37,143
+Here's what that report said,
+
+70
+00:02:36,943 --> 00:02:38,103
+in plain numbers.
+
+71
+00:02:38,723 --> 00:02:43,263
+Gasoline prices fell 8.6% in a
+
+72
+00:02:43,063 --> 00:02:43,863
+single month.
+
+73
+00:02:44,583 --> 00:02:44,823
+Groceries,
+
+74
+00:02:44,623 --> 00:02:46,723
+the food you buy at the
+
+75
+00:02:46,523 --> 00:02:47,043
+store,
+
+76
+00:02:46,843 --> 00:02:50,503
+went up 0.65%.
+
+77
+00:02:50,849 --> 00:02:54,329
+Put everything together and prices overall
+
+78
+00:02:54,129 --> 00:02:58,449
+slipped 0.08% from October,
+
+79
+00:02:58,249 --> 00:03:00,809
+after the usual seasonal adjustment.
+
+80
+00:03:01,249 --> 00:03:03,089
+But compared with a year ago,
+
+81
+00:03:03,109 --> 00:03:06,489
+prices are still 3.7% higher.
+
+82
+00:03:07,184 --> 00:03:07,904
+To be clear,
+
+83
+00:03:08,024 --> 00:03:09,824
+I can't tell you that report
+
+84
+00:03:09,624 --> 00:03:10,704
+caused the drop.
+
+85
+00:03:10,924 --> 00:03:12,264
+What I can tell you is
+
+86
+00:03:12,064 --> 00:03:13,884
+what else was in the room
+
+87
+00:03:13,684 --> 00:03:14,484
+that day:
+
+88
+00:03:14,944 --> 00:03:18,944
+a 30-year mortgage rate of 7.23%,
+
+89
+00:03:18,744 --> 00:03:21,124
+and a 10-year Treasury yield,
+
+90
+00:03:21,564 --> 00:03:23,404
+the rate the government pays to
+
+91
+00:03:23,204 --> 00:03:24,644
+borrow for ten years,
+
+92
+00:03:24,444 --> 00:03:30,584
+between 4.92% and 5.08% so far
+
+93
+00:03:30,384 --> 00:03:31,324
+this month.
+
+94
+00:03:32,650 --> 00:03:33,870
+So what is a correction?
+
+95
+00:03:34,370 --> 00:03:35,070
+It's a name,
+
+96
+00:03:35,250 --> 00:03:36,110
+not an event.
+
+97
+00:03:36,650 --> 00:03:39,390
+When an index closes 10% or
+
+98
+00:03:39,190 --> 00:03:41,230
+more below its highest close ever,
+
+99
+00:03:41,550 --> 00:03:42,830
+people call it a correction.
+
+100
+00:03:43,641 --> 00:03:46,221
+Twenty percent down gets a scarier
+
+101
+00:03:46,021 --> 00:03:46,501
+name:
+
+102
+00:03:46,661 --> 00:03:47,361
+a bear market.
+
+103
+00:03:47,821 --> 00:03:49,661
+Anything less than ten is usually
+
+104
+00:03:49,461 --> 00:03:50,541
+just a pullback.
+
+105
+00:03:51,136 --> 00:03:53,056
+Think of the record as the
+
+106
+00:03:52,856 --> 00:03:55,396
+top step of a staircase you're
+
+107
+00:03:55,196 --> 00:03:55,756
+climbing.
+
+108
+00:03:56,316 --> 00:03:58,326
+The red line always hangs ten
+
+109
+00:03:58,126 --> 00:03:59,536
+percent under it,
+
+110
+00:03:59,636 --> 00:04:01,656
+and every time the market sets
+
+111
+00:04:01,456 --> 00:04:02,496
+a new record,
+
+112
+00:04:02,756 --> 00:04:04,196
+the line moves up with it.
+
+113
+00:04:04,775 --> 00:04:06,155
+Here's the sneaky math.
+
+114
+00:04:06,635 --> 00:04:08,115
+After a 10% fall,
+
+115
+00:04:08,175 --> 00:04:11,515
+you need an 11.1% rise just
+
+116
+00:04:11,315 --> 00:04:12,055
+to get back.
+
+117
+00:04:12,435 --> 00:04:14,035
+After a 20% fall,
+
+118
+00:04:14,235 --> 00:04:16,075
+you need 25%.
+
+119
+00:04:16,476 --> 00:04:18,176
+So if you own the index,
+
+120
+00:04:18,316 --> 00:04:20,796
+a correction always feels bigger on
+
+121
+00:04:20,596 --> 00:04:21,856
+the way back than on the
+
+122
+00:04:21,656 --> 00:04:22,256
+way down.
+
+123
+00:04:23,583 --> 00:04:24,083
+Now,
+
+124
+00:04:24,203 --> 00:04:26,023
+the twist from the start.
+
+125
+00:04:26,683 --> 00:04:28,663
+On November 20th,
+
+126
+00:04:28,463 --> 00:04:33,283
+the S&P closed at 6,910.39.
+
+127
+00:04:33,623 --> 00:04:37,423
+That was 11.62% below the record.
+
+128
+00:04:37,663 --> 00:04:38,263
+Officially,
+
+129
+00:04:38,063 --> 00:04:39,103
+a correction.
+
+130
+00:04:39,912 --> 00:04:40,952
+Then it bounced.
+
+131
+00:04:41,392 --> 00:04:43,192
+By December 3th it was only
+
+132
+00:04:42,992 --> 00:04:46,152
+5.28% below the record.
+
+133
+00:04:46,674 --> 00:04:49,034
+And on Wednesday it slid back
+
+134
+00:04:48,834 --> 00:04:52,014
+to 9.88% below.
+
+135
+00:04:52,454 --> 00:04:54,594
+So this isn't a brand-new correction.
+
+136
+00:04:55,274 --> 00:04:56,334
+It's the same fall,
+
+137
+00:04:56,514 --> 00:04:57,534
+still not healed.
+
+138
+00:04:57,934 --> 00:05:00,374
+The index hasn't closed above that
+
+139
+00:05:00,174 --> 00:05:01,614
+October record since.
+
+140
+00:05:02,494 --> 00:05:04,714
+The Nasdaq is deeper in.
+
+141
+00:05:04,874 --> 00:05:08,974
+On November 20th it closed 18.05%
+
+142
+00:05:08,774 --> 00:05:10,034
+below its record.
+
+143
+00:05:10,454 --> 00:05:11,474
+At Wednesday's close,
+
+144
+00:05:11,674 --> 00:05:14,194
+it's 15.45% below.
+
+145
+00:05:15,517 --> 00:05:17,737
+Now the part I promised.
+
+146
+00:05:18,417 --> 00:05:18,617
+FRED,
+
+147
+00:05:18,777 --> 00:05:19,577
+the St.
+
+148
+00:05:19,557 --> 00:05:21,697
+Louis Fed's free data library,
+
+149
+00:05:21,997 --> 00:05:24,477
+keeps ten years of daily closes
+
+150
+00:05:24,277 --> 00:05:25,877
+for this index,
+
+151
+00:05:25,677 --> 00:05:27,977
+back to December 2016.
+
+152
+00:05:28,577 --> 00:05:30,637
+I went through every single one.
+
+153
+00:05:31,197 --> 00:05:31,977
+In that time,
+
+154
+00:05:31,917 --> 00:05:34,697
+the S&P fell ten percent or
+
+155
+00:05:34,497 --> 00:05:36,457
+more from a record 5 times,
+
+156
+00:05:36,257 --> 00:05:38,297
+and fully came back every time.
+
+157
+00:05:38,577 --> 00:05:40,077
+The one we're in now is
+
+158
+00:05:39,877 --> 00:05:40,837
+number 6,
+
+159
+00:05:40,637 --> 00:05:42,257
+and it's still open.
+
+160
+00:05:42,882 --> 00:05:44,602
+Early 2018,
+
+161
+00:05:44,742 --> 00:05:46,782
+it fell 10.2%.
+
+162
+00:05:46,582 --> 00:05:47,942
+Late 2018,
+
+163
+00:05:48,402 --> 00:05:50,082
+19.8%,
+
+164
+00:05:49,882 --> 00:05:52,342
+a hair short of a bear
+
+165
+00:05:52,142 --> 00:05:52,722
+market.
+
+166
+00:05:53,202 --> 00:05:53,802
+2020,
+
+167
+00:05:53,762 --> 00:05:54,982
+the pandemic:
+
+168
+00:05:54,782 --> 00:05:57,242
+33.9%.
+
+169
+00:05:57,042 --> 00:05:57,942
+2022:
+
+170
+00:05:59,182 --> 00:06:00,782
+25.4%.
+
+171
+00:06:00,582 --> 00:06:02,502
+And spring 2025:
+
+172
+00:06:02,722 --> 00:06:04,302
+18.9%.
+
+173
+00:06:04,722 --> 00:06:06,702
+Two of those five kept falling
+
+174
+00:06:06,502 --> 00:06:09,862
+past 20% and became bear markets.
+
+175
+00:06:10,382 --> 00:06:11,642
+Three stopped before that.
+
+176
+00:06:12,230 --> 00:06:14,150
+So 6 in ten years,
+
+177
+00:06:14,430 --> 00:06:15,730
+counting this one.
+
+178
+00:06:16,030 --> 00:06:18,210
+A correction isn't a rare disaster.
+
+179
+00:06:18,510 --> 00:06:20,490
+It's something the market has done
+
+180
+00:06:20,290 --> 00:06:22,510
+more than once every two years.
+
+181
+00:06:23,950 --> 00:06:26,170
+But the question you're probably asking
+
+182
+00:06:25,970 --> 00:06:26,550
+is:
+
+183
+00:06:26,730 --> 00:06:28,950
+how long until it comes back?
+
+184
+00:06:29,644 --> 00:06:32,064
+Measured from the old record to
+
+185
+00:06:31,864 --> 00:06:34,204
+the first close above it again:
+
+186
+00:06:34,504 --> 00:06:35,984
+6.9 months,
+
+187
+00:06:36,324 --> 00:06:37,824
+7.1 months,
+
+188
+00:06:38,064 --> 00:06:39,504
+5.9 months,
+
+189
+00:06:39,844 --> 00:06:41,784
+24.5 months,
+
+190
+00:06:41,584 --> 00:06:43,544
+and 4.2 months.
+
+191
+00:06:44,364 --> 00:06:46,064
+So four of the five came
+
+192
+00:06:45,864 --> 00:06:47,804
+back in about seven months or
+
+193
+00:06:47,604 --> 00:06:48,004
+less.
+
+194
+00:06:48,224 --> 00:06:48,664
+One,
+
+195
+00:06:48,704 --> 00:06:50,264
+the 2022 fall,
+
+196
+00:06:50,064 --> 00:06:51,784
+took just over two years.
+
+197
+00:06:52,427 --> 00:06:53,847
+Even the deepest drop,
+
+198
+00:06:53,987 --> 00:06:55,307
+the 2020 crash,
+
+199
+00:06:55,587 --> 00:06:57,647
+closed back at its old record
+
+200
+00:06:57,447 --> 00:06:59,727
+in 5.9 months.
+
+201
+00:07:00,443 --> 00:07:02,603
+Here's what that does not mean.
+
+202
+00:07:02,643 --> 00:07:04,223
+It doesn't put this one on
+
+203
+00:07:04,023 --> 00:07:04,903
+any schedule.
+
+204
+00:07:05,523 --> 00:07:07,763
+Five examples is a small sample,
+
+205
+00:07:07,563 --> 00:07:09,783
+and the past isn't a promise.
+
+206
+00:07:10,343 --> 00:07:11,683
+If you want the next one
+
+207
+00:07:11,483 --> 00:07:13,043
+of these the week the market
+
+208
+00:07:12,843 --> 00:07:13,423
+moves,
+
+209
+00:07:14,063 --> 00:07:14,263
+subscribe.
+
+210
+00:07:15,750 --> 00:07:17,310
+So what does all of this
+
+211
+00:07:17,110 --> 00:07:19,910
+mean for an ordinary retirement account,
+
+212
+00:07:20,150 --> 00:07:21,830
+the kind you get through work?
+
+213
+00:07:22,270 --> 00:07:23,950
+Let's go back to Dana.
+
+214
+00:07:24,610 --> 00:07:27,010
+Her made-up $100,000,
+
+215
+00:07:26,810 --> 00:07:30,190
+if it followed the index exactly,
+
+216
+00:07:29,990 --> 00:07:34,110
+is worth about $90,100 on paper.
+
+217
+00:07:33,910 --> 00:07:36,270
+Ten of her hundred coins have
+
+218
+00:07:36,070 --> 00:07:36,870
+gone dim.
+
+219
+00:07:37,482 --> 00:07:39,522
+But look at what didn't change.
+
+220
+00:07:40,162 --> 00:07:41,902
+She owns the same number of
+
+221
+00:07:41,702 --> 00:07:42,982
+shares as before.
+
+222
+00:07:43,522 --> 00:07:45,322
+Each one is just priced lower
+
+223
+00:07:45,122 --> 00:07:45,662
+today.
+
+224
+00:07:46,002 --> 00:07:48,062
+A paper loss only becomes a
+
+225
+00:07:47,862 --> 00:07:49,922
+real one if shares are sold
+
+226
+00:07:49,722 --> 00:07:51,202
+at the lower price.
+
+227
+00:07:51,562 --> 00:07:52,482
+That's not advice,
+
+228
+00:07:53,022 --> 00:07:53,662
+it's arithmetic.
+
+229
+00:07:54,722 --> 00:07:56,922
+And if Dana is still working,
+
+230
+00:07:57,242 --> 00:07:59,802
+her next paycheck contribution buys at
+
+231
+00:07:59,602 --> 00:08:00,782
+Wednesday's price.
+
+232
+00:08:01,302 --> 00:08:03,082
+If you're still contributing too,
+
+233
+00:08:02,882 --> 00:08:05,222
+every dollar you put in buys
+
+234
+00:08:05,022 --> 00:08:08,042
+about 11% more of the index
+
+235
+00:08:07,842 --> 00:08:09,622
+than it did at the October
+
+236
+00:08:09,422 --> 00:08:10,262
+record.
+
+237
+00:08:10,865 --> 00:08:11,705
+One more thing.
+
+238
+00:08:12,005 --> 00:08:16,285
+Most real 401(k) accounts hold more
+
+239
+00:08:16,085 --> 00:08:17,765
+than this one index:
+
+240
+00:08:18,125 --> 00:08:18,445
+bonds,
+
+241
+00:08:18,965 --> 00:08:19,565
+other funds,
+
+242
+00:08:19,905 --> 00:08:20,225
+cash.
+
+243
+00:08:20,725 --> 00:08:22,405
+So your own drop could be
+
+244
+00:08:22,205 --> 00:08:23,465
+smaller or bigger.
+
+245
+00:08:23,265 --> 00:08:25,645
+Your statement has the real number.
+
+246
+00:08:26,983 --> 00:08:28,643
+When the line gets crossed,
+
+247
+00:08:28,823 --> 00:08:31,443
+here are three questions people often
+
+248
+00:08:31,243 --> 00:08:32,443
+ask themselves.
+
+249
+00:08:33,023 --> 00:08:33,863
+Not instructions.
+
+250
+00:08:34,403 --> 00:08:36,623
+Just a checklist to think with.
+
+251
+00:08:37,182 --> 00:08:37,382
+One.
+
+252
+00:08:37,182 --> 00:08:39,922
+How soon will I actually spend
+
+253
+00:08:39,722 --> 00:08:40,642
+this money?
+
+254
+00:08:40,442 --> 00:08:42,762
+Money for next year and money
+
+255
+00:08:42,562 --> 00:08:44,742
+for thirty years from now are
+
+256
+00:08:44,542 --> 00:08:46,682
+doing two very different jobs.
+
+257
+00:08:47,335 --> 00:08:47,735
+Two.
+
+258
+00:08:47,875 --> 00:08:50,415
+Does my mix still match my
+
+259
+00:08:50,215 --> 00:08:50,695
+plan?
+
+260
+00:08:50,495 --> 00:08:51,775
+When stocks fall,
+
+261
+00:08:51,575 --> 00:08:53,635
+the share of your account that's
+
+262
+00:08:53,435 --> 00:08:54,875
+in stocks shrinks,
+
+263
+00:08:54,675 --> 00:08:56,315
+even if you did nothing.
+
+264
+00:08:56,959 --> 00:08:57,359
+Three.
+
+265
+00:08:57,459 --> 00:08:59,059
+Am I reacting to a headline,
+
+266
+00:08:58,859 --> 00:09:00,739
+or to a change in my
+
+267
+00:09:00,539 --> 00:09:01,259
+own life?
+
+268
+00:09:01,639 --> 00:09:03,179
+A scary day on the news
+
+269
+00:09:02,979 --> 00:09:05,079
+is not the same thing as
+
+270
+00:09:04,879 --> 00:09:05,799
+a new goal.
+
+271
+00:09:06,379 --> 00:09:07,839
+And for your own situation,
+
+272
+00:09:08,059 --> 00:09:10,879
+a licensed financial professional can help
+
+273
+00:09:10,679 --> 00:09:11,459
+you weigh it.
+
+274
+00:09:12,683 --> 00:09:13,663
+Quick recap.
+
+275
+00:09:13,963 --> 00:09:18,783
+The S&P is 9.88% below its
+
+276
+00:09:18,583 --> 00:09:19,103
+record,
+
+277
+00:09:18,903 --> 00:09:23,683
+after touching 11.62% on November 20th.
+
+278
+00:09:24,163 --> 00:09:25,523
+In the last ten years,
+
+279
+00:09:25,743 --> 00:09:28,083
+five falls like this healed in
+
+280
+00:09:27,883 --> 00:09:31,103
+4.2 to 24.5 months.
+
+281
+00:09:30,903 --> 00:09:33,723
+And a 10% drop needs an
+
+282
+00:09:33,523 --> 00:09:36,303
+11.1% gain to undo.
+
+283
+00:09:36,993 --> 00:09:38,913
+Now I want to hear from
+
+284
+00:09:38,713 --> 00:09:39,113
+you.
+
+285
+00:09:39,373 --> 00:09:41,413
+When the market drops like this,
+
+286
+00:09:41,673 --> 00:09:43,673
+do you open your retirement account
+
+287
+00:09:43,473 --> 00:09:44,453
+and check,
+
+288
+00:09:44,253 --> 00:09:45,853
+or do you look away?
+
+289
+00:09:45,993 --> 00:09:47,053
+Tell me in the comments.
+
+290
+00:09:47,796 --> 00:09:50,336
+Hit subscribe so the next big
+
+291
+00:09:50,136 --> 00:09:52,456
+market day lands on your home
+
+292
+00:09:52,256 --> 00:09:52,836
+screen.
+
+293
+00:09:52,636 --> 00:09:53,676
+And remember,
+
+294
+00:09:53,476 --> 00:09:56,276
+this video is education only,
+
+295
+00:09:56,076 --> 00:09:57,996
+not financial advice.
+

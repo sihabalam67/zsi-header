@@ -1907,5 +1907,247 @@
     "gap": 1.12
    }
   ]
+ },
+ "ep17_correction_line_B": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 1400,
+    "y": 520,
+    "c1": "#FF4A3A",
+    "c2": "#C3121C"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "js",
+    "code": "`<circle cx='1420' cy='560' r='460' fill='#FFD0C8' opacity='0.45' filter='url(#soft)'/>`"
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><rect x='70' y='280' width='900' height='560' rx='30' fill='#F2EDDD' stroke='#fff' stroke-width='10'/></g>"
+   },
+   {
+    "type": "raw",
+    "svg": "<line x1='90' y1='691' x2='950' y2='691' stroke='#E5202B' stroke-width='16' stroke-dasharray='40 22'/>"
+   },
+   {
+    "type": "chart",
+    "x": 110,
+    "y": 330,
+    "w": 820,
+    "h": 460,
+    "pts": [
+     [
+      0.0,
+      0.926
+     ],
+     [
+      0.217,
+      0.83
+     ],
+     [
+      0.478,
+      0.503
+     ],
+     [
+      0.609,
+      0.692
+     ],
+     [
+      0.696,
+      0.342
+     ],
+     [
+      0.717,
+      0.1
+     ],
+     [
+      0.739,
+      0.397
+     ],
+     [
+      0.891,
+      0.551
+     ],
+     [
+      0.935,
+      0.384
+     ],
+     [
+      1.0,
+      0.224
+     ]
+    ],
+    "color": "#1C1F24",
+    "sw": 20
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><g transform='translate(250 930) scale(1 0.8)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(345 950) scale(1 0.8)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(440 925) scale(1 0.8)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(535 950) scale(1 0.8)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g></g>"
+   },
+   {
+    "type": "js",
+    "code": "`<g filter='url(#sticker)'>${CAST.sam({x:1450,y:2050,h:1900,mood:'shocked',t:.3,look:[-1,0.2],armL:140,armR:-40})}</g>`"
+   },
+   {
+    "type": "text",
+    "x": 520,
+    "y": 210,
+    "size": 160,
+    "lines": [
+     [
+      [
+       "AGAIN?!",
+       "k"
+      ]
+     ]
+    ],
+    "gap": 1.1
+   }
+  ]
+ },
+ "ep17_correction_line_A": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 480,
+    "y": 560,
+    "c1": "#19C2B0",
+    "c2": "#0B7A70"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "js",
+    "code": "`<circle cx='480' cy='620' r='430' fill='#C9FFF6' opacity='0.5' filter='url(#soft)'/>`"
+   },
+   {
+    "type": "js",
+    "code": "`<g filter='url(#sticker)'>${CAST.lily({x:470,y:2060,h:1900,mood:'shocked',t:.3,look:[1,0],armL:150,armR:55})}</g>`"
+   },
+   {
+    "type": "tag",
+    "x": 1290,
+    "y": 470,
+    "label": "$100,000",
+    "color": "#11A866",
+    "rot": -3,
+    "s": 0.9,
+    "strike": true
+   },
+   {
+    "type": "arrow",
+    "x1": 1060,
+    "y1": 600,
+    "x2": 1120,
+    "y2": 740,
+    "color": "#E5202B",
+    "w": 34,
+    "bend": 0.25
+   },
+   {
+    "type": "tag",
+    "x": 1380,
+    "y": 760,
+    "label": "$90,100",
+    "color": "#E5202B",
+    "rot": -4,
+    "s": 1.0
+   },
+   {
+    "type": "text",
+    "x": 1300,
+    "y": 230,
+    "size": 150,
+    "lines": [
+     [
+      [
+       "ON",
+       "w"
+      ],
+      [
+       "PAPER",
+       "y"
+      ]
+     ]
+    ],
+    "gap": 1.1
+   }
+  ]
+ },
+ "ep17_correction_line_C": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 1400,
+    "y": 520,
+    "c1": "#2FD36B",
+    "c2": "#13843E"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><rect x='110' y='250' width='820' height='680' rx='34' fill='#14201B' stroke='#fff' stroke-width='10'/></g>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g><g transform='translate(170 300) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(248 300) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(326 300) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(404 300) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(482 300) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(560 300) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(638 300) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(716 300) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(794 300) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(872 300) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(170 362) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(248 362) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(326 362) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(404 362) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(482 362) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(560 362) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(638 362) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(716 362) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(794 362) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(872 362) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(170 424) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(248 424) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(326 424) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(404 424) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(482 424) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(560 424) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(638 424) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(716 424) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(794 424) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(872 424) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(170 486) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(248 486) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(326 486) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(404 486) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(482 486) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(560 486) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(638 486) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(716 486) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(794 486) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(872 486) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(170 548) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(248 548) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(326 548) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(404 548) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(482 548) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(560 548) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(638 548) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(716 548) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(794 548) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(872 548) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(170 610) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(248 610) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(326 610) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(404 610) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(482 610) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(560 610) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(638 610) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(716 610) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(794 610) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(872 610) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(170 672) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(248 672) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(326 672) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(404 672) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(482 672) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(560 672) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(638 672) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(716 672) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(794 672) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(872 672) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(170 734) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(248 734) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(326 734) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(404 734) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(482 734) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(560 734) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(638 734) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(716 734) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(794 734) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(872 734) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(170 796) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(248 796) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(326 796) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(404 796) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(482 796) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(560 796) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(638 796) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(716 796) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(794 796) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(872 796) scale(0.62 0.496)' opacity='1'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(170 858) scale(0.62 0.496)' opacity='0.22'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(248 858) scale(0.62 0.496)' opacity='0.22'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(326 858) scale(0.62 0.496)' opacity='0.22'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(404 858) scale(0.62 0.496)' opacity='0.22'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(482 858) scale(0.62 0.496)' opacity='0.22'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(560 858) scale(0.62 0.496)' opacity='0.22'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(638 858) scale(0.62 0.496)' opacity='0.22'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(716 858) scale(0.62 0.496)' opacity='0.22'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(794 858) scale(0.62 0.496)' opacity='0.22'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g><g transform='translate(872 858) scale(0.62 0.496)' opacity='0.22'><circle r='52' fill='url(#coin)' stroke='#7a4a08' stroke-width='6'/><circle r='35' fill='none' stroke='#FFF2A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='52' fill='#B7791F'>$</text></g></g>"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect x='130' y='840' width='780' height='12' fill='none'/><g transform='translate(860 870) rotate(-8)'><rect x='-150' y='-50' width='300' height='100' rx='18' fill='#E5202B' stroke='#fff' stroke-width='8'/><text x='0' y='24' text-anchor='middle' font-size='68' fill='#fff'>-10</text></g>"
+   },
+   {
+    "type": "penny",
+    "x": 1440,
+    "y": 1120,
+    "r": 320,
+    "mood": "shocked",
+    "armL": -160,
+    "armR": 215,
+    "sweat": 0,
+    "lines": true,
+    "look": [
+     -0.8,
+     0.2
+    ]
+   },
+   {
+    "type": "text",
+    "x": 1370,
+    "y": 200,
+    "size": 140,
+    "lines": [
+     [
+      [
+       "WHERE'D",
+       "w"
+      ]
+     ],
+     [
+      [
+       "THEY",
+       "y"
+      ],
+      [
+       "GO?",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.05
+   }
+  ]
  }
 }

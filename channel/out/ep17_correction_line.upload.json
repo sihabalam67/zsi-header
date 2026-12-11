@@ -1,0 +1,36 @@
+{
+ "video": "channel/out/ep17_correction_line.mp4",
+ "title": "Stocks Are 9 Points From a Correction. Again.",
+ "title_alt": "S&P 500 Near a 10% Correction: What It Means for Your 401(k)",
+ "description": "On Wednesday, Dec 10, 2026, the day the November inflation report came out, the S&P 500 fell 2.91% to 7,046.57. That's just 9.53 points above the \"correction\" line (10% below its Oct 6 record of 7,818.93), and it already fell through that line once, on Nov 20. Explained simply: what a correction is, how many times it happened in the last ten years, how long each took to heal, and what it means for an ordinary 401(k).\n\n0:00 Nine points from the line\n1:26 The day, on the tape\n2:35 What came out that morning\n3:32 What \"correction\" really means\n4:23 It already crossed once\n5:14 Ten years, every 10% fall\n6:23 How long to heal\n7:15 What it means for a 401(k)\n8:26 Three questions to think with\n9:12 Recap\n\nKey numbers (FRED daily closes):\n- S&P 500: 7,258.07 to 7,046.57 on Dec 10 (-2.91%), the third-worst day of 2026 after Nov 5 (-4.36%) and Nov 20 (-3.70%).\n- Record close 7,818.93 on Oct 6, 2026; 10% below = 7,037.04. Dec 10 close: 9.88% below the record.\n- Nov 20 close 6,910.39 (11.62% below the record); best close since, Dec 3: 7,405.98 (5.28% below).\n- Nasdaq Composite: -3.03% on Dec 10; 15.45% below its Oct 6 record (18.05% below on Nov 20).\n- VIX: 20.73 to 26.23. 30-year mortgage rate 7.23% (Dec 10). 10-year Treasury yield 4.92%-5.08% in December so far.\n- November CPI: all items -0.08% from October (seasonally adjusted), +3.7% from a year ago; gasoline -8.6%, food at home +0.65% in the month.\n- Every 10%+ fall from a record in FRED's S&P 500 data (Dec 2016 - Dec 2026), months from the old record to a close above it: early 2018 (-10.2%) 6.9; late 2018 (-19.8%) 7.1; 2020 (-33.9%) 5.9; 2022 (-25.4%) 24.5; 2025 (-18.9%) 4.2. The current one (from Oct 6, 2026) is still open.\n- After a 10% fall, it takes an 11.1% gain to get back; after 20%, 25%.\nDana and her $100,000 are a made-up example that tracks the index price only (no dividends, fees or new contributions). We don't know why the market fell; we only note it fell on the day the CPI report came out.\n\nSources:\n- S&P 500 (SP500): https://fred.stlouisfed.org/series/SP500\n- Nasdaq Composite (NASDAQCOM): https://fred.stlouisfed.org/series/NASDAQCOM\n- Cboe VIX (VIXCLS): https://fred.stlouisfed.org/series/VIXCLS\n- 10-year Treasury yield (DGS10): https://fred.stlouisfed.org/series/DGS10\n- 30-year mortgage rate (MORTGAGE30US): https://fred.stlouisfed.org/series/MORTGAGE30US\n- CPI, all items SA (CPIAUCSL): https://fred.stlouisfed.org/series/CPIAUCSL and NSA (CPIAUCNS): https://fred.stlouisfed.org/series/CPIAUCNS\n- CPI gasoline (CUSR0000SETB01): https://fred.stlouisfed.org/series/CUSR0000SETB01\n- CPI food at home (CUSR0000SAF11): https://fred.stlouisfed.org/series/CUSR0000SAF11\nData: FRED, Federal Reserve Bank of St. Louis (S&P Dow Jones Indices, Nasdaq, Cboe, U.S. Treasury, Freddie Mac, U.S. Bureau of Labor Statistics).\n\nWhen the market drops like this, do you check your retirement account, or look away? Tell me in the comments.\n\nThis video is for education only and is not financial advice.\nOriginal script and animation. Narrated with an AI clone of the creator's own voice.",
+ "tags": [
+  "stock market",
+  "stock market correction",
+  "s&p 500",
+  "stock market today",
+  "stock market news",
+  "market correction 2026",
+  "what is a stock market correction",
+  "401k",
+  "401k stock market drop",
+  "stocks fell",
+  "cpi report",
+  "nasdaq",
+  "how long do corrections last",
+  "coin theory",
+  "money explained"
+ ],
+ "categoryId": 27,
+ "thumbnail": "channel/out/thumbs/ep17_correction_line_B.jpg",
+ "captions": "channel/out/ep17_correction_line.en.srt",
+ "privacy": "private",
+ "madeForKids": false,
+ "syntheticMedia": true,
+ "language": "en",
+ "thumb_bets": {
+  "A": "channel/out/thumbs/ep17_correction_line_A.jpg",
+  "B": "channel/out/thumbs/ep17_correction_line_B.jpg",
+  "C": "channel/out/thumbs/ep17_correction_line_C.jpg"
+ },
+ "thumb_live": "channel/out/thumbs/ep17_correction_line_B.jpg"
+}
