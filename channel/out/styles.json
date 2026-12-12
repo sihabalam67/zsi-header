@@ -218,5 +218,16 @@
   "voice": "v2-native",
   "title_shape": "S2 | S0",
   "thumb_live": "B (face reaction, red, face right)"
+ },
+ "sx24_short_toys": {
+  "look": "Penny Storybook, toy-store shelf (red pegboard wall, wood shelf, snow drift)",
+  "family": "Price Check",
+  "devices": [
+   "Price-Tag Staircase (31 real November bars)",
+   "Year Rewind calendar (2026 -> 1981)",
+   "Shrinking Gift Pile (loop question)"
+  ],
+  "format": "short",
+  "voice": "v3-tempo1.06"
  }
 }

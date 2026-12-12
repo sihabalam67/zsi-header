@@ -242,3 +242,8 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   don't match "401k"), wasting ~225 characters. Use "401(k)" only inside long lines, or say "retirement account".
 - Hook ran 87 s with the promise at 1:10 in the first draft; moved the promise to line 5 (~0:38) by reordering cached
   lines (no re-voice). Check hook line timings in plan.json before the full render.
+
+## Dec 12 (Sat) note
+- Day-1 of the correction pair: ep17 (long) 8 views in ~24 h, sx23 (Short) 11. Market-news Shorts stay weak (sx22 1, sx23 11) vs picture-first everyday Shorts (sx19 32, sx20 18). Keep Shorts on everyday prices; save market angles for long videos.
+- Today: no fresh news -> Short only (Dec 10 rule). Topic from topic-scout: toy prices +8.7% y/y (FRED CUUR0000SERE01), biggest since Feb 1981; seasonal (13 days to Christmas); 14/15 small channels in "toy prices" search = open space.
+- Voice test continues: sx24 = v3 (tempo 1.06). Judge v2 vs v3 at day 3 on views and % kept.

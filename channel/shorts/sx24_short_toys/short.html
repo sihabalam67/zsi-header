@@ -1,0 +1,121 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "Toys Jumped 8.7%: Most Since 1981" (Dec 12, 2026). Penny Storybook, toy-store shelf look (new).
+     Devices: Price-Tag Staircase (31 bars from FRED CUUR0000SERE01, bars in timeline.json), Year Rewind counter, Shrinking Gift Pile. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8322A"/><stop offset="1" stop-color="#7E1F1A"/></linearGradient>
+ <pattern id="peg" width="54" height="54" patternUnits="userSpaceOnUse"><circle cx="27" cy="27" r="5" fill="#000" opacity=".18"/></pattern>
+ <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E2B47A"/><stop offset="1" stop-color="#B9844A"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1a0806" flood-opacity=".45"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null, BR=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#2A1A14', CRM='#FFF6E6', GOLD='#FFD21F', GRN='#1F9D55', MINT='#7EE0A1', RED='#E8352B', SNOW='#FFFFFF';
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?GOLD:'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="${INK}" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+// a wrapped present with a price tag on a string
+function gift(x,y,s,body,rib,tag,t,sw){
+  const r=Math.sin(t*3.2)*sw;
+  let g=`<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)">
+   <rect x="-110" y="-150" width="220" height="150" rx="10" fill="${body}" stroke="${INK}" stroke-width="7"/>
+   <rect x="-125" y="-190" width="250" height="50" rx="10" fill="${body}" stroke="${INK}" stroke-width="7"/>
+   <rect x="-18" y="-190" width="36" height="190" fill="${rib}" stroke="${INK}" stroke-width="5"/>
+   <path d="M0 -190 C-60 -260 -110 -210 -40 -190 Z M0 -190 C60 -260 110 -210 40 -190 Z" fill="${rib}" stroke="${INK}" stroke-width="6"/>`;
+  if(tag) g+=`<g transform="translate(110 -170) rotate(${f(20+r)})"><line x1="0" y1="0" x2="60" y2="60" stroke="${INK}" stroke-width="5"/>
+   <g transform="translate(60 60)"><path d="M0 0 L170 0 L200 45 L170 90 L0 90 Z" transform="translate(0 -45)" fill="${CRM}" stroke="${INK}" stroke-width="6"/><circle cx="178" cy="0" r="8" fill="${INK}"/>
+   <text x="80" y="22" text-anchor="middle" font-size="58" fill="${RED}">${tag}</text></g></g>`;
+  return g+`</g>`;
+}
+const BX0=70, BW=(1010-70)/31, BASE=1150, HS=8;
+function bars(n,hl,col26,grow26){
+  let g=`<rect x="40" y="${BASE}" width="1000" height="16" fill="${INK}" opacity=".5"/>`;
+  for(let i=0;i<Math.min(n,31);i++){
+    let v=BR.usd[i]; if(i===30) v=lerp(BR.usd[29],v,grow26);
+    const k=i===Math.floor(n-1)&&n<31?clamp((n%1)||1):1, h=v*HS*k, x=BX0+i*BW;
+    const c=i===30?col26:(hl.includes(i)?GOLD:MINT);
+    if(i===30&&grow26>0) g+=`<rect x="${f(x-6)}" y="${f(BASE-h-8)}" width="${f(BW+12)}" height="${f(h+8)}" rx="8" fill="none" stroke="${GOLD}" stroke-width="6"/><text x="${f(x+BW/2-30)}" y="${BASE+60}" text-anchor="middle" font-size="40" fill="${GOLD}" stroke="${INK}" stroke-width="7" paint-order="stroke">2026</text>`;
+    g+=`<rect x="${f(x+2)}" y="${f(BASE-h)}" width="${f(BW-4)}" height="${f(h)}" rx="5" fill="${c}" stroke="${INK}" stroke-width="3"/>`;
+  }
+  return g;
+}
+function barTop(i,v){ return [BX0+i*BW+BW/2, BASE-(v??BR.usd[i])*HS]; }
+function callout(i,txt,sub,col,k,dx,dy){ if(k<=0) return ''; const [x,y]=barTop(i); const lx=x+dx, ly=y+dy;
+  return `<line x1="${f(x)}" y1="${f(y-6)}" x2="${f(lx)}" y2="${f(ly+30)}" stroke="${CRM}" stroke-width="6" stroke-dasharray="12 8"/>`+label(lx,ly,txt,60,INK,col,k)+(sub?label(lx,ly+78,sub,38,CRM,INK,k):''); }
+function frame(t){
+  if(!BR) BR=TL.bars;
+  const L=TL.lines.map(l=>l.start);
+  let g=`<rect width="1080" height="1920" fill="url(#wall)"/><rect width="1080" height="1180" fill="url(#peg)"/>`;
+  g+=`<rect y="1166" width="1080" height="34" fill="url(#wood)" stroke="${INK}" stroke-width="5"/><rect y="1200" width="1080" height="720" fill="#5C1712"/>`;
+  // snow sparkles drifting (keeps the frame alive)
+  for(let i=0;i<22;i++){ const x=(i*149+t*(18+i%5*6))%1080, y=(i*263+t*(40+i%7*9))%1160; g+=`<circle cx="${f(x)}" cy="${f(y)}" r="${3+i%3*2}" fill="${SNOW}" opacity=".55"/>`; }
+  let top='';
+  if(t<L[1]-.05){ // hook: the present + swinging tag
+    const s=1.55+.04*Math.sin(t*5);
+    g+=gift(430,1060,s*.9,GRN,GOLD,'+8.7%',t,8);
+    g+=big(540,560,'+8.7%',230,RED,1);
+    top=label(540,130,'TOYS · IN ONE YEAR',62,INK,GOLD,1);
+    if(t>2.6) top+=label(540,260,'NOV 2025 → NOV 2026',46,CRM,INK,clamp(pop(t,2.6)));
+  } else if(t<L[2]-.05){ // year rewind 2026 -> 1981
+    const k=eout(seg(t,L[1]+.3,L[1]+2.8)), yr=Math.round(lerp(2026,1981,k));
+    top=label(540,130,'BIGGEST YEARLY JUMP SINCE',50,INK,GOLD,1);
+    g+=`<g filter="url(#sh)"><rect x="210" y="430" width="660" height="400" rx="40" fill="${CRM}" stroke="${INK}" stroke-width="10"/><rect x="210" y="430" width="660" height="90" rx="40" fill="${RED}" stroke="${INK}" stroke-width="10"/><circle cx="330" cy="430" r="22" fill="${INK}"/><circle cx="750" cy="430" r="22" fill="${INK}"/></g>`;
+    g+=`<text x="540" y="760" text-anchor="middle" font-size="230" fill="${yr===1981?RED:INK}">${yr}</text>`;
+    g+=gift(860,1150,.55,RED,GOLD,'',t,0);
+  } else if(t<L[3]-.05){ // the long slide
+    const n=lerp(0,30,eout(seg(t,L[2]+.2,L[3]-1.2)));
+    g+=bars(n,[],RED,0);
+    top=label(540,130,'TOYS GOT CHEAPER',62,INK,MINT,1);
+    if(t>L[3]-1.3) top+=label(540,260,'26 OF 29 YEARS',56,CRM,GRN,clamp(pop(t,L[3]-1.3)));
+  } else if(t<L[4]-.05){ // $100 in 1996 -> $22 last year
+    const mid=(L[3]+L[4])/2-.4;
+    g+=bars(30,t<mid?[0]:[0,29],RED,0);
+    top=label(540,130,'$100 OF TOYS',62,INK,GOLD,1);
+    g+=callout(0,'$100','1996',GOLD,clamp(pop(t,L[3]+.3)),300,-60);
+    if(t>=mid) g+=callout(29,'$22','2025',GOLD,clamp(pop(t,mid)),-260,-330);
+  } else if(t<L[5]-.05){ // this November jumps
+    const k=eout(seg(t,L[4]+.4,L[4]+1.6));
+    g+=bars(31,[0],RED,k);
+    top=label(540,130,'THIS NOVEMBER',62,'#fff',RED,1);
+    g+=callout(30,'$23.44','NOV 2026',GOLD,clamp(pop(t,L[4]+1.0)),-300,-380);
+    const [x,y]=barTop(30,lerp(BR.usd[29],BR.usd[30],k)); g+=`<path d="M${f(x)} ${f(y-30)} l-24 40 h48 Z" fill="${RED}" stroke="${INK}" stroke-width="4" opacity="${f(k)}"/>`;
+  } else if(t<L[6]-.05){ // the slide flipped
+    g+=bars(31,[],RED,1);
+    const k=eout(seg(t,L[5]+.3,L[5]+2));
+    const p=`M${BX0+3*BW} 420 Q ${540} ${lerp(420,900,1)} ${BX0+27*BW} 930 Q ${BX0+30*BW} 940 ${BX0+30.5*BW} ${lerp(940,800,k)}`;
+    g+=`<path d="${p}" fill="none" stroke="${GOLD}" stroke-width="16" stroke-linecap="round" stroke-dasharray="2400" stroke-dashoffset="${f(2400*(1-k))}" filter="url(#sh)"/>`;
+    top=label(540,130,'STILL CHEAP…',62,INK,MINT,1);
+    if(t>L[5]+1.4) top+=label(540,260,'BUT THE SLIDE FLIPPED',54,'#fff',RED,clamp(pop(t,L[5]+1.4)));
+  } else { // shrinking gift pile -> loops back to the present
+    const k=seg(t,L[6]+.4,L[6]+2.6), n=Math.round(lerp(5,2,k));
+    const spots=[[300,1150,.8,GRN],[560,1150,.8,RED],[820,1150,.8,'#2E7BD6'],[430,960,.7,'#8E44AD'],[690,960,.7,GOLD]];
+    for(let i=0;i<5;i++){ const [x,y,s,c]=spots[i]; const sc=i<n?s:s*clamp(1-(k*5-(4-i))); if(sc>.02) g+=gift(x,y,sc,c,i===4?RED:GOLD,'',t,0); }
+    top=label(540,130,'SHORTER TOY LIST?',62,INK,GOLD,clamp(pop(t,L[6]+.05)));
+  }
+  g+=top;
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:(t>=L[4]&&t<L[6])?'worried':'happy',mouth:TL.mouth[fr],blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=captions(t);
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="21" fill="${CRM}">Source: BLS CPI-U Toys (FRED CUUR0000SERE01), November values 1996-2026 · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>
