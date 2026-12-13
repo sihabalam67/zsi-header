@@ -229,5 +229,17 @@
   ],
   "format": "short",
   "voice": "v3-tempo1.06"
+ },
+ "sx25_short_power_bill": {
+  "look": "Penny Storybook, winter-night house (navy sky, snow, string lights)",
+  "family": "Price Check",
+  "devices": [
+   "Rolling Utility Bill ($100 -> $143, +43% stamp)",
+   "Two-Wire Race (electricity vs all prices, 2020=100)",
+   "Light-Bulb Price Tag (cents per kWh)"
+  ],
+  "format": "short",
+  "voice": "v2-native",
+  "title_shape": "$X then = $Y today (sx03 shape)"
  }
 }

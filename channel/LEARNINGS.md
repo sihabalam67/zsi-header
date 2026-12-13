@@ -247,3 +247,8 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - Day-1 of the correction pair: ep17 (long) 8 views in ~24 h, sx23 (Short) 11. Market-news Shorts stay weak (sx22 1, sx23 11) vs picture-first everyday Shorts (sx19 32, sx20 18). Keep Shorts on everyday prices; save market angles for long videos.
 - Today: no fresh news -> Short only (Dec 10 rule). Topic from topic-scout: toy prices +8.7% y/y (FRED CUUR0000SERE01), biggest since Feb 1981; seasonal (13 days to Christmas); 14/15 small channels in "toy prices" search = open space.
 - Voice test continues: sx24 = v3 (tempo 1.06). Judge v2 vs v3 at day 3 on views and % kept.
+
+## Dec 13 (Sun) note
+- Short history check: our top Shorts are "$X then = $Y today" (sx03 $100 in 1962 = $1,112, 1,207 views; ep01_short_prices 1980 vs today, 233) and "Your ___" money facts (ep04_short_savings 265, ep04_short_cards 168). Recent news-number Shorts are 1-28 views. Rule: Short titles use the then=now equation or a direct "Your" fact on an everyday bill.
+- sx24 toys: 3 views at ~24 h (weak; seasonal angle alone didn't pull). sx23 correction reached 28.
+- Today: Short only (no fresh news). Topic from yesterday's topic-scout list (#2, electricity bill: 13,456 median views/day, new for us), reused to save scout quota. Title in the sx03 shape.
