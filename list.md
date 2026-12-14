@@ -3,6 +3,14 @@
 One line each: name | site | TrustMRR link | 30-day revenue | checked via | channels or "empty" | date | score/25 | paid days
 Newest date on top.
 
+## 2026-12-14 (weekly)
+dustyPad | https://dustypad.com/ | https://trustmrr.com/startup/dusty-pad | $4,486 | checked via Stripe (https://trustmrr.com/startup/dusty-pad.md) | Instagram, SEO (TrustMRR) | 2026-12-14 | 23/25 STEAL-READY | paid days 30/30
+CozyMac | https://cozymac.app/ | https://trustmrr.com/startup/cozymac | $8,649 | checked via Stripe (https://trustmrr.com/startup/cozymac.md) | Instagram, TikTok (TrustMRR) | 2026-12-14 | 20/25 STEAL-READY | paid days 30/30
+nordiva.ai | did not open | https://trustmrr.com/startup/cleartone-research-lab-inc | $2,958 | checked via Stripe (https://trustmrr.com/startup/cleartone-research-lab-inc.md) | TikTok, Word of mouth (TrustMRR) | 2026-12-14 | 19/25 STEAL-READY | paid days 23/30
+Nordpolgruß | https://nordpolgruss.de/ | https://trustmrr.com/startup/nordpolgruss | $12,708 | checked via Stripe (https://trustmrr.com/startup/nordpolgruss.md) | Meta Ads, Facebook, TikTok, Instagram (TrustMRR) | 2026-12-14 | 18/25 STEAL-READY | paid days 23/30
+santaswhisper | https://www.santaswhisper.com/ | https://trustmrr.com/startup/santaswhisper | $1,028 | checked via Stripe (https://trustmrr.com/startup/santaswhisper.md) | empty | 2026-12-14 | 18/25 STEAL-READY | paid days 25/30
+Slane | https://slane.app/ | https://trustmrr.com/startup/slane | $1,052 | checked via Stripe (https://trustmrr.com/startup/slane.md) | SEO, Newsletter, Content marketing, Blog, X / Twitter (TrustMRR) | 2026-12-14 | 15/25 | paid days 12/30
+
 ## 2026-12-07 (weekly)
 Pokey | https://pokeyapp.com/ | https://trustmrr.com/startup/pokey | $2,535 | checked via Polar (https://trustmrr.com/startup/pokey.md) | X / Twitter, YouTube (TrustMRR); Product Hunt (web search) | 2026-12-07 | 20/25 STEAL-READY | paid days 27/30
 Naviboss | https://naviboss.app/ (web search; none on TrustMRR) | https://trustmrr.com/startup/naviboss | $9,527 | checked via Dodo Payments (https://trustmrr.com/startup/naviboss.md) | empty | 2026-12-07 | 19/25 STEAL-READY | paid days 30/30

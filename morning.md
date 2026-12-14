@@ -1,31 +1,34 @@
-# Weekly brief: Monday 2026-12-07
+# Weekly brief: Monday 2026-12-14
 
 ## The week in 3 lines
-1. Scanned 25 businesses; all pages opened. **6 new businesses** passed the filter, and **3 are STEAL-READY**: Pokey, Naviboss and Detent.
-2. The cloud machine was replaced since last week. Nothing was lost (everything was on GitHub), and the scan script now lives in the repo (`scout-tools/`).
-3. Steal sheet: `sheets/2026-12-07-pokey.md`
+1. Scanned 25 businesses; all pages opened. **6 new businesses** passed the filter, and **5 score STEAL-READY**. Two are Christmas-only.
+2. Top pick, and the best score yet: **dustyPad (23/25)**. It turns an old iPad into a free Stream Deck for Mac, and its site says "Windows coming soon".
+3. Steal sheet: `sheets/2026-12-14-dustypad.md`
 
 ## New winners
-**1. Pokey: 20/25 STEAL-READY**: $2,535 in 30 days, paid on 27/30 days (Polar). A $4.99 Mac app that turns your cursor into a tapping tiny hand for screen shares.
-WHY THIS COULD FAIL: it rides a meme; November was one viral video and December is already down; it's easy to copy.
+**1. dustyPad: 23/25 STEAL-READY**: $4,486 in 30 days, paid on **30/30** days (Stripe). Free, plus Pro for $5 one-time. Climbing.
+WHY THIS COULD FAIL: strong free rivals (Elgato's free app, Touch Portal), tiny $5 price, and the founder may ship Windows soon.
 
-**2. Naviboss: 19/25 STEAL-READY**: $9,527 in 30 days, paid on **30/30** days (Dodo Payments), 117 subscribers. A voyage planner for ship officers. Boring and steady.
-WHY THIS COULD FAIL: a deep maritime niche you don't know, and route mistakes carry real-world risk.
+**2. CozyMac: 20/25 STEAL-READY**: $8,649 in 30 days, paid on 30/30 days (Stripe). Snow and rain on your Mac desktop, $9.99.
+WHY THIS COULD FAIL: a winter novelty; December is already well below November.
 
-**3. Detent: 18/25 STEAL-READY**: $1,292 in 30 days, paid on 11/30 days (Dodo Payments). React UI kit for AI apps, free core plus $99 lifetime Pro.
-WHY THIS COULD FAIL: free component kits are everywhere, and one-time sales need constant traffic.
+**3. nordiva.ai: 19/25 STEAL-READY**: $2,958 in 30 days, paid on 23/30 days (Stripe). A "looks comparison" app. **Its site did not open.**
+WHY THIS COULD FAIL: only 3 subscribers, TikTok-dependent, and unverifiable without a working site.
 
-**4–6.** Bridgly 16 (social-data API, terms-of-service risk), WinkLingo 13 (movie-clip search, copyright risk), Bemoa Home 10 (furniture, site blocked us, 45% from one day).
+**4–5. Nordpolgruß and santaswhisper: 18/25 each**: AI Santa videos for kids ($12,708 and $1,028 in 30 days).
+WHY THIS COULD FAIL: they only sell for ~6 weeks a year, depend on ads, and santaswhisper did better last December than this one.
 
-**Updates on earlier winners:** LEELO is up to $5,071 (paid on 28/30 days). Mirage is at $4,630.
+**6.** Slane 15 (Mac cleaner, audience-driven).
+
+**Updates on earlier winners:** Pokey is now paid on 30/30 days ($2,702). Bemoa Home is at $13,751. Mirage is at $5,090.
 
 ## Steal sheet in 5 lines
-- Pokey: $4.99 one-time Mac cursor app, 14-day refund, license key by email.
-- Proof: paid on 27/30 days, founder has 79 followers; one ~35k-view video kicked it off.
-- Demand: people's reactions on its site ("I need this.").
-- Your twist: **a Windows version**. You already have the Windows app base in OnAir Dock; add a free tier, sell with funny short videos.
-- Biggest risk: it's a fading meme, and it's easy to copy.
+- dustyPad: old iPad → Stream Deck for Mac, free or $5 Pro via Gumroad.
+- Proof: paid every day for 30 days, climbing, founder has 124 followers.
+- Gap: **no Windows version yet**, and that's your platform.
+- Your twist: add "phone or old tablet as a Stream Deck" to **OnAir Dock**: big OBS scene, mute and BRB buttons on any phone.
+- Biggest risk: free rivals, and the founder shipping Windows first.
 
 ## Waiting for your answer
-- **OnAir Dock** Windows test: still waiting. A Pokey-style tapping cursor could be a fun extra feature for it.
-- No-list questions still open: trading apps? physical products?
+- **OnAir Dock:** two weekly winners in a row (Pokey, dustyPad) point at the same Windows-streamer gap. Want me to build the phone Stream-Deck mode into OnAir Dock?
+- Still open: trading apps / physical products / **seasonal products** on the no-list?
