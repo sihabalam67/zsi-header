@@ -1,0 +1,125 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "$100 Dinner Out in 2019 = $140 Today" (Dec 14, 2026). Penny Storybook, night-diner look (new).
+     Devices: Check Folder, Plate-vs-Bag Coin Towers (FRED CUUR0000SEFV vs CUUR0000SAF11, data in timeline.json), Neon Year Sign. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F3A40"/><stop offset="1" stop-color="#145A5E"/></linearGradient>
+ <pattern id="floor" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="#F4EBDD"/><rect width="60" height="60" fill="#1C1C22"/><rect x="60" y="60" width="60" height="60" fill="#1C1C22"/></pattern>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#00110f" flood-opacity=".5"/></filter>
+ <filter id="neon" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null, D=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#101418', CRM='#FFF6E4', PINK='#FF4FA3', TEAL='#3FE0D0', GOLD='#FFC531', RED='#F2453D', CHROME='#C9D3DC';
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function neon(x,y,txt,size,col,on){ return `<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" fill="none" stroke="${col}" stroke-width="${size*.07}" filter="url(#neon)" opacity="${on}">${txt}</text>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?GOLD:'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="${INK}" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+function check(x,y,s,amt,stamp,open){
+  const o=clamp(open);
+  let g=`<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)">
+   <rect x="${f(-20-260*o)}" y="-330" width="${f(260*o+20)}" height="620" rx="18" fill="#22252B" stroke="${INK}" stroke-width="6"/>
+   <rect x="-20" y="-330" width="280" height="620" rx="18" fill="#2B2F36" stroke="${INK}" stroke-width="6"/>`;
+  if(o>.5){ const k=(o-.5)*2;
+   g+=`<g opacity="${f(k)}"><rect x="-230" y="-300" width="460" height="560" rx="8" fill="${CRM}" stroke="${INK}" stroke-width="6"/>
+   <text x="0" y="-230" text-anchor="middle" font-size="46" fill="${INK}">GUEST CHECK</text><line x1="-200" y1="-200" x2="200" y2="-200" stroke="${RED}" stroke-width="6"/>`;
+   const items=[['BURGER',0.62],['FRIES',0.42],['SHAKE',0.5],['PIE',0.38]];
+   items.forEach(([n,w],i)=>{ g+=`<text x="-195" y="${-140+i*62}" font-size="36" fill="#6A5F52">${n}</text><rect x="90" y="${-166+i*62}" width="${110*w}" height="22" rx="10" fill="#D8CDBD"/>`; });
+   g+=`<line x1="-200" y1="120" x2="200" y2="120" stroke="${INK}" stroke-width="5" stroke-dasharray="14 10"/><text x="-195" y="175" font-size="38" fill="${INK}">TOTAL</text>
+   <text x="200" y="235" text-anchor="end" font-size="104" fill="${amt>100.5?RED:INK}">$${amt.toFixed(0)}</text></g>`;
+   if(stamp>0) g+=`<g transform="translate(60 -40) rotate(-12) scale(${f(stamp)})"><rect x="-140" y="-60" width="280" height="120" rx="18" fill="none" stroke="${RED}" stroke-width="12"/><text y="34" text-anchor="middle" font-size="90" fill="${RED}">+40%</text></g>`;
+  }
+  return g+`</g>`;
+}
+function plate(x,y,s){ return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)">
+  <ellipse rx="300" ry="90" fill="#FFFFFF" stroke="${INK}" stroke-width="8"/><ellipse rx="220" ry="60" fill="#EEF2F5"/>
+  <path d="M-150 -10 Q-150 -130 -30 -130 Q90 -130 90 -10 Z" fill="#E7A33E" stroke="${INK}" stroke-width="7"/>
+  <rect x="-165" y="-20" width="270" height="26" rx="12" fill="#5A3020" stroke="${INK}" stroke-width="6"/><path d="M-170 -24 q30 -18 60 0 t60 0 t60 0 t60 0 t60 0" fill="#57B947" stroke="${INK}" stroke-width="5"/>
+  <rect x="-160" y="4" width="260" height="34" rx="16" fill="#E7A33E" stroke="${INK}" stroke-width="7"/>
+  ${[0,1,2,3,4].map(i=>`<rect x="${130+i*18}" y="${-90+(i%2)*14}" width="14" height="100" rx="5" fill="${GOLD}" stroke="${INK}" stroke-width="4" transform="rotate(${-8+i*4} ${137+i*18} 10)"/>`).join('')}</g>`; }
+function bag(x,y,s){ return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)">
+  <path d="M-110 0 L-90 -230 H90 L110 0 Z" fill="#D9B27C" stroke="${INK}" stroke-width="7"/>
+  <circle cx="-40" cy="-250" r="38" fill="${RED}" stroke="${INK}" stroke-width="6"/><rect x="10" y="-320" width="50" height="110" rx="10" fill="#F7F7F7" stroke="${INK}" stroke-width="6"/><path d="M40 -255 l40 -50" stroke="#57B947" stroke-width="16" stroke-linecap="round"/>
+  <path d="M-90 -230 H90 L80 -200 H-80 Z" fill="#C49A62" stroke="${INK}" stroke-width="5"/></g>`; }
+const TB=1130;
+function tower(x,h,col,icon,pctTxt,k){
+  let g=''; const n=Math.max(1,Math.floor(h/24));
+  for(let i=0;i<n;i++){ const y=TB-i*24; g+=`<ellipse cx="${x}" cy="${y}" rx="95" ry="22" fill="${col}" stroke="${INK}" stroke-width="5"/>`; }
+  const top=TB-(n-1)*24;
+  g+= icon==='plate'?plate(x,top-60,.38):bag(x,top-20,.55);
+  if(pctTxt) g+=big(x,top-200,pctTxt,96,col,k);
+  return g;
+}
+function frame(t){
+  if(!D) D=TL.data;
+  const L=TL.lines.map(l=>l.start), Y=D.years, ix=y=>Y.indexOf(y);
+  let g=`<rect width="1080" height="1920" fill="url(#wall)"/><rect y="0" width="1080" height="14" fill="${CHROME}"/>`;
+  g+=`<rect y="1160" width="1080" height="760" fill="url(#floor)"/><rect y="1150" width="1080" height="26" fill="${CHROME}" stroke="${INK}" stroke-width="4"/>`;
+  // neon wall sign flicker
+  const fl=(Math.floor(t*7)%23===0)?.35:1;
+  const towers=t>=TL.lines[3].start-.05&&t<TL.lines[6].start-.05; if(!towers) g+=neon(870,1060,'OPEN',70,PINK,fl);
+  let top='';
+  if(t<L[1]-.05){ // the check: $100 (2019) -> $140 now
+    const op=t<.6?1:1, k=eout(seg(t,.6,2.4)), amt=t<.6?140:lerp(100,140,k);
+    g+=check(520,720,1.12,amt,clamp(pop(t,2.7)),op);
+    top=label(540,130,'YOUR $100 DINNER OUT',58,INK,GOLD,1)+label(540,240,t<.6?'NOW':'2019 → NOW',48,'#fff',PINK,1);
+  } else if(t<L[2]-.05){ // the exact same dinner
+    g+=plate(540,860,1.2);
+    const a=L[1]; top=label(540,130,'THE EXACT SAME DINNER',56,INK,GOLD,1)+label(270,420,'2019: $100',54,INK,TEAL,clamp(pop(t,a+.2)))+label(810,420,'NOW: $140',54,'#fff',RED,clamp(pop(t,a+1.4)));
+  } else if(t<L[3]-.05){ // groceries: slower
+    g+=plate(330,900,.85)+bag(760,960,1.1);
+    top=label(540,130,'GROCERIES? SLOWER',58,INK,TEAL,clamp(pop(t,L[2]+.1)));
+  } else if(t<L[4]-.05){ // since 2020: +29% vs +35%
+    const k=eout(seg(t,L[3]+.4,L[4]-1.5)), base=300;
+    const ho=60+14*k*(D.out[ix(2026)]/D.out[ix(2020)]-1)*100, hh=60+14*k*(D.home[ix(2026)]/D.home[ix(2020)]-1)*100;
+    const po='+'+((D.out[ix(2026)]/D.out[ix(2020)]-1)*100*k).toFixed(0)+'%', ph='+'+((D.home[ix(2026)]/D.home[ix(2020)]-1)*100*k).toFixed(0)+'%';
+    g+=tower(330,hh,TEAL,'bag',ph,1)+tower(750,ho,PINK,'plate',po,1);
+    top=label(540,130,'SINCE 2020',62,INK,GOLD,1)+label(330,1210,'STORE',44,INK,TEAL,1)+label(750,1210,'EATING OUT',44,'#fff',PINK,1);
+  } else if(t<L[5]-.05){ // gap keeps widening
+    const ho=60+14*(D.out[ix(2026)]/D.out[ix(2020)]-1)*100, hh=60+14*(D.home[ix(2026)]/D.home[ix(2020)]-1)*100;
+    g+=tower(330,hh,TEAL,'bag','+29%',1)+tower(750,ho,PINK,'plate','+35%',1);
+    const yo=TB-(Math.floor(ho/24)-1)*24, yh=TB-(Math.floor(hh/24)-1)*24, kb=clamp(pop(t,L[4]+.3));
+    g+=`<g opacity="${f(clamp(kb))}"><line x1="420" y1="${yh}" x2="660" y2="${yh}" stroke="${GOLD}" stroke-width="6" stroke-dasharray="14 10"/><line x1="540" y1="${yh}" x2="540" y2="${yo}" stroke="${GOLD}" stroke-width="10"/><path d="M540 ${yo-6} l-18 30 h36 Z" fill="${GOLD}"/></g>`;
+    top=label(540,130,'THE GAP KEEPS GROWING',56,'#fff',RED,clamp(pop(t,L[4]+.05)));
+  } else if(t<L[6]-.05){ // since 2010: +77% vs +49% with neon year counter
+    const k=eout(seg(t,L[5]+.3,L[6]-1.2)), j=Math.round(lerp(0,Y.length-1,k)), base=210;
+    g+=neon(540,290,String(Y[j]),120,GOLD,1);
+    g+=tower(330,60+6*(D.home100[j]-100),TEAL,'bag',k>.98?'+49%':'',clamp(pop(t,L[6]-1.2)))+tower(750,60+6*(D.out100[j]-100),PINK,'plate',k>.98?'+77%':'',clamp(pop(t,L[6]-1.2)));
+    top=label(540,130,'SINCE 2010',62,INK,GOLD,1)+label(330,1210,'STORE',44,INK,TEAL,1)+label(750,1210,'EATING OUT',44,'#fff',PINK,1);
+  } else if(t<L[7]-.05){ // up every year
+    const n=Math.floor(lerp(0,16,seg(t,L[6]+.3,L[7]-.6)));
+    g+=neon(540,330,'EVERY YEAR',110,PINK,1);
+    for(let i=0;i<16;i++){ const c=i%4, r=Math.floor(i/4), x=210+c*220, y=480+r*150, on=i<n;
+      g+=`<g filter="url(#sh)" opacity="${on?1:.3}"><rect x="${x-95}" y="${y-55}" width="190" height="100" rx="20" fill="${on?CRM:'#2B4C50'}" stroke="${INK}" stroke-width="5"/><text x="${x-12}" y="${y+16}" text-anchor="middle" font-size="46" fill="${INK}">${Y[i+1]}</text><text x="${x+62}" y="${y+18}" text-anchor="middle" font-size="48" fill="${RED}">${on?'▲':''}</text></g>`; }
+    top=label(540,130,'RESTAURANT PRICES',58,'#fff',PINK,1);
+  } else { // loop: the check again + question
+    g+=check(520,720,.95,140,1,1);
+    top=label(540,130,'WHAT DID YOUR CHECK SAY?',54,INK,GOLD,clamp(pop(t,L[7]+.05)));
+  }
+  g+=top;
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:(t>=L[3]&&t<L[7])?'worried':'happy',mouth:TL.mouth[fr],blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect x="0" y="1360" width="1080" height="120" fill="${INK}" opacity=".72"/>`+captions(t);
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="21" fill="${CRM}">Source: BLS CPI-U food away from home &amp; food at home (FRED), Nov 2010-2026 · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

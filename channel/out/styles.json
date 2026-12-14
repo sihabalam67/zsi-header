@@ -241,5 +241,18 @@
   "format": "short",
   "voice": "v2-native",
   "title_shape": "$X then = $Y today (sx03 shape)"
+ },
+ "sx26_short_dinner_out": {
+  "look": "Penny Storybook, night diner (teal wall, checkered floor, neon OPEN sign)",
+  "family": "Price Check",
+  "devices": [
+   "Check Folder ($100 -> $140, +40% stamp)",
+   "Plate-vs-Bag Coin Towers (eating out vs groceries)",
+   "Neon Year Sign",
+   "Every-Year ticker grid"
+  ],
+  "format": "short",
+  "voice": "v3-tempo1.06",
+  "title_shape": "$X then = $Y today (2nd test)"
  }
 }

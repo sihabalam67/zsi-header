@@ -252,3 +252,8 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - Short history check: our top Shorts are "$X then = $Y today" (sx03 $100 in 1962 = $1,112, 1,207 views; ep01_short_prices 1980 vs today, 233) and "Your ___" money facts (ep04_short_savings 265, ep04_short_cards 168). Recent news-number Shorts are 1-28 views. Rule: Short titles use the then=now equation or a direct "Your" fact on an everyday bill.
 - sx24 toys: 3 views at ~24 h (weak; seasonal angle alone didn't pull). sx23 correction reached 28.
 - Today: Short only (no fresh news). Topic from yesterday's topic-scout list (#2, electricity bill: 13,456 median views/day, new for us), reused to save scout quota. Title in the sx03 shape.
+
+## Dec 14 (Mon) note
+- Early reads: sx25 power bill 5 views at ~20 h, sx24 toys 3 at ~2 days. Shorts reach stays near zero across topics and shapes since ~Dec 1; the format alone isn't the fix. Keep daily Shorts as tests but the channel-level reach drop is the main problem (owner asked to check Studio for warnings).
+- Today: Short only (no fresh news). Car insurance (CPI motor vehicle insurance) was the first pick but BLS API hit its daily limit and FRED doesn't carry it; switched to eating out (FRED CUUR0000SEFV). Second test of the "$X then = $Y today" title shape.
+- Next long video: Fed decision Wed Dec 16 (fresh news day).
