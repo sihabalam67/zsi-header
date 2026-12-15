@@ -79,3 +79,4 @@ thin air" plus one trending topic. WEEK1.md and WEEK2.md are the original plans 
 | Sat Dec 12 | Short | 2 PM: Toys Jumped 8.7%: Most Since 1981 (toy-shelf look, price-tag staircase, v3; no long video: no fresh news) | https://youtu.be/IxnS8uiXkNM |
 | Sun Dec 13 | Short | 2 PM: $100 Power Bill in 2020 = $143 Today (winter-night house, bill + two-wire race + bulb tag, v2) | https://youtu.be/FK_BBzq6fPA |
 | Mon Dec 14 | Short | 2 PM: $100 Dinner Out in 2019 = $140 Today (night diner, check folder + coin towers, v3) | https://youtu.be/o6D4uE2YOWg |
+| Tue Dec 15 | Short | 2 PM: $400 Flight Home Last Year = $519 Now (sunset cabin, boarding pass + climbing plane + record stamp, v2) | https://youtu.be/oCxoARWHWdc |

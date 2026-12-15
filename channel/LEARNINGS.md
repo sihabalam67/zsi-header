@@ -257,3 +257,8 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - Early reads: sx25 power bill 5 views at ~20 h, sx24 toys 3 at ~2 days. Shorts reach stays near zero across topics and shapes since ~Dec 1; the format alone isn't the fix. Keep daily Shorts as tests but the channel-level reach drop is the main problem (owner asked to check Studio for warnings).
 - Today: Short only (no fresh news). Car insurance (CPI motor vehicle insurance) was the first pick but BLS API hit its daily limit and FRED doesn't carry it; switched to eating out (FRED CUUR0000SEFV). Second test of the "$X then = $Y today" title shape.
 - Next long video: Fed decision Wed Dec 16 (fresh news day).
+
+## Dec 15 (Tue) note
+- sx26 dinner out reached 17 views in ~21 h: best Short since sx23 and the best "everyday" Short since sx19. 2nd test of the "$X then = $Y today" shape is ahead of sx24/sx25. Third test today (airfares).
+- Data access: BLS API (api.bls.gov) refuses this network ("daily threshold reached") two days running and download.bls.gov returns Access Denied. Only use series FRED carries (car insurance CPI is not on FRED -> parked).
+- Plan for Wed Dec 16 (Fed decision 2 PM ET): the long video must be built before the decision. At the 11 AM ET run, pre-build everything that doesn't depend on the outcome (intro, what the Fed controls, rate history from FRED DFEDTARU/DFEDTARL, mortgage/card-rate pass-through), with the decision lines as a short slot; voice + render the decision chapter after 2 PM and publish by ~5 PM ET. Short 2 h later.

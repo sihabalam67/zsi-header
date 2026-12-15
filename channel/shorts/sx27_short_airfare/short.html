@@ -1,0 +1,111 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "$400 Flight Home Last Year = $519 Now" (Dec 15, 2026). Penny Storybook, sunset-sky cabin look (new).
+     Devices: Boarding Pass, Climbing Plane over 2026 monthly bars, Record Stamp on every November since 1969 (FRED CUUR0000SETG01, data in timeline.json). -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B2D7A"/><stop offset=".55" stop-color="#E5658A"/><stop offset="1" stop-color="#FFB86B"/></linearGradient>
+ <linearGradient id="cabin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9EEF3"/><stop offset="1" stop-color="#C8D2DC"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1b0f2e" flood-opacity=".45"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null, D=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eout=x=>1-Math.pow(1-x,3);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#1E1638', CRM='#FFF8EE', GOLD='#FFD23F', RED='#E83A3A', SKY='#2F80ED', MINT='#5FD3B5', PLUM='#3B2D7A';
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?GOLD:'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="${INK}" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+function plane(x,y,s,rot){ return `<g transform="translate(${f(x)} ${f(y)}) rotate(${f(rot||0)}) scale(${f(s)})" filter="url(#sh)">
+  <path d="M-150 0 Q-150 -26 -110 -26 H120 Q170 -26 190 0 Q170 26 120 26 H-110 Q-150 26 -150 0 Z" fill="#FFFFFF" stroke="${INK}" stroke-width="7"/>
+  <path d="M-20 -20 L-80 -110 H-40 L50 -20 Z M-20 20 L-80 110 H-40 L50 20 Z" fill="${SKY}" stroke="${INK}" stroke-width="6"/>
+  <path d="M-150 -6 L-185 -70 H-150 L-110 -20 Z" fill="${RED}" stroke="${INK}" stroke-width="6"/>
+  ${[0,1,2,3,4].map(i=>`<circle cx="${-60+i*36}" cy="-6" r="8" fill="#9AD0FF" stroke="${INK}" stroke-width="3"/>`).join('')}</g>`; }
+function pass(x,y,s,fare,stamp){
+  return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s)})" filter="url(#sh)">
+   <rect x="-400" y="-170" width="800" height="340" rx="30" fill="${CRM}" stroke="${INK}" stroke-width="8"/>
+   <rect x="-400" y="-170" width="800" height="80" rx="30" fill="${SKY}" stroke="${INK}" stroke-width="8"/><rect x="-392" y="-120" width="784" height="30" fill="${SKY}"/>
+   <text x="-360" y="-114" font-size="44" fill="#fff">✈ BOARDING PASS</text>
+   <text x="-360" y="-30" font-size="34" fill="#7A6F8E">FROM</text><text x="-360" y="40" font-size="80" fill="${INK}">HERE</text>
+   <text x="-110" y="-30" font-size="34" fill="#7A6F8E">TO</text><text x="-110" y="40" font-size="80" fill="${INK}">HOME</text>
+   <line x1="160" y1="-80" x2="160" y2="160" stroke="${INK}" stroke-width="5" stroke-dasharray="12 10"/>
+   <text x="190" y="-30" font-size="34" fill="#7A6F8E">FARE</text><text x="370" y="60" text-anchor="end" font-size="96" fill="${fare>400.5?RED:INK}">$${Math.round(fare)}</text>
+   ${[...Array(18)].map((_,i)=>`<rect x="${-360+i*28}" y="100" width="${i%3?8:14}" height="44" fill="${INK}"/>`).join('')}
+   ${stamp>0?`<g transform="translate(210 110) rotate(-10) scale(${f(stamp)})"><rect x="-110" y="-46" width="220" height="92" rx="14" fill="none" stroke="${RED}" stroke-width="10"/><text y="26" text-anchor="middle" font-size="70" fill="${RED}">+30%</text></g>`:''}</g>`; }
+function clouds(t){ let g=''; for(let i=0;i<6;i++){ const x=((i*230-t*(30+i*8))%1400+1400)%1400-160, y=760+(i%3)*120; g+=`<g opacity=".85"><ellipse cx="${f(x)}" cy="${y}" rx="120" ry="40" fill="#FFF"/><ellipse cx="${f(x+60)}" cy="${y-25}" rx="80" ry="40" fill="#FFF"/></g>`; } return g; }
+const MON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV'], BB=1120;
+function monthBars(n,hlast){ let g=''; const w=78, x0=110;
+  for(let i=0;i<Math.min(11,Math.ceil(n));i++){ const k=i===Math.ceil(n)-1?clamp(n-i):1, v=D.idx[i], h=(v-240)*6*k, x=x0+i*w;
+    g+=`<rect x="${x}" y="${f(BB-h)}" width="${w-10}" height="${f(h)}" rx="8" fill="${i<5&&hlast?GOLD:MINT}" stroke="${INK}" stroke-width="4"/><text x="${x+(w-10)/2}" y="${BB+42}" text-anchor="middle" font-size="26" fill="${CRM}">${MON[i]}</text>`; }
+  return g; }
+function barTop(i){ return [110+i*78+34, BB-(D.idx[i]-240)*6]; }
+function novBars(k){ const ys=Object.keys(D.nov).map(Number).sort((a,b)=>a-b), w=880/ys.length; let g='';
+  ys.forEach((y,i)=>{ const v=D.nov[y], h=v*2.3*clamp(k*ys.length-i); const last=y===2026; g+=`<rect x="${f(100+i*w)}" y="${f(BB-h)}" width="${f(w-3)}" height="${f(h)}" fill="${last?RED:(y===2022?GOLD:'#FFE2C6')}" stroke="${INK}" stroke-width="${last?4:1.5}"/>`; });
+  g+=`<text x="100" y="${BB+42}" font-size="30" fill="${CRM}">1969</text><text x="980" y="${BB+42}" text-anchor="end" font-size="30" fill="${CRM}">2026</text>`; return g; }
+function frame(t){
+  if(!D) D=TL.data;
+  const L=TL.lines.map(l=>l.start);
+  let g=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+  g+=`<rect y="1180" width="1080" height="740" fill="url(#cabin)"/><rect y="1170" width="1080" height="20" fill="#9AA6B2"/>`;
+  for(let r=0;r<3;r++) for(let c=0;c<4;c++){ const x=40+c*270, y=1230+r*0; if(r===0) g+=`<rect x="${x}" y="${y}" width="200" height="110" rx="40" fill="#5B6B8C" opacity=".35"/>`; }
+  let top='';
+  if(t<L[1]-.05){ // hook: plane + boarding pass already at $519
+    g+=clouds(t)+plane(lerp(200,860,seg(t,0,5)),330-60*seg(t,0,5),1.0,-8);
+    g+=pass(540,720,1.0,519,0)+big(540,1060,'+30%',170,RED,clamp(t<.05?1:pop(t,0)));
+    top=label(540,130,'FLYING HOME FOR CHRISTMAS',52,INK,GOLD,1);
+  } else if(t<L[2]-.05){ // $400 -> $519
+    const k=eout(seg(t,L[1]+1.6,L[1]+4.4)), fare=lerp(400,519,k);
+    g+=clouds(t)+pass(540,720,1.0,fare,0)+(k>.99?big(540,1060,'+$119',150,RED,clamp(pop(t,L[1]+4.5))):'');
+    top=label(540,130,k<.02?'LAST NOVEMBER':(k<1?'LAST NOV → NOW':'NOW'),58,'#fff',k<.02?SKY:RED,1);
+  } else if(t<L[3]-.05){ // biggest yearly jump since 2022: November bars 2018-2026
+    const ys=[2018,2019,2020,2021,2022,2023,2024,2025,2026], w=96, k=eout(seg(t,L[2]+.2,L[2]+1.8));
+    ys.forEach((y,i)=>{ const v=D.nov[y], h=(v-150)*4*k, x=110+i*w, c=y===2026?RED:(y===2022?GOLD:'#FFE2C6');
+      g+=`<rect x="${x}" y="${f(BB-h)}" width="${w-14}" height="${f(h)}" rx="8" fill="${c}" stroke="${INK}" stroke-width="4"/><text x="${x+(w-14)/2}" y="${BB+42}" text-anchor="middle" font-size="28" fill="${CRM}">${String(y).slice(2)}</text>`; });
+    const kk=clamp(pop(t,L[2]+2.2));
+    g+=label(110+4*w+41,BB-(D.nov[2022]-150)*4-60,'+36%',44,INK,GOLD,kk)+label(110+8*w+41-30,BB-(D.nov[2026]-150)*4-60,'+30%',44,'#fff',RED,kk);
+    top=label(540,130,'BIGGEST JUMP SINCE 2022',54,'#fff',RED,1)+label(540,240,'NOVEMBER AIRFARES',42,CRM,INK,1);
+  } else if(t<L[4]-.05){ // January +2%
+    g+=monthBars(1,false);
+    const [x,y]=barTop(0); g+=label(x+40,y-70,'+2%',56,INK,MINT,clamp(pop(t,L[3]+.5)))+plane(x+20,y-180,.55,0);
+    top=label(540,130,'JANUARY 2026',62,INK,GOLD,1);
+  } else if(t<L[5]-.05){ // climbed every month until May
+    const n=lerp(1,5,eout(seg(t,L[4]+.1,L[5]-.3)));
+    g+=monthBars(n,true);
+    const i=Math.min(4,Math.floor(n-.001)), fr=clamp(n-1-i+1), [x1,y1]=barTop(Math.max(0,i-1)), [x2,y2]=barTop(i), px=n<=1?x1:lerp(x1,x2,clamp(n-i)), py=n<=1?y1:lerp(y1,y2,clamp(n-i));
+    g+=plane(px+20,py-120,.55,-14);
+    top=label(540,130,'UP EVERY MONTH TO MAY',56,INK,GOLD,1);
+  } else if(t<L[6]-.05){ // record November
+    const k=eout(seg(t,L[5]+.2,L[5]+2.4));
+    g+=novBars(k);
+    const kk=clamp(pop(t,L[5]+2.6));
+    g+=`<g transform="translate(560 560) rotate(-10) scale(${f(kk)})" filter="url(#sh)"><rect x="-330" y="-90" width="660" height="180" rx="24" fill="${CRM}" stroke="${RED}" stroke-width="14"/><text y="-8" text-anchor="middle" font-size="62" fill="${RED}">RECORD</text><text y="58" text-anchor="middle" font-size="50" fill="${RED}">NOVEMBER</text></g>`;
+    top=label(540,130,'EVERY NOVEMBER SINCE 1969',50,INK,GOLD,1);
+  } else { // loop question: window view
+    g+=`<g filter="url(#sh)"><rect x="240" y="300" width="600" height="780" rx="260" fill="#DDE3EA" stroke="${INK}" stroke-width="10"/><rect x="290" y="350" width="500" height="680" rx="220" fill="url(#sky)" stroke="${INK}" stroke-width="6"/></g>`;
+    g+=`<clipPath id="win"><rect x="290" y="350" width="500" height="680" rx="220"/></clipPath><g clip-path="url(#win)">${clouds(t)}${plane(lerp(320,760,seg(t,L[6],L[6]+4)),620,.7,-6)}</g>`;
+    top=label(540,130,'FLYING OR DRIVING?',60,INK,GOLD,clamp(pop(t,L[6]+.05)));
+  }
+  g+=top;
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:(t>=L[2]&&t<L[6])?'worried':'happy',mouth:TL.mouth[fr],blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect x="0" y="1360" width="1080" height="120" fill="${INK}" opacity=".6"/>`+captions(t);
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="22" fill="${CRM}">Source: BLS CPI-U airline fares (FRED CUUR0000SETG01), 1969-Nov 2026 · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

@@ -254,5 +254,17 @@
   "format": "short",
   "voice": "v3-tempo1.06",
   "title_shape": "$X then = $Y today (2nd test)"
+ },
+ "sx27_short_airfare": {
+  "look": "Penny Storybook, sunset sky + airplane cabin (window, clouds)",
+  "family": "Price Check",
+  "devices": [
+   "Boarding Pass ($400 -> $519)",
+   "Climbing Plane over 2026 monthly bars",
+   "Record Stamp on every November since 1969"
+  ],
+  "format": "short",
+  "voice": "v2-native",
+  "title_shape": "$X then = $Y now (3rd test)"
  }
 }
