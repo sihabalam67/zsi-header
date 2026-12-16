@@ -48,5 +48,6 @@
  "sx25_short_power_bill": "What was your last power bill: higher or lower than last winter? \ud83d\udc47",
  "sx26_short_dinner_out": "Are you eating out less than you did in 2019, or the same? \ud83d\udc47",
  "sx27_short_airfare": "How much did your holiday flight cost this year? \ud83d\udc47",
- "ep18_bills_since_2019": "Which of your monthly bills jumped the most since 2019: rent, power, heat, groceries or gas? \ud83d\udc47"
+ "ep18_bills_since_2019": "Which of your monthly bills jumped the most since 2019: rent, power, heat, groceries or gas? \ud83d\udc47",
+ "sx28_short_rent": "Does your rent take a bigger bite of your paycheck than it did in 2010? \ud83d\udc47"
 }

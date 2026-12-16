@@ -283,5 +283,16 @@
   "voice": "v2-native",
   "title_shape": "S1 | Q1",
   "thumb_live": "B (hidden item: ONE GOT CHEAPER, green, Penny left)"
+ },
+ "sx28_short_rent": {
+  "look": "Penny Storybook, apartment-lobby elevators",
+  "family": "Price Check",
+  "devices": [
+   "Rent Envelope",
+   "Twin Elevators",
+   "Floor Dial"
+  ],
+  "voice": "v3-tempo1.06",
+  "title_shape": "$X then = $Y today (4th test)"
  }
 }
