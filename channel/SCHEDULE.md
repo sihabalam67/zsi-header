@@ -81,4 +81,4 @@ thin air" plus one trending topic. WEEK1.md and WEEK2.md are the original plans 
 | Mon Dec 14 | Short | 2 PM: $100 Dinner Out in 2019 = $140 Today (night diner, check folder + coin towers, v3) | https://youtu.be/o6D4uE2YOWg |
 | Tue Dec 15 | Short | 2 PM: $400 Flight Home Last Year = $519 Now (sunset cabin, boarding pass + climbing plane + record stamp, v2) | https://youtu.be/oCxoARWHWdc |
 | Wed Dec 16 | Long | 4 PM: Your Bills Went Up 31%. Did Your Pay? (8 monthly bills, $100 in Nov 2019 vs Nov 2026; mail-day kitchen look, Receipt & Recipe, live thumb B) | https://youtu.be/GYqlSwX2dAw |
-| Dec 16 | sx28_short_rent | $1,000 Rent in 2010 = $1,808 Today #shorts | https://youtu.be/afgcauTOTyo | 6:30 PM ET | elevator lobby, v3 |
+| Wed Dec 16 | Short | 6:30 PM: $1,000 Rent in 2010 = $1,808 Today (elevator lobby, rent envelope + twin elevators + floor dial, v3) | https://youtu.be/afgcauTOTyo |
