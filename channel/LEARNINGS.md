@@ -262,3 +262,7 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - sx26 dinner out reached 17 views in ~21 h: best Short since sx23 and the best "everyday" Short since sx19. 2nd test of the "$X then = $Y today" shape is ahead of sx24/sx25. Third test today (airfares).
 - Data access: BLS API (api.bls.gov) refuses this network ("daily threshold reached") two days running and download.bls.gov returns Access Denied. Only use series FRED carries (car insurance CPI is not on FRED -> parked).
 - Plan for Wed Dec 16 (Fed decision 2 PM ET): the long video must be built before the decision. At the 11 AM ET run, pre-build everything that doesn't depend on the outcome (intro, what the Fed controls, rate history from FRED DFEDTARU/DFEDTARL, mortgage/card-rate pass-through), with the decision lines as a short slot; voice + render the decision chapter after 2 PM and publish by ~5 PM ET. Short 2 h later.
+
+## Dec 16 (Wed) correction
+- WRONG in the Dec 14/15 notes: there is no Fed decision on Dec 16. The 2026 FOMC calendar (federalreserve.gov/monetarypolicy/fomccalendars.htm) lists the last 2026 meeting as Dec 8-9, and we didn't cover it. Rule: check the official calendar before planning around any scheduled release (FOMC, CPI, jobs); never assume the usual mid-December date.
+- Today's long video instead: an evergreen everyday cost-of-living round-up built only from FRED series already verified this week (electricity, eating out, airfares, toys) plus new FRED pulls.
