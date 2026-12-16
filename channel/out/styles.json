@@ -266,5 +266,22 @@
   "format": "short",
   "voice": "v2-native",
   "title_shape": "$X then = $Y now (3rd test)"
+ },
+ "ep18_bills_since_2019": {
+  "look": "mail-day kitchen (new: teal striped wall, oak table, cream bill envelopes with postmarks; DM Serif + Nunito)",
+  "family": "Receipt & Recipe",
+  "devices": [
+   "Bill Envelope re-stamp (2019 postmark -> 2026, window rolls $100 -> now)",
+   "Fridge Board progress anchor (8 bill slots)",
+   "Price Ladder (8 bills ranked vs dashed all-items line)",
+   "Real-Data Gift Line (toys CPI, Nov 2019 = 100)",
+   "Receipt printer (Maya's month, 2019 vs 2026 columns)",
+   "Loot Reveal paycheck chest",
+   "Penny corner anchor"
+  ],
+  "format": "evergreen everyday explainer",
+  "voice": "v2-native",
+  "title_shape": "S1 | Q1",
+  "thumb_live": "B (hidden item: ONE GOT CHEAPER, green, Penny left)"
  }
 }

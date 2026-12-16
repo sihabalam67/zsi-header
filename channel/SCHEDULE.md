@@ -80,3 +80,4 @@ thin air" plus one trending topic. WEEK1.md and WEEK2.md are the original plans 
 | Sun Dec 13 | Short | 2 PM: $100 Power Bill in 2020 = $143 Today (winter-night house, bill + two-wire race + bulb tag, v2) | https://youtu.be/FK_BBzq6fPA |
 | Mon Dec 14 | Short | 2 PM: $100 Dinner Out in 2019 = $140 Today (night diner, check folder + coin towers, v3) | https://youtu.be/o6D4uE2YOWg |
 | Tue Dec 15 | Short | 2 PM: $400 Flight Home Last Year = $519 Now (sunset cabin, boarding pass + climbing plane + record stamp, v2) | https://youtu.be/oCxoARWHWdc |
+| Wed Dec 16 | Long | 4 PM: Your Bills Went Up 31%. Did Your Pay? (8 monthly bills, $100 in Nov 2019 vs Nov 2026; mail-day kitchen look, Receipt & Recipe, live thumb B) | https://youtu.be/GYqlSwX2dAw |

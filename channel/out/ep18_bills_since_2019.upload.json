@@ -1,0 +1,37 @@
+{
+ "video": "channel/out/ep18_bills_since_2019.mp4",
+ "title": "Your Bills Went Up 31%. Did Your Pay?",
+ "title_alt": "What $100 of 2019 Bills Costs Now, Item by Item",
+ "description": "Your $100 of everyday bills from November 2019 costs $130.65 this November. We price 8 monthly bills one by one (rent, electricity, heating gas, groceries, eating out, gasoline, a used car, your phone), find the one that barely moved and the one thing that got cheaper, add up a made-up family's whole month, and check whether average pay kept up. Explained simply.\n\n0:00 Your $100 of bills, today\n0:47 Power and heat: the biggest jump\n1:37 How we priced it\n2:16 The biggest bill: rent\n2:57 The grocery bag\n3:52 Dinner out\n4:29 The car, two ways\n5:30 The bill that barely moved\n6:09 One thing got cheaper\n6:49 All eight bills, lined up\n7:39 Maya's month, added up\n8:25 Did pay keep up?\n9:51 Recap\n\nWhat $100 in November 2019 costs in November 2026 (CPI, U.S. city average, not seasonally adjusted):\n- Heating (utility gas service): $155.36 (+55.4%)\n- Electricity: $145.44 (+45.4%)\n- Gasoline: $145.13 (+45.1%; +22.2% in the last year)\n- Eating out: $140.00 (+40.0%)\n- Rent: $134.77 (+34.8%; +3.0% in the last year)\n- Groceries: $133.86 (+33.9%)\n- Used cars: $128.95 (+29.0%; -4.9% in the last year)\n- Phone service: $107.92 (+7.9%)\n- Toys: $99.82 (-0.2%; +8.7% in the last year)\n- Everything (all items): $130.65 (+30.6%)\n- Eggs, dozen: $1.41 to $2.30 (+64% since 2019, -19.5% in the last year)\n- Average hourly pay, private sector: $28.26 to $38.22 (+35.2%)\nMaya and her $2,200 month are a made-up example; each of her bills moves by its real price change (to about $2,988, +35.8%). The CPI prices the same item over time, so your own bill can differ if your plan, home or habits changed.\n\nSources (FRED, Federal Reserve Bank of St. Louis; data from the U.S. Bureau of Labor Statistics):\n- Rent of primary residence (CUUR0000SEHA): https://fred.stlouisfed.org/series/CUUR0000SEHA\n- Electricity (CUUR0000SEHF01): https://fred.stlouisfed.org/series/CUUR0000SEHF01\n- Utility (piped) gas service (CUUR0000SEHF02): https://fred.stlouisfed.org/series/CUUR0000SEHF02\n- Food at home (CUUR0000SAF11): https://fred.stlouisfed.org/series/CUUR0000SAF11\n- Food away from home (CUUR0000SEFV): https://fred.stlouisfed.org/series/CUUR0000SEFV\n- Gasoline (CUUR0000SETB01): https://fred.stlouisfed.org/series/CUUR0000SETB01\n- Used cars and trucks (CUUR0000SETA02): https://fred.stlouisfed.org/series/CUUR0000SETA02\n- Telephone services (CUUR0000SEED): https://fred.stlouisfed.org/series/CUUR0000SEED\n- Toys (CUUR0000SERE01): https://fred.stlouisfed.org/series/CUUR0000SERE01\n- All items (CPIAUCNS): https://fred.stlouisfed.org/series/CPIAUCNS\n- Eggs, average price (APU0000708111): https://fred.stlouisfed.org/series/APU0000708111\n- Average hourly earnings, NSA (CEU0500000003): https://fred.stlouisfed.org/series/CEU0500000003\nTry your own numbers: https://coin-theory-money.vercel.app\n\nWhich of your bills jumped the most since 2019? Tell me in the comments.\n\nThis video is for education only and is not financial advice.\nOriginal script and animation. Narrated with an AI clone of the creator's own voice.",
+ "tags": [
+  "cost of living",
+  "inflation",
+  "bills",
+  "monthly bills",
+  "cost of living 2026",
+  "prices then vs now",
+  "rent prices",
+  "electricity bill",
+  "grocery prices",
+  "gas prices",
+  "did wages keep up with inflation",
+  "inflation since 2019",
+  "cpi",
+  "coin theory",
+  "money explained"
+ ],
+ "categoryId": 27,
+ "thumbnail": "channel/out/thumbs/ep18_bills_since_2019_B.jpg",
+ "captions": "channel/out/ep18_bills_since_2019.en.srt",
+ "privacy": "private",
+ "publishAt": "2026-12-16T21:00:00Z",
+ "madeForKids": false,
+ "syntheticMedia": true,
+ "language": "en",
+ "thumb_bets": {
+  "A": "channel/out/thumbs/ep18_bills_since_2019_A.jpg",
+  "B": "channel/out/thumbs/ep18_bills_since_2019_B.jpg",
+  "C": "channel/out/thumbs/ep18_bills_since_2019_C.jpg"
+ },
+ "thumb_live": "channel/out/thumbs/ep18_bills_since_2019_B.jpg"
+}

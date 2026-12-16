@@ -27,3 +27,4 @@
 - 2026-12-01 3 PM ET: SHORT "Sold Friday? You Missed 75% of the Comeback #shorts" (38 s, Comeback Jar) https://youtu.be/Xv2iuvRgnEk
 - 2026-12-01: ep14 thumbnail A -> B ("$6 OF $100", coin grid) after 14 views in 4 days (rule: fix after 3 days). Check views/day vs Nov 28-30.
 - 2026-12-11 ep17_correction_line: Stocks Are 9 Points From a Correction. Again. (Nj0ohplKS8U, scheduled 2026-12-11 14:00 ET, 10:00, live thumb B)
+- 2026-12-16 ep18_bills_since_2019: Your Bills Went Up 31%. Did Your Pay? (GYqlSwX2dAw, scheduled 2026-12-16 16:00 ET, 10:31, live thumb B; 8 bills Nov 2019 vs Nov 2026, FRED NSA)

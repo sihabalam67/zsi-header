@@ -1,0 +1,220 @@
+{
+ "fetched": "2026-12-16T16:19:37+00:00",
+ "source": "FRED, Federal Reserve Bank of St. Louis (U.S. Bureau of Labor Statistics data)",
+ "base": "2019-11-01",
+ "now": "2026-11-01",
+ "items": {
+  "rent": {
+   "id": "CUUR0000SEHA",
+   "name": "Rent of primary residence",
+   "base": 335.819,
+   "now": 452.596,
+   "pct": 34.8,
+   "per100": 134.77,
+   "yy_pct": 3.0,
+   "bill": true
+  },
+  "electric": {
+   "id": "CUUR0000SEHF01",
+   "name": "Electricity",
+   "base": 210.365,
+   "now": 305.957,
+   "pct": 45.4,
+   "per100": 145.44,
+   "yy_pct": 3.7,
+   "bill": true
+  },
+  "heat_gas": {
+   "id": "CUUR0000SEHF02",
+   "name": "Utility (piped) gas service",
+   "base": 171.629,
+   "now": 266.646,
+   "pct": 55.4,
+   "per100": 155.36,
+   "yy_pct": 3.5,
+   "bill": true
+  },
+  "groceries": {
+   "id": "CUUR0000SAF11",
+   "name": "Food at home",
+   "base": 241.726,
+   "now": 323.57,
+   "pct": 33.9,
+   "per100": 133.86,
+   "yy_pct": 3.1,
+   "bill": true
+  },
+  "eating_out": {
+   "id": "CUUR0000SEFV",
+   "name": "Food away from home",
+   "base": 287.255,
+   "now": 402.163,
+   "pct": 40.0,
+   "per100": 140.0,
+   "yy_pct": 3.9,
+   "bill": true
+  },
+  "gasoline": {
+   "id": "CUUR0000SETB01",
+   "name": "Gasoline (all types)",
+   "base": 232.575,
+   "now": 337.531,
+   "pct": 45.1,
+   "per100": 145.13,
+   "yy_pct": 22.2,
+   "bill": true
+  },
+  "used_car": {
+   "id": "CUUR0000SETA02",
+   "name": "Used cars and trucks",
+   "base": 137.407,
+   "now": 177.193,
+   "pct": 29.0,
+   "per100": 128.95,
+   "yy_pct": -4.9,
+   "bill": true
+  },
+  "phone": {
+   "id": "CUUR0000SEED",
+   "name": "Telephone services",
+   "base": 90.172,
+   "now": 97.313,
+   "pct": 7.9,
+   "per100": 107.92,
+   "yy_pct": 3.5,
+   "bill": true
+  },
+  "toys": {
+   "id": "CUUR0000SERE01",
+   "name": "Toys",
+   "base": 30.012,
+   "now": 29.959,
+   "pct": -0.2,
+   "per100": 99.82,
+   "yy_pct": 8.7,
+   "bill": false
+  },
+  "airfare": {
+   "id": "CUUR0000SETG01",
+   "name": "Airline fares",
+   "base": 268.994,
+   "now": 330.73,
+   "pct": 23.0,
+   "per100": 122.95,
+   "yy_pct": 29.7,
+   "bill": false
+  },
+  "all": {
+   "id": "CPIAUCNS",
+   "name": "All items",
+   "base": 257.208,
+   "now": 336.04,
+   "pct": 30.6,
+   "per100": 130.65,
+   "yy_pct": 3.7,
+   "bill": false
+  },
+  "wage": {
+   "id": "CEU0500000003",
+   "name": "Average hourly earnings, total private (NSA)",
+   "base": 28.26,
+   "now": 38.22,
+   "pct": 35.2,
+   "per100": 135.24,
+   "yy_pct": 3.0,
+   "bill": false
+  },
+  "coffee": {
+   "id": "APU0000717311",
+   "name": "Coffee, ground roast, per lb",
+   "base": 4.197,
+   "now": 9.329,
+   "pct": 122.3,
+   "per100": 222.28,
+   "yy_pct": 0.8,
+   "bill": false
+  },
+  "eggs": {
+   "id": "APU0000708111",
+   "name": "Eggs, grade A large, per dozen",
+   "base": 1.405,
+   "now": 2.301,
+   "pct": 63.8,
+   "per100": 163.77,
+   "yy_pct": -19.5,
+   "bill": false
+  }
+ },
+ "sources": {
+  "CUUR0000SEHA": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SEHA&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 94
+  },
+  "CUUR0000SEHF01": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SEHF01&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 94
+  },
+  "CUUR0000SEHF02": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SEHF02&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 94
+  },
+  "CUUR0000SAF11": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SAF11&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 94
+  },
+  "CUUR0000SEFV": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SEFV&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 94
+  },
+  "CUUR0000SETB01": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SETB01&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 95
+  },
+  "CUUR0000SETA02": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SETA02&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 95
+  },
+  "CUUR0000SEED": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SEED&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 94
+  },
+  "CUUR0000SERE01": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SERE01&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 94
+  },
+  "CUUR0000SETG01": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SETG01&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 94
+  },
+  "CPIAUCNS": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCNS&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 94
+  },
+  "CEU0500000003": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CEU0500000003&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 95
+  },
+  "APU0000717311": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=APU0000717311&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 85
+  },
+  "APU0000708111": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=APU0000708111&cosd=2019-01-01",
+   "last": "2026-11-01",
+   "n": 94
+  }
+ }
+}
