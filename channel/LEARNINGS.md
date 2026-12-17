@@ -270,3 +270,8 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - Data gotchas: CES0500000003 is seasonally adjusted; the NSA pay series is CEU0500000003. CUUR0000SAM (medical care) returned HTML from FRED's CSV endpoint (skip it). FRED CPI series have NO October 2025 value (no CPI that month): monthly lines must skip that gap.
 - Pace: the first full render printed 41 pace warnings because a small corner Penny (r=30) and static wall don't register as change. Fixed with a Penny hop every 2.5 s + a soft window-light sweep every 6 s (0 warnings). Run engine.pace_report BEFORE the full render (scratch script with narrate + pace_report takes ~1 min with cached voice).
 - Hook: the first draft had the promise at 0:35 (line 5); moved to line 3 (~0:13) before rendering, costing one re-voiced line (~210 chars). Write the promise as hook line 3 from the start.
+
+- Dec 17 (weekly): all 9 subscribers in 28 days came from long videos; Shorts 0. Voice A/B after 5 pairs: v2 avg 19.6 vs v3 13.8
+  views, but topic/title spread (1-32) dwarfs it -> v2 native is the Shorts default from Dec 17. The bill-price Short shape
+  ("$X then = $Y today": sx26 22, sx27 17, sx28 29) is our best Short shape this month. ep18 long showed 0 views after 19 h
+  while its Short had 29: check for a Studio restriction before blaming topic; don't swap its thumbnail before Dec 19.

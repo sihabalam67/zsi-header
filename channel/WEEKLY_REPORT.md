@@ -67,3 +67,24 @@
   sx19 holds the best retention of the week (86% average viewed).
 - Next: a long video on the next genuine market/news move; owner decisions pending (voice/label A/B, Studio check,
   Professional Voice Clone, Vercel reconnect for Meta).
+
+## Week of Dec 10 - Dec 17, 2026 (stats.py 28, pulled Thu Dec 17)
+- 28 days: ~1,800 views (down from ~4,300 a week ago as the mid-November burst ages out). Traffic: related videos 603 views /
+  1,977 min (still the watch-time engine, all long market videos), Shorts feed 547 views / 89 min, subscriber feed 428,
+  search 126. US 334 views / 905 min. Long-video watch hours all time: 73.6 of 4,000.
+- **Subscribers: 9 in 28 days, all 9 from long videos** (Nasdaq 4, Gold 2, Banks/cash 2, Stocks 6 days 1). Shorts: 0.
+- Long videos this week: ep17 correction line (Dec 11) 19 views, 73% average viewed (best retention we have ever had, but
+  almost no reach). ep18 bills since 2019 (Dec 16, 4 PM ET): **0 views after ~19 h** while public and processed with no
+  region or content restriction, even though its own Short (sx28) got 29. That is not normal (ep17 had ~10 by then);
+  flagged to the owner to check Studio (Content > ep18 > Checks/Restrictions) before we read anything into it.
+- Shorts this week (views after 1-6 days): sx23 correction 28, sx24 toys 4, sx25 power bill 5, sx26 dinner out 22,
+  sx27 airfare 17, sx28 rent 29 (day 1). The "$X then = $Y today" bill shape (sx26, sx27, sx28) beat headline-number
+  Shorts (toys 4) 4-7x. sx28 is the best Short since sx19.
+- Voice test (v2 native vs v3 + tempo 1.06, alternating since Dec 2, 5 pairs): v2 = sx19 32, sx21 16, sx23 28, sx25 5,
+  sx27 17 (avg 19.6); v3 = sx18 9, sx20 18, sx22 1, sx24 4, sx26 22, sx28 29 (avg 13.8). v2 slightly ahead, but the spread
+  inside each voice (1-32) is far bigger than between them: topic and title decide, not the voice model. Decision: v2 native
+  becomes the default for Shorts (cheaper, no tempo fix, fewer "voice failed" retries); v3 only for lines that need emotion.
+- Rule 7 check: Shorts have brought 0 subscribers for 4 weeks. The owner's standing order (one Short a day) stands, so they
+  continue as reach tests that link the day's long video; the subscriber goal rests on long videos.
+- Thumbnails: no Test & Compare result reported yet (ep17/ep18 A/B/C waiting on the owner in Studio).
+- Next: long videos on genuine news or widely searched everyday money questions; Shorts keep the bill-price shape.
