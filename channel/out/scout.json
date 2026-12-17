@@ -1,303 +1,543 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-17",
  "results": [
   {
-   "topic": "saving money",
-   "demand": 21388,
-   "top": 68067,
-   "small": 5,
-   "score": 28517,
+   "topic": "stock market",
+   "demand": 87472,
+   "top": 491116,
+   "small": 3,
+   "score": 104966,
    "examples": [
     {
-     "title": "I beg, for your money's sake, watch this before Jan 1st...",
-     "channel": "Nischa",
-     "subs": 2290000,
-     "vpd": 68067,
-     "minutes": 15.2
+     "title": "Dow, Nasdaq WIPE OUT 2026 gains",
+     "channel": "MS NOW",
+     "subs": 10100000,
+     "vpd": 491116,
+     "minutes": 7.3
     },
     {
-     "title": "Once you Get Money, Upgrade These 4 Things Immediately | GIGL",
-     "channel": "GREAT IDEAS GREAT LIFE",
-     "subs": 7150000,
-     "vpd": 51124,
-     "minutes": 11.5
+     "title": "India\u2019s Trade Deals Fail to Lift Stock Market! Why Are FIIs & DIIs Selling? | Ankit Avasthi Sir\u0964",
+     "channel": "Ankit Avasthi Insights",
+     "subs": 1030000,
+     "vpd": 419000,
+     "minutes": 13.8
     },
     {
-     "title": "BlackRock\u2019s CEO on Retirement Savings: \u201cAlmost No One Is Close\u201d",
-     "channel": "Erin Talks Money | Erin Moriarity",
-     "subs": 454000,
-     "vpd": 44329,
-     "minutes": 18.9
-    }
-   ]
-  },
-  {
-   "topic": "electricity bill",
-   "demand": 13456,
-   "top": 47825,
-   "small": 6,
-   "score": 18838,
-   "examples": [
-    {
-     "title": "Why Your Energy Bill is Going Up and What You Can Do About It",
-     "channel": "Damien Talks Money",
-     "subs": 433000,
-     "vpd": 47825,
-     "minutes": 17.5
-    },
-    {
-     "title": "\ud83d\udd34 REALLY? A BBC TV Licence Household LEVY on Utility Bills?! \ud83d\udcfa ",
-     "channel": "TheLaw4U",
-     "subs": 9760,
-     "vpd": 43278,
+     "title": "UPI New Rules From 1st January 2027 | Will \u20b9500 Be Deducted Without Any Alert?",
+     "channel": "Pushkar Raj Thakur: Stock Market Educator \ud83d\udcc8",
+     "subs": 15500000,
+     "vpd": 254650,
      "minutes": 8.6
-    },
-    {
-     "title": "I Found The Fault, Then They Refused The Bill | Electrical Service Call",
-     "channel": "Braden Burdick",
-     "subs": 329,
-     "vpd": 21880,
-     "minutes": 7.8
     }
    ]
   },
   {
-   "topic": "rent prices",
-   "demand": 8265,
-   "top": 80537,
-   "small": 10,
-   "score": 13775,
+   "topic": "minimum wage increase 2027",
+   "demand": 35569,
+   "top": 209486,
+   "small": 2,
+   "score": 40312,
    "examples": [
     {
-     "title": "Buying a House in 2027: Smart Move or Financial Trap?",
-     "channel": "Asset Yogi",
-     "subs": 3890000,
-     "vpd": 80537,
-     "minutes": 15.7
+     "title": "Analizamos qu\u00e9 costos y aportes suben y cu\u00e1les no con el aumento del 10,1 % del salario m\u00ednimo 2027",
+     "channel": "EL TIEMPO",
+     "subs": 2830000,
+     "vpd": 209486,
+     "minutes": 8.2
     },
     {
-     "title": "LIVING IN IRAN! How Much Does a House Cost in Iran? | Property, Rent Prices & Rules for Foreigners",
-     "channel": "Ali Tahir - DIGITAL PRESENCE",
-     "subs": 80100,
-     "vpd": 45753,
-     "minutes": 10.5
+     "title": "Son Dakika12 Milyon Emekliye 2500 TL Seyyanen Zam ",
+     "channel": "\u015eebnem Arda Bo\u011fa",
+     "subs": 273000,
+     "vpd": 172222,
+     "minutes": 9.7
     },
     {
-     "title": "Emekli Pazarda \u0130syan Etti: \"Daha Zam Gelmeden 3 Kez Zam Yapt\u0131lar",
-     "channel": "KRT TV",
-     "subs": 448000,
-     "vpd": 34813,
-     "minutes": 14.2
+     "title": "Gobierno y gremios acuerdan salario m\u00ednimo 2027 de 1.927.746 pesos con alza del 10,10 % | Canal 1",
+     "channel": "Canal 1",
+     "subs": 868000,
+     "vpd": 167530,
+     "minutes": 9.0
     }
    ]
   },
   {
-   "topic": "paycheck to paycheck",
-   "demand": 5622,
-   "top": 25088,
-   "small": 9,
-   "score": 8995,
+   "topic": "layoffs",
+   "demand": 31128,
+   "top": 447301,
+   "small": 2,
+   "score": 35278,
    "examples": [
     {
-     "title": "AMBIL GAJI YOUTUBE BELIIN HADIAH BUAT IBU\u203c\ufe0f",
-     "channel": "Rendi Andika Official",
-     "subs": 2210000,
-     "vpd": 25088,
-     "minutes": 11.0
-    },
-    {
-     "title": "Woman Kept Her Brother\u2019s Paychecks \u2014 Judge Judy Orders Her to Pay Her Ex $1,125!",
-     "channel": "Court Man React",
-     "subs": 645,
-     "vpd": 20508,
-     "minutes": 18.9
-    },
-    {
-     "title": "They're Targeting Your Paycheck Now.",
-     "channel": "Loyal Moses",
-     "subs": 184000,
-     "vpd": 19406,
-     "minutes": 16.3
-    }
-   ]
-  },
-  {
-   "topic": "christmas gifts on a budget",
-   "demand": 5782,
-   "top": 125213,
-   "small": 5,
-   "score": 7709,
-   "examples": [
-    {
-     "title": "The Fellas Secret Santa! *HIGH BUDGET*",
-     "channel": "The Fellas Archive",
-     "subs": 528,
-     "vpd": 125213,
-     "minutes": 16.8
-    },
-    {
-     "title": "BETTER Than Dollar Tree! \u2728 $0 Gift Ideas That Look EXPENSIVE!",
-     "channel": "Do It On A Dime",
-     "subs": 2470000,
-     "vpd": 35217,
-     "minutes": 14.0
-    },
-    {
-     "title": "Santa Ain\u2019t Paying $1,000 for a Phone. Neither Should You. \ud83c\udf85",
-     "channel": "BLU Products",
-     "subs": 61900,
-     "vpd": 26849,
-     "minutes": 4.7
-    }
-   ]
-  },
-  {
-   "topic": "christmas spending",
-   "demand": 4629,
-   "top": 72500,
-   "small": 7,
-   "score": 6789,
-   "examples": [
-    {
-     "title": "Meghan Markle Spends Christmas Special Name-Dropping Her Celeb Friends, with Rob Shuter",
-     "channel": "Megyn Kelly",
-     "subs": 4210000,
-     "vpd": 72500,
-     "minutes": 13.3
-    },
-    {
-     "title": "Our Traditional Christmas Date Vlog!",
-     "channel": "Kesley & Brock",
-     "subs": 1130000,
-     "vpd": 28667,
-     "minutes": 15.7
-    },
-    {
-     "title": "How to get the new strawberry hatchlings for free (0 Robux) | adopt me",
-     "channel": "Fatima's world",
-     "subs": 10400,
-     "vpd": 13880,
-     "minutes": 14.3
-    }
-   ]
-  },
-  {
-   "topic": "christmas tree prices",
-   "demand": 2258,
-   "top": 93985,
-   "small": 10,
-   "score": 3763,
-   "examples": [
-    {
-     "title": "Kupi\u0142em 8 choinek z Lidla i Biedronki. Co jest w donicach?",
-     "channel": "Witold Pelczar",
-     "subs": 133000,
-     "vpd": 93985,
+     "title": "It Turns Out Layoffs Have Consequences",
+     "channel": "How Money Works",
+     "subs": 1770000,
+     "vpd": 447301,
      "minutes": 19.3
     },
     {
-     "title": "8 Costco Christmas Desserts That Are Actually Worth It (And 3 To Skip)",
-     "channel": "BiteBureau",
-     "subs": 2340,
-     "vpd": 32476,
-     "minutes": 19.0
+     "title": "\ud83d\udea8 A GLOBO T\u00c1 DESMORONANDO | OS BASTIDORES DE QUEM FEZ O L",
+     "channel": "M\u00e9rcia Gomes",
+     "subs": 32300,
+     "vpd": 101855,
+     "minutes": 15.6
     },
     {
-     "title": "I Built 3 Giant Christmas Trees for the Price of ONE",
-     "channel": "Good Enough Builds",
-     "subs": 7910,
-     "vpd": 31798,
+     "title": "Companies Are FREEZING Hiring Because of AI",
+     "channel": "The Young Turks",
+     "subs": 6780000,
+     "vpd": 96040,
+     "minutes": 8.0
+    }
+   ]
+  },
+  {
+   "topic": "interest rates",
+   "demand": 30528,
+   "top": 135598,
+   "small": 1,
+   "score": 32563,
+   "examples": [
+    {
+     "title": "The 2027 Money Reset: Where to Put Your Money",
+     "channel": "Smart Money Bro",
+     "subs": 774000,
+     "vpd": 135598,
      "minutes": 16.7
+    },
+    {
+     "title": "Vou VENDER meus FIIs? Taxa\u00e7\u00e3o + Selic alta: o que mais me preocupa agora",
+     "channel": "A Cara da Riqueza",
+     "subs": 1220000,
+     "vpd": 110329,
+     "minutes": 18.4
+    },
+    {
+     "title": "SBI FD Interest Rates Increased From 15 December 2026 | New FD Rates Up to 7.25%",
+     "channel": "Banking Baba",
+     "subs": 506000,
+     "vpd": 90937,
+     "minutes": 5.8
     }
    ]
   },
   {
-   "topic": "toy prices",
-   "demand": 804,
-   "top": 7223,
+   "topic": "unemployment",
+   "demand": 22891,
+   "top": 429864,
+   "small": 4,
+   "score": 28995,
+   "examples": [
+    {
+     "title": "Why a university degree is no longer a guaranteed ticket to a career in Europe | Focus on Europe",
+     "channel": "DW News",
+     "subs": 6530000,
+     "vpd": 429864,
+     "minutes": 8.2
+    },
+    {
+     "title": "'More bad news than good' ahead for Australia's job market: economist | ABC NEWS",
+     "channel": "ABC News (Australia)",
+     "subs": 2650000,
+     "vpd": 100918,
+     "minutes": 5.9
+    },
+    {
+     "title": "\ud83d\ude2d\ud83d\udc94 Applied to 100 Companies, Not One Interview! The Real Pain of IT Layoffs | Tamil Debate",
+     "channel": "Motiv8Moments",
+     "subs": 438000,
+     "vpd": 32562,
+     "minutes": 10.6
+    }
+   ]
+  },
+  {
+   "topic": "home prices",
+   "demand": 19225,
+   "top": 179332,
+   "small": 6,
+   "score": 26915,
+   "examples": [
+    {
+     "title": "\u00c9 ASSUSTADOR O QUE VAI ACONTECER COM OS IM\u00d3VEIS",
+     "channel": "Rob Correa Research",
+     "subs": 81300,
+     "vpd": 179332,
+     "minutes": 19.1
+    },
+    {
+     "title": "The US Real Estate Market Has Doomed Itself",
+     "channel": "MonkeyExplains",
+     "subs": 270000,
+     "vpd": 126455,
+     "minutes": 15.3
+    },
+    {
+     "title": "House Prices Finally Fall: But Why?",
+     "channel": "TLDR News",
+     "subs": 939000,
+     "vpd": 97014,
+     "minutes": 8.0
+    }
+   ]
+  },
+  {
+   "topic": "bitcoin crash",
+   "demand": 23558,
+   "top": 743060,
+   "small": 2,
+   "score": 26699,
+   "examples": [
+    {
+     "title": "Memahami Penyebab Kehancuran Bitcoin",
+     "channel": "Ferry Irwandi",
+     "subs": 2450000,
+     "vpd": 743060,
+     "minutes": 19.3
+    },
+    {
+     "title": "Bitcoin Next Target $38K? Is Another Crash Coming?",
+     "channel": "Pushkar Raj Thakur: Stock Market Educator \ud83d\udcc8",
+     "subs": 15500000,
+     "vpd": 118650,
+     "minutes": 12.1
+    },
+    {
+     "title": "Robert Kiyosaki Predicts Biggest Financial Crash! | Why He Sold All His Crypto @SakshiTVBusiness1",
+     "channel": "Sakshi TV Business",
+     "subs": 75800,
+     "vpd": 49280,
+     "minutes": 4.3
+    }
+   ]
+  },
+  {
+   "topic": "car loan",
+   "demand": 13891,
+   "top": 40125,
+   "small": 10,
+   "score": 23152,
+   "examples": [
+    {
+     "title": "EVERY 0% APR Car Deal RIGHT NOW | MIND-BLOWING SAVINGS!",
+     "channel": "CarEdge",
+     "subs": 730000,
+     "vpd": 40125,
+     "minutes": 9.7
+    },
+    {
+     "title": "The best and WORST ways to pay for a new car",
+     "channel": "More ReDriven",
+     "subs": 8670,
+     "vpd": 31141,
+     "minutes": 14.0
+    },
+    {
+     "title": "STOP! Don't Buy Your First Car Before Watching This! \ud83d\ude31",
+     "channel": "Bike Se K10",
+     "subs": 3820,
+     "vpd": 29029,
+     "minutes": 11.7
+    }
+   ]
+  },
+  {
+   "topic": "mortgage rates",
+   "demand": 10232,
+   "top": 97016,
+   "small": 9,
+   "score": 16371,
+   "examples": [
+    {
+     "title": "House Prices Finally Fall: But Why?",
+     "channel": "TLDR News",
+     "subs": 939000,
+     "vpd": 97016,
+     "minutes": 8.0
+    },
+    {
+     "title": "Every Stage of a Housing Crash Explained",
+     "channel": "Somewhat Financial",
+     "subs": 326,
+     "vpd": 28051,
+     "minutes": 6.8
+    },
+    {
+     "title": "De SCHOKKENDE kosten van een hogere hypotheekrente!",
+     "channel": "DoopieCash - Traden & Investeren",
+     "subs": 137000,
+     "vpd": 19969,
+     "minutes": 17.6
+    }
+   ]
+  },
+  {
+   "topic": "christmas cost",
+   "demand": 10955,
+   "top": 135166,
+   "small": 4,
+   "score": 13876,
+   "examples": [
+    {
+     "title": "Don't Buy a Christmas Ham Until You See This - Smoked, Cheaper, Better",
+     "channel": "Cowboy Kent Rollins",
+     "subs": 3600000,
+     "vpd": 135166,
+     "minutes": 16.8
+    },
+    {
+     "title": "COMPRE TODAS LAS CAJAS NAVIDENAS DEL SUPERMERCADO",
+     "channel": "Caro Trippar",
+     "subs": 2030000,
+     "vpd": 123725,
+     "minutes": 14.4
+    },
+    {
+     "title": "CUANTO CUESTA FESTEJAR LA NAVIDAD SOLO?",
+     "channel": "Bajoneando por hay",
+     "subs": 818000,
+     "vpd": 98871,
+     "minutes": 15.1
+    }
+   ]
+  },
+  {
+   "topic": "credit card debt",
+   "demand": 5698,
+   "top": 135603,
+   "small": 8,
+   "score": 8737,
+   "examples": [
+    {
+     "title": "The 2027 Money Reset: Where to Put Your Money",
+     "channel": "Smart Money Bro",
+     "subs": 774000,
+     "vpd": 135603,
+     "minutes": 16.7
+    },
+    {
+     "title": "\"I Can't Tell My Husband I Spent All Our Money,\" Woman Blames Her Depression After Being Unemployed",
+     "channel": "Anton Daniels",
+     "subs": 1570000,
+     "vpd": 48500,
+     "minutes": 10.4
+    },
+    {
+     "title": "Going BROKE Just to Celebrate Christmas",
+     "channel": "JJ Buckner",
+     "subs": 263000,
+     "vpd": 17714,
+     "minutes": 18.6
+    }
+   ]
+  },
+  {
+   "topic": "savings account interest",
+   "demand": 7546,
+   "top": 135600,
+   "small": 2,
+   "score": 8552,
+   "examples": [
+    {
+     "title": "The 2027 Money Reset: Where to Put Your Money",
+     "channel": "Smart Money Bro",
+     "subs": 774000,
+     "vpd": 135600,
+     "minutes": 16.7
+    },
+    {
+     "title": "SBI New FD Scheme 2026: \u20b916,776 Interest on \u20b91 Lakh! Sapta Nidhi FD Full Calculation",
+     "channel": "Banking Baba",
+     "subs": 506000,
+     "vpd": 38879,
+     "minutes": 8.1
+    },
+    {
+     "title": "ANGST vor ETFs?! 81.000\u20ac auf dem Tagesgeld",
+     "channel": "\u00dcberfluss",
+     "subs": 337000,
+     "vpd": 35546,
+     "minutes": 8.2
+    }
+   ]
+  },
+  {
+   "topic": "christmas dinner cost",
+   "demand": 3140,
+   "top": 14008,
+   "small": 7,
+   "score": 4605,
+   "examples": [
+    {
+     "title": "12 Costco Christmas Eve Foods Worth Buying (And 3 To SKIP)",
+     "channel": "BiteBureau",
+     "subs": 2600,
+     "vpd": 14008,
+     "minutes": 19.7
+    },
+    {
+     "title": "Stop Buying Prime Rib for Christmas \u2014 This Cheap Roast Eats Better for Half the Price",
+     "channel": "Tried & True",
+     "subs": 104000,
+     "vpd": 11068,
+     "minutes": 12.7
+    },
+    {
+     "title": "\u00a1El jitomate amarga la Navidad! Familias mexicanas ajustan sus gastos ante el aumento de precios",
+     "channel": "El Heraldo de M\u00e9xico",
+     "subs": 3330000,
+     "vpd": 6670,
+     "minutes": 8.0
+    }
+   ]
+  },
+  {
+   "topic": "tax brackets 2027",
+   "demand": 2079,
+   "top": 50585,
+   "small": 11,
+   "score": 3604,
+   "examples": [
+    {
+     "title": "Biggest TAX Changes in CANADA for 2027 // TFSA, RRSP, CPP & Federal Budget",
+     "channel": "Canadian in a T-Shirt",
+     "subs": 212000,
+     "vpd": 50585,
+     "minutes": 9.9
+    },
+    {
+     "title": "7 Things That Change for Pension Retirees in 2027",
+     "channel": "Cole Krilich",
+     "subs": 20400,
+     "vpd": 10545,
+     "minutes": 11.4
+    },
+    {
+     "title": "Lula Aumenta Imposto At\u00e9 da \u00c1gua Mineral a Partir de 2027!",
+     "channel": "Deltan Dallagnol",
+     "subs": 1800000,
+     "vpd": 9063,
+     "minutes": 6.0
+    }
+   ]
+  },
+  {
+   "topic": "recession 2027",
+   "demand": 2082,
+   "top": 279333,
+   "small": 7,
+   "score": 3054,
+   "examples": [
+    {
+     "title": "2027 VAI SER UM ANO PERDIDO PRO BRASIL? O QUE VOC\u00ca DEVERIA FAZER?",
+     "channel": "O Primo Rico",
+     "subs": 7870000,
+     "vpd": 279333,
+     "minutes": 10.9
+    },
+    {
+     "title": "This is What ''Always'' Happens Before a Financial Crisis..",
+     "channel": "Next Domino",
+     "subs": 1270,
+     "vpd": 87476,
+     "minutes": 11.2
+    },
+    {
+     "title": "GRINGOS QUEBRAM O SIL\u00caNCIO SOBRE A CRISE DO BRASIL",
+     "channel": "Rob Correa",
+     "subs": 1070000,
+     "vpd": 72848,
+     "minutes": 16.6
+    }
+   ]
+  },
+  {
+   "topic": "coffee prices",
+   "demand": 1380,
+   "top": 59671,
+   "small": 10,
+   "score": 2300,
+   "examples": [
+    {
+     "title": "What Zillow DOESN\u2019T Tell Home Buyers | Ryan Serhant",
+     "channel": "The Iced Coffee Hour Clips",
+     "subs": 495000,
+     "vpd": 59671,
+     "minutes": 13.2
+    },
+    {
+     "title": "HE'S GETTING DESTROYED",
+     "channel": "Jeremy Hambly",
+     "subs": 365000,
+     "vpd": 38418,
+     "minutes": 15.3
+    },
+    {
+     "title": "Home Espresso for $80? Amzchef Grinder Review",
+     "channel": "Tom's Coffee Corner",
+     "subs": 237000,
+     "vpd": 30788,
+     "minutes": 8.7
+    }
+   ]
+  },
+  {
+   "topic": "401k 2027",
+   "demand": 399,
+   "top": 14492,
    "small": 14,
-   "score": 1554,
+   "score": 771,
    "examples": [
     {
-     "title": "\ud83d\udd25B&M MEGA DEALS 2026! HUGE PRICE CUTS, HALF-PRICE GADGETS & AMAZING BARGAINS YOU CAN\u2019T MISS! ",
-     "channel": "Shop with Adi ",
-     "subs": 1030,
-     "vpd": 7223,
-     "minutes": 7.7
+     "title": "5 AI Prompts to Fix Your Portfolio Before 2027",
+     "channel": "Tyler Gardner ",
+     "subs": 255000,
+     "vpd": 14492,
+     "minutes": 11.3
     },
     {
-     "title": "Eco Park Kolkata 2027 | New Timings, Ticket Price, Boating, Seven Wonders, Toy Train & All Gates",
-     "channel": "Traveling Creature",
-     "subs": 17400,
-     "vpd": 5325,
-     "minutes": 10.8
+     "title": "Congress Voted 355-9 on Retirement & IRS: What Just Changed",
+     "channel": "Iron Dossier",
+     "subs": 687,
+     "vpd": 6638,
+     "minutes": 9.6
     },
     {
-     "title": "10 Exotic GTs Worth Buying BEFORE Prices Explode in 2027",
-     "channel": "SUV NERD",
-     "subs": 16900,
-     "vpd": 3825,
-     "minutes": 18.9
+     "title": "House Passes New Retirement Bill \u2013 5 Major Changes in 2027",
+     "channel": "The American Ledger",
+     "subs": 9390,
+     "vpd": 4711,
+     "minutes": 10.3
     }
    ]
   },
   {
-   "topic": "holiday debt",
-   "demand": 131,
-   "top": 1583,
-   "small": 12,
-   "score": 236,
+   "topic": "egg prices",
+   "demand": 194,
+   "top": 5394,
+   "small": 9,
+   "score": 311,
    "examples": [
     {
-     "title": "\u00bfEn qu\u00e9 invertir el aguinaldo? Deudas, fondo de emergencia o D\u00d3LAR",
-     "channel": "Inverarg Recortes",
-     "subs": 33700,
-     "vpd": 1583,
-     "minutes": 11.6
+     "title": "Eggflation Was Real | Marcia Brown | TMR",
+     "channel": "The Majority Report w/ Sam Seder",
+     "subs": 2140000,
+     "vpd": 5394,
+     "minutes": 17.4
     },
     {
-     "title": "Black woman cries victim and beggar wants holiday sponsor for kids",
-     "channel": "Consumer Debt Chit-Chat ",
-     "subs": 226000,
-     "vpd": 1436,
-     "minutes": 10.0
+     "title": "Your SHED IS NOT SAFE",
+     "channel": "Clown World YT",
+     "subs": 80600,
+     "vpd": 3077,
+     "minutes": 5.0
     },
     {
-     "title": "How many people will do this during Christmas?",
-     "channel": "Marcus Lewis",
-     "subs": 122000,
-     "vpd": 1015,
-     "minutes": 4.4
-    }
-   ]
-  },
-  {
-   "topic": "12 days of christmas cost",
-   "demand": 54,
-   "top": 43936,
-   "small": 13,
-   "score": 101,
-   "examples": [
-    {
-     "title": "Harbor Freight 12 Days of Christmas Day 1: Best Deals You Can't Miss!",
-     "channel": "DIY Crasher",
-     "subs": 88400,
-     "vpd": 43936,
-     "minutes": 18.1
-    },
-    {
-     "title": "\ud83d\udea8 Harbor Freight's 35% OFF ICON Pliers & a HUGE Meme Tool Deal! | 12 Days of Deals is HERE!",
-     "channel": "Papa's Toolshed",
-     "subs": 8810,
-     "vpd": 6388,
-     "minutes": 5.4
-    },
-    {
-     "title": "Don't Buy Until You See This: Harbor Freight 12 Days of Deals Preview!",
-     "channel": "63 & Counting Toolbox",
-     "subs": 2440,
-     "vpd": 4943,
-     "minutes": 9.2
+     "title": "all india poultry rate today/all india poultry rate/Poultry rate today/Daily poultry rate/Poultryret",
+     "channel": "S Poultry farm",
+     "subs": 19300,
+     "vpd": 2126,
+     "minutes": 8.4
     }
    ]
   }

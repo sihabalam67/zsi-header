@@ -311,5 +311,16 @@
   "voice": "v2-native",
   "title_shape": "S1 | Q0 (gold-video shape)",
   "thumb_live": "A (number lead: $1,000 struck -> $358, almost-empty coin jar, orange, Penny right)"
+ },
+ "sx29_short_bitcoin": {
+  "look": "Penny Storybook, snowy night mountain (new)",
+  "family": "Coins as Data",
+  "devices": [
+   "Melting Coin Stack",
+   "Price Mountain (real FRED ridge + sled)",
+   "Calendar Ticker"
+  ],
+  "voice": "v2-native",
+  "title_shape": "$X then = $Y today (5th test)"
  }
 }

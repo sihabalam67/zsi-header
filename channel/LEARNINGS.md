@@ -291,3 +291,5 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   put both lines in the kit above it (link_up skips a description that already has "Full series:").
 - Unverified press reasons (quantum-encryption fears) left out; the Fed's Dec 9 raise (verified on federalreserve.gov + FRED
   DFEDTARU) shown only as "context, not the cause".
+- Dec 17: publish_batch.py appends "Watch next"/"Full series" AFTER the AI/education disclaimer when the kit doesn't already
+  contain them (ep18 went out that way; fixed by API the next day). Rule: put those lines above the disclaimer in every kit.

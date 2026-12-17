@@ -83,3 +83,4 @@ thin air" plus one trending topic. WEEK1.md and WEEK2.md are the original plans 
 | Wed Dec 16 | Long | 4 PM: Your Bills Went Up 31%. Did Your Pay? (8 monthly bills, $100 in Nov 2019 vs Nov 2026; mail-day kitchen look, Receipt & Recipe, live thumb B) | https://youtu.be/GYqlSwX2dAw |
 | Wed Dec 16 | Short | 6:30 PM: $1,000 Rent in 2010 = $1,808 Today (elevator lobby, rent envelope + twin elevators + floor dial, v3) | https://youtu.be/afgcauTOTyo |
 | Thu Dec 17 | Long | 4:30 PM: Bitcoin Fell 64%. What Happened? ($1,000 at the Oct 2025 record = $358; night-fairground look, Coins as Data, real-data coaster, live thumb A) | https://youtu.be/RT7acFPbaaA |
+| Thu Dec 17 | Short | 7 PM: $1,000 in Bitcoin = $358 Today (snowy night mountain, melting coin stack + real-price ridge with sled + calendar ticker, v2) | https://youtu.be/k8SgTZtkfJc |
