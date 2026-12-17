@@ -275,3 +275,19 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   views, but topic/title spread (1-32) dwarfs it -> v2 native is the Shorts default from Dec 17. The bill-price Short shape
   ("$X then = $Y today": sx26 22, sx27 17, sx28 29) is our best Short shape this month. ep18 long showed 0 views after 19 h
   while its Short had 29: check for a Studio restriction before blaming topic; don't swap its thumbnail before Dec 19.
+
+## Dec 17 (Thu) note (ep19)
+- ep19 "Bitcoin Fell 64%. What Happened?" (long, 4:30 PM ET, https://youtu.be/RT7acFPbaaA): the gold-video shape again on a fresh
+  big fall (FRED CBBTCUSD: record close $124,720.09 Oct 5 2025 -> $44,591.69 Dec 16 = -64.2%; $1,000 -> $358; Dec 4 -18.7% in a
+  day, worst since Mar 2020; low $43,023.47 = lowest since Feb 2024). New night-fairground look, Coins as Data, real-data coaster
+  in chapter 1; live thumb A (number lead, orange, Penny right). Judge on day 3 against gold (1,359 in 3 days) and ep18.
+- Pace check BEFORE the render worked: --pace (cached voice, ~1.5 min) gave 0 warnings because the background itself moves on the
+  beat (string-light bulbs every 0.5 s, turning Ferris wheel). Build the motion into the set, not into patches afterwards.
+- Writing the promise as hook line 3 from the start put it at 0:13.7 with no re-voicing. Total ElevenLabs ~7k characters for
+  952 words (8:17). Rule of thumb from ep18/ep19: ~115 words per finished minute with our visual pauses; 950 words = 8:15.
+- Whisper writes money as digits ("$43,023"), so a line full of dollar amounts aligns at ~57% even when the audio is right:
+  check it by transcribing the cached line, don't re-voice. Dates on screen: check weekday with datetime (Dec 4 2026 = Friday).
+- publish_batch appends "Watch next"/"Full series" AFTER the disclaimer; to keep the description ending on the disclaimer,
+  put both lines in the kit above it (link_up skips a description that already has "Full series:").
+- Unverified press reasons (quantum-encryption fears) left out; the Fed's Dec 9 raise (verified on federalreserve.gov + FRED
+  DFEDTARU) shown only as "context, not the cause".

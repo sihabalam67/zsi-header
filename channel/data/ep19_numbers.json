@@ -1,0 +1,163 @@
+{
+ "fetched": "2026-12-17T16:25:25+00:00",
+ "source": "FRED, Federal Reserve Bank of St. Louis: Coinbase Bitcoin (CBBTCUSD), daily close",
+ "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD&cosd=2014-01-01",
+ "last": "2026-12-16",
+ "n": 4364,
+ "current": {
+  "peak": 124720.09,
+  "peak_date": "2025-10-05",
+  "now": 44591.69,
+  "now_date": "2026-12-16",
+  "drop_pct": -64.2,
+  "k1000_now": 357.53,
+  "low": 43023.47,
+  "low_date": "2026-12-04",
+  "low_drop_pct": -65.5,
+  "prev_lower_date": "2024-02-05",
+  "prev_lower": 42654.6,
+  "dec1": 59737.36,
+  "month_pct": -25.4,
+  "jan1": 88642.88,
+  "ytd_pct": -49.7,
+  "big_day": "2026-12-04",
+  "big_day_pct": -18.7,
+  "big_day_from": 52950.06,
+  "big_day_to": 43023.47,
+  "worse_day_before": "2020-03-12",
+  "worse_day_before_pct": -37.4,
+  "mid_low": 58585.96,
+  "mid_low_date": "2026-06-30",
+  "rebound_peak": 86423.68,
+  "rebound_date": "2026-10-04",
+  "days_since_peak": 437,
+  "comeback_pct": 179.7,
+  "buy_1000": {
+   "2021-01-01": 1517,
+   "2022-01-01": 934,
+   "2023-01-01": 2684,
+   "2024-01-01": 1008,
+   "2025-01-01": 460,
+   "2026-01-01": 503,
+   "2025-10-05": 358
+  },
+  "series_start": "2014-12-01",
+  "series_start_price": 370.0
+ },
+ "crashes": {
+  "c2017": {
+   "peak": 19650.01,
+   "peak_date": "2017-12-16",
+   "low": 3183.0,
+   "low_date": "2018-12-15",
+   "drop_pct": -83.8,
+   "k1000_low": 162,
+   "back_date": "2020-11-30",
+   "back_price": 19727.0,
+   "days_peak_to_low": 364,
+   "days_peak_to_back": 1080
+  },
+  "c2021": {
+   "peak": 67510.06,
+   "peak_date": "2021-11-08",
+   "low": 15755.75,
+   "low_date": "2022-11-21",
+   "drop_pct": -76.7,
+   "k1000_low": 233,
+   "back_date": "2024-03-04",
+   "back_price": 68277.61,
+   "days_peak_to_low": 378,
+   "days_peak_to_back": 847
+  }
+ },
+ "fed": {
+  "DFEDTARU": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2024-01-01",
+   "dec8": 4.0,
+   "dec10": 4.25,
+   "last": [
+    "2026-12-17",
+    4.25
+   ],
+   "changes": [
+    [
+     "2024-12-19",
+     4.75,
+     4.5
+    ],
+    [
+     "2025-09-18",
+     4.5,
+     4.25
+    ],
+    [
+     "2025-10-30",
+     4.25,
+     4.0
+    ],
+    [
+     "2025-12-11",
+     4.0,
+     3.75
+    ],
+    [
+     "2026-09-17",
+     3.75,
+     4.0
+    ],
+    [
+     "2026-12-10",
+     4.0,
+     4.25
+    ]
+   ]
+  },
+  "DFEDTARL": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARL&cosd=2024-01-01",
+   "dec8": 3.75,
+   "dec10": 4.0,
+   "last": [
+    "2026-12-17",
+    4.0
+   ],
+   "changes": [
+    [
+     "2024-12-19",
+     4.5,
+     4.25
+    ],
+    [
+     "2025-09-18",
+     4.25,
+     4.0
+    ],
+    [
+     "2025-10-30",
+     4.0,
+     3.75
+    ],
+    [
+     "2025-12-11",
+     3.75,
+     3.5
+    ],
+    [
+     "2026-09-17",
+     3.5,
+     3.75
+    ],
+    [
+     "2026-12-10",
+     3.75,
+     4.0
+    ]
+   ]
+  }
+ },
+ "fomc_statement": {
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "date": "2026-12-09",
+  "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
+  "vote": "12-0"
+ }
+}

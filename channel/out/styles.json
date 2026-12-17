@@ -294,5 +294,22 @@
   ],
   "voice": "v3-tempo1.06",
   "title_shape": "$X then = $Y today (4th test)"
+ },
+ "ep19_bitcoin_fell_64": {
+  "look": "night fairground (new: navy night sky, scalloped string lights on the 0.5 s beat, turning Ferris wheel, fence; Bebas Neue + Montserrat)",
+  "family": "Coins as Data",
+  "devices": [
+   "Real-Data Coaster (track = Coinbase daily closes Sep 2025-Dec 2026, Penny rides the cart down; chapter 1)",
+   "Coin Jar (Dev's $1,000 = 100 x $10 coins, 64 fly out)",
+   "Comeback Ladder (+180%; 3 holes 50/64/67%)",
+   "Three Rides / Timeline Slam (2017, 2021 crashes normalized to record day = 100)",
+   "Ticket Booth (buy-date tickets)",
+   "Fairground marquee hook",
+   "Jar HUD anchor + Penny corner"
+  ],
+  "format": "news explainer",
+  "voice": "v2-native",
+  "title_shape": "S1 | Q0 (gold-video shape)",
+  "thumb_live": "A (number lead: $1,000 struck -> $358, almost-empty coin jar, orange, Penny right)"
  }
 }

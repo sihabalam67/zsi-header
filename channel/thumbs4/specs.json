@@ -2392,5 +2392,272 @@
     "gap": 1.1
    }
   ]
+ },
+ "ep19_bitcoin_fell_64_A": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 720,
+    "y": 600,
+    "c1": "#FFA62B",
+    "c2": "#E2560A"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(-120 0)'><g filter='url(#sh)'><rect x='620' y='420' width='390' height='60' rx='14' fill='#B8C6D8' stroke='#fff' stroke-width='10'/><rect x='590' y='470' width='450' height='530' rx='60' fill='#ffffff' fill-opacity='0.22' stroke='#fff' stroke-width='14'/><g transform='translate(640 930) rotate(0) scale(1 1.0)'><circle r='44' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='46' fill='#fff'>&#8383;</text></g><g transform='translate(732 930) rotate(0) scale(1 1.0)'><circle r='44' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='46' fill='#fff'>&#8383;</text></g><g transform='translate(824 930) rotate(0) scale(1 1.0)'><circle r='44' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='46' fill='#fff'>&#8383;</text></g><g transform='translate(916 930) rotate(0) scale(1 1.0)'><circle r='44' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='46' fill='#fff'>&#8383;</text></g><g transform='translate(686 850) rotate(0) scale(1 1.0)'><circle r='44' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='46' fill='#fff'>&#8383;</text></g><g transform='translate(778 850) rotate(0) scale(1 1.0)'><circle r='44' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='46' fill='#fff'>&#8383;</text></g><rect x='618' y='520' width='22' height='390' rx='11' fill='#fff' opacity='.55'/></g></g>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(-60 0)'><g filter='url(#sh)'><g transform='translate(560 330) rotate(-20) scale(1 0.8)'><circle r='52' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='36' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='20' text-anchor='middle' font-size='55' fill='#fff'>&#8383;</text></g><g transform='translate(430 250) rotate(25) scale(1 0.7)'><circle r='48' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='34' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='18' text-anchor='middle' font-size='50' fill='#fff'>&#8383;</text></g><g transform='translate(700 230) rotate(10) scale(1 0.9)'><circle r='44' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='46' fill='#fff'>&#8383;</text></g></g></g>"
+   },
+   {
+    "type": "tag",
+    "x": 250,
+    "y": 540,
+    "label": "$1,000",
+    "color": "#5B6470",
+    "rot": -8,
+    "s": 0.85,
+    "strike": true
+   },
+   {
+    "type": "arrow",
+    "x1": 230,
+    "y1": 650,
+    "x2": 250,
+    "y2": 770,
+    "color": "#E5202B",
+    "w": 34,
+    "bend": 0.25
+   },
+   {
+    "type": "tag",
+    "x": 260,
+    "y": 880,
+    "label": "$358",
+    "color": "#E5202B",
+    "rot": -4,
+    "s": 1.1
+   },
+   {
+    "type": "penny",
+    "x": 1500,
+    "y": 1120,
+    "r": 340,
+    "mood": "shocked",
+    "armL": -150,
+    "armR": -30,
+    "sweat": 1,
+    "lines": true,
+    "look": [
+     -0.9,
+     0.2
+    ]
+   },
+   {
+    "type": "text",
+    "x": 700,
+    "y": 170,
+    "size": 140,
+    "lines": [
+     [
+      [
+       "WHERE'D",
+       "w"
+      ],
+      [
+       "IT",
+       "w"
+      ],
+      [
+       "GO?",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.1
+   }
+  ]
+ },
+ "ep19_bitcoin_fell_64_B": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 1250,
+    "y": 520,
+    "c1": "#FFD21F",
+    "c2": "#F2A900"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(60 -20)'><g filter='url(#sh)'><line x1='860' y1='240' x2='860' y2='1080' stroke='#5a3b12' stroke-width='14'/><line x1='1040' y1='390' x2='1040' y2='1080' stroke='#5a3b12' stroke-width='14'/><line x1='1260' y1='430' x2='1260' y2='1080' stroke='#5a3b12' stroke-width='14'/><line x1='1420' y1='700' x2='1420' y2='1080' stroke='#5a3b12' stroke-width='14'/><line x1='1560' y1='870' x2='1560' y2='1080' stroke='#5a3b12' stroke-width='14'/><path d='M760 250 C900 170 960 300 1040 380 C1120 460 1180 330 1260 420 C1340 510 1420 760 1560 860 L1700 830' stroke='#fff' stroke-width='56' fill='none' stroke-linecap='round'/><path d='M760 250 C900 170 960 300 1040 380 C1120 460 1180 330 1260 420 C1340 510 1420 760 1560 860 L1700 830' stroke='#E5202B' stroke-width='34' fill='none' stroke-linecap='round'/></g></g>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(60 -20)'><g filter='url(#sh)' transform='rotate(38 1420 650)'><rect x='1330' y='600' width='190' height='100' rx='20' fill='#1D4ED8' stroke='#fff' stroke-width='10'/><circle cx='1370' cy='712' r='22' fill='#222' stroke='#fff' stroke-width='6'/><circle cx='1480' cy='712' r='22' fill='#222' stroke='#fff' stroke-width='6'/></g></g>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(60 -20)'><g filter='url(#sh)'><g transform='translate(1380 520) rotate(-30) scale(1 0.85)'><circle r='46' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' fill='#fff'>&#8383;</text></g><g transform='translate(1480 470) rotate(20) scale(1 0.8)'><circle r='40' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='28' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='15' text-anchor='middle' font-size='42' fill='#fff'>&#8383;</text></g><g transform='translate(1560 560) rotate(50) scale(1 0.7)'><circle r='44' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='46' fill='#fff'>&#8383;</text></g><g transform='translate(1300 430) rotate(10) scale(1 0.9)'><circle r='38' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='27' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='14' text-anchor='middle' font-size='40' fill='#fff'>&#8383;</text></g></g></g>"
+   },
+   {
+    "type": "penny",
+    "x": 380,
+    "y": 1120,
+    "r": 340,
+    "mood": "shocked",
+    "armL": -160,
+    "armR": -20,
+    "sweat": 1,
+    "lines": true,
+    "look": [
+     0.9,
+     -0.2
+    ]
+   },
+   {
+    "type": "text",
+    "x": 1240,
+    "y": 170,
+    "size": 160,
+    "lines": [
+     [
+      [
+       "WILD",
+       "w"
+      ],
+      [
+       "RIDE",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.1
+   }
+  ]
+ },
+ "ep19_bitcoin_fell_64_C": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 560,
+    "y": 560,
+    "c1": "#22B8E8",
+    "c2": "#0B6FA8"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><rect x='920' y='330' width='900' height='470' rx='30' fill='#FFFDF6' stroke='#fff' stroke-width='12'/></g>"
+   },
+   {
+    "type": "chart",
+    "x": 970,
+    "y": 380,
+    "w": 800,
+    "h": 370,
+    "pts": [
+     [
+      0,
+      0.62
+     ],
+     [
+      0.1,
+      0.15
+     ],
+     [
+      0.22,
+      0.45
+     ],
+     [
+      0.34,
+      0.92
+     ],
+     [
+      0.46,
+      0.25
+     ],
+     [
+      0.58,
+      0.4
+     ],
+     [
+      0.7,
+      0.95
+     ],
+     [
+      0.85,
+      0.3
+     ],
+     [
+      1,
+      0.32
+     ]
+    ],
+    "color": "#11A866",
+    "sw": 20,
+    "dot": true
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><circle cx='1050' cy='700' r='26' fill='#E5202B' stroke='#fff' stroke-width='8'/><circle cx='1338' cy='700' r='26' fill='#E5202B' stroke='#fff' stroke-width='8'/><circle cx='1650' cy='640' r='30' fill='#F7931A' stroke='#fff' stroke-width='8'/><text x='1650' y='600' text-anchor='middle' font-size='60' fill='#111'>?</text></g>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><g transform='translate(1020 880) rotate(0) scale(1 1.0)'><circle r='46' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' fill='#fff'>&#8383;</text></g><g transform='translate(1110 900) rotate(0) scale(1 1.0)'><circle r='46' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' fill='#fff'>&#8383;</text></g><g transform='translate(1200 880) rotate(0) scale(1 1.0)'><circle r='46' fill='#F7931A' stroke='#7a3e00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFD08A' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' fill='#fff'>&#8383;</text></g></g>"
+   },
+   {
+    "type": "penny",
+    "x": 470,
+    "y": 1120,
+    "r": 340,
+    "mood": "happy",
+    "armL": -150,
+    "armR": -25,
+    "sweat": 0,
+    "lines": false,
+    "look": [
+     0.9,
+     -0.2
+    ]
+   },
+   {
+    "type": "text",
+    "x": 1290,
+    "y": 210,
+    "size": 128,
+    "lines": [
+     [
+      [
+       "BEEN",
+       "w"
+      ],
+      [
+       "HERE",
+       "w"
+      ],
+      [
+       "BEFORE",
+       "g"
+      ]
+     ]
+    ],
+    "gap": 1.1
+   }
+  ]
  }
 }
