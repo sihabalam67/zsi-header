@@ -1,0 +1,131 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "$1,000 in Bitcoin = $358 Today" (Dec 17, 2026). Penny Storybook, snowy night mountain look (new).
+     Devices: Melting Coin Stack, Price Mountain (real FRED CBBTCUSD weekly closes as the ridge, sled rides it), Calendar Ticker. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1430"/><stop offset=".6" stop-color="#1E2F5C"/><stop offset="1" stop-color="#3A4F86"/></linearGradient>
+ <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F8FF"/><stop offset="1" stop-color="#9FB3D6"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#D99A1E"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#050a18" flood-opacity=".55"/></filter>
+ <clipPath id="up"><rect id="clipr" x="0" y="0" width="1080" height="1300"/></clipPath>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null, D=null, PTS=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#101830', CRM='#FFF8EC', GOLD='#F2C14E', RED='#E5483D', GRN='#2DBE6C', ORG='#FF9A3C', ICE='#CFE3FF';
+const MON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?GOLD:'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="${INK}" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+// ---- Price Mountain geometry: dates 2021-01-01..2026-12-16 -> x 70..1010, price 0..135k -> y 1250..360
+const day=s=>Date.UTC(+s.slice(0,4),+s.slice(5,7)-1,+s.slice(8,10))/864e5;
+let D0,D1; const X=s=>70+(day(s)-D0)/(D1-D0)*940, Y=p=>1250-p/135000*890;
+function sky(t){
+  let g=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+  for(let i=0;i<46;i++){ const x=(i*233)%1060+10, y=(i*157)%600+20, tw=.4+.6*Math.abs(Math.sin(t*1.7+i)); g+=`<circle cx="${x}" cy="${y}" r="${i%5?2.2:3.6}" fill="#fff" opacity="${f(tw)}"/>`; }
+  g+=`<circle cx="900" cy="150" r="70" fill="#FFF4D6" opacity=".95"/><circle cx="925" cy="135" r="62" fill="#1A2950" opacity=".25"/>`;
+  return g;
+}
+function ground(t){ // snow drifts + falling snow
+  let g=`<path d="M0 1250 Q270 1215 540 1245 T1080 1240 L1080 1920 L0 1920Z" fill="url(#snow)"/>`;
+  for(let i=0;i<40;i++){ const x=((i*97)+t*30*(1+i%3))%1080, y=((i*211)+t*90*(1+i%2))%1300; g+=`<circle cx="${f(x)}" cy="${f(y)}" r="${2+i%3}" fill="#fff" opacity=".7"/>`; }
+  return g;
+}
+function ridge(upto, hiA, hiB, hiCol){ // draw mountain through date 'upto'; optional highlighted stretch
+  const ps=PTS.filter(p=>p[0]<=upto); if(ps.length<2) return '';
+  let d=`M${f(X(ps[0][0]))} 1250 `+ps.map(p=>`L${f(X(p[0]))} ${f(Y(p[1]))}`).join(' ')+` L${f(X(ps[ps.length-1][0]))} 1250Z`;
+  let line=ps.map((p,i)=>`${i?'L':'M'}${f(X(p[0]))} ${f(Y(p[1]))}`).join(' ');
+  let g=`<path d="${d}" fill="url(#snow)" opacity=".92"/><path d="${line}" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>`;
+  if(hiA){ const h=ps.filter(p=>p[0]>=hiA&&p[0]<=hiB); if(h.length>1) g+=`<path d="${h.map((p,i)=>`${i?'L':'M'}${f(X(p[0]))} ${f(Y(p[1]))}`).join(' ')}" fill="none" stroke="${hiCol}" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>`; }
+  // price grid
+  for(const p of [25000,50000,75000,100000,125000]) g+=`<line x1="60" y1="${f(Y(p))}" x2="1020" y2="${f(Y(p))}" stroke="${ICE}" stroke-width="2" opacity=".18"/><text x="66" y="${f(Y(p)-8)}" font-size="26" fill="#fff" stroke="${INK}" stroke-width="6" paint-order="stroke">$${p/1000}K</text>`;
+  return g;
+}
+const at=s=>{ let best=PTS[0]; for(const p of PTS) if(p[0]<=s) best=p; return best; };
+const dateAt=k=>{ const dd=lerp(D0,D1,k); const dt=new Date(dd*864e5); return dt.toISOString().slice(0,10); };
+function priceOn(s){ const i=PTS.findIndex(p=>p[0]>s); if(i<=0) return PTS[PTS.length-1][1]; const a=PTS[i-1],b=PTS[i]; return lerp(a[1],b[1],(day(s)-day(a[0]))/(day(b[0])-day(a[0]))); }
+function sled(s,mood){ const x=X(s), y=Y(priceOn(s)); const s2=dateAt(clamp((day(s)-D0)/(D1-D0)+.004)); const ang=Math.atan2(Y(priceOn(s2))-y, X(s2)-x)*180/Math.PI;
+  return `<g transform="translate(${f(x)} ${f(y)}) rotate(${f(clamp(ang,-50,50))}) scale(1.7)" filter="url(#sh)"><path d="M-46 -6 L40 -6 Q58 -6 58 -24" fill="none" stroke="${RED}" stroke-width="8" stroke-linecap="round"/><rect x="-40" y="-30" width="76" height="22" rx="8" fill="${RED}" stroke="${INK}" stroke-width="5"/>
+    <circle cx="-2" cy="-58" r="26" fill="url(#gold)" stroke="${INK}" stroke-width="5"/><text x="-2" y="-49" text-anchor="middle" font-size="24" fill="${INK}">B</text></g>`; }
+function ticker(s){ return label(540,1310-0,MON[+s.slice(5,7)-1]+' '+s.slice(0,4),52,'#fff',INK,1); }
+function stack(x,y,val,k){ // melting coin stack: 10 coins = $1,000
+  const n=val/100; let g=`<g transform="translate(${x} ${y})" filter="url(#sh)">`;
+  for(let i=0;i<10;i++){ const v=clamp(n-i); if(v<=0){ // puddle for melted coins
+      continue; }
+    const cy=-i*46; g+=`<g opacity="${f(v)}"><ellipse cx="0" cy="${cy+16}" rx="150" ry="34" fill="#B7791F" stroke="${INK}" stroke-width="6"/><ellipse cx="0" cy="${cy}" rx="150" ry="34" fill="url(#gold)" stroke="${INK}" stroke-width="6"/><text x="0" y="${cy+12}" text-anchor="middle" font-size="34" fill="#8A5A0A">B</text></g>`; }
+  const melted=10-n; g+=`<ellipse cx="0" cy="40" rx="${f(150+melted*22)}" ry="${f(26+melted*3)}" fill="#E0A93A" opacity="${f(clamp(melted/3))}"/>`;
+  g+=`</g>`+big(x,y+190,'$'+Math.round(val).toLocaleString('en-US'),k?150:150,val<999?RED:GOLD,1);
+  return g;
+}
+function frame(t){
+  if(!D){ D=TL.data; PTS=D.series; D0=day(PTS[0][0]); D1=day(PTS[PTS.length-1][0]); }
+  const L=TL.lines.map(l=>l.start), KY=D.keys;
+  let g=sky(t), top='';
+  if(t<L[1]-.05){ // hook: $1,000 stack melts to $358
+    g+=ground(t);
+    const k=eio(seg(t,.9,6.5)), val=lerp(1000,358,k);
+    g+=stack(540,1010,val,1);
+    top=label(540,130,'$1,000 IN BITCOIN',64,INK,GOLD,1)+label(540,245,'BOUGHT AT THE TOP',48,'#fff',RED,1)+(t>6.6?big(540,420,'-64%',130,RED,clamp(pop(t,6.6))):big(540,420,'→ $358',110,'#fff',clamp(pop(t,.15))));
+  } else if(t<L[2]-.05){ // mountain grows to the Oct 2025 peak
+    const s=dateAt(lerp(0,(day(KY.peak25[0])-D0)/(D1-D0),eio(seg(t,L[1]+.1,L[1]+4.6))));
+    g+=ridge(s)+ground(t)+sled(s);
+    const kp=clamp(pop(t,L[1]+4.7));
+    if(kp>0) g+=label(X(KY.peak25[0])-130,Y(KY.peak25[1])-70,'$124,720 · OCT 2025',40,INK,GOLD,kp);
+    top=label(540,130,'ONE BITCOIN',62,INK,GOLD,1); g+=ticker(s);
+  } else if(t<L[3]-.05){ // slide down to now
+    const s=dateAt(lerp((day(KY.peak25[0])-D0)/(D1-D0),1,eio(seg(t,L[2]+.1,L[2]+3.2))));
+    g+=ridge(s,KY.peak25[0],s,RED)+ground(t)+sled(s);
+    g+=label(X(KY.peak25[0])-130,Y(KY.peak25[1])-70,'$124,720',40,INK,GOLD,1);
+    if(t>L[2]+3.3) g+=label(760,Y(KY.now[1])+110,'$44,592',44,'#fff',RED,clamp(pop(t,L[2]+3.3)));
+    top=label(540,130,'TOP → THIS WEEK',58,INK,GOLD,1)+big(300,330,'-64%',130,RED,clamp(pop(t,L[2]+3.6))); g+=ticker(s);
+  } else if(t<L[4]-.05){ // a quarter gone this month
+    g+=ridge(PTS[PTS.length-1][0],KY.nov30[0],KY.now[0],RED)+ground(t)+sled(KY.now[0]);
+    const kz=eio(seg(t,L[3]+.1,L[3]+1)); g+=`<rect x="${f(X(KY.nov30[0])-14)}" y="${f(Y(60000)-40)}" width="${f(X(KY.now[0])-X(KY.nov30[0])+40)}" height="${f(Y(43000)-Y(60000)+80)}" rx="16" fill="none" stroke="${GOLD}" stroke-width="7" stroke-dasharray="16 10" opacity="${f(kz)}"/>`;
+    top=label(540,130,'DECEMBER ALONE',62,INK,GOLD,1)+big(540,300,'-25%',120,RED,clamp(pop(t,L[3]+.6)));
+    g+=label(540,1310,'NOV 30 → DEC 16',50,'#fff',INK,1);
+  } else if(t<L[5]-.05){ // lowest since Feb 2024: dashed line back in time
+    g+=ridge(PTS[PTS.length-1][0])+ground(t)+sled(KY.now[0]);
+    const kl=eio(seg(t,L[4]+.3,L[4]+2.6)), x1=X(KY.declow[0]), x0=lerp(x1,X(KY.low24[0]),kl), y=Y(KY.declow[1]);
+    g+=`<line x1="${f(x0)}" y1="${f(y)}" x2="${f(x1)}" y2="${f(y)}" stroke="${GOLD}" stroke-width="8" stroke-dasharray="20 12"/><circle cx="${f(x1)}" cy="${f(y)}" r="16" fill="${RED}" stroke="${INK}" stroke-width="5"/>`;
+    if(kl>=1) g+=`<circle cx="${f(X(KY.low24[0]))}" cy="${f(Y(KY.low24[1]))}" r="16" fill="${GOLD}" stroke="${INK}" stroke-width="5"/>`+label(X(KY.low24[0]),Y(KY.low24[1])+90,'FEB 2024',44,INK,GOLD,clamp(pop(t,L[4]+2.7)));
+    top=label(540,130,'LOWEST PRICE SINCE',58,INK,GOLD,1)+big(540,300,'FEB 2024',110,'#fff',clamp(pop(t,L[4]+2.8)));
+  } else if(t<L[6]-.05){ // 2022: -77%, back in March 2024
+    const kA=eio(seg(t,L[5]+1.2,L[5]+4.2)), sA=dateAt(lerp((day(KY.peak21[0])-D0)/(D1-D0),(day(KY.trough22[0])-D0)/(D1-D0),kA));
+    const kB=eio(seg(t,L[5]+5.2,L[5]+8.8)), sB=dateAt(lerp((day(KY.trough22[0])-D0)/(D1-D0),(day(KY.recover24[0])-D0)/(D1-D0),kB));
+    const s=kB>0?sB:sA;
+    g+=ridge(PTS[PTS.length-1][0],KY.peak21[0],sA,ORG)+(kB>0?`<path d="${PTS.filter(p=>p[0]>=KY.trough22[0]&&p[0]<=sB).map((p,i)=>`${i?'L':'M'}${f(X(p[0]))} ${f(Y(p[1]))}`).join(' ')}" fill="none" stroke="${GRN}" stroke-width="13" stroke-linejoin="round"/>`:'')+ground(t)+sled(s);
+    g+=label(X(KY.peak21[0]),Y(KY.peak21[1])-70,'2021 TOP',40,INK,GOLD,1);
+    if(kA>=1) g+=label(X(KY.trough22[0])+40,Y(KY.trough22[1])+80,'-77%',56,'#fff',ORG,clamp(pop(t,L[5]+4.3)));
+    if(kB>=1) g+=label(X(KY.recover24[0])+20,Y(KY.recover24[1])-80,'BACK: MAR 2024',40,'#fff',GRN,clamp(pop(t,L[5]+8.9)));
+    top=label(540,130,'IT HAPPENED BEFORE',58,INK,GOLD,1); g+=ticker(s);
+  } else { // loop: back to the stack + question
+    g+=ground(t)+stack(540,1010,358,1);
+    top=label(540,130,'EVER OWNED BITCOIN?',58,INK,GOLD,clamp(pop(t,L[6]+.05)))+label(540,245,'NOBODY KNOWS WHAT\'S NEXT',42,'#fff',RED,clamp(pop(t,L[6]+.4)));
+  }
+  g+=top;
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30));
+  const worried=(t>=L[2]&&t<L[5])||(t<L[1]&&t>3);
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:worried?'worried':'happy',mouth:TL.mouth[fr],blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect x="0" y="1360" width="1080" height="120" fill="${INK}" opacity=".7"/>`+captions(t);
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="21" fill="${CRM}">Source: Coinbase Bitcoin price (FRED CBBTCUSD), daily close · education only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>
