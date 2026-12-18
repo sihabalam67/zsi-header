@@ -85,3 +85,4 @@ thin air" plus one trending topic. WEEK1.md and WEEK2.md are the original plans 
 | Thu Dec 17 | Long | 4:30 PM: Bitcoin Fell 64%. What Happened? ($1,000 at the Oct 2025 record = $358; night-fairground look, Coins as Data, real-data coaster, live thumb A) | https://youtu.be/RT7acFPbaaA |
 | Thu Dec 17 | Short | 7 PM: $1,000 in Bitcoin = $358 Today (snowy night mountain, melting coin stack + real-price ridge with sled + calendar ticker, v2) | https://youtu.be/k8SgTZtkfJc |
 | Fri Dec 18 | Long | 4:30 PM: Your Car Loan at Every Level. $20K to $60K ($401/$4,068 to $1,203/$12,205 at 7.54% over 5 yrs; parking-garage look, Money Machine, garage-levels ladder + payment splitter, Brian voice, live thumb A) | https://youtu.be/YKXf6t5AbUY |
+| Fri Dec 18 | Short | 7 PM: $60,000 Car Loan = $12,205 in Interest (parking garage at dusk, interest odometer + garage ladder + two roads, Brian voice) | https://youtu.be/ZA1ZhX1HAFA |

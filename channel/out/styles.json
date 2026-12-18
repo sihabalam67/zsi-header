@@ -344,5 +344,16 @@
   "voice": "ElevenLabs stock narrator Brian, v2, EL_SPEED 1.0, pause cap 0.45 s",
   "title_shape": "S2 | S1 (ladder: '[Your X] at Every Level. $A to $B')",
   "thumb_live": "A (hidden cost: '$12,205 IN INTEREST' over a red $60,000 car, pink, Penny left)"
+ },
+ "sx30_short_car_loan": {
+  "look": "Penny Storybook, parking garage at dusk (new, matches ep20)",
+  "family": "Money Machine",
+  "devices": [
+   "Interest Odometer",
+   "Garage Ladder (one car per floor)",
+   "Two Roads (60 vs 72 months)"
+  ],
+  "voice": "Brian (stock ElevenLabs, v2) - first Short",
+  "title_shape": "$X loan = $Y in interest"
  }
 }
