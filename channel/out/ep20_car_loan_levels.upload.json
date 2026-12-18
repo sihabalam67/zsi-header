@@ -1,0 +1,35 @@
+{
+ "video": "channel/out/ep20_car_loan_levels.mp4",
+ "title": "Your Car Loan at Every Level. $20K to $60K",
+ "title_alt": "Car Loan Interest Explained: $20K to $60K",
+ "description": "Car loan interest explained with plain math: what a new-car loan costs at every level, from a $20,000 car to a $60,000 one, at the average 5-year rate (7.54%, Federal Reserve, Aug 2026). Monthly payment, total interest, hours of work, the 6-year stretch and the payment trap. Explained simply.\n\n0:00 $12,205 in interest, on top of the car\n0:42 Level 1: $20,000\n1:52 Level 2: $30,000\n2:29 Level 3: $40,000\n3:15 Level 4: $50,000\n3:49 Level 5: the roof, $60,000\n4:32 The six-year stretch\n5:26 The payment trap\n6:00 Why it costs more than 2021\n6:54 Three dials\n7:29 Recap\n\nAssumptions (said in the video): you borrow the full price, no down payment, no trade-in, taxes and fees left out, 60 monthly payments, standard loan (amortization) formula.\n\nThe numbers at 7.54% over 60 months:\n- $20,000: $401/month, $4,068 interest (about 10.5 hours of work a month)\n- $30,000: $602/month, $6,103 interest (15.7 hours)\n- $40,000: $802/month, $8,137 interest (21 hours)\n- $50,000: $1,003/month, $10,171 interest (26.2 hours)\n- $60,000: $1,203/month, $12,205 interest (31.5 hours)\n- Each extra $10,000 adds about $201/month and $2,034 of interest\n- $40,000, first year: $9,627 paid, loan down $6,845, $2,783 interest (about a third of all the interest)\n- $40,000 over 6 years at 7.17%: $685/month but $9,337 interest (about $1,200 more). Over 4 years at the banks' 7.47%: $967/month, $6,397 interest\n- The payment trap: $802/month over 6 years at 7.17% carries a loan of about $46,800 (about $10,900 interest)\n- Aug 2021 average 5-year rate: 4.60% ($4,852 interest on $40,000); Aug 2024: 8.40%, the highest since at least 2015\n- New-vehicle price index +23% and average hourly pay +35%, Nov 2019 to Nov 2026\nHours of work use average hourly earnings, all private employees, Nov 2026: $38.22. Maya is a made-up example; every rate and wage is real data. This is the math, not a recommendation of any loan, lender or car.\n\nSources (FRED, Federal Reserve Bank of St. Louis):\n- Finance rate on new car loans, 60 months, finance companies (RIFLPBCIANM60NM): https://fred.stlouisfed.org/series/RIFLPBCIANM60NM\n- 72 months, finance companies (RIFLPBCIANM72NM): https://fred.stlouisfed.org/series/RIFLPBCIANM72NM\n- 48-month new car loans at commercial banks (TERMCBAUTO48NS): https://fred.stlouisfed.org/series/TERMCBAUTO48NS\n- Average hourly earnings, total private, NSA (CEU0500000003): https://fred.stlouisfed.org/series/CEU0500000003\n- CPI new vehicles (CUUR0000SETA01): https://fred.stlouisfed.org/series/CUUR0000SETA01\nTry your own numbers: https://coin-theory-money.vercel.app\n\nWhich level is your car parked on? Tell me in the comments.\n\nWatch next: Your Bills Went Up 31%. Did Your Pay? https://youtu.be/GYqlSwX2dAw\nFull series: https://www.youtube.com/playlist?list=PLAid4xTQaeKU\n\nThis video is for education only and is not financial advice.\nOriginal script and animation. Narrated with an AI voice.",
+ "tags": [
+  "car loan interest explained",
+  "car loan",
+  "car loans explained",
+  "car payment trap",
+  "car payments too high",
+  "car loan interest",
+  "auto loan",
+  "how car loans work",
+  "72 month car loan",
+  "car loan calculator",
+  "new car payment",
+  "car loan rates 2026",
+  "coin theory",
+  "money explained"
+ ],
+ "categoryId": 27,
+ "thumbnail": "channel/out/thumbs/ep20_car_loan_levels_A.jpg",
+ "captions": "channel/out/ep20_car_loan_levels.en.srt",
+ "privacy": "private",
+ "madeForKids": false,
+ "syntheticMedia": true,
+ "language": "en",
+ "thumb_bets": {
+  "A": "channel/out/thumbs/ep20_car_loan_levels_A.jpg",
+  "B": "channel/out/thumbs/ep20_car_loan_levels_B.jpg",
+  "C": "channel/out/thumbs/ep20_car_loan_levels_C.jpg"
+ },
+ "thumb_live": "channel/out/thumbs/ep20_car_loan_levels_A.jpg"
+}

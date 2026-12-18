@@ -322,5 +322,27 @@
   ],
   "voice": "v2-native",
   "title_shape": "$X then = $Y today (5th test)"
+ },
+ "ep20_car_loan_levels": {
+  "look": "parking garage (new: concrete wall, ceiling beams + tube lights, color-coded level band P1 green..P5 red, asphalt bay lines, floor chevrons on the 0.5 s beat, headlight sweep; roof = night sky + city; Anton + Nunito)",
+  "family": "Money Machine",
+  "devices": [
+   "Garage Levels ladder (backbone: each price level = one floor, elevator shaft between floors)",
+   "Payment Splitter (chapter 1: first $401 -> $126 interest / $275 principal)",
+   "Parking-ticket interest HUD (floor display always shows level, price, total interest)",
+   "Time Clock (hours of work per payment)",
+   "Year-One Odometers",
+   "Split-Flap payment board (crosses $1,000)",
+   "Building Cutaway (all five floors)",
+   "Stretch Car (48/60/72 months)",
+   "Hidden Ramp (payment trap)",
+   "Rate Ramp (Timeline: 5-year rate 2015-2026)",
+   "Three Dials",
+   "Penny as garage valet (cap + badge)"
+  ],
+  "format": "evergreen 'at every level' ladder explainer (search)",
+  "voice": "ElevenLabs stock narrator Brian, v2, EL_SPEED 1.0, pause cap 0.45 s",
+  "title_shape": "S2 | S1 (ladder: '[Your X] at Every Level. $A to $B')",
+  "thumb_live": "A (hidden cost: '$12,205 IN INTEREST' over a red $60,000 car, pink, Penny left)"
  }
 }

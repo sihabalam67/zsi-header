@@ -325,3 +325,22 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   3. Shorts: a cartoon character explains ONE money rule or story ("Roth IRA explained for beginners" 172x on 1.3K subs; "Who
      gets your Social Security after you die? (6 people)" 95x; "How $100 became $204,984" 113x). Note: a competitor named
      "PENNY" exists (14.7K subs); keep our Penny visually distinct and never use their name in titles.
+
+## Dec 18 (Fri) note (ep20, first "at every level" ladder + first Brian video)
+- ep20 "Your Car Loan at Every Level. $20K to $60K" (long, evergreen search explainer, 8:06): the competitor STYLE MATCH
+  ladder format (Dark Ledger / Life in Levels) on "car loan interest" (~9,000 views/day median top videos, 12/15 small
+  channels). Each price level = one floor of a parking garage (new look, Money Machine family, Anton + Nunito); payment
+  splitter in chapter 1; floor HUD shows level + total interest. All rates FRED (Fed G.19): 5-yr finance-company 7.54%
+  (Aug 2026), 6-yr 7.17%, banks 4-yr 7.47%; ladder $401/$4,068 ... $1,203/$12,205 recomputed with the amortization
+  formula and asserted. Live thumb A ("$12,205 IN INTEREST", pink, Penny left). Judge it on SEARCH traffic over 4 weeks,
+  not day-1 browse (rule 0d), and compare with ep18/ep19.
+- BRIAN PACE: at the old EL_SPEED default 1.12 Brian reads ~190 words/min inside sentences (1,040 words = 6.9 min,
+  clearly too fast for an explainer; the clone needed 1.12 because it was slow). At EL_SPEED 1.0 + EL_MAXPAUSE 0.45 the
+  same script runs 7.85 min (~160 wpm incl. pauses), close to the top explainers' 163 wpm. Use EL_SPEED=1.0 for Brian
+  (set in the episode file before importing engine) and plan ~135 words per finished minute: 8:00+ needs ~1,100 words.
+  Re-voicing the whole script cost a second ~6k characters: decide speed on 2-3 test lines BEFORE voicing everything.
+- Whisper retries on money-heavy lines burned ~1,000 extra characters (the engine retries up to 3x when coverage < 0.9);
+  ELEVENLABS_CHAR_BUDGET caps a run safely: set it on every --plan.
+- Title shape: "X at Every Level: $A to $B" is S2 (43% of our titles, originality FAIL); "X at Every Level. $A to $B"
+  (S2 | S1, 6%) passes.
+- Grid: the newest 4 live thumbnails used orange, green, red and blue; pink was the free color (Penny left after ep19's right).

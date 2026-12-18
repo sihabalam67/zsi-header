@@ -1,0 +1,131 @@
+{
+ "fetched": "2026-12-18T16:19:55+00:00",
+ "source": "FRED, Federal Reserve Bank of St. Louis (Federal Reserve G.19 consumer credit; BLS CES)",
+ "rates": {
+  "r60": 7.54,
+  "r60_date": "2026-08-01",
+  "r72": 7.17,
+  "r72_date": "2026-08-01",
+  "r48_bank": 7.47,
+  "r48_date": "2026-08-01",
+  "low_2021": [
+   "2021-08-01",
+   4.6
+  ],
+  "high_since_2015": [
+   "2024-08-01",
+   8.4
+  ],
+  "nov_2019": 5.37
+ },
+ "wage": {
+  "value": 38.22,
+  "date": "2026-11-01"
+ },
+ "cpi_new_vehicles": {
+  "last": [
+   "2026-11-01",
+   179.958
+  ],
+  "nov_2019": 145.728
+ },
+ "levels": [
+  {
+   "price": 20000,
+   "pay": 401.14,
+   "interest": 4068.35,
+   "total": 24068.35,
+   "hours": 10.5,
+   "first_int": 125.67,
+   "first_prin": 275.47,
+   "yr1_int": 1391.33,
+   "bal_12": 16577.66,
+   "pay72": 342.62,
+   "int72": 4668.29,
+   "pay48": 483.3,
+   "int48": 3198.31,
+   "pay21": 373.77,
+   "int21": 2426.23,
+   "int_less1": 3501.87
+  },
+  {
+   "price": 30000,
+   "pay": 601.71,
+   "interest": 6102.53,
+   "total": 36102.53,
+   "hours": 15.7,
+   "first_int": 188.5,
+   "first_prin": 413.21,
+   "yr1_int": 2087.0,
+   "bal_12": 24866.5,
+   "pay72": 513.92,
+   "int72": 7002.43,
+   "pay48": 724.95,
+   "int48": 4797.46,
+   "pay21": 560.66,
+   "int21": 3639.34,
+   "int_less1": 5252.8
+  },
+  {
+   "price": 40000,
+   "pay": 802.28,
+   "interest": 8136.71,
+   "total": 48136.71,
+   "hours": 21.0,
+   "first_int": 251.33,
+   "first_prin": 550.95,
+   "yr1_int": 2782.67,
+   "bal_12": 33155.33,
+   "pay72": 685.23,
+   "int72": 9336.57,
+   "pay48": 966.6,
+   "int48": 6396.62,
+   "pay21": 747.54,
+   "int21": 4852.46,
+   "int_less1": 7003.74
+  },
+  {
+   "price": 50000,
+   "pay": 1002.85,
+   "interest": 10170.89,
+   "total": 60170.89,
+   "hours": 26.2,
+   "first_int": 314.17,
+   "first_prin": 688.68,
+   "yr1_int": 3478.34,
+   "bal_12": 41444.16,
+   "pay72": 856.54,
+   "int72": 11670.72,
+   "pay48": 1208.25,
+   "int48": 7995.77,
+   "pay21": 934.43,
+   "int21": 6065.57,
+   "int_less1": 8754.67
+  },
+  {
+   "price": 60000,
+   "pay": 1203.42,
+   "interest": 12205.06,
+   "total": 72205.06,
+   "hours": 31.5,
+   "first_int": 377.0,
+   "first_prin": 826.42,
+   "yr1_int": 4174.0,
+   "bal_12": 49732.99,
+   "pay72": 1027.85,
+   "int72": 14004.86,
+   "pay48": 1449.89,
+   "int48": 9594.92,
+   "pay21": 1121.31,
+   "int21": 7278.69,
+   "int_less1": 10505.6
+  }
+ ],
+ "urls": {
+  "RIFLPBCIANM60NM": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RIFLPBCIANM60NM&cosd=2015-01-01",
+  "RIFLPBCIANM72NM": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RIFLPBCIANM72NM&cosd=2015-01-01",
+  "TERMCBAUTO48NS": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TERMCBAUTO48NS&cosd=2015-01-01",
+  "CEU0500000003": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CEU0500000003&cosd=2015-01-01",
+  "CUUR0000SETA01": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUUR0000SETA01&cosd=2015-01-01"
+ }
+}

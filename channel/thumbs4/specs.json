@@ -2659,5 +2659,198 @@
     "gap": 1.1
    }
   ]
+ },
+ "ep20_car_loan_levels_A": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 1150,
+    "y": 560,
+    "c1": "#FF5FA8",
+    "c2": "#B0145F"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(1130 940) rotate(0) scale(1.1)' filter='url(#sh)'><ellipse cx='0' cy='0' rx='330' ry='26' fill='#000' opacity='.35'/><rect x='-300' y='-160' width='600' height='130' rx='44' fill='#E5202B' stroke='#111' stroke-width='12'/><path d='M-175 -158 L-110 -275 L125 -275 L200 -158 Z' fill='#C81A24' stroke='#111' stroke-width='12' stroke-linejoin='round'/><path d='M-142 -168 L-98 -250 L-5 -250 L-5 -168Z' fill='#BFE3FF'/><path d='M15 -168 L15 -250 L112 -250 L165 -168Z' fill='#BFE3FF'/><rect x='262' y='-138' width='34' height='28' rx='8' fill='#FFF3B0' stroke='#111' stroke-width='5'/><circle cx='-180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='-180' cy='-34' r='30' fill='#D0D4DC'/><circle cx='180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='180' cy='-34' r='30' fill='#D0D4DC'/></g><g transform='translate(1150 700) rotate(0)' filter='url(#sh)'><rect x='-100.0' y='-45.0' width='200' height='90' rx='14' fill='#FFF8EA' stroke='#111' stroke-width='10'/><rect x='-100.0' y='-45.0' width='200' height='23' rx='14' fill='#111' stroke='#111' stroke-width='10'/><text y='-28' text-anchor='middle' font-size='14' fill='#fff' font-family='Anton, Impact, sans-serif'>PRICE</text><text y='24' text-anchor='middle' font-size='44' fill='#111' font-family='Anton, Impact, sans-serif'>$60,000</text></g>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(800 640) rotate(-15)' filter='url(#sh)'><circle r='58' fill='#FFC83D' stroke='#8A5A00' stroke-width='8'/><circle r='41' fill='none' stroke='#FFE9A8' stroke-width='5'/><text y='21' text-anchor='middle' font-size='61' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(1530 600) rotate(20)' filter='url(#sh)'><circle r='50' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='35' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='18' text-anchor='middle' font-size='52' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(1590 470) rotate(10)' filter='url(#sh)'><circle r='40' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='28' fill='none' stroke='#FFE9A8' stroke-width='3'/><text y='14' text-anchor='middle' font-size='42' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(760 480) rotate(-10)' filter='url(#sh)'><circle r='44' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='16' text-anchor='middle' font-size='46' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g>"
+   },
+   {
+    "type": "penny",
+    "x": 360,
+    "y": 1120,
+    "r": 330,
+    "mood": "shocked",
+    "armL": -160,
+    "armR": 30,
+    "sweat": 1,
+    "lines": true,
+    "look": [
+     0.9,
+     -0.2
+    ]
+   },
+   {
+    "type": "text",
+    "x": 1160,
+    "y": 150,
+    "size": 170,
+    "lines": [
+     [
+      [
+       "$12,205",
+       "y"
+      ]
+     ],
+     [
+      [
+       "IN",
+       "w"
+      ],
+      [
+       "INTEREST",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.05
+   }
+  ]
+ },
+ "ep20_car_loan_levels_B": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 640,
+    "y": 500,
+    "c1": "#22D3C5",
+    "c2": "#0A6F69"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><rect x='180' y='820' width='900' height='140' fill='#3A3F4A' stroke='#111' stroke-width='10'/><rect x='180' y='938' width='900' height='22' fill='#22C55E'/><text x='215' y='915' font-size='70' fill='#22C55E' font-family='Anton, Impact, sans-serif'>P1</text><rect x='180' y='670' width='900' height='140' fill='#3A3F4A' stroke='#111' stroke-width='10'/><rect x='180' y='788' width='900' height='22' fill='#3B82F6'/><text x='215' y='765' font-size='70' fill='#3B82F6' font-family='Anton, Impact, sans-serif'>P2</text><rect x='180' y='520' width='900' height='140' fill='#3A3F4A' stroke='#111' stroke-width='10'/><rect x='180' y='638' width='900' height='22' fill='#FACC15'/><text x='215' y='615' font-size='70' fill='#FACC15' font-family='Anton, Impact, sans-serif'>P3</text><rect x='180' y='370' width='900' height='140' fill='#3A3F4A' stroke='#111' stroke-width='10'/><rect x='180' y='488' width='900' height='22' fill='#F97316'/><text x='215' y='465' font-size='70' fill='#F97316' font-family='Anton, Impact, sans-serif'>P4</text><rect x='180' y='220' width='900' height='140' fill='#3A3F4A' stroke='#111' stroke-width='10'/><rect x='180' y='338' width='900' height='22' fill='#EF4444'/><text x='215' y='315' font-size='70' fill='#EF4444' font-family='Anton, Impact, sans-serif'>P5</text></g><g transform='translate(520 938) rotate(0) scale(0.33)' filter='url(#sh)'><ellipse cx='0' cy='0' rx='330' ry='26' fill='#000' opacity='.35'/><rect x='-300' y='-160' width='600' height='130' rx='44' fill='#22C55E' stroke='#111' stroke-width='12'/><path d='M-175 -158 L-110 -275 L125 -275 L200 -158 Z' fill='#22C55E' stroke='#111' stroke-width='12' stroke-linejoin='round'/><path d='M-142 -168 L-98 -250 L-5 -250 L-5 -168Z' fill='#BFE3FF'/><path d='M15 -168 L15 -250 L112 -250 L165 -168Z' fill='#BFE3FF'/><rect x='262' y='-138' width='34' height='28' rx='8' fill='#FFF3B0' stroke='#111' stroke-width='5'/><circle cx='-180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='-180' cy='-34' r='30' fill='#D0D4DC'/><circle cx='180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='180' cy='-34' r='30' fill='#D0D4DC'/></g><g transform='translate(520 788) rotate(0) scale(0.33)' filter='url(#sh)'><ellipse cx='0' cy='0' rx='330' ry='26' fill='#000' opacity='.35'/><rect x='-300' y='-160' width='600' height='130' rx='44' fill='#3B82F6' stroke='#111' stroke-width='12'/><path d='M-175 -158 L-110 -275 L125 -275 L200 -158 Z' fill='#3B82F6' stroke='#111' stroke-width='12' stroke-linejoin='round'/><path d='M-142 -168 L-98 -250 L-5 -250 L-5 -168Z' fill='#BFE3FF'/><path d='M15 -168 L15 -250 L112 -250 L165 -168Z' fill='#BFE3FF'/><rect x='262' y='-138' width='34' height='28' rx='8' fill='#FFF3B0' stroke='#111' stroke-width='5'/><circle cx='-180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='-180' cy='-34' r='30' fill='#D0D4DC'/><circle cx='180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='180' cy='-34' r='30' fill='#D0D4DC'/></g><g transform='translate(520 638) rotate(0) scale(0.33)' filter='url(#sh)'><ellipse cx='0' cy='0' rx='330' ry='26' fill='#000' opacity='.35'/><rect x='-300' y='-160' width='600' height='130' rx='44' fill='#FACC15' stroke='#111' stroke-width='12'/><path d='M-175 -158 L-110 -275 L125 -275 L200 -158 Z' fill='#FACC15' stroke='#111' stroke-width='12' stroke-linejoin='round'/><path d='M-142 -168 L-98 -250 L-5 -250 L-5 -168Z' fill='#BFE3FF'/><path d='M15 -168 L15 -250 L112 -250 L165 -168Z' fill='#BFE3FF'/><rect x='262' y='-138' width='34' height='28' rx='8' fill='#FFF3B0' stroke='#111' stroke-width='5'/><circle cx='-180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='-180' cy='-34' r='30' fill='#D0D4DC'/><circle cx='180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='180' cy='-34' r='30' fill='#D0D4DC'/></g><g transform='translate(520 488) rotate(0) scale(0.33)' filter='url(#sh)'><ellipse cx='0' cy='0' rx='330' ry='26' fill='#000' opacity='.35'/><rect x='-300' y='-160' width='600' height='130' rx='44' fill='#F97316' stroke='#111' stroke-width='12'/><path d='M-175 -158 L-110 -275 L125 -275 L200 -158 Z' fill='#F97316' stroke='#111' stroke-width='12' stroke-linejoin='round'/><path d='M-142 -168 L-98 -250 L-5 -250 L-5 -168Z' fill='#BFE3FF'/><path d='M15 -168 L15 -250 L112 -250 L165 -168Z' fill='#BFE3FF'/><rect x='262' y='-138' width='34' height='28' rx='8' fill='#FFF3B0' stroke='#111' stroke-width='5'/><circle cx='-180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='-180' cy='-34' r='30' fill='#D0D4DC'/><circle cx='180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='180' cy='-34' r='30' fill='#D0D4DC'/></g><g transform='translate(520 338) rotate(0) scale(0.33)' filter='url(#sh)'><ellipse cx='0' cy='0' rx='330' ry='26' fill='#000' opacity='.35'/><rect x='-300' y='-160' width='600' height='130' rx='44' fill='#EF4444' stroke='#111' stroke-width='12'/><path d='M-175 -158 L-110 -275 L125 -275 L200 -158 Z' fill='#EF4444' stroke='#111' stroke-width='12' stroke-linejoin='round'/><path d='M-142 -168 L-98 -250 L-5 -250 L-5 -168Z' fill='#BFE3FF'/><path d='M15 -168 L15 -250 L112 -250 L165 -168Z' fill='#BFE3FF'/><rect x='262' y='-138' width='34' height='28' rx='8' fill='#FFF3B0' stroke='#111' stroke-width='5'/><circle cx='-180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='-180' cy='-34' r='30' fill='#D0D4DC'/><circle cx='180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='180' cy='-34' r='30' fill='#D0D4DC'/></g>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(860 270) rotate(4)' filter='url(#sh)'><rect x='-190.0' y='-95.0' width='380' height='190' rx='14' fill='#FFF8EA' stroke='#111' stroke-width='10'/><rect x='-190.0' y='-95.0' width='380' height='49' rx='14' fill='#E5202B' stroke='#111' stroke-width='10'/><text y='-59' text-anchor='middle' font-size='28' fill='#fff' font-family='Anton, Impact, sans-serif'>INTEREST</text><text y='51' text-anchor='middle' font-size='80' fill='#111' font-family='Anton, Impact, sans-serif'>$12,205</text></g><g transform='translate(860 880) rotate(-3)' filter='url(#sh)'><rect x='-150.0' y='-75.0' width='300' height='150' rx='14' fill='#FFF8EA' stroke='#111' stroke-width='10'/><rect x='-150.0' y='-75.0' width='300' height='39' rx='14' fill='#11A866' stroke='#111' stroke-width='10'/><text y='-46' text-anchor='middle' font-size='22' fill='#fff' font-family='Anton, Impact, sans-serif'>INTEREST</text><text y='40' text-anchor='middle' font-size='63' fill='#111' font-family='Anton, Impact, sans-serif'>$4,068</text></g>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(1110 300) rotate(10)' filter='url(#sh)'><circle r='46' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(1150 420) rotate(-12)' filter='url(#sh)'><circle r='38' fill='#FFC83D' stroke='#8A5A00' stroke-width='5'/><circle r='27' fill='none' stroke='#FFE9A8' stroke-width='3'/><text y='14' text-anchor='middle' font-size='40' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g>"
+   },
+   {
+    "type": "penny",
+    "x": 1530,
+    "y": 1120,
+    "r": 330,
+    "mood": "shocked",
+    "armL": -150,
+    "armR": 40,
+    "sweat": 0,
+    "lines": true,
+    "look": [
+     -0.9,
+     -0.4
+    ]
+   },
+   {
+    "type": "text",
+    "x": 1430,
+    "y": 160,
+    "size": 140,
+    "lines": [
+     [
+      [
+       "WHICH",
+       "w"
+      ],
+      [
+       "LEVEL?",
+       "y"
+      ]
+     ]
+    ],
+    "gap": 1.1
+   }
+  ]
+ },
+ "ep20_car_loan_levels_C": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 1200,
+    "y": 600,
+    "c1": "#FFE14A",
+    "c2": "#E89A00"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<path d='M560 1010 L1400 1010 L1400 660 Z' fill='#4A505C' stroke='#111' stroke-width='12' filter='url(#sh)'/><g transform='translate(1060 850) rotate(-22) scale(0.95)' filter='url(#sh)'><ellipse cx='0' cy='0' rx='330' ry='26' fill='#000' opacity='.35'/><rect x='-300' y='-160' width='600' height='130' rx='44' fill='#2563EB' stroke='#111' stroke-width='12'/><path d='M-175 -158 L-110 -275 L125 -275 L200 -158 Z' fill='#1D4ED8' stroke='#111' stroke-width='12' stroke-linejoin='round'/><path d='M-142 -168 L-98 -250 L-5 -250 L-5 -168Z' fill='#BFE3FF'/><path d='M15 -168 L15 -250 L112 -250 L165 -168Z' fill='#BFE3FF'/><rect x='262' y='-138' width='34' height='28' rx='8' fill='#FFF3B0' stroke='#111' stroke-width='5'/><circle cx='-180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='-180' cy='-34' r='30' fill='#D0D4DC'/><circle cx='180' cy='-34' r='66' fill='#222' stroke='#111' stroke-width='8'/><circle cx='180' cy='-34' r='30' fill='#D0D4DC'/></g>"
+   },
+   {
+    "type": "tag",
+    "x": 1520,
+    "y": 300,
+    "label": "$802/MO",
+    "color": "#11A866",
+    "rot": 6,
+    "s": 1.0
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(760 380) rotate(12)' filter='url(#sh)'><circle r='50' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='35' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='18' text-anchor='middle' font-size='52' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(880 260) rotate(-8)' filter='url(#sh)'><circle r='40' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='28' fill='none' stroke='#FFE9A8' stroke-width='3'/><text y='14' text-anchor='middle' font-size='42' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g>"
+   },
+   {
+    "type": "penny",
+    "x": 360,
+    "y": 1120,
+    "r": 330,
+    "mood": "shocked",
+    "armL": -150,
+    "armR": -40,
+    "sweat": 1,
+    "lines": true,
+    "look": [
+     1.0,
+     -0.3
+    ]
+   },
+   {
+    "type": "text",
+    "x": 1100,
+    "y": 150,
+    "size": 140,
+    "lines": [
+     [
+      [
+       "BIGGER",
+       "w"
+      ],
+      [
+       "CAR?!",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.1
+   }
+  ]
  }
 }
