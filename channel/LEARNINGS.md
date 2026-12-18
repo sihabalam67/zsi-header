@@ -316,3 +316,12 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   - "Credit Score Explained / Complete Beginner's Guide" (irza, 180x, 22 min): evergreen beginner guide, infographic slides.
   - Shorts: a cartoon character explains one money rule ("Ducky explains Taxes", 5.4M on 21.6K subs).
   These animated winners run 14-36 min (longer than our 8-10). No real-brand logos for us (Josh Invests uses Fidelity's).
+- Animated competitor outliers 2026-12-18 (nightly; 38 confirmed animated channels of 80 reviewed by thumbnail):
+  1. "How Binance Lost $6,300,000,000 in One Night" (Gloam, 2.6M views on 8.7K subs, 300x, 15 min) and "Who Does America Owe
+     $40 Trillion? (Explained Like You're 5)" (PENNY, 1.16M on 14.7K, 79x, 15 min): one giant dollar number + "how/who" question,
+     cartoon money-history explainer ~15 min. Our ep19 bitcoin and debt/deficit topics fit this; use "Explained Like You're 5".
+  2. "Your Life at Every Level of a Reverse Mortgage" (Life in Levels, 73x) + Dark Ledger "Every Level of Wealth" (1.44M): the
+     LEVELS ladder format is repeatable on any money topic (credit score, salary, net worth, retirement savings).
+  3. Shorts: a cartoon character explains ONE money rule or story ("Roth IRA explained for beginners" 172x on 1.3K subs; "Who
+     gets your Social Security after you die? (6 people)" 95x; "How $100 became $204,984" 113x). Note: a competitor named
+     "PENNY" exists (14.7K subs); keep our Penny visually distinct and never use their name in titles.
