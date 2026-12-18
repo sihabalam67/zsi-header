@@ -9,7 +9,7 @@ make same-day videos on what's live today, no week-ahead schedules." This file i
   "Brian - Deep, Resonant and Comforting" (ElevenLabs premade, American, built for narration); engine.py reads its id from
   channel/voice.json automatically. ELEVENLABS_NARRATOR=clone brings the clone back, only if the owner asks.
 - Model: eleven_multilingual_v2 by default (the v2-vs-v3 test ended Dec 17: v2 slightly ahead); eleven_v3 only for single
-  emotional lines. Re-check voice speed (EL_SPEED, default 1.12) on the first Brian video and note it in LEARNINGS.
+  emotional lines. PACE (checked on ep20): long videos run Brian with EL_SPEED=1.0 EL_MAXPAUSE=0.45 (~160 wpm); the 1.12 default is too fast for long videos (~190 wpm) but OK for Shorts.
 - ElevenLabs Pro plan: 610,000 characters/month, resets on the 2nd. Key: ELEVENLABS_API_KEY (Default environment, never print it).
   engine.py uses ElevenLabs when ELEVENLABS_VOICE_ID is set (it still gates the ElevenLabs path). Check at the start of a run:
   `python3 -c "import os;print(bool(os.environ.get('ELEVENLABS_VOICE_ID')))"`. If False, run the voice step in a fresh child session.
