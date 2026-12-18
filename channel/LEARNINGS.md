@@ -297,3 +297,11 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - Dec 18 OWNER DECISION: stop using the owner's cloned voice. All new narration uses the stock ElevenLabs narrator
   "Brian - Deep, Resonant and Comforting" (channel/voice.json, read by engine.py). New descriptions end
   "Original script and animation. Narrated with an AI voice." (syntheticMedia stays true). Old videos keep their line.
+- Competitor outliers Dec 18 (catch-up collection: 4,833 videos / 2,998 channels; the Dec 3-17 nightly runs never saved their
+  data, only the Dec 17 summary survives: "Why So Many Americans REGRET Buying Tiny Homes" 2.43M views on 8.9K subs, 274x;
+  "Amendment 3 & Your Florida Property Taxes" 105K on 1.1K subs, 94x). Patterns to use:
+  1. Long: evergreen, searchable how-it-works money questions beat news: Social Security 62 vs 70 (2.6M / 13.7K subs),
+     credit score explained, 401(k) down 10% + history, Rule of 55, $50,000 in a high-yield savings account, property taxes.
+  2. Shorts: "How I split every paycheck (5 percentages)" 819K on 1.75K subs; savings challenges; "how the rich buy cars/houses";
+     cost-of-living comparisons. Concrete personal-money rules, not headlines.
+  3. Title shapes that win small channels: "X vs Y. The math will surprise you.", "What I learned after...", "<thing> explained".
