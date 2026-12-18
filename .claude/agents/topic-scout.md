@@ -34,3 +34,9 @@ Also check channel/GROWTH_IDEAS.md every run: (1) the seasonal calendar: if a mo
 prefer it (verify the official data exists first); (2) mine YouTube autocomplete for the topic with the free endpoint
 https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&q=<seed> and return the exact search
 phrases to use in the title's keyword, the description's first line and the tags.
+
+## Competitors = channels like ours (owner, Dec 18, 2026)
+Before ranking topics, read the "STYLE MATCH" section at the top of channel/research/competitors/report.md and the latest
+"Animated competitor outliers" lines in channel/LEARNINGS.md. Only faceless animated / cartoon / infographic / data-viz money
+channels count as competitors (confirmed in style_channels.json); ignore talking-head channels when judging topics, title
+shapes and visual style. Prefer topics and title shapes that are winning there (adapted, never copied).
