@@ -36,7 +36,14 @@ VOICE = os.environ.get('VOICE', 'af_heart')
 AUDIO_STYLE = os.environ.get('AUDIO_STYLE', 'upgrade')  # 'classic' = weeks 1-2 sound
 # VOICE_ENGINE=chatterbox: expressive MIT-licensed voice; each line is checked with Whisper, retried, then Kokoro
 VOICE_ENGINE = os.environ.get('VOICE_ENGINE', 'elevenlabs' if os.environ.get('ELEVENLABS_VOICE_ID') else 'chatterbox')
-# 'elevenlabs' = the owner's own cloned voice (from Dec 2, 2026), 'chatterbox' = default before, 'kokoro' = weeks 1-2
+# 'elevenlabs' = ElevenLabs. From Dec 18, 2026 (owner decision) the narrator is the stock voice in channel/voice.json
+# (Brian), not the owner's clone; ELEVENLABS_NARRATOR=clone uses the ELEVENLABS_VOICE_ID secret again.
+# 'chatterbox' = default before Dec 2, 'kokoro' = weeks 1-2
+def el_voice():
+    if os.environ.get('ELEVENLABS_NARRATOR') == 'clone':
+        return os.environ['ELEVENLABS_VOICE_ID']
+    import json as _j
+    return _j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'voice.json')))['voice_id']
 VOICELAB_PY = os.environ.get('VOICELAB_PY', '/home/user/voicelab/venv/bin/python')
 CB_EXAG, CB_CFG = 0.5, 0.3                         # calmer, slower delivery than Chatterbox's defaults
 CB_DRAMA = 0.8  # lines written with a leading '!' (hooks, big reveals) get a more expressive read
@@ -49,7 +56,7 @@ def voice_id():
     if VOICE_ENGINE == 'kokoro':
         return VOICE
     if VOICE_ENGINE == 'elevenlabs':  # hash only, never the raw voice id
-        vid = hashlib.md5(os.environ.get('ELEVENLABS_VOICE_ID', '').encode()).hexdigest()[:8]
+        vid = hashlib.md5(el_voice().encode()).hexdigest()[:8]
         return f"elevenlabs-{vid}-{os.environ.get('ELEVENLABS_MODEL', 'eleven_multilingual_v2')}-s{os.environ.get('EL_SPEED', '1.12')}"
     return f'chatterbox-{CB_EXAG}-{CB_CFG}-{CB_TEMPO}'
 KENNEY = os.path.join(STUDIO, 'assets', 'audio', 'kenney')
@@ -668,7 +675,7 @@ _EL_CHARS = 0
 
 
 def tts_elevenlabs(text, seed=0, exag=None):
-    """The owner's cloned voice via the ElevenLabs API. Key: ELEVENLABS_API_KEY, or a network secret on
+    """The narrator voice (channel/voice.json; the owner's clone only with ELEVENLABS_NARRATOR=clone) via the ElevenLabs API. Key: ELEVENLABS_API_KEY, or a network secret on
     api.elevenlabs.io (the proxy fills in the xi-api-key header). Voice: ELEVENLABS_VOICE_ID. Returns mono float32 at SR."""
     import json as _j, urllib.request as _u
     global _EL_CHARS
@@ -676,7 +683,7 @@ def tts_elevenlabs(text, seed=0, exag=None):
     cap = int(os.environ.get('ELEVENLABS_CHAR_BUDGET', '0') or 0)
     if cap and _EL_CHARS > cap:
         sys.exit(f'ElevenLabs character budget {cap} reached in this run; stopping before spending more')
-    vid = os.environ['ELEVENLABS_VOICE_ID']
+    vid = el_voice()
     body = {'text': text, 'model_id': os.environ.get('ELEVENLABS_MODEL', 'eleven_multilingual_v2'), 'seed': seed,
             'voice_settings': {'stability': 0.35 if exag else 0.5, 'similarity_boost': 0.85,
                                'style': 0.35 if exag else 0.15, 'use_speaker_boost': True,

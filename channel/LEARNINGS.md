@@ -293,3 +293,7 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   DFEDTARU) shown only as "context, not the cause".
 - Dec 17: publish_batch.py appends "Watch next"/"Full series" AFTER the AI/education disclaimer when the kit doesn't already
   contain them (ep18 went out that way; fixed by API the next day). Rule: put those lines above the disclaimer in every kit.
+
+- Dec 18 OWNER DECISION: stop using the owner's cloned voice. All new narration uses the stock ElevenLabs narrator
+  "Brian - Deep, Resonant and Comforting" (channel/voice.json, read by engine.py). New descriptions end
+  "Original script and animation. Narrated with an AI voice." (syntheticMedia stays true). Old videos keep their line.

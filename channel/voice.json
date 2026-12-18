@@ -1,0 +1,6 @@
+{
+ "_note": "Narrator for every new video. Owner decision Dec 18, 2026: stop using the owner's cloned voice; use a polished stock ElevenLabs narrator. Set ELEVENLABS_NARRATOR=clone to go back to the clone (only on the owner's say-so).",
+ "narrator": "Brian - Deep, Resonant and Comforting (ElevenLabs premade)",
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "disclosure": "Original script and animation. Narrated with an AI voice."
+}

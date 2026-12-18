@@ -4,20 +4,19 @@ The owner handed Coin Theory over completely: "the channel is yours, the one goa
 make same-day videos on what's live today, no week-ahead schedules." This file is the daily routine. It replaces the
 "2 long videos a week" rule in RESET_PLAN.md (the English channel plan there still stands as a later option).
 
-## VOICE (owner's order, Dec 2, 2026): every video and Short is narrated in the OWNER'S OWN cloned voice
-- Dec 4 voice upgrade (owner: "use whatever is best"): the clone is an INSTANT clone from 1 sample. Engine now asks
-  ElevenLabs for native speed (EL_SPEED, default 1.12) and no longer speeds audio up afterwards (EL_TEMPO default 1.0).
-  VOICE TEST, next 6 Shorts: alternate eleven_multilingual_v2 (default) and eleven_v3 (run voice.py with
-  ELEVENLABS_MODEL=eleven_v3); record "voice": "v2"/"v3" for each in channel/out/styles.json and compare swipe-away %,
-  kept@30s and avg view % in the Thursday report; keep the winner. The real fix is a Professional Voice Clone
-  (owner records 30+ min); when the owner swaps ELEVENLABS_VOICE_ID, the cache key changes automatically.
-- ElevenLabs voice "Md Sihab" (cloned), Pro plan: 610,000 characters/month, resets on the 2nd. engine.py uses it
-  automatically when ELEVENLABS_VOICE_ID is set (key: ELEVENLABS_API_KEY; both live in the Default environment, never print them).
-  Check at the start of a run: `python3 -c "import os;print(bool(os.environ.get('ELEVENLABS_VOICE_ID')))"`. If False, this
-  session started before the key was added: run the voice step in a fresh child session (create_session) instead.
+## VOICE (owner's order, Dec 18, 2026): every NEW video and Short is narrated by the stock ElevenLabs narrator in channel/voice.json
+- The owner said the cloned voice is not good enough: do NOT use the owner's clone any more. The narrator is
+  "Brian - Deep, Resonant and Comforting" (ElevenLabs premade, American, built for narration); engine.py reads its id from
+  channel/voice.json automatically. ELEVENLABS_NARRATOR=clone brings the clone back, only if the owner asks.
+- Model: eleven_multilingual_v2 by default (the v2-vs-v3 test ended Dec 17: v2 slightly ahead); eleven_v3 only for single
+  emotional lines. Re-check voice speed (EL_SPEED, default 1.12) on the first Brian video and note it in LEARNINGS.
+- ElevenLabs Pro plan: 610,000 characters/month, resets on the 2nd. Key: ELEVENLABS_API_KEY (Default environment, never print it).
+  engine.py uses ElevenLabs when ELEVENLABS_VOICE_ID is set (it still gates the ElevenLabs path). Check at the start of a run:
+  `python3 -c "import os;print(bool(os.environ.get('ELEVENLABS_VOICE_ID')))"`. If False, run the voice step in a fresh child session.
 - engine.speak stops rather than mixing voices if ElevenLabs fails. Never fall back to Chatterbox/Kokoro without telling the owner.
-- Disclosure: a clone of a real person's voice counts as altered/synthetic content. Upload kits use "syntheticMedia": true and the
-  description ends "Narrated with an AI clone of the creator's own voice." (not "an AI voice"). Meta captions: "AI voice clone of the creator."
+- Disclosure: keep "syntheticMedia": true. Descriptions now end "This video is for education only and is not financial advice.\n
+  Original script and animation. Narrated with an AI voice." (no "clone of the creator" any more). Meta captions: "AI voice."
+  Videos published before Dec 18 keep their old (accurate) clone line.
 - Budget: about 9,000 characters per long video, 700 per Short (x up to 3 retries). Stop and tell the owner above 80% of the month.
 
 ## Why this format (from our own data, Nov 19)
