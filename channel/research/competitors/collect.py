@@ -24,17 +24,21 @@ sys.path.insert(0, os.path.join(ROOT, 'youtube'))
 from upload import client  # noqa: E402
 from googleapiclient.errors import HttpError  # noqa: E402
 
-QUERIES = [
-    'how to save money', 'budgeting for beginners', 'how to budget money', 'credit card tips', 'credit score explained',
-    'how to build credit', 'pay off debt fast', 'debt snowball', 'student loans explained', 'index funds explained',
-    'how to invest for beginners', 'how to invest $1000', 'roth ira explained', '401k explained', 'stock market for beginners',
-    'high yield savings account', 'emergency fund', 'passive income ideas', 'side hustle ideas', 'make money online',
-    'personal finance tips', 'money mistakes', 'how to retire early', 'compound interest explained', 'inflation explained',
-    'taxes explained', 'how to buy a house', 'renting vs buying', 'car loan mistakes', 'how rich people think about money',
-    'money habits', 'frugal living tips', 'living paycheck to paycheck', 'salary negotiation', 'how much to save',
-    'net worth by age', 'millionaire habits', 'dividend investing', 'etf vs mutual fund', 'social security explained',
-    'cost of living 2026', 'grocery prices', 'recession explained', 'stock market crash', 'gold investing',
-    'crypto for beginners', 'financial freedom', 'money tips for young adults', 'what to do with $10000', 'how banks make money',
+QUERIES = [  # Dec 18 (owner): research channels that make videos LIKE OURS - faceless, animated / motion-graphics /
+    # data-viz money explainers made with code or animation tools - not talking-head channels.
+    'money explained animation', 'personal finance animated', 'how money works animated', 'economics explained animation',
+    'animated finance explainer', 'finance motion graphics', 'money infographic video', 'data visualization money',
+    'stick figure finance', 'whiteboard animation money', 'cartoon money explained', 'inflation explained animation',
+    'credit score explained animation', 'compound interest animation', 'how banks work animated', 'stock market explained animation',
+    '401k explained animated', 'social security explained animation', 'taxes explained animated', 'how credit cards work animation',
+    'why is everything so expensive explained', 'cost of living explained animation', 'housing crisis explained animation',
+    'recession explained animation', 'how the rich avoid taxes explained', 'debt explained animation', 'budgeting animated',
+    'how to save money animated', 'side hustle explained animation', 'faceless finance channel', 'money facts shorts animation',
+    'price then vs now', 'what $100 buys then and now', 'inflation then vs now', 'how much things cost in 1970 vs today',
+    'net worth explained animation', 'gold explained animation', 'bitcoin explained animation', 'interest rates explained animated',
+    'how mortgages work animation', 'car loan explained animation', 'student loans explained animation', 'minimum wage explained',
+    'why rent is so high explained', 'how billionaires make money explained', 'economy explained simply', 'money psychology animated',
+    'financial literacy animation', 'money lessons animated story', 'animated money story',
 ]
 FIELDS_V = ['video_id', 'channel_id', 'channel_title', 'title', 'published_at', 'duration_s', 'views', 'likes', 'comments',
             'tags', 'category_id', 'language', 'thumb_url', 'query', 'first_seen', 'last_seen']

@@ -8,6 +8,7 @@ reported as "missing". Filters: English or unknown audio language, money topic i
 video, channel with >= 1,000 subscribers (tiny channels make the ratio meaningless) and >= 10,000 views.
 """
 import csv
+import json
 import datetime as dt
 import os
 import re
@@ -75,6 +76,15 @@ FEATS = {
 }
 
 
+STYLE_RX = re.compile(r'animat|cartoon|infograph|visuali[sz]|motion graphic|whiteboard|stick ?figure|explained|explainer|in \\d+ (?:seconds|minutes)|then vs now|then and now', re.I)
+FACE_RX = re.compile(r"\\b(?:I|I'm|I've|my|me|we|our)\\b|vlog|reacts?|podcast|interview|day in (?:the|my) life", re.I)
+
+
+def style_review():
+    p = os.path.join(HERE, 'style_channels.json')  # channel_id -> {"style": "animated"|"face"|"other", "title":..., "note":...}
+    return json.load(open(p)) if os.path.exists(p) else {}
+
+
 def main():
     vids = list(csv.DictReader(open(os.path.join(HERE, 'videos.csv'), encoding='utf-8')))
     chans = {r['channel_id']: r for r in csv.DictReader(open(os.path.join(HERE, 'channels.csv'), encoding='utf-8'))}
@@ -140,6 +150,31 @@ def main():
             out.append(f'| {tname} | {len(sc)} | {tops.get(tname, 0)} | {stats.median(sc):.2f}x |')
         tagc = Counter(t.strip().lower() for r in top for t in r['tags'].split('|') if t.strip())
         out.append('\n**Most used tags in the top 50:** ' + ', '.join(f'{t} ({n})' for t, n in tagc.most_common(30)))
+    # STYLE MATCH (owner, Dec 18): channels that make videos like ours - faceless animated / data-viz explainers.
+    rev = style_review()
+    matched = [r for r in rows if rev.get(r['channel_id'], {}).get('style') == 'animated']
+    cand = {}
+    for r in rows:
+        if r['channel_id'] in rev:
+            continue
+        txt = r['title'] + ' ' + r['tags'] + ' ' + r['channel_title'] + ' ' + r.get('query', '')
+        if STYLE_RX.search(txt) and not FACE_RX.search(r['title']):
+            cand.setdefault(r['channel_id'], r)
+    style_out = ['\n## STYLE MATCH: faceless animated / data-viz money explainers (our format)\n',
+                 f'Channels reviewed as animated (style_channels.json, thumbnails checked by eye): '
+                 f'{sum(1 for v in rev.values() if v.get("style") == "animated")}; reviewed as other: '
+                 f'{sum(1 for v in rev.values() if v.get("style") != "animated")}; unreviewed candidates: {len(cand)}.\n']
+    for label, grp in (('Long', [r for r in matched if not r['short']]), ('Shorts', [r for r in matched if r['short']])):
+        style_out.append(f'\n### {label}: top {min(30, len(grp))} of {len(grp)} from confirmed animated channels\n')
+        style_out.append('| # | Title | Channel | Views | Subs | Outlier | Length | Topic |\n|---|---|---|---|---|---|---|---|')
+        for i, r in enumerate(grp[:30], 1):
+            style_out.append(f'| {i} | {r["title"][:80].replace("|", "/")} | {r["channel_title"][:25]} | {r["views"]:,} | {r["subs"]:,} '
+                             f'| {r["score"]:.1f}x | {int(r["dur"]//60)}:{int(r["dur"]%60):02d} | {r["topic"]} |')
+    style_out.append('\n### Candidates to review next (best outlier per unreviewed channel; check the thumbnail, then add to style_channels.json)\n')
+    style_out.append('| Channel id | Channel | Best title | Outlier | Thumbnail |\n|---|---|---|---|---|')
+    for cid, r in sorted(cand.items(), key=lambda x: -x[1]['score'])[:40]:
+        style_out.append(f'| {cid} | {r["channel_title"][:25]} | {r["title"][:70].replace("|", "/")} | {r["score"]:.1f}x | {r["thumb_url"]} |')
+    out[2:2] = style_out  # put our-format section first, right after the header
     open(os.path.join(HERE, 'report.md'), 'w').write('\n'.join(out) + '\n')
     with open(os.path.join(HERE, 'top50.csv'), 'w', newline='', encoding='utf-8') as f:
         w = csv.writer(f)

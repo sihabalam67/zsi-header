@@ -305,3 +305,14 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   2. Shorts: "How I split every paycheck (5 percentages)" 819K on 1.75K subs; savings challenges; "how the rich buy cars/houses";
      cost-of-living comparisons. Concrete personal-money rules, not headlines.
   3. Title shapes that win small channels: "X vs Y. The math will surprise you.", "What I learned after...", "<thing> explained".
+- Dec 18 OWNER: competitor research = channels that make videos LIKE OURS (faceless, animated / cartoon / infographic /
+  data-viz, made with code or animation tools), not talking heads. collect.py now searches animated-explainer queries;
+  analyze.py puts a "STYLE MATCH" section first, built from channels confirmed by eye in style_channels.json.
+  First 10 confirmed (of 40 reviewed): Dark Ledger, Finance Simplified, Fred - Money Historian, irza Life, Josh Invests,
+  EDuckation, Mindception, ArvoAnimatics, DiEM ARCHiVE, Trust Issues. What wins for them:
+  - "How Banks Treat You at Every Level of Wealth - $0 to $25M" (Dark Ledger, 1.37M views on 32K subs): tiered "every level" ladder.
+  - "Dividend vs Growth: The Math Most Investors Ignore" / "Explained in 20 Minutes" (Finance Simplified, 48x): X vs Y + the math.
+  - "The 2008 Financial Crisis Explained Like You're 5" (Fred, 49x, 36 min): money history, simple words, long.
+  - "Credit Score Explained / Complete Beginner's Guide" (irza, 180x, 22 min): evergreen beginner guide, infographic slides.
+  - Shorts: a cartoon character explains one money rule ("Ducky explains Taxes", 5.4M on 21.6K subs).
+  These animated winners run 14-36 min (longer than our 8-10). No real-brand logos for us (Josh Invests uses Fidelity's).

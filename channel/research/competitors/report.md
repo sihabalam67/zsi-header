@@ -3,6 +3,83 @@
 Collected: 4833 videos; usable after filters: 1670 (498 Shorts <=3 min, 1172 long). Channels: 2998. Outlier score = views / subscribers.
 
 
+## STYLE MATCH: faceless animated / data-viz money explainers (our format)
+
+Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 10; reviewed as other: 30; unreviewed candidates: 176.
+
+
+### Long: top 11 of 11 from confirmed animated channels
+
+| # | Title | Channel | Views | Subs | Outlier | Length | Topic |
+|---|---|---|---|---|---|---|---|
+| 1 | Credit Score Explained / Complete Beginner’s Guide | irza Life | 810,637 | 4,500 | 180.1x | 21:46 | credit cards / credit score |
+| 2 | The 2008 Financial Crisis Explained Like You’re 5 | Fred - Money Historian | 246,708 | 5,030 | 49.0x | 36:04 | economy / prices / recession |
+| 3 | Dividend Stocks vs. Growth Stocks: The Math Most Investors Ignore | Finance Simplified | 208,272 | 4,320 | 48.2x | 20:10 | investing / stocks / index funds |
+| 4 | How Banks Treat You at Every Level of Wealth — $0 to $25M | Dark Ledger | 1,370,281 | 32,200 | 42.6x | 14:10 | rich mindset / habits / net worth |
+| 5 | Stop Guessing! Growth vs Dividend Stocks Explained in 20 Minutes | Finance Simplified | 173,847 | 4,320 | 40.2x | 21:11 | investing / stocks / index funds |
+| 6 | Invest In These 5 Assets To Replace Your Paycheck & Never Work Again | Josh Invests | 1,449,946 | 60,700 | 23.9x | 16:17 | investing / stocks / index funds |
+| 7 | $25/week into Fidelity Index Funds will SURPASS Your Full-Time Job ($4800 /month | Josh Invests | 896,713 | 60,700 | 14.8x | 15:23 | investing / stocks / index funds |
+| 8 | $35/week into Fidelity Index Funds will SURPASS Your Full-Time Job ($8,000 /mont | Josh Invests | 619,867 | 60,700 | 10.2x | 15:09 | investing / stocks / index funds |
+| 9 | How Much You Need Invested to Live Off Dividends | Dark Ledger | 239,245 | 32,200 | 7.4x | 11:13 | investing / stocks / index funds |
+| 10 | How Much SCHD Do You Need for $10,000/month? | Josh Invests | 98,407 | 60,700 | 1.6x | 17:52 | retirement (401k/IRA/Social Security) |
+| 11 | Turn $700 into Wealth: A Beginner's Guide to Dividend Investing | Josh Invests | 82,332 | 60,700 | 1.4x | 18:32 | investing / stocks / index funds |
+
+### Shorts: top 6 of 6 from confirmed animated channels
+
+| # | Title | Channel | Views | Subs | Outlier | Length | Topic |
+|---|---|---|---|---|---|---|---|
+| 1 | Ducky explains Taxes #animation #knowledge #uk | EDuckation | 5,419,659 | 21,600 | 250.9x | 1:08 | taxes |
+| 2 | How Rich Are You in India? / Net Worth Explained 🇮🇳 | Trust Issues  | 115,678 | 1,200 | 96.4x | 0:27 | rich mindset / habits / net worth |
+| 3 | How J. Paul Getty Built an Oil Empire with Zero Taxes #trendingshorts #tvshow #m | Mindception - Empowering  | 9,147,912 | 303,000 | 30.2x | 0:57 | taxes |
+| 4 | JUST BUY A HOUSE??😅 Ft. Gojo x Utahime #viral #jjk #jujutsukaisen #relatable | ArvoAnimatics | 2,028,808 | 86,100 | 23.6x | 0:24 | housing / rent |
+| 5 | Salem pays taxes / @DIEMARCHIVE | DiEM ARCHiVE | 20,606,027 | 1,370,000 | 15.0x | 0:37 | taxes |
+| 6 | She Rejected $10 And Got This Instead #salary  #negotiation  #shorts | Mindception - Empowering  | 242,626 | 303,000 | 0.8x | 0:54 | jobs / salary |
+
+### Candidates to review next (best outlier per unreviewed channel; check the thumbnail, then add to style_channels.json)
+
+| Channel id | Channel | Best title | Outlier | Thumbnail |
+|---|---|---|---|---|
+| UCt_1C3h0QZV9Xehw1FjLDaA | Reggie Bryant | I Maxed Out My Roth IRA for 2 Years. Here's What Happened. | 14.5x | https://i.ytimg.com/vi/mNE7c5ZJbfw/hqdefault.jpg |
+| UCGfZNwSj3NbvZY6mateZ0Nw | Florida Real Estate Insid | Florida Property Taxes: EVERYTHING Actually in the New Bill! - Sunday' | 13.8x | https://i.ytimg.com/vi/lQ3YnbdJ3_8/hqdefault.jpg |
+| UCL_A4jkwvKuMyToAPy3FQKQ | Council on Foreign Relati | How Norway manages its $2.25 trillion fund | 13.7x | https://i.ytimg.com/vi/aIwCKucn7Co/hqdefault.jpg |
+| UCjejYdOwv-Ck8xKERgYKb8Q | Money Coach Dave | The RIGHT Way to Build an Emergency Fund in 2026 | 13.5x | https://i.ytimg.com/vi/JTJ-gx23tb4/hqdefault.jpg |
+| UCzD1jTsHzr283ZF8d6P6d-A | the bald trader | Candlestick Patterns Explained in 1 Minute / Trading Basics for Beginn | 12.3x | https://i.ytimg.com/vi/zJJcBFp4ciM/hqdefault.jpg |
+| UCMl8WtFdqfnzzKcC2KWZZnQ | Kevin Explains | BANKS ARE NOW FLAGGING SOCIAL SECURITY DIRECT DEPOSITS: Check Yours Be | 10.7x | https://i.ytimg.com/vi/G8Ks2zHPLD8/hqdefault.jpg |
+| UCbOWKNdP0VvhyPrgM3ASDqQ | Senior Floor Report | New Bill Stops the 2032 Social Security Cut – CBO Score: ZERO. Here's  | 10.7x | https://i.ytimg.com/vi/cGViq3G7OvY/hqdefault.jpg |
+| UCQJ-FkvP2wbZdOlzK8Cby4g | Energized Agent | TRUMP Accounts: Good or Bad? 💵 Dave Ramsey ADVICE #trump #finance | 10.7x | https://i.ytimg.com/vi/UxSlLE3W4ws/hqdefault.jpg |
+| UC8ZYmCweKD2x-wy8PDEiFog | Epic Real Estate | Social Security Just Changed for Anyone Born Before 1967 | 10.5x | https://i.ytimg.com/vi/H3kx4CzI44g/hqdefault.jpg |
+| UCGWkF_upTpXcYfplZLW3CMg | Jacob Duke, CFP® | 2026 Tax Brackets Just Changed - Here's What Retirees Need To Know | 10.4x | https://i.ytimg.com/vi/t9nrhu2ErYE/hqdefault.jpg |
+| UCl42jG0SdOVmXjcy4MazKvw | Bille Finance | Your Life at Every Level of Credit Score (300 to 850) | 9.2x | https://i.ytimg.com/vi/R1YyfVI5pwM/hqdefault.jpg |
+| UCjzlHyzN-3sUfHTJvwtbgPA | Jackie Baker | 6 States Cutting Property Taxes to ZERO | 8.5x | https://i.ytimg.com/vi/e8c37kk1dyw/hqdefault.jpg |
+| UCfi6KUBUwoUNvLS0cR82i3A | GEODUDE | Inflation rates in Venezeula 🇻🇪 every year (1980 - 2026) | 8.0x | https://i.ytimg.com/vi/baW7_qqzK9Q/hqdefault.jpg |
+| UC9RN5YjEyVfNqg2nyety4cQ | Dr. Brittne Halford | Fin | RAP vs. IBR: Which Student Loan Plan Will Actually Save You Money in 2 | 7.8x | https://i.ytimg.com/vi/MuCskxL9Gwc/hqdefault.jpg |
+| UCWahu7-uoeJpMjPyCk21Wxw | Frank USA | THE IRS JUST RELEASED 2027 TAX RULES — PEOPLE BORN IN THE 40s, 50s & 6 | 7.0x | https://i.ytimg.com/vi/GpX3KGgDDuE/hqdefault.jpg |
+| UCALXriD9HFG1__t5SBrTQMA | Compound & Chill | What Happens If 5 People Invest $1,000 Differently? (Real Results Expl | 6.8x | https://i.ytimg.com/vi/eKrohlIjOOM/hqdefault.jpg |
+| UC712J_oWg9Z_Es3GQqfn9rA | Ethan Zhou | compound interest explained in JJK terms #Investing #JJK | 6.7x | https://i.ytimg.com/vi/TDWC8E4HXSs/hqdefault.jpg |
+| UCcj_KU4ZN6bx6Ki68hNJWqw | Mark Invests | 401k VS Roth IRA — The Real Math | 6.3x | https://i.ytimg.com/vi/Gm28pBqyFT4/hqdefault.jpg |
+| UCO6AS8VHjm9fsnBRY-FOeZg | Angelo Castillo | 10 Things To Know About ETFs Before Investing | 6.2x | https://i.ytimg.com/vi/2XaiFKWbK5M/hqdefault.jpg |
+| UCUiJiMdlH9nc_cmLyKdLxtA | Alok Dubey, CFP® | H1B / US NRI: What Happens to Your 401(k) on Return to India? | 6.1x | https://i.ytimg.com/vi/RhcWPffAIXY/hqdefault.jpg |
+| UCifemFZtTGl7Sw7kKDtCkew | Naam Wynn | The Credit Score Loophole Banks Don’t Want You to Know | 5.9x | https://i.ytimg.com/vi/qIVoHC0STcg/hqdefault.jpg |
+| UCZjVE44LOvxPyKA-tymFoyQ | Martik Finance | Macroeconomics Made Simple (Understand the Economy in One Video) | 5.8x | https://i.ytimg.com/vi/xmdBlkrkTN4/hqdefault.jpg |
+| UCocsRyffnv5_sR3pnX7uLow | davidnprogress | Rule of 55: 2 Years Later (What Actually Happened) | 5.7x | https://i.ytimg.com/vi/7PWVp30Ae7o/hqdefault.jpg |
+| UCXvbilRzK1DrcrYM_0-BxfQ | Megan and Ben | GIFTS for paying TAXES in Japan?! | 5.7x | https://i.ytimg.com/vi/GeYDPDuJyyU/hqdefault.jpg |
+| UCbMjClbrqrCsujsjPEV9N3w | Blake Alewelt | How to Do a Backdoor Roth IRA (Step-by-Step for High Earners) | 5.4x | https://i.ytimg.com/vi/VVR0GR9o298/hqdefault.jpg |
+| UCZ-H-n8fa7NqReTRKe7ByEg | Wealth Logic  | 401k vs Roth IRA — THE REAL MATH (Which One Will Make You More Money?) | 5.1x | https://i.ytimg.com/vi/Hsfu7EoaUCw/hqdefault.jpg |
+| UC60pSPEACitAK0jhsA8o-bQ | Geo Decoded HQ | Iran's Inflation Hits 89%! How Are People Surviving? Explained | 4.9x | https://i.ytimg.com/vi/bfjtbQtxqfQ/hqdefault.jpg |
+| UCutyWKycadno0ffWyF3dZew | John's Money Adventures | What If YOU Invest $10k In The 3 Best Fidelity Index Funds | 4.5x | https://i.ytimg.com/vi/lpDbzbmTTpo/hqdefault.jpg |
+| UCxcWbV1De0E4jW3ze0ns8yA | JP Finance | Why the Roth IRA Is a Cheat Code for Building Wealth... | 4.4x | https://i.ytimg.com/vi/oYsPG78VzHw/hqdefault.jpg |
+| UCegexlx-gzL1xxXiIQgjTlQ | Carlos | Medicare & Money | Social Security is Changing Forever - NEW $1.5 Trillion Plan Explained | 4.4x | https://i.ytimg.com/vi/9tZaKkDBI2Q/hqdefault.jpg |
+| UCukgIV9Ad8dfoFyh4Iy0b8Q | Sketchinance | 8 Bad Money Habits Destroying Your Wealth | 4.1x | https://i.ytimg.com/vi/zAfcQD3WE4M/hqdefault.jpg |
+| UCZsmYXexI6igHgGIMevty_A | Finance Pulse | Best Private Student Loans Comparison: College Ave vs. Sallie Mae | 4.0x | https://i.ytimg.com/vi/XH_L-i9fsYM/hqdefault.jpg |
+| UCrNfRFWnLC3tCy1TnyhVQ7g | Casual Finance | The SpaceX IPO... It's Worse Than You Think | 3.8x | https://i.ytimg.com/vi/-X6YzlY_8tM/hqdefault.jpg |
+| UC1grawT84b8n7hVddLy-D_w | La'Kera | What Day Traders Owe in Taxes (brokerage + prop firm examples) | 3.6x | https://i.ytimg.com/vi/fLaDvwTHE10/hqdefault.jpg |
+| UCDmJ0q0ggEZcOh5-3XUVYqQ | Andy Explains Money | Renting vs Buying a Home? — The Real Math | 3.2x | https://i.ytimg.com/vi/4FS9qN6FEzI/hqdefault.jpg |
+| UCehBVAPy-bxmnbNARF-_tvA | More Perfect Union | The richest people in the county have the smallest effective tax rate | 3.2x | https://i.ytimg.com/vi/-MjQGFwCVGM/hqdefault.jpg |
+| UCOM8nrfRTxcaKdTLb3qGLoA | Party Of 1 Podcast | How to Stop Living Paycheck to Paycheck | 3.2x | https://i.ytimg.com/vi/-Vk-Ybd6zeI/hqdefault.jpg |
+| UCWAbnw-xB8x47xrfhtlDC9Q | Bob Sharpe | Your Home is at Risk After Paying Off Your Mortgage...Unless you Do th | 3.1x | https://i.ytimg.com/vi/0qou-7IyyZU/hqdefault.jpg |
+| UCKWua8B4OnARNXwMXLUcLsg | Angel One for Investors | Why REITs & InvITs Are Exploding in India / How to Invest in 3 Steps | 3.1x | https://i.ytimg.com/vi/6sHvyzzSgb0/hqdefault.jpg |
+| UCq6DI13VeRVnJu-a6wjhgvQ | Kevin Lum, CFP® | 5 Simple Ways to Increase Social Security | 2.8x | https://i.ytimg.com/vi/LvbbSedL6Ho/hqdefault.jpg |
+
 ## ALL: top 50 of 1670 by outlier score
 
 | # | Title | Channel | Views | Subs | Outlier | Length | Topic |
