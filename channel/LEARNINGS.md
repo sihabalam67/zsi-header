@@ -344,3 +344,8 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - Title shape: "X at Every Level: $A to $B" is S2 (43% of our titles, originality FAIL); "X at Every Level. $A to $B"
   (S2 | S1, 6%) passes.
 - Grid: the newest 4 live thumbnails used orange, green, red and blue; pink was the free color (Penny left after ep19's right).
+
+### Animated competitor outliers 2026-12-19 (19 new animated channels confirmed by eye; 57 total)
+- "Every Level" keeps winning across new channels: Psycho Bro "What Every Level of Wealth ACTUALLY Feels like" 575K on 8.45K subs (68x, 7:39, homeless-vs-trillionaire cartoon split thumb); Bille Finance "Your Life at Every Level of Credit Score (300 to 850)" 259K on 27.8K (9.3x, 18:29); Frank Unseen "How Dirty Money Becomes Clean at Every Level" 387K (13x, 23:00). Copy in spirit: our own ladders with a clear range in the title ("300 to 850", "$0 to $25M") - next candidates: credit score levels, rent levels, salary levels. ep20 used this shape.
+- "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
+- "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
