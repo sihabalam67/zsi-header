@@ -1,0 +1,1500 @@
+1
+00:00:00,550 --> 00:00:01,310
+Same house.
+
+2
+00:00:01,510 --> 00:00:02,050
+Rent it,
+
+3
+00:00:01,850 --> 00:00:02,550
+or buy it?
+
+4
+00:00:03,233 --> 00:00:03,893
+On the left,
+
+5
+00:00:03,773 --> 00:00:04,513
+you rent it.
+
+6
+00:00:04,833 --> 00:00:05,433
+On the right,
+
+7
+00:00:05,353 --> 00:00:06,173
+you buy it,
+
+8
+00:00:05,973 --> 00:00:10,213
+at today's median price of $393,300,
+
+9
+00:00:10,013 --> 00:00:13,253
+with a 7.15% mortgage.
+
+10
+00:00:14,105 --> 00:00:14,785
+By the end,
+
+11
+00:00:14,685 --> 00:00:15,945
+you'll know the rent where buying
+
+12
+00:00:15,745 --> 00:00:16,785
+starts to win,
+
+13
+00:00:16,585 --> 00:00:18,805
+and why how long you stay
+
+14
+00:00:18,605 --> 00:00:20,205
+can matter more than the house
+
+15
+00:00:20,005 --> 00:00:20,565
+itself.
+
+16
+00:00:21,185 --> 00:00:21,785
+Real data,
+
+17
+00:00:22,165 --> 00:00:22,925
+plain math.
+
+18
+00:00:23,838 --> 00:00:25,078
+Meet two made-up neighbors.
+
+19
+00:00:25,458 --> 00:00:26,918
+Jordan rents.
+
+20
+00:00:26,718 --> 00:00:27,938
+Sam buys the twin house next
+
+21
+00:00:27,738 --> 00:00:28,218
+door.
+
+22
+00:00:28,578 --> 00:00:29,298
+Same income,
+
+23
+00:00:29,338 --> 00:00:30,018
+same savings,
+
+24
+00:00:30,178 --> 00:00:30,818
+same street.
+
+25
+00:00:31,675 --> 00:00:32,595
+Seven years later,
+
+26
+00:00:32,655 --> 00:00:33,975
+only one of them is ahead.
+
+27
+00:00:34,375 --> 00:00:35,415
+Let's find out who,
+
+28
+00:00:35,215 --> 00:00:37,495
+and how your own rent changes
+
+29
+00:00:37,295 --> 00:00:37,915
+the answer.
+
+30
+00:00:39,550 --> 00:00:40,050
+First,
+
+31
+00:00:39,890 --> 00:00:40,610
+the ground rules.
+
+32
+00:00:40,790 --> 00:00:41,550
+These are assumptions,
+
+33
+00:00:41,870 --> 00:00:43,130
+not your exact situation,
+
+34
+00:00:43,530 --> 00:00:44,870
+so we'll say each one out
+
+35
+00:00:44,670 --> 00:00:45,090
+loud.
+
+36
+00:00:45,901 --> 00:00:47,541
+Sam puts twenty percent down,
+
+37
+00:00:47,861 --> 00:00:50,141
+that's $78,660,
+
+38
+00:00:49,941 --> 00:00:52,241
+and borrows the rest,
+
+39
+00:00:53,621 --> 00:00:55,021
+$314,640,
+
+40
+00:00:54,821 --> 00:00:57,941
+on a thirty-year fixed loan at
+
+41
+00:00:57,741 --> 00:00:59,741
+7.15%.
+
+42
+00:00:59,541 --> 00:01:01,701
+That's Freddie Mac's average rate for
+
+43
+00:01:01,501 --> 00:01:03,627
+the week of December seventeenth.
+
+44
+00:01:03,927 --> 00:01:04,927
+The mortgage payment:
+
+45
+00:01:04,727 --> 00:01:07,527
+$2,125 a month.
+
+46
+00:01:07,867 --> 00:01:09,327
+Now follow the first check Sam
+
+47
+00:01:09,127 --> 00:01:09,567
+writes.
+
+48
+00:01:10,423 --> 00:01:13,283
+$1,875 is interest.
+
+49
+00:01:13,983 --> 00:01:16,443
+Only $250 pays down the house.
+
+50
+00:01:16,943 --> 00:01:17,843
+In month one,
+
+51
+00:01:18,003 --> 00:01:19,683
+almost nine of every ten dollars
+
+52
+00:01:19,483 --> 00:01:21,163
+you pay go to the lender.
+
+53
+00:01:21,763 --> 00:01:23,483
+Keep this loan all thirty years,
+
+54
+00:01:23,903 --> 00:01:25,303
+and the interest adds up to
+
+55
+00:01:25,103 --> 00:01:27,363
+about $450,400.
+
+56
+00:01:28,243 --> 00:01:29,643
+That's more than the price of
+
+57
+00:01:29,443 --> 00:01:29,943
+the house.
+
+58
+00:01:30,784 --> 00:01:32,164
+And the mortgage isn't the whole
+
+59
+00:01:31,964 --> 00:01:32,464
+bill.
+
+60
+00:01:33,084 --> 00:01:34,824
+Owners also pay property tax,
+
+61
+00:01:34,924 --> 00:01:35,964
+insurance and upkeep.
+
+62
+00:01:36,484 --> 00:01:37,544
+We'll use round numbers:
+
+63
+00:01:38,124 --> 00:01:39,564
+one percent of the home's value
+
+64
+00:01:39,364 --> 00:01:40,444
+a year for tax,
+
+65
+00:01:40,864 --> 00:01:42,124
+half a percent for insurance,
+
+66
+00:01:42,604 --> 00:01:44,064
+and one percent for repairs.
+
+67
+00:01:45,044 --> 00:01:47,424
+That adds $819 a month.
+
+68
+00:01:47,904 --> 00:01:49,584
+So owning this house really costs
+
+69
+00:01:49,384 --> 00:01:52,784
+you about $2,944 a month,
+
+70
+00:01:53,044 --> 00:01:55,104
+not $2,125.
+
+71
+00:01:56,346 --> 00:01:57,806
+If you've ever compared your rent
+
+72
+00:01:57,606 --> 00:01:59,106
+with a mortgage payment alone,
+
+73
+00:01:59,606 --> 00:02:00,926
+you were comparing it with the
+
+74
+00:02:00,726 --> 00:02:01,526
+wrong number.
+
+75
+00:02:02,253 --> 00:02:03,493
+If you like seeing the real
+
+76
+00:02:03,293 --> 00:02:03,733
+math,
+
+77
+00:02:03,533 --> 00:02:04,113
+subscribe.
+
+78
+00:02:04,753 --> 00:02:05,113
+Now,
+
+79
+00:02:04,913 --> 00:02:06,453
+why your payment would be so
+
+80
+00:02:06,253 --> 00:02:07,593
+much bigger than a few years
+
+81
+00:02:07,393 --> 00:02:07,873
+ago.
+
+82
+00:02:09,383 --> 00:02:10,863
+In January 2021,
+
+83
+00:02:11,283 --> 00:02:13,263
+the average thirty-year rate fell to
+
+84
+00:02:13,063 --> 00:02:14,983
+2.65%,
+
+85
+00:02:15,043 --> 00:02:16,803
+the lowest in Freddie Mac's records,
+
+86
+00:02:16,603 --> 00:02:18,363
+going back to 1971.
+
+87
+00:02:19,370 --> 00:02:22,450
+The median house sold for $355,000
+
+88
+00:02:22,250 --> 00:02:23,090
+that quarter.
+
+89
+00:02:23,590 --> 00:02:25,250
+With the same twenty percent down,
+
+90
+00:02:25,470 --> 00:02:27,470
+your payment would have been $1,144
+
+91
+00:02:27,270 --> 00:02:28,950
+a month.
+
+92
+00:02:29,731 --> 00:02:31,271
+Today it's $2,125.
+
+93
+00:02:32,431 --> 00:02:34,631
+The house costs about 11% more.
+
+94
+00:02:35,091 --> 00:02:37,431
+The monthly payment costs about 86%
+
+95
+00:02:37,231 --> 00:02:37,651
+more.
+
+96
+00:02:38,459 --> 00:02:39,239
+Now look at renters.
+
+97
+00:02:39,999 --> 00:02:42,919
+From January 2021 to November 2026,
+
+98
+00:02:43,299 --> 00:02:45,179
+the government's rent index rose about
+
+99
+00:02:44,979 --> 00:02:45,939
+31%.
+
+100
+00:02:46,807 --> 00:02:49,647
+Average hourly pay rose about 27%.
+
+101
+00:02:49,447 --> 00:02:51,587
+So rent outran your paycheck a
+
+102
+00:02:51,387 --> 00:02:51,747
+little.
+
+103
+00:02:52,508 --> 00:02:54,008
+But the cost of a brand-new
+
+104
+00:02:53,808 --> 00:02:55,828
+mortgage grew almost three times as
+
+105
+00:02:55,628 --> 00:02:56,528
+fast as rent.
+
+106
+00:02:57,028 --> 00:02:58,428
+That's the biggest change in this
+
+107
+00:02:58,228 --> 00:02:59,828
+whole debate since 2021.
+
+108
+00:03:00,820 --> 00:03:01,620
+One more twist.
+
+109
+00:03:02,120 --> 00:03:04,180
+The median sale price peaked at
+
+110
+00:03:03,980 --> 00:03:08,480
+$442,600 at the end of 2022,
+
+111
+00:03:09,220 --> 00:03:11,340
+and today's is about 11% below
+
+112
+00:03:11,140 --> 00:03:11,760
+that.
+
+113
+00:03:12,080 --> 00:03:13,120
+Rates peaked later,
+
+114
+00:03:12,920 --> 00:03:17,280
+at 7.79% in October 2023.
+
+115
+00:03:17,080 --> 00:03:18,840
+Prices cooled a little.
+
+116
+00:03:19,360 --> 00:03:20,960
+Rates did not cool nearly as
+
+117
+00:03:20,760 --> 00:03:21,200
+much.
+
+118
+00:03:22,750 --> 00:03:24,290
+Here's the idea that settles most
+
+119
+00:03:24,090 --> 00:03:25,430
+rent-versus-buy fights.
+
+120
+00:03:25,850 --> 00:03:27,310
+Don't compare rent with a mortgage.
+
+121
+00:03:27,750 --> 00:03:29,190
+Compare the money each of you
+
+122
+00:03:28,990 --> 00:03:30,050
+never gets back.
+
+123
+00:03:30,835 --> 00:03:31,335
+For you,
+
+124
+00:03:31,135 --> 00:03:31,575
+renting,
+
+125
+00:03:31,375 --> 00:03:32,255
+that's simple.
+
+126
+00:03:32,595 --> 00:03:33,255
+Your rent.
+
+127
+00:03:33,375 --> 00:03:34,635
+All of it is gone once
+
+128
+00:03:34,435 --> 00:03:35,135
+you pay it.
+
+129
+00:03:35,840 --> 00:03:36,360
+For Sam,
+
+130
+00:03:36,160 --> 00:03:37,320
+it's not the whole payment.
+
+131
+00:03:37,720 --> 00:03:39,000
+The part that pays down the
+
+132
+00:03:38,800 --> 00:03:39,320
+loan,
+
+133
+00:03:39,560 --> 00:03:41,400
+$250 in month one,
+
+134
+00:03:41,600 --> 00:03:43,000
+is still Sam's money.
+
+135
+00:03:43,240 --> 00:03:44,320
+It's stored in the house.
+
+136
+00:03:45,209 --> 00:03:46,749
+What's gone is the interest,
+
+137
+00:03:46,989 --> 00:03:47,589
+the tax,
+
+138
+00:03:47,829 --> 00:03:49,189
+the insurance and the upkeep.
+
+139
+00:03:49,689 --> 00:03:50,449
+In year one,
+
+140
+00:03:50,249 --> 00:03:52,009
+the interest alone comes to about
+
+141
+00:03:51,809 --> 00:03:53,769
+$22,396.
+
+142
+00:03:55,143 --> 00:03:55,983
+Add the tax,
+
+143
+00:03:56,183 --> 00:03:56,823
+the insurance,
+
+144
+00:03:57,343 --> 00:03:57,883
+the upkeep,
+
+145
+00:03:58,463 --> 00:04:02,183
+and what that $78,660 down payment
+
+146
+00:04:01,983 --> 00:04:04,003
+could have earned in ten-year Treasury
+
+147
+00:04:03,803 --> 00:04:06,163
+bonds at 4.92%,
+
+148
+00:04:05,963 --> 00:04:08,263
+and Sam's money-gone pile for year
+
+149
+00:04:08,063 --> 00:04:10,523
+one is about $36,099.
+
+150
+00:04:11,663 --> 00:04:14,023
+That's about $3,008 a month.
+
+151
+00:04:14,363 --> 00:04:15,523
+Think of it as the owner's
+
+152
+00:04:15,323 --> 00:04:15,923
+hidden rent.
+
+153
+00:04:16,720 --> 00:04:17,720
+So in year one,
+
+154
+00:04:17,820 --> 00:04:19,540
+if you rent a similar home
+
+155
+00:04:19,340 --> 00:04:21,540
+for less than about $3,000 a
+
+156
+00:04:21,340 --> 00:04:21,760
+month,
+
+157
+00:04:22,000 --> 00:04:23,460
+you have less money gone than
+
+158
+00:04:23,260 --> 00:04:23,980
+Sam does.
+
+159
+00:04:24,759 --> 00:04:26,039
+But that's only year one.
+
+160
+00:04:26,619 --> 00:04:27,099
+Over time,
+
+161
+00:04:26,919 --> 00:04:28,319
+the house can grow in value,
+
+162
+00:04:28,859 --> 00:04:29,679
+your rent rises,
+
+163
+00:04:29,879 --> 00:04:31,079
+and Sam's loan shrinks.
+
+164
+00:04:31,499 --> 00:04:32,639
+To see who really wins,
+
+165
+00:04:32,799 --> 00:04:33,679
+you have to run the whole
+
+166
+00:04:33,479 --> 00:04:33,939
+race.
+
+167
+00:04:35,550 --> 00:04:37,010
+So let's race the two wallets,
+
+168
+00:04:36,810 --> 00:04:37,770
+month by month,
+
+169
+00:04:37,570 --> 00:04:38,450
+for seven years.
+
+170
+00:04:39,254 --> 00:04:40,474
+Same starting cash.
+
+171
+00:04:41,194 --> 00:04:42,374
+Sam spends it on the down
+
+172
+00:04:42,174 --> 00:04:45,474
+payment and about $11,800 of buying
+
+173
+00:04:45,274 --> 00:04:45,794
+costs.
+
+174
+00:04:46,214 --> 00:04:47,574
+You keep it invested at the
+
+175
+00:04:47,374 --> 00:04:48,214
+Treasury rate.
+
+176
+00:04:48,494 --> 00:04:50,234
+And whenever owning costs more than
+
+177
+00:04:50,034 --> 00:04:50,574
+your rent,
+
+178
+00:04:50,874 --> 00:04:51,954
+you invest the difference.
+
+179
+00:04:52,790 --> 00:04:55,430
+The house grows 3.1% a year,
+
+180
+00:04:55,710 --> 00:04:57,090
+the average of the last twenty
+
+181
+00:04:56,890 --> 00:04:58,910
+years in the Case-Shiller national home
+
+182
+00:04:58,710 --> 00:04:59,550
+price index.
+
+183
+00:05:00,150 --> 00:05:02,530
+Your rent grows 3.5% a year,
+
+184
+00:05:02,330 --> 00:05:04,090
+its twenty-year average.
+
+185
+00:05:04,730 --> 00:05:04,930
+Yes,
+
+186
+00:05:04,750 --> 00:05:06,910
+rent rose faster than home prices.
+
+187
+00:05:07,510 --> 00:05:08,510
+And when Sam sells,
+
+188
+00:05:08,670 --> 00:05:10,310
+six percent goes to selling costs.
+
+189
+00:05:11,191 --> 00:05:12,011
+Race one.
+
+190
+00:05:12,371 --> 00:05:14,051
+A home like this rents for
+
+191
+00:05:13,851 --> 00:05:16,011
+$2,700 a month.
+
+192
+00:05:16,651 --> 00:05:17,891
+Sam starts far behind,
+
+193
+00:05:17,691 --> 00:05:20,031
+because buying and selling costs dig
+
+194
+00:05:19,831 --> 00:05:20,631
+a deep hole.
+
+195
+00:05:21,091 --> 00:05:21,991
+On day one,
+
+196
+00:05:21,851 --> 00:05:23,171
+if Sam had to sell,
+
+197
+00:05:23,451 --> 00:05:25,491
+buying plus selling costs would already
+
+198
+00:05:25,291 --> 00:05:27,491
+take about $35,400.
+
+199
+00:05:28,798 --> 00:05:30,618
+But Sam's loan shrinks and the
+
+200
+00:05:30,418 --> 00:05:31,178
+house grows,
+
+201
+00:05:30,978 --> 00:05:33,058
+and Sam passes you in year
+
+202
+00:05:32,858 --> 00:05:33,398
+5.
+
+203
+00:05:34,257 --> 00:05:35,337
+After seven years,
+
+204
+00:05:35,457 --> 00:05:37,997
+Sam is ahead by about $37,100.
+
+205
+00:05:39,169 --> 00:05:39,869
+Race two.
+
+206
+00:05:40,249 --> 00:05:41,129
+Same house,
+
+207
+00:05:41,449 --> 00:05:43,349
+but the rent is $2,100.
+
+208
+00:05:44,249 --> 00:05:45,709
+Now you stay ahead the whole
+
+209
+00:05:45,509 --> 00:05:46,029
+way.
+
+210
+00:05:46,429 --> 00:05:47,469
+After seven years,
+
+211
+00:05:47,489 --> 00:05:49,549
+you're ahead by about $28,800,
+
+212
+00:05:50,389 --> 00:05:51,429
+and even after ten,
+
+213
+00:05:51,669 --> 00:05:52,509
+you're still in front.
+
+214
+00:05:53,330 --> 00:05:53,990
+Same house,
+
+215
+00:05:54,050 --> 00:05:54,630
+same rate,
+
+216
+00:05:54,630 --> 00:05:55,270
+same everyone.
+
+217
+00:05:55,590 --> 00:05:56,830
+The only thing we changed was
+
+218
+00:05:56,630 --> 00:05:57,190
+your rent.
+
+219
+00:05:58,010 --> 00:05:59,410
+And notice the shape of both
+
+220
+00:05:59,210 --> 00:05:59,690
+races.
+
+221
+00:06:00,370 --> 00:06:02,050
+The renter's lead is biggest at
+
+222
+00:06:01,850 --> 00:06:02,690
+the very start,
+
+223
+00:06:02,490 --> 00:06:04,130
+when the buying costs hit.
+
+224
+00:06:04,450 --> 00:06:06,090
+The buyer's catch-up comes later,
+
+225
+00:06:05,890 --> 00:06:07,930
+from a shrinking loan and a
+
+226
+00:06:07,730 --> 00:06:08,530
+growing house.
+
+227
+00:06:08,950 --> 00:06:10,410
+Time is on the buyer's side.
+
+228
+00:06:11,983 --> 00:06:13,963
+So somewhere between those two,
+
+229
+00:06:14,263 --> 00:06:15,583
+there's a rent where the race
+
+230
+00:06:15,383 --> 00:06:16,283
+ends in a tie.
+
+231
+00:06:16,763 --> 00:06:17,963
+For a seven-year stay,
+
+232
+00:06:17,763 --> 00:06:19,023
+on these assumptions,
+
+233
+00:06:19,333 --> 00:06:22,243
+it's about $2,360 a month.
+
+234
+00:06:22,743 --> 00:06:23,563
+Call it the rent line.
+
+235
+00:06:24,417 --> 00:06:25,457
+If a home like the one
+
+236
+00:06:25,257 --> 00:06:26,597
+you want rents for less than
+
+237
+00:06:26,397 --> 00:06:26,817
+that,
+
+238
+00:06:27,057 --> 00:06:28,457
+the renter ends up ahead.
+
+239
+00:06:28,857 --> 00:06:30,037
+If it rents for more,
+
+240
+00:06:30,277 --> 00:06:31,057
+the buyer does.
+
+241
+00:06:31,902 --> 00:06:32,942
+And look at what it takes
+
+242
+00:06:32,742 --> 00:06:33,402
+to tie.
+
+243
+00:06:33,882 --> 00:06:35,002
+In those seven years,
+
+244
+00:06:35,302 --> 00:06:39,602
+Sam pays about $151,300 in interest.
+
+245
+00:06:40,042 --> 00:06:43,202
+You pay about $220,300 in rent.
+
+246
+00:06:43,702 --> 00:06:44,922
+And you still end up even.
+
+247
+00:06:45,688 --> 00:06:47,128
+Here's the part most people miss.
+
+248
+00:06:47,608 --> 00:06:48,888
+The rent line moves a lot
+
+249
+00:06:48,688 --> 00:06:49,808
+with how long you stay.
+
+250
+00:06:50,669 --> 00:06:51,709
+Stay two years,
+
+251
+00:06:51,509 --> 00:06:52,849
+and the tie rent is about
+
+252
+00:06:52,649 --> 00:06:54,129
+$3,510,
+
+253
+00:06:54,929 --> 00:06:57,169
+because buying and selling costs eat
+
+254
+00:06:56,969 --> 00:06:57,489
+everything.
+
+255
+00:06:58,049 --> 00:06:58,749
+Five years:
+
+256
+00:06:59,169 --> 00:07:00,969
+about $2,560.
+
+257
+00:07:01,889 --> 00:07:02,769
+Seven:
+
+258
+00:07:03,069 --> 00:07:04,869
+$2,360.
+
+259
+00:07:05,689 --> 00:07:06,209
+Ten:
+
+260
+00:07:06,569 --> 00:07:08,509
+about $2,190.
+
+261
+00:07:09,389 --> 00:07:10,029
+Fifteen:
+
+262
+00:07:10,329 --> 00:07:11,809
+about $2,030.
+
+263
+00:07:12,972 --> 00:07:14,172
+The longer you stay,
+
+264
+00:07:14,312 --> 00:07:15,692
+the lower the rent has to
+
+265
+00:07:15,492 --> 00:07:16,832
+be for renting to win.
+
+266
+00:07:17,651 --> 00:07:19,591
+So short stays lean toward renting.
+
+267
+00:07:19,391 --> 00:07:21,751
+Long stays lean toward buying.
+
+268
+00:07:21,551 --> 00:07:23,151
+That one question,
+
+269
+00:07:22,951 --> 00:07:24,491
+how long will you stay,
+
+270
+00:07:24,291 --> 00:07:25,991
+can matter more than the house.
+
+271
+00:07:26,808 --> 00:07:27,588
+To use it,
+
+272
+00:07:27,448 --> 00:07:28,548
+you'd look up what a home
+
+273
+00:07:28,348 --> 00:07:29,568
+like the one you want rents
+
+274
+00:07:29,368 --> 00:07:30,428
+for near you,
+
+275
+00:07:30,228 --> 00:07:32,008
+and check it against the line
+
+276
+00:07:31,808 --> 00:07:33,188
+for how long you expect to
+
+277
+00:07:32,988 --> 00:07:33,428
+stay.
+
+278
+00:07:34,983 --> 00:07:36,603
+Three things move that rent line
+
+279
+00:07:36,403 --> 00:07:37,003
+the most.
+
+280
+00:07:37,805 --> 00:07:38,385
+The rate.
+
+281
+00:07:38,525 --> 00:07:40,265
+If your mortgage rate were one
+
+282
+00:07:40,065 --> 00:07:40,845
+point lower,
+
+283
+00:07:41,285 --> 00:07:43,245
+6.15%,
+
+284
+00:07:43,045 --> 00:07:45,385
+the seven-year tie rent drops to
+
+285
+00:07:45,185 --> 00:07:46,925
+about $2,130.
+
+286
+00:07:47,685 --> 00:07:49,225
+Buying wins more often.
+
+287
+00:07:50,006 --> 00:07:50,646
+Home prices.
+
+288
+00:07:51,266 --> 00:07:52,506
+If the house doesn't grow at
+
+289
+00:07:52,306 --> 00:07:53,426
+all for seven years,
+
+290
+00:07:53,586 --> 00:07:54,946
+the tie rent jumps to about
+
+291
+00:07:54,746 --> 00:07:55,926
+$3,070.
+
+292
+00:07:56,606 --> 00:07:58,506
+Then renting wins far more often.
+
+293
+00:07:59,333 --> 00:08:01,733
+And if prices grow 4.5% a
+
+294
+00:08:01,533 --> 00:08:01,953
+year,
+
+295
+00:08:02,293 --> 00:08:04,293
+the Case-Shiller average since the year
+
+296
+00:08:04,093 --> 00:08:04,793
+2000,
+
+297
+00:08:05,353 --> 00:08:06,713
+the tie rent falls to about
+
+298
+00:08:06,513 --> 00:08:08,513
+$1,970.
+
+299
+00:08:09,754 --> 00:08:11,434
+Nobody knows which of these you'll
+
+300
+00:08:11,234 --> 00:08:11,634
+get.
+
+301
+00:08:11,994 --> 00:08:13,354
+That's why the honest answer is
+
+302
+00:08:13,154 --> 00:08:13,714
+a range,
+
+303
+00:08:13,914 --> 00:08:14,574
+not a promise.
+
+304
+00:08:15,487 --> 00:08:16,887
+And your own numbers will be
+
+305
+00:08:16,687 --> 00:08:17,167
+different.
+
+306
+00:08:17,567 --> 00:08:18,407
+A cheaper house,
+
+307
+00:08:18,867 --> 00:08:19,967
+a bigger down payment,
+
+308
+00:08:20,207 --> 00:08:21,867
+or a different rent all move
+
+309
+00:08:21,667 --> 00:08:22,307
+the line,
+
+310
+00:08:22,567 --> 00:08:24,347
+but the same math still works.
+
+311
+00:08:25,214 --> 00:08:26,654
+Take a bigger down payment.
+
+312
+00:08:27,114 --> 00:08:28,834
+It means a smaller loan and
+
+313
+00:08:28,634 --> 00:08:29,334
+less interest,
+
+314
+00:08:29,714 --> 00:08:31,254
+but also more of your cash
+
+315
+00:08:31,054 --> 00:08:32,754
+locked in the walls instead of
+
+316
+00:08:32,554 --> 00:08:33,994
+earning a return somewhere else.
+
+317
+00:08:34,434 --> 00:08:35,774
+Every choice here is a trade.
+
+318
+00:08:37,417 --> 00:08:39,077
+And some things this math leaves
+
+319
+00:08:38,877 --> 00:08:39,697
+out on purpose.
+
+320
+00:08:40,564 --> 00:08:42,304
+We didn't count taxes on investment
+
+321
+00:08:42,104 --> 00:08:42,824
+gains,
+
+322
+00:08:42,624 --> 00:08:44,824
+or the mortgage interest deduction,
+
+323
+00:08:45,384 --> 00:08:47,204
+which only helps if you itemize.
+
+324
+00:08:47,644 --> 00:08:49,544
+Your property tax could be half
+
+325
+00:08:49,344 --> 00:08:50,064
+our number,
+
+326
+00:08:49,864 --> 00:08:50,764
+or double it.
+
+327
+00:08:50,564 --> 00:08:52,844
+And repairs don't arrive evenly:
+
+328
+00:08:53,404 --> 00:08:54,824
+a new roof can land in
+
+329
+00:08:54,624 --> 00:08:55,544
+a single year.
+
+330
+00:08:56,337 --> 00:08:57,117
+Then there's life.
+
+331
+00:08:57,737 --> 00:08:59,237
+Owning gives you a payment nobody
+
+332
+00:08:59,037 --> 00:09:00,497
+can raise on a fixed loan,
+
+333
+00:09:00,957 --> 00:09:02,077
+and walls you can paint.
+
+334
+00:09:02,557 --> 00:09:04,057
+Renting gives you the freedom to
+
+335
+00:09:03,857 --> 00:09:05,077
+move for a job in a
+
+336
+00:09:04,877 --> 00:09:05,317
+month,
+
+337
+00:09:05,517 --> 00:09:07,057
+and a broken furnace is your
+
+338
+00:09:06,857 --> 00:09:07,837
+landlord's problem.
+
+339
+00:09:08,608 --> 00:09:09,868
+And here's the catch for renters.
+
+340
+00:09:10,488 --> 00:09:11,708
+Your side only wins if the
+
+341
+00:09:11,508 --> 00:09:12,948
+difference really gets invested,
+
+342
+00:09:12,748 --> 00:09:14,088
+month after month.
+
+343
+00:09:14,926 --> 00:09:15,846
+If it gets spent,
+
+344
+00:09:16,006 --> 00:09:17,066
+the house usually wins,
+
+345
+00:09:16,866 --> 00:09:18,626
+because a mortgage is a savings
+
+346
+00:09:18,426 --> 00:09:19,726
+plan you can't skip.
+
+347
+00:09:20,580 --> 00:09:21,820
+One more on the owner's side
+
+348
+00:09:21,620 --> 00:09:22,220
+of the ledger.
+
+349
+00:09:22,640 --> 00:09:24,420
+Put down less than twenty percent,
+
+350
+00:09:24,220 --> 00:09:26,320
+and most lenders add mortgage insurance,
+
+351
+00:09:26,700 --> 00:09:28,780
+which pushes the monthly cost higher
+
+352
+00:09:28,580 --> 00:09:29,200
+still.
+
+353
+00:09:30,750 --> 00:09:31,490
+Quick recap.
+
+354
+00:09:32,270 --> 00:09:34,250
+Owning the median house today costs
+
+355
+00:09:34,050 --> 00:09:37,110
+about $2,944 a month,
+
+356
+00:09:37,590 --> 00:09:39,270
+not $2,125.
+
+357
+00:09:40,250 --> 00:09:42,090
+The money that never comes back
+
+358
+00:09:41,890 --> 00:09:44,530
+is about $3,008 a month in
+
+359
+00:09:44,330 --> 00:09:45,010
+year one.
+
+360
+00:09:45,430 --> 00:09:46,810
+And for a seven-year stay,
+
+361
+00:09:46,910 --> 00:09:49,270
+the rent line is about $2,360:
+
+362
+00:09:50,350 --> 00:09:51,670
+lower if you stay longer,
+
+363
+00:09:52,070 --> 00:09:53,210
+higher if you move sooner.
+
+364
+00:09:54,079 --> 00:09:54,699
+Your turn.
+
+365
+00:09:55,039 --> 00:09:55,999
+What do you pay in rent,
+
+366
+00:09:55,799 --> 00:09:57,219
+and how long do you plan
+
+367
+00:09:57,019 --> 00:09:57,599
+to stay?
+
+368
+00:09:57,859 --> 00:09:58,719
+Tell me in the comments.
+
+369
+00:09:59,604 --> 00:10:00,964
+Got a money decision you keep
+
+370
+00:10:00,764 --> 00:10:02,044
+going back and forth on?
+
+371
+00:10:02,564 --> 00:10:02,884
+Subscribe,
+
+372
+00:10:02,684 --> 00:10:04,624
+because we draw one out every
+
+373
+00:10:04,424 --> 00:10:04,924
+week.
+
+374
+00:10:05,324 --> 00:10:06,604
+This is education only,
+
+375
+00:10:06,704 --> 00:10:07,704
+not financial advice.
+

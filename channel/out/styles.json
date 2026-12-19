@@ -355,5 +355,24 @@
   ],
   "voice": "Brian (stock ElevenLabs, v2) - first Short",
   "title_shape": "$X loan = $Y in interest"
+ },
+ "ep21_rent_vs_buy": {
+  "look": "architect's blueprint (new: deep blueprint blue, white 32/160 px grid, registration crosses blinking on the 0.5 s beat, light-table sweep every 6 s, top ruler with a lit tick walking on the beat, title block top right; DM Serif + Poppins)",
+  "family": "Follow the Dollar",
+  "devices": [
+   "Twin Sheets (one house drawn twice: rent teal left / buy amber right, split line; hook)",
+   "Payment Splitter + Cost Bricks (chapter 1: $2,125 -> $1,875 interest / $250 house; tax/insurance/upkeep stack to $2,944)",
+   "Then/Now Doors + growth bars (2021 $1,144 vs $2,125; +11% / +86% / +31% / +27%)",
+   "Money-Gone Chute + kept-equity safe ($36,099 year one = $3,008/mo hidden rent)",
+   "Two-Wallet Race chart (real yearly wealth, $2,700 vs $2,100 rent)",
+   "Rent Line ladder (tie rent by stay length 2/5/7/10/15 yrs)",
+   "Balance Scale with tie-rent readout (rate -1 pt, flat prices, +4.5%/yr)",
+   "Fine-Print Notes (checkbox list)",
+   "Penny as site architect (hard hat + rolled plan)"
+  ],
+  "format": "evergreen 'X vs Y, the real math' explainer (search), 10:10",
+  "voice": "ElevenLabs stock narrator Brian, v2, EL_SPEED 1.0, pause cap 0.45 s",
+  "title_shape": "Q1 | S1 ('[X or Y]? The $N [noun]')",
+  "thumb_live": "A (choice gap: 'WHICH WINS?' over a teal RENT house and an amber BUY house with a ?, yellow, Penny right)"
  }
 }

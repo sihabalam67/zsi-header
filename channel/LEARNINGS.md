@@ -353,3 +353,19 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 ### Dec 19 notes
 - FRED blocked this machine (403 / Access Denied for curl and urllib, all fredgraph.csv URLs). Fallbacks: mortgage rates from the original source, Freddie Mac PMMS (https://www.freddiemac.com/pmms/docs/PMMS_history.csv, works); cached FRED files in channel/data/*.csv (check their last date and say it). Retry FRED with pauses; don't hammer it.
 - learn.py: ep20 (car loans, first Brian video) 7 views in day 1 vs ep18 0 and ep19 2 - still tiny. Every recent long video gets almost no browse/suggested traffic; with 13 subscribers the SUBSCRIBER source that fed ep09-ep12 is gone. Evergreen searchable "every level" / "X vs Y real math" topics (research Dec 18-19) are the bet; judge them at day 7 on YT_SEARCH views, not day 1.
+
+## Dec 19 (Sat) note (ep21, first "X vs Y, the real math" + first 10-minute video)
+- ep21 "Rent or Buy a Home? The $2,360 Rent Line" (long, 4:30 PM ET, https://youtu.be/wiAsOHeaiBs, 10:10, 1,510 words): the
+  Mark Invests "Renting Vs Buying a Home - The Real Math" format with our own Twin Sheets device (one house drawn twice on an
+  architect's blueprint; rent teal left, buy amber right). Data: MSPUS Q3 2026 $393,300 (cached FRED file), Freddie Mac PMMS
+  7.15% (12/17/2026) and 2.65% record low (1/7/2021), Case-Shiller +3.06%/yr and CPI rent +3.47%/yr over 20 years, DGS10 4.92%.
+  20% down / 30 yrs = $2,125 (2021: $1,144, same as sx31). Owning $2,944/mo with 1% tax + 0.5% insurance + 1% upkeep (stated
+  assumptions); year-one money gone $36,099 = $3,008/mo; monthly race model -> tie rent 2/5/7/10/15 yrs = $3,510/$2,560/
+  $2,360/$2,190/$2,030. Title shape Q1 | S1 (4%). Live thumb A (choice gap "WHICH WINS?", yellow, Penny right).
+- Length: 1,510 words at Brian 1.0 = 10:10 (~149 words per finished minute with 0.5 s gaps; ep20's 135 included longer
+  visual pauses). For 10:00+ plan ~1,500 words; check with --plan before adding more lines (only new lines get voiced).
+- You-rate: 4.0 per 100 words (ep20 1.7) by making the renter in the race "you" - no line felt forced.
+- Pace detector samples every 0.5 s: a Penny hop shorter than 0.25 s (ph < 0.2 of a 2.5 s cycle) is never sampled, so
+  scenes looked frozen to pace_report though they moved. Make the hop window >= 0.3 of the cycle; every phase of a scene
+  (assumption chips, chart, recap cards) needs the corner rider, not only the main phase.
+- FRED stayed 403 all day; urllib also gets 403 from freddiemac.com while curl works: download PMMS with curl, parse locally.
