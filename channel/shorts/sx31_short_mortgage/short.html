@@ -1,0 +1,104 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "$1,144 House Payment in 2021 = $2,125 Today" (Dec 19, 2026). Penny Storybook, sunny pastel suburban street (new look).
+     Devices: Twin Houses (2021 vs today), Payment Tower (monthly bills stack), Rate Dial (2.65% -> 7.15%). -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7EC8F2"/><stop offset=".7" stop-color="#BDE6FA"/><stop offset="1" stop-color="#E8F7FF"/></linearGradient>
+ <linearGradient id="conc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A6378"/><stop offset="1" stop-color="#3B4256"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#D99A1E"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#120818" flood-opacity=".55"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#141026', CRM='#FFF8EC', GOLD='#F2C14E', RED='#E5483D', GRN='#2DBE6C', ORG='#FF9A3C', TEAL='#2EC4B6', BLU='#3D7BEA';
+const $=n=>'$'+Math.round(n).toLocaleString('en-US');
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?GOLD:'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="${INK}" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+
+function backdrop(t){ // sunny suburb: clouds, hills, lawn, sidewalk
+  let g=`<rect width="1080" height="1920" fill="url(#sky)"/><circle cx="900" cy="170" r="80" fill="#FFE27A"/>`;
+  for(let i=0;i<4;i++){ const x=((i*310+t*14)%1400)-160, y=120+i*70; g+=`<g opacity=".9"><ellipse cx="${f(x)}" cy="${y}" rx="90" ry="34" fill="#fff"/><ellipse cx="${f(x+60)}" cy="${y-18}" rx="60" ry="32" fill="#fff"/></g>`; }
+  g+=`<path d="M0 1060 Q300 980 600 1050 T1080 1030 L1080 1360 L0 1360Z" fill="#9BD67A"/><rect y="1230" width="1080" height="130" fill="#7CC35E"/><rect y="1300" width="1080" height="60" fill="#D9D3C7"/>`;
+  return g;
+}
+function house(x,y,s,wall,roof,k){ if(k<=0) return ''; // origin bottom-center
+  return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s*k)})" filter="url(#sh)">
+   <rect x="-150" y="-200" width="300" height="200" fill="${wall}" stroke="${INK}" stroke-width="8"/>
+   <path d="M-180 -195 L0 -330 L180 -195 Z" fill="${roof}" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/>
+   <rect x="80" y="-310" width="36" height="70" fill="${roof}" stroke="${INK}" stroke-width="6"/>
+   <rect x="-30" y="-110" width="60" height="110" fill="#8A5A3C" stroke="${INK}" stroke-width="6"/><circle cx="18" cy="-55" r="5" fill="${GOLD}"/>
+   <rect x="-125" y="-165" width="70" height="60" fill="#CFEAFF" stroke="${INK}" stroke-width="6"/><rect x="55" y="-165" width="70" height="60" fill="#CFEAFF" stroke="${INK}" stroke-width="6"/></g>`; }
+function dial(x,y,r,val,col,k){ if(k<=0) return ''; const a=-210+clamp(val/8)*240, rad=a*Math.PI/180;
+  let g=`<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><circle r="${r}" fill="${CRM}" stroke="${INK}" stroke-width="10"/>`;
+  for(let v=0;v<=8;v++){ const b=(-210+v/8*240)*Math.PI/180; g+=`<line x1="${f(Math.cos(b)*(r-14))}" y1="${f(Math.sin(b)*(r-14))}" x2="${f(Math.cos(b)*(r-40))}" y2="${f(Math.sin(b)*(r-40))}" stroke="${INK}" stroke-width="6"/>`; if(v%2==0) g+=`<text x="${f(Math.cos(b)*(r-70))}" y="${f(Math.sin(b)*(r-70)+12)}" text-anchor="middle" font-size="32" fill="${INK}">${v}%</text>`; }
+  g+=`<line x1="0" y1="0" x2="${f(Math.cos(rad)*(r-30))}" y2="${f(Math.sin(rad)*(r-30))}" stroke="${col}" stroke-width="14" stroke-linecap="round"/><circle r="20" fill="${INK}"/>
+</g>`+label(x,y+r+70,val.toFixed(2)+'%',Math.round(r*.4),'#fff',col,k);
+  return g; }
+function tower(x,base,val,col,k){ // payment tower: one bill per $100
+  const n=val/100; let g=''; for(let i=0;i<Math.ceil(n);i++){ const v=clamp(n-i), y=base-i*34; if(i/22>k) break;
+    g+=`<g opacity="${f(v)}" filter="url(#sh)"><rect x="${x-120}" y="${y-30}" width="240" height="30" rx="5" fill="#8FD18C" stroke="${INK}" stroke-width="4"/><circle cx="${x}" cy="${y-15}" r="10" fill="#5FAE5C"/></g>`; }
+  return g; }
+function frame(t){
+  const L=TL.lines.map(l=>l.start), D=TL.data;
+  let g=backdrop(t), top='';
+  if(t<L[1]-.05){ // hook: twin houses + counter
+    g+=house(300,1250,1.05,'#FFD9B3',BLU,clamp(pop(t,.1)))+house(780,1250,1.12,'#FFD9B3',RED,clamp(pop(t,.35)));
+    g+=label(300,880,'2021',56,'#fff',BLU,clamp(pop(t,.2)))+label(780,860,'TODAY',56,'#fff',RED,clamp(pop(t,.45)));
+    const v=lerp(1144,2125,eio(seg(t,1.6,4.4)));
+    g+=big(540,560,$(v)+'/MO',150,v>1145?RED:GOLD,clamp(pop(t,.15)));
+    top=label(540,130,'SAME KIND OF HOUSE',62,INK,GOLD,1)+label(540,245,'MONTHLY PAYMENT',44,'#fff',INK,1);
+  } else if(t<L[2]-.05){ // 2021: price + rate
+    const a=L[1]; g+=house(300,1250,1.2,'#FFD9B3',BLU,1)+label(300,760,'$355,000',60,INK,GOLD,clamp(pop(t,a+.8)));
+    g+=dial(780,820,190,lerp(0,2.65,eio(seg(t,a+3,a+5))),GRN,clamp(pop(t,a+2.6)));
+    top=label(540,130,'JANUARY 2021',62,INK,GOLD,1)+label(540,245,'MORTGAGE RATE: RECORD LOW',40,'#fff',GRN,clamp(pop(t,a+4.5)));
+  } else if(t<L[3]-.05){ // 2021 payment tower
+    const a=L[2]; g+=house(300,1250,1.2,'#FFD9B3',BLU,1)+tower(780,1250,1144,GRN,eio(seg(t,a+.6,a+3)));
+    g+=label(780,1250-12*34-80,'$1,144/MO',64,'#fff',GRN,clamp(pop(t,a+2.8)))+label(300,760,'20% DOWN',48,INK,GOLD,clamp(pop(t,a+.3)));
+    top=label(540,130,'2021 PAYMENT',62,INK,GOLD,1);
+  } else if(t<L[4]-.05){ // today house +11%
+    const a=L[3], k=eio(seg(t,a+.4,a+1.6));
+    g+=house(300,1250,1.0,'#FFD9B3',BLU,1)+house(780,1250,lerp(1.0,1.11,eio(seg(t,a+2.2,a+3.4))),'#FFD9B3',RED,k);
+    g+=label(300,830,'$355,000',48,INK,GOLD,1)+label(780,800,'$393,300',56,INK,GOLD,clamp(pop(t,a+1.4)));
+    top=label(540,130,'TODAY\'S TYPICAL HOME',58,INK,GOLD,1)+big(540,420,'ONLY +11%',120,GRN,clamp(pop(t,a+3)));
+  } else if(t<L[5]-.05){ // rate dial swings + tower grows
+    const a=L[4], kr=eio(seg(t,a+.2,a+1.8)), kt=eio(seg(t,a+1.4,a+2.8));
+    g+=dial(300,780,170,lerp(2.65,7.15,kr),kr>.5?RED:GRN,1);
+    g+=tower(780,1250,lerp(1144,2125,kt),RED,1)+label(780,1250-Math.round(lerp(1144,2125,kt)/100)*34-70,$(lerp(1144,2125,kt))+'/MO',60,'#fff',RED,1);
+    top=label(540,130,'TODAY\'S RATE',62,INK,GOLD,1)+big(300,1180,"+86%",110,RED,clamp(pop(t,a+3)));
+  } else if(t<L[6]-.05){ // 30-year interest bars
+    const a=L[5], k=eio(seg(t,a+.3,a+3)), H=760;
+    const b=(x,v,col,lab,kk)=>{ const h=H*v/450*kk; return `<rect x="${x-130}" y="${f(1250-h)}" width="260" height="${f(h)}" rx="18" fill="${col}" stroke="${INK}" stroke-width="7" filter="url(#sh)"/>`+label(x,1250-h-60,'$'+Math.round(v*kk)+'K',60,'#fff',col,kk>0?1:0)+label(x,1300,lab,44,INK,GOLD,1); };
+    g+=b(300,128,GRN,'2021',k)+b(780,450,RED,'TODAY',k);
+    top=label(540,130,'INTEREST OVER 30 YEARS',56,INK,GOLD,1);
+  } else { // loop
+    g+=house(300,1250,1.05,'#FFD9B3',BLU,1)+house(780,1250,1.12,'#FFD9B3',RED,1)+label(300,880,'$1,144',52,'#fff',GRN,1)+label(780,860,'$2,125',52,'#fff',RED,1);
+    top=label(540,130,'COULD YOU AFFORD IT?',62,INK,GOLD,clamp(pop(t,L[6]+.05)))+label(540,245,'TELL ME BELOW',44,'#fff',RED,clamp(pop(t,L[6]+.4)));
+  }
+  g+=top;
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30)), worried=(t>=L[4]&&t<L[6])||(t<L[1]&&t>3);
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:worried?'worried':'happy',mouth:TL.mouth[fr],blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect x="0" y="1360" width="1080" height="120" fill="${INK}" opacity=".7"/>`+captions(t);
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="19" fill="${CRM}">Freddie Mac PMMS · Census median home price (FRED MSPUS) · 20% down, 30 yrs, P+I only</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>
