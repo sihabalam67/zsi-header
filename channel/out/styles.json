@@ -374,5 +374,16 @@
   "voice": "ElevenLabs stock narrator Brian, v2, EL_SPEED 1.0, pause cap 0.45 s",
   "title_shape": "Q1 | S1 ('[X or Y]? The $N [noun]')",
   "thumb_live": "A (choice gap: 'WHICH WINS?' over a teal RENT house and an amber BUY house with a ?, yellow, Penny right)"
+ },
+ "sx31_short_mortgage": {
+  "look": "sunny pastel suburban street (new)",
+  "family": "Money Machine",
+  "devices": [
+   "Twin Houses (2021 vs today)",
+   "Payment Tower",
+   "Rate Dial (2.65% to 7.15%)"
+  ],
+  "voice": "Brian (stock ElevenLabs, v2)",
+  "title_shape": "$X then = $Y today"
  }
 }
