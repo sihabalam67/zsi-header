@@ -403,5 +403,16 @@
   "voice": "ElevenLabs stock narrator Brian, v2, EL_SPEED 1.0, pause cap 0.45 s",
   "title_shape": "S1 | S1 ('How X Make Money. $N Billion a Year')",
   "thumb_live": "A (EVERY SWIPE: card shooting coins into a BANK vault, red arrow, $2.60 tag, blue rays, Penny left shocked)"
+ },
+ "sx32_short_card_rewards": {
+  "look": "neon arcade prize counter at night (new)",
+  "family": "Money Machine",
+  "devices": [
+   "Prize Scale",
+   "Fee Receipt",
+   "Rate Thermometer"
+  ],
+  "voice": "Brian",
+  "title_shape": "$X = $Y"
  }
 }
