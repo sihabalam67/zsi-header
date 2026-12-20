@@ -1,0 +1,111 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "$1 in Card Rewards = $3.37 in Interest" (Dec 20, 2026). Penny Storybook, neon arcade prize counter at night (new look).
+     Devices: Prize Scale (1 reward ticket vs 3.37x interest coins), Fee Receipt (printing interest/fees/late fees), Rate Thermometer (16.45% -> 22.36%). -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B0B33"/><stop offset=".7" stop-color="#2E1250"/><stop offset="1" stop-color="#3D1A63"/></linearGradient><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+ <linearGradient id="conc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A6378"/><stop offset="1" stop-color="#3B4256"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#D99A1E"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#120818" flood-opacity=".55"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#141026', CRM='#FFF8EC', GOLD='#F2C14E', RED='#E5483D', GRN='#2DBE6C', ORG='#FF9A3C', TEAL='#2EC4B6', BLU='#3D7BEA';
+const $=n=>'$'+Math.round(n).toLocaleString('en-US');
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function captions(t){
+  let line=null; for(const l of TL.lines) if(t>=l.start-.05&&t<=l.start+l.dur+.25) line=l; if(!line) return '';
+  const ws=line.words; let i=ws.findIndex(w=>t<w.e); if(i<0) i=ws.length-1; const a=Math.max(0,i-(i%3)), chunk=ws.slice(a,a+3);
+  const txt=chunk.map((w,j)=>`<tspan fill="${a+j===i?GOLD:'#fff'}">${w.w.toUpperCase()}</tspan>`).join(' ');
+  const n=chunk.map(w=>w.w).join(' ').length, fs=Math.min(80,Math.floor(1000/(n*.66)));
+  return `<text x="540" y="1440" text-anchor="middle" font-size="${fs}" stroke="${INK}" stroke-width="18" stroke-linejoin="round" paint-order="stroke">${txt}</text>`;
+}
+
+const PNK='#FF4FA3', CYN='#38E1FF', PUR='#9B5CFF';
+function neon(x1,y1,x2,y2,col,w,t,ph){ const fl=.75+.25*Math.sin(t*9+ph); return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="${w*2.4}" opacity="${f(.45*fl)}" filter="url(#glow)" stroke-linecap="round"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#fff" stroke-width="${w*.5}" opacity="${f(fl)}" stroke-linecap="round"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col}" stroke-width="${w}" opacity="${f(.8*fl)}" stroke-linecap="round"/>`; }
+function backdrop(t){ // night arcade prize counter
+  let g=`<rect width="1080" height="1920" fill="url(#sky)"/>`;
+  for(let i=0;i<6;i++){ const x=90+i*180; g+=`<rect x="${x-60}" y="330" width="120" height="${f(180+((i*37)%60))}" rx="14" fill="#25103F" stroke="#4A2A78" stroke-width="5"/><circle cx="${x}" cy="${f(380+((i*53)%40))}" r="${f(14+4*Math.sin(t*3+i))}" fill="${[PNK,CYN,GOLD][i%3]}" opacity=".85"/>`; }
+  g+=neon(60,300,1020,300,PNK,10,t,0)+neon(60,1120,1020,1120,CYN,8,t,2);
+  for(let i=0;i<12;i++){ const on=((Math.floor(t*4)+i)%3)==0; g+=`<circle cx="${70+i*85}" cy="300" r="9" fill="${on?'#fff':GOLD}" opacity="${on?1:.6}"/>`; }
+  g+=`<rect y="1250" width="1080" height="110" fill="#5B2B8C"/><rect y="1250" width="1080" height="16" fill="${GOLD}"/>`;
+  for(let i=0;i<14;i++) g+=`<rect x="${i*80}" y="1266" width="40" height="94" fill="#4A2275"/>`;
+  return g;
+}
+function ticket(x,y,s,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(s*k)})" filter="url(#sh)"><path d="M-110 -50 H110 V-18 A18 18 0 0 0 110 18 V50 H-110 V18 A18 18 0 0 0 -110 -18Z" fill="${GOLD}" stroke="${INK}" stroke-width="7"/><text text-anchor="middle" y="16" font-size="46" fill="${INK}">$1</text></g>`; }
+function coin(x,y,r){ return `<g filter="url(#sh)"><ellipse cx="${f(x)}" cy="${f(y)}" rx="${r}" ry="${r*.42}" fill="#C98A14" stroke="${INK}" stroke-width="5"/><ellipse cx="${f(x)}" cy="${f(y-8)}" rx="${r}" ry="${r*.42}" fill="url(#gold)" stroke="${INK}" stroke-width="5"/></g>`; }
+function scale(t,tilt,kL,kR,k){ if(k<=0) return ''; // pivot at 540,700; pans at +-300
+  const a=tilt*Math.PI/180, lx=540-300*Math.cos(a), ly=700-300*Math.sin(a), rx=540+300*Math.cos(a), ry=700+300*Math.sin(a);
+  let g=`<g opacity="${f(k)}"><path d="M490 1250 L540 700 L590 1250Z" fill="#8E5BD0" stroke="${INK}" stroke-width="8"/>`;
+  g+=`<line x1="${f(lx)}" y1="${f(ly)}" x2="${f(rx)}" y2="${f(ry)}" stroke="${INK}" stroke-width="22" stroke-linecap="round"/><line x1="${f(lx)}" y1="${f(ly)}" x2="${f(rx)}" y2="${f(ry)}" stroke="${GOLD}" stroke-width="12" stroke-linecap="round"/><circle cx="540" cy="700" r="24" fill="${INK}"/>`;
+  for(const [px,py] of [[lx,ly],[rx,ry]]) g+=`<line x1="${f(px)}" y1="${f(py)}" x2="${f(px-110)}" y2="${f(py+170)}" stroke="${INK}" stroke-width="5"/><line x1="${f(px)}" y1="${f(py)}" x2="${f(px+110)}" y2="${f(py+170)}" stroke="${INK}" stroke-width="5"/><path d="M${f(px-140)} ${f(py+170)} H${f(px+140)} Q${f(px)} ${f(py+240)} ${f(px-140)} ${f(py+170)}Z" fill="${CRM}" stroke="${INK}" stroke-width="7"/>`;
+  g+=ticket(lx,ly+130,.8,kL);
+  const n=Math.round(14*kR); for(let i=0;i<n;i++){ const row=Math.floor(i/5), c=i%5; g+=coin(rx-104+c*52+(row%2)*26,ry+160-row*26,30); }
+  return g+'</g>'; }
+function bar(x,base,h,w,col,k){ return `<rect x="${f(x-w/2)}" y="${f(base-h*k)}" width="${w}" height="${f(h*k)}" rx="16" fill="${col}" stroke="${INK}" stroke-width="7" filter="url(#sh)"/>`; }
+function receipt(t,a){ const rows=[['INTEREST','$160.0B',INK],['FEES','$31.3B',INK],['  LATE FEES','$17.0B',RED]];
+  const k=eio(seg(t,a+.2,a+3.2)), h=120+k*560; let g=`<g filter="url(#sh)"><rect x="300" y="380" width="480" height="${f(h)}" fill="#FFFDF6" stroke="${INK}" stroke-width="6"/><rect x="270" y="350" width="540" height="50" rx="12" fill="${INK}"/></g>`;
+  g+=`<text x="540" y="470" text-anchor="middle" font-size="40" fill="${INK}">CARD BILL 2024</text><line x1="330" y1="500" x2="750" y2="500" stroke="${INK}" stroke-width="3" stroke-dasharray="10 8"/>`;
+  rows.forEach((r,i)=>{ const y=580+i*110; if(y>380+h-30) return; const hl=i==2&&t>a+2.6; if(hl) g+=`<rect x="315" y="${y-60}" width="450" height="84" rx="10" fill="${RED}" opacity=".18"/>`; g+=`<text x="335" y="${y}" font-size="${i==2?38:42}" fill="${r[2]}">${r[0]}</text><text x="745" y="${y}" text-anchor="end" font-size="46" fill="${r[2]}">${r[1]}</text>`; });
+  return g; }
+function thermo(x,val,k){ const lo=10, hi=26, H=620, base=1180, h=H*clamp((val-lo)/(hi-lo));
+  let g=`<g filter="url(#sh)"><rect x="${x-50}" y="${base-H-30}" width="100" height="${H+30}" rx="50" fill="${CRM}" stroke="${INK}" stroke-width="8"/><circle cx="${x}" cy="${base+40}" r="80" fill="${RED}" stroke="${INK}" stroke-width="8"/></g><rect x="${x-26}" y="${f(base-h)}" width="52" height="${f(h+40)}" rx="26" fill="${RED}"/>`;
+  for(let v=lo;v<=hi;v+=4){ const y=base-H*(v-lo)/(hi-lo); g+=`<line x1="${x+50}" y1="${f(y)}" x2="${x+80}" y2="${f(y)}" stroke="${CRM}" stroke-width="5"/><text x="${x+92}" y="${f(y+12)}" font-size="34" fill="${CRM}">${v}%</text>`; }
+  return g+label(x,f(base-h-40),val.toFixed(2)+'%',60,'#fff',RED,k); }
+function cardIcon(x,y,col,k,hot,t){ if(k<=0) return ''; const w=hot?1+.06*Math.sin(t*8):1; return `<g transform="translate(${x} ${y}) scale(${f(k*w)})" filter="url(#sh)">${hot?`<rect x="-100" y="-66" width="200" height="132" rx="22" fill="${RED}" opacity=".5" filter="url(#glow)"/>`:''}<rect x="-90" y="-58" width="180" height="116" rx="16" fill="${col}" stroke="${INK}" stroke-width="6"/><rect x="-70" y="-30" width="40" height="30" rx="6" fill="${GOLD}" stroke="${INK}" stroke-width="3"/><rect x="-70" y="22" width="120" height="10" rx="5" fill="${INK}" opacity=".4"/></g>`; }
+function frame(t){
+  const L=TL.lines.map(l=>l.start); let g=backdrop(t), top='';
+  if(t<L[1]-.05){ // hook: prize scale tips
+    const kc=eio(seg(t,.6,3.2)); g+=scale(t,lerp(0,14,kc),clamp(pop(t,.2)),kc,1);
+    g+=label(240,960,'REWARDS',44,'#fff',GRN,clamp(pop(t,.4)))+label(840,1100,'INTEREST',44,'#fff',RED,clamp(pop(t,1.2)));
+    g+=big(540,560,t<2.2?'$1':'$1 → $'+lerp(1,3.37,eio(seg(t,2.2,3.6))).toFixed(2),140,t<2.2?GRN:RED,clamp(pop(t,.15)));
+    top=label(540,130,'CREDIT CARDS, 2024',62,INK,GOLD,1)+label(540,245,'FOR EVERY $1 OF REWARDS',44,'#fff',INK,1);
+  } else if(t<L[2]-.05){ // rewards prizes
+    const a=L[1], v=lerp(0,47.5,eio(seg(t,a+.3,a+2.6)));
+    const P=[['POINTS','$23.9B',PNK],['CASH BACK','$16.6B',GRN],['MILES','$6.6B',CYN]];
+    P.forEach((p,i)=>{ const k=clamp(pop(t,a+2.2+i*.7)), x=200+i*340; if(k<=0) return; g+=`<g transform="translate(${x} 1240) scale(${f(k)})" filter="url(#sh)"><rect x="-120" y="-230" width="240" height="230" rx="18" fill="${p[2]}" stroke="${INK}" stroke-width="7"/><rect x="-18" y="-230" width="36" height="230" fill="${GOLD}"/><path d="M0 -230 C-60 -300 -90 -240 0 -230 C90 -240 60 -300 0 -230Z" fill="${GOLD}" stroke="${INK}" stroke-width="5"/></g>`+label(x,1000,p[0],34,'#fff',INK,k)+label(x,1180,p[1],40,INK,CRM,k); });
+    g+=big(540,720,'$'+v.toFixed(1)+'B',160,GRN,clamp(pop(t,a+.1)));
+    top=label(540,130,'REWARDS EARNED',62,INK,GOLD,1);
+  } else if(t<L[3]-.05){ // interest bar dwarfs rewards
+    const a=L[2], k=eio(seg(t,a+.3,a+2.4)), H=760;
+    g+=bar(300,1250,H*47.5/160,240,GRN,1)+label(300,1250-H*47.5/160-60,'$47.5B',56,'#fff',GRN,1)+label(300,1310,'REWARDS',40,INK,GOLD,1);
+    g+=bar(780,1250,H,240,RED,k)+label(780,1250-H*k-60,'$'+Math.round(160*k)+'B',56,'#fff',RED,k>0?1:0)+label(780,1310,'INTEREST',40,INK,GOLD,1);
+    top=label(540,130,'INTEREST CHARGED',62,INK,GOLD,1)+big(300,720,'3.4×',120,RED,clamp(pop(t,a+2.8)));
+  } else if(t<L[4]-.05){ // fee receipt
+    g+=receipt(t,L[3]); top=label(540,130,'PLUS FEES',62,INK,GOLD,1)+big(540,1180,'$17B LATE FEES',90,RED,clamp(pop(t,L[3]+2.8)));
+  } else if(t<L[5]-.05){ // rate thermometer
+    const a=L[4], v=t<a+4.4?lerp(10,22.36,eio(seg(t,a+.3,a+2.6))):lerp(22.36,16.45,eio(seg(t,a+4.6,a+5.6)));
+    g+=thermo(400,v,1); g+=label(820,640,'2026: 22.36%',46,'#fff',RED,clamp(pop(t,a+2.4)))+label(820,860,'2021: 16.45%',46,INK,GOLD,clamp(pop(t,a+4.6)));
+    top=label(540,130,'AVERAGE CARD RATE',62,INK,GOLD,1)+label(540,245,'CARDS CHARGING INTEREST',40,'#fff',INK,1);
+  } else if(t<L[6]-.05){ // 1 in 5 accounts + two-thirds of debt
+    const a=L[5]; for(let i=0;i<5;i++) g+=cardIcon(140+i*200,620,i==2?'#FF6B6B':PUR,clamp(pop(t,a+.2+i*.15)),i==2&&t>a+1.4,t);
+    g+=label(540,760,'1 IN 5 CARRIES A BALANCE',44,'#fff',RED,clamp(pop(t,a+1.4)));
+    const k=eio(seg(t,a+2.8,a+4.2)); g+=`<g filter="url(#sh)"><rect x="140" y="930" width="800" height="120" rx="20" fill="${CRM}" stroke="${INK}" stroke-width="7"/><rect x="146" y="936" width="${f(788*2/3*k)}" height="108" rx="16" fill="${RED}"/></g>`+label(540,1150,'2/3 OF ALL CARD DEBT',48,INK,GOLD,clamp(pop(t,a+3.6)));
+    top=label(540,130,'WHO CARRIES THE DEBT',62,INK,GOLD,1);
+  } else { // loop
+    g+=scale(t,14,1,1,1)+label(240,960,'$1',44,'#fff',GRN,1)+label(840,1100,'$3.37',44,'#fff',RED,1);
+    top=label(540,130,'WHO PAYS FOR THE REWARDS?',54,INK,GOLD,clamp(pop(t,L[6]+.05)))+label(540,245,'TELL ME BELOW',44,'#fff',RED,clamp(pop(t,L[6]+.4)));
+  }
+  g+=top;
+  const fr=Math.min(TL.mouth.length-1,Math.round(t*30)), worried=(t>=L[2]&&t<L[5]);
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1720,r:115,t,mood:worried?'worried':'happy',mouth:TL.mouth[fr],blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect x="0" y="1360" width="1080" height="120" fill="${INK}" opacity=".7"/>`+captions(t);
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="19" fill="${CRM}">Sources: CFPB credit card report (2024 data) · Federal Reserve G.19 · Fed card report 2025</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>
