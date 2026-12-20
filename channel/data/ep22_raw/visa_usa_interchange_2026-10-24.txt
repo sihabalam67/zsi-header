@@ -1,0 +1,1286 @@
+Visa USA Interchange Reimbursement
+Fees
+Visa Supplemental Requirements
+
+
+
+
+24 October 2026
+Visa Public
+                                    Visa USA Interchange Reimbursement Fees
+
+
+
+
+ii                                                 Visa Public                24 October 2026
+© 2026 Visa. All Rights Reserved.
+                                    Introduction to the Visa USA Interchange Reimbursement Fees
+                                           Visa USA Interchange Reimbursement Fees
+
+
+
+
+Introduction to the Visa USA Interchange Reimbursement Fees
+
+The following tables set forth the interchange reimbursement fees applied on Visa financial transactions
+completed within the 50 United States and the District of Columbia.
+
+Visa uses interchange reimbursement fees as transfer fees between financial institutions to balance and
+grow the payment system for the benefit of all participants. Merchants do not pay interchange
+reimbursement fees; merchants pay "merchant discount" to their financial institution. This is an
+important distinction, because merchants buy a variety of processing services from financial institutions;
+all these services may be included in their merchant discount rate, which is typically a percentage rate
+per transaction.
+
+  Note: This document is a supplement of the Visa Core Rules and Visa Product and Service Rules. In the
+        event of any conflict between any content in this document, any document referenced herein,
+        any exhibit to this document, or any communications concerning this document, and any
+        content in the Visa Core Rules and Visa Product and Service Rules, the Visa Core Rules and Visa
+        Product and Service Rules shall govern and control.
+
+
+Contact Information
+
+If you have any questions about Visa’s interchange rates, your merchant discount, or what interchange
+rates for which you are eligible, please contact your financial institution.
+
+
+
+
+24 October 2026                                             Visa Public                                   1
+© 2026 Visa. All Rights Reserved.
+                                    Introduction to the Visa USA Interchange Reimbursement Fees
+                                             Visa USA Interchange Reimbursement Fees
+
+
+
+
+2                                                           Visa Public                           24 October 2026
+© 2026 Visa. All Rights Reserved.
+                  Visa USA Consumer Check Card Exempt and Regulated Interchange Reimbursement Fees
+                                    Visa USA Interchange Reimbursement Fees
+
+
+
+A          Visa USA Consumer Check Card Exempt and Regulated
+           Interchange Reimbursement Fees
+Rates Effective October 24, 2026
+
+    Card Present                              Exempt Visa Check Card          Regulated Visa Check Card
+    Fee Program                              Card Present Transactions        Card Present Transactions
+
+    CPS/Supermarket, Debit                             $0.30                        0.05% + $0.21*
+
+    CPS/Retail, Debit                              0.80% + $0.15                    0.05% + $0.21*
+
+    CPS/Automated Fuel Dispenser                   0.80% + $0.15
+                                                                                    0.05% + $0.21*
+    (AFD), Debit                                    ($0.95 Cap)
+                                                   0.80% + $0.15
+    CPS/Service Station, Debit                                                      0.05% + $0.21*
+                                                    ($0.95 Cap)
+
+    CPS/Small Ticket, Debit                        1.55% + $0.041                   0.05% + $0.21*
+
+    CPS/Restaurant, Debit                          1.19% + $0.10                    0.05% + $0.21*
+
+    CPS/Hotel and Car Rental Card
+                                                   1.19% + $0.10                    0.05% + $0.21*
+    Present, Debit
+
+    CPS/Passenger Transport Card
+                                                   1.19% + $0.10                    0.05% + $0.21*
+    Present, Debit
+
+    Travel Service, Debit                          1.19% + $0.10                    0.05% + $0.21*
+
+    CPS/Retail Key Entry, Debit2                   1.65% + $0.15                    0.05% + $0.21*
+
+
+
+
+24 October 2026                                      Visa Public                                          3
+© 2026 Visa. All Rights Reserved.
+                  Visa USA Consumer Check Card Exempt and Regulated Interchange Reimbursement Fees
+                                         Visa USA Interchange Reimbursement Fees
+
+
+     Card Not Present                            Exempt Visa Check Card                    Regulated Visa Check Card
+     Fee Program                                 Card Not Present Transactions             Card Not Present Transactions
+
+     CPS/Retail 2 – Card Not Present,                      0.65% + $0.15
+                                                                                                      0.05% + $0.21*
+     Debit                                                   ($2.00 Cap)
+
+     CPS/Debt Repayment 2                           0.65% + $0.15 ($2.00 Cap)
+                                                                                                      0.05% + $0.21*
+     CPS/Debt Repayment (No Fee)                    0.65% + $0.15 ($0.65 Cap)
+
+     CPS/Utility Recurring Bill
+                                                                $0.45                                 0.05% + $0.21*
+     Payment, Debit
+
+     CPS/Utility, Debit                                         $0.65                                 0.05% + $0.21*
+
+                                                           0.65% + $0.15
+     CPS/Government                                                                                   0.05% + $0.21*
+                                                             ($2.00 Cap)
+
+     Consumer Bill Payment Service
+                                                           1.65% + $0.15                              0.05% + $0.21*
+     Consumer Debit
+
+     CPS/Card Not Present, Debit                           1.65% + $0.15                              0.05% + $0.21*
+
+     CPS/e-Commerce Basic, Debit                           1.65% + $0.15                              0.05% + $0.21*
+
+     CPS/e-Commerce Preferred
+                                                           1.60% + $0.15                              0.05% + $0.21*
+     Retail, Debit
+
+     CPS/e-Commerce Preferred
+                                                           1.70% + $0.15                              0.05% + $0.21*
+     Hotel and Car Rental, Debit
+
+     CPS/e-Commerce Preferred
+                                                           1.70% + $0.15                              0.05% + $0.21*
+     Passenger Transport, Debit
+
+     CPS/Hotel and Car Rental Card
+                                                           1.70% + $0.15                              0.05% + $0.21*
+     Not Present, Debit
+
+     CPS/Passenger Transport Card
+                                                           1.70% + $0.15                              0.05% + $0.21*
+     Not Present, Debit
+
+     CPS/Account Funding, Debit                            1.75% + $0.20                              0.05% + $0.21*
+
+     Electronic Interchange
+     Reimbursement Fee (EIRF),                             1.75% + $0.20                              0.05% + $0.21*
+     Debit3
+
+     Standard Interchange
+                                                           1.90% + $0.25                              0.05% + $0.21*
+     Reimbursement Fee, Debit
+    Note: Fees in this table are listed in U.S. dollars; fees are paid to cardholder financial institutions.
+    * Issuers that certify to Visa their compliance with the interim fraud prevention standards will receive an additional US $0.01.
+    1 Small-ticket interchange rate on PIN-authenticated Visa Debit transactions applies only to Visa Network 002 transactions.
+
+    2 Not applicable to PIN-authenticated transactions.
+
+    3 EIRF transactions from AFDs and service stations are eligible for a US $0.95 cap.
+
+
+
+
+4                                                             Visa Public                                          24 October 2026
+© 2026 Visa. All Rights Reserved.
+ Visa U.S.A. Consumer Prepaid Exempt & Regulated and Other Exempt Products Interchange Reimbursement Fees
+                                     Visa USA Interchange Reimbursement Fees
+
+
+
+B          Visa U.S.A. Consumer Prepaid Exempt & Regulated and
+           Other Exempt Products Interchange Reimbursement Fees
+Rates Effective October 24, 2026
+
+    Card Present Transactions                 EXEMPT Visa Consumer         REGULATED Visa Consumer
+    Fee Program                              Prepaid and Other Exempt              Prepaid
+
+                                                  1.15% + $0.15
+    CPS/Supermarket, Prepaid                                                    0.05% + $0.21*
+                                                    ($0.35 Cap)
+
+    CPS/Retail, Prepaid                           1.15% + $0.15                 0.05% + $0.21*
+
+    CPS/Automated Fuel Dispenser                  1.15% + $0.15
+                                                                                0.05% + $0.21*
+    (AFD), Prepaid                                  ($0.95 Cap)
+
+                                                  1.15% + $0.15
+    CPS/Service Station, Prepaid                                                0.05% + $0.21*
+                                                    ($0.95 Cap)
+
+    CPS/Small Ticket, Prepaid                     1.60% + $0.051                0.05% + $0.21*
+
+    CPS/Hotel and Car Rental Card
+                                                  1.15% + $0.15                 0.05% + $0.21*
+    Present, Prepaid
+
+    CPS/Restaurant, Prepaid                       1.15% + $0.15                 0.05% + $0.21*
+
+    CPS/Passenger Transport Card
+                                                  1.15% + $0.15                 0.05% + $0.21*
+    Present, Prepaid
+
+    Travel Service, Prepaid                       1.15% + $0.15                 0.05% + $0.21*
+
+    CPS/Retail Key Entry, Prepaid2                1.75% + $0.20                 0.05% + $0.21*
+
+
+
+
+24 October 2026                                     Visa Public                                         5
+© 2026 Visa. All Rights Reserved.
+ Visa U.S.A. Consumer Prepaid Exempt & Regulated and Other Exempt Products Interchange Reimbursement Fees
+                                         Visa USA Interchange Reimbursement Fees
+
+
+
+     Card Not Present                                EXEMPT Visa Consumer                     REGULATED Visa Consumer
+     Fee Program                                    Prepaid and Other Exempt                          Prepaid
+
+     CPS/Retail 2 Card Not Present,                        0.65% + $0.15
+                                                                                                      0.05% + $0.21*
+     Prepaid                                                 ($2.00 Cap)
+
+     CPS/Debt Repayment 2                           0.65% + $0.15 ($2.00 Cap)
+                                                                                                      0.05% + $0.21*
+     CPS/Debt Repayment (No Fee)                    0.65% + $0.15 ($0.65 Cap)
+
+     CPS/Utility Recurring Bill
+                                                                $0.45                                 0.05% + $0.21*
+     Payment, Prepaid
+
+     CPS/Utility, Prepaid                                       $0.65                                 0.05% + $0.21*
+
+                                                           0.65% + $0.15
+     CPS/Government, Prepaid                                                                          0.05% + $0.21*
+                                                             ($2.00 Cap)
+
+     Consumer Bill Payment Service,
+                                                           1.75% + $0.20                              0.05% + $0.21*
+     Consumer, Prepaid
+
+     CPS/Card Not Present, Prepaid                         1.75% + $0.20                              0.05% + $0.21*
+
+     CPS/e-Commerce Basic, Prepaid                         1.75% + $0.20                              0.05% + $0.21*
+
+     CPS/e-Commerce Preferred
+                                                           1.75% + $0.20                              0.05% + $0.21*
+     Retail, Prepaid
+
+     CPS/e-Commerce Preferred
+                                                           1.75% + $0.20                              0.05% + $0.21*
+     Hotel and Car Rental, Prepaid
+
+     CPS/e-Commerce Preferred
+                                                           1.75% + $0.20                              0.05% + $0.21*
+     Passenger Transport, Prepaid
+
+     CPS/Hotel and Car Rental Card
+                                                           1.75% + $0.20                              0.05% + $0.21*
+     Not Present, Prepaid
+
+     CPS/Passenger Transport,
+                                                           1.75% + $0.20                              0.05% + $0.21*
+     Prepaid
+
+     CPS/Account Funding, Prepaid                          1.80% + $0.20                              0.05% + $0.21*
+
+     Electronic Interchange
+     Reimbursement Fee (EIRF),                             1.80% + $0.20                              0.05% + $0.21*
+     Prepaid3
+
+     Standard Interchange
+                                                           1.90% + $0.25                              0.05% + $0.21*
+     Reimbursement Fee, Prepaid
+    Note: Fees in this table are listed in U.S. dollars; fees are paid to cardholder financial institutions.
+    * Issuers that certify to Visa their compliance with the interim fraud prevention standards will receive an additional US $0.01.
+    1 Small-ticket interchange rate on PIN-authenticated Visa Prepaid transactions applies only to Visa Network 002.
+    2 Not applicable to PIN-authenticated transactions.
+
+    3 EIRF transactions from AFDs and service stations are eligible for a US $0.95 cap.
+
+
+
+
+6                                                             Visa Public                                          24 October 2026
+© 2026 Visa. All Rights Reserved.
+                                    Visa U.S.A. Consumer Credit Interchange Reimbursement Fees
+                                           Visa USA Interchange Reimbursement Fees
+
+
+
+C          Visa U.S.A. Consumer Credit Interchange Reimbursement
+           Fees
+Rates Effective October 24, 2026
+
+                                                      Visa Infinite
+                                      Visa Infinite                   Visa Signature                   Traditional      All Other
+Card Present Fee Program                               Spend Not                     Visa Signature
+                                    Spend Qualified                      Preferred                      Rewards         Products
+                                                        Qualified
+
+Supermarket Credit—
+                                     1.65% + $0.05 1.55% + $0.05      1.65% + $0.05   1.55% + $0.05   1.18% + $0.05 1.18% + $0.05
+Tier* 0
+
+Supermarket Credit—
+                                     1.65% + $0.05 1.55% + $0.05      1.65% + $0.05   1.55% + $0.05   1.20% + $0.05 1.20% + $0.05
+Tier* I
+
+Supermarket Credit—
+                                     1.65% + $0.05 1.55% + $0.05      1.65% + $0.05   1.55% + $0.05   1.22% + $0.05 1.22% + $0.05
+Tier* II
+
+Supermarket Credit—
+                                     1.75% + $0.05 1.60% + $0.05      1.75% + $0.05   1.60% + $0.05   1.22% + $0.05 1.22% + $0.05
+Tier* III
+
+Supermarket Credit—
+                                     2.00% + $0.07 1.65% + $0.07      2.00% + $0.07   1.65% + $0.07   1.50% + $0.07 1.50% + $0.07
+All Other
+
+Retail Credit-Performance
+                                     2.30% + $0.10 1.90% + $0.10      2.10% + $0.10   1.65% + $0.10   1.43% + $0.10 1.43% + $0.10
+Threshold* I
+
+Retail Credit-Performance
+                                     2.30% + $0.10 1.90% + $0.10      2.10% + $0.10   1.65% + $0.10   1.47% + $0.10 1.47% + $0.10
+Threshold* II
+
+Retail Credit-Performance
+                                     2.30% + $0.10 1.90% + $0.10      2.10% + $0.10   1.65% + $0.10   1.51% + $0.10 1.51% + $0.10
+Threshold* III
+
+Product 2                            2.30% + $0.10 1.90% + $0.10      2.10% + $0.10   1.65% + $0.10   1.65% + $0.10 1.51% + $0.10
+
+                                        2.20%            2.20%           2.20%           2.20%           1.90%           1.90%
+Small Ticket
+                                      (min. $0.04)     (min. $0.04)    (min. $0.04)    (min. $0.04)    (min. $0.04)    (min. $0.04)
+
+                                     1.15% + $0.25 1.15% + $0.25      1.15% + $0.25   1.15% + $0.25   1.15% + $0.25   1.15% + $0.25
+Fuel
+                                       ($1.10 Cap)   ($1.10 Cap)        ($1.10 Cap)     ($1.10 Cap)     ($1.10 Cap)    ($1.10 Cap)
+
+
+Service Station and
+                                          na          1.65% + $0.04           na      1.65% + $0.04   1.65% + $0.04 1.65% + $0.04
+Government Small Ticket
+
+
+
+Advertising 2                        2.30% + $0.10 1.75% + $0.10      2.30% + $0.10   1.75% + $0.10   1.70% + $0.10 1.55% + $0.10
+
+
+Insurance 2                          2.25% + $0.10 1.43% + $0.05      2.25% + $0.10   1.43% + $0.05   1.43% + $0.05 1.43% + $0.05
+
+Education 2: applies to
+                                     2.15% + $0.10 1.43% + $0.05      2.15% + $0.10   1.43% + $0.05   1.43% + $0.05 1.43% + $0.05
+transactions >=$500
+
+
+
+
+24 October 2026                                                 Visa Public                                                         7
+© 2026 Visa. All Rights Reserved.
+                                    Visa U.S.A. Consumer Credit Interchange Reimbursement Fees
+                                             Visa USA Interchange Reimbursement Fees
+
+
+                                                        Visa Infinite
+                                      Visa Infinite                     Visa Signature                   Traditional      All Other
+Card Present Fee Program                                Spend Not                      Visa Signature
+                                    Spend Qualified                        Preferred                      Rewards         Products
+                                                         Qualified
+
+Healthcare 2: applies to
+                                     2.30% + $0.10 1.43% + $0.05        2.30% + $0.10   1.43% + $0.05   1.43% + $0.05 1.43% + $0.05
+transactions >=$500
+
+Real Estate 2: applies to
+                                     2.15% + $0.10 1.43% + $0.05        2.15% + $0.10   1.43% + $0.05   1.43% + $0.05 1.43% + $0.05
+transactions >=$500
+
+Services 2: applies to
+                                     2.30% + $0.10 1.85% + $0.10        2.30% + $0.10   1.85% + $0.10   1.70% + $0.10 1.55% + $0.10
+transactions >=$100
+
+Travel 2                             2.55% + $0.10 2.25% + $0.10        2.40% + $0.10   2.25% + $0.10   1.95% + $0.10 1.75% + $0.10
+
+                                      2.60% (min.       2.60% (min.      2.60% (min.     2.60% (min.     2.10% (min.     2.10% (min.
+Restaurant 2                             $0.04)            $0.04)           $0.04)          $0.04)          $0.04)          $0.04)
+
+                                      2.60% (min.       2.60% (min.      2.60% (min.     2.60% (min.     2.10% (min.     2.10% (min.
+Taxi 2                                   $0.04)            $0.04)           $0.04)          $0.04)          $0.04)          $0.04)
+
+Charity 2                            1.35% + $0.05 1.35% + $0.05        1.35% + $0.05   1.35% + $0.05   1.35% + $0.05 1.35% + $0.05
+
+Government 2                         1.55% + $0.10 1.55% + $0.10        1.55% + $0.10   1.55% + $0.10   1.55% + $0.10 1.55% + $0.10
+
+Consumer Bill Payment
+                                     2.60% + $0.10 2.20% + $0.10        2.50% + $0.10   2.05% + $0.10   2.04% + $0.10 1.89% + $0.10
+Service, Consumer Credit 2
+
+Non-Qualified Consumer
+                                     3.15% + $0.10 3.15% + $0.10        3.15% + $0.10   3.15% + $0.10   3.15% + $0.10   3.15% + $0.10
+Credit
+    * See page 12 for performance threshold criteria.
+
+
+
+
+8                                                                 Visa Public                                      24 October 2026
+© 2026 Visa. All Rights Reserved.
+                                       Visa U.S.A. Consumer Credit Interchange Reimbursement Fees
+                                                  Visa USA Interchange Reimbursement Fees
+
+
+                                                       Visa Infinite
+Card Not Present Fee                   Visa Infinite                      Visa Signature                     Traditional       All Other
+                                                        Spend Not                          Visa Signature
+Program                              Spend Qualified                         Preferred                        Rewards          Products
+                                                         Qualified
+Recurring Tier 1                      1.85% + $0.05    1.33% + $0.05       1.85% + $0.05   1.33% + $0.05    1.33% + $0.05    1.33% + $0.05
+Recurring Tier 2                      2.20% + $0.05    1.43% + $0.05       2.20% + $0.05   1.43% + $0.05    1.43% + $0.05    1.43% + $0.05
+Recurring Tier 3                      2.30% + $0.05    1.53% + $0.05       2.30% + $0.05   1.53% + $0.05    1.53% + $0.05    1.53% + $0.05
+Recurring                             2.30% + $0.05    1.53% + $0.05       2.30% + $0.05   1.53% + $0.05    1.53% + $0.05    1.53% + $0.05
+Product 1                             2.60% + $0.10    2.20% + $0.10       2.50% + $0.10   2.05% + $0.10    2.04% + $0.10    1.89% + $0.10
+Advertising 1                         2.40% + $0.10    1.85% + $0.10       2.40% + $0.10   1.85% + $0.10    1.80% + $0.10    1.65% + $0.10
+Insurance 1                           2.35% + $0.10    1.53% + $0.05       2.35% + $0.10   1.53% + $0.05    1.53% + $0.05    1.53% + $0.05
+Education 1: applies to
+                                      2.25% + $0.10    1.53% + $0.05       2.25% + $0.10   1.53% + $0.05    1.53% + $0.05    1.53% + $0.05
+transactions >=$500
+Healthcare 1: applies to
+                                      2.40% + $0.10     1.53% + $0.05      2.40% + $0.10    1.53% + $0.05    1.53% + $0.05    1.53% + $0.05
+transactions >=$500
+Real Estate 1: applies to
+                                      2.25% + $0.10    1.53% + $0.05       2.25% + $0.10   1.53% + $0.05    1.53% + $0.05    1.53% + $0.05
+transactions >=$500
+Services 1: applies to
+                                      2.40% + $0.10    1.95% + $0.10       2.40% + $0.10   1.95% + $0.10    1.80% + $0.10    1.65% + $0.10
+transactions >=$100
+Travel 1                              2.55% + $0.10    2.25% + $0.10       2.40% + $0.10   2.25% + $0.10    1.95% + $0.10    1.75% + $0.10
+
+                                       2.70% (min.      2.70% (min.         2.70% (min.     2.70% (min.      2.20% (min.      2.20% (min.
+Restaurant 1
+                                          $0.08)           $0.08)              $0.08)          $0.08)           $0.08)           $0.08)
+
+                                       2.70% (min.      2.70% (min.         2.70% (min.     2.70% (min.      2.20% (min.      2.20% (min.
+Taxi 1
+                                          $0.08)           $0.08)              $0.08)          $0.08)           $0.08)           $0.08)
+
+Charity 1                             1.35% + $0.05    1.35% + $0.05       1.35% + $0.05   1.35% + $0.05    1.35% + $0.05    1.35% + $0.05
+
+Government 1                          1.55% + $0.10    1.55% + $0.10       1.55% + $0.10   1.55% + $0.10    1.55% + $0.10    1.55% + $0.10
+Consumer Bill Payment
+Service, Consumer Credit              2.60% + $0.10    2.20% + $0.10       2.50% + $0.10   2.05% + $0.10    2.04% + $0.10    1.89% + $0.10
+1
+CPS/Utility                               $0.75            $0.75               $0.75           $0.75            $0.75            $0.75
+Non-Qualified Consumer
+                                      3.15% + $0.10    3.15% + $0.10      3.15% + $0.10    3.15% + $0.10    3.15% + $0.10    3.15% + $0.10
+Credit
+Card Not Present
+Incentive Type
+Type 1
+                                         -0.05%           -0.05%              -0.05%          -0.05%           -0.05%           -0.05%
+
+Type 2
+                                         -0.10%           -0.10%              -0.10%          -0.10%           -0.10%           -0.10%
+
+Type 3
+                                         -0.15%           -0.15%              -0.15%          -0.15%           -0.15%           -0.15%
+
+Card Not Present Incentives require CPS qualification and are subject to change.
+EMV Token transactions qualify for Card Not Present Incentive Type 1, except for Charity 1 and CPS/Utility. Digital Commerce
+Authentication Program (DCAP) transactions qualify for Card Not Present Incentive Type 2, except for Charity 1 and CPS/Utility.
+DCAP + EMV Token transactions qualify for Card Not Present Incentive Type 3, except for Charity 1 and CPS/Utility. Charity 1 DCAP
+transactions qualify for Card Not Present Incentive Type 1.
+
+
+
+
+ 24 October 2026                                                       Visa Public                                                         9
+ © 2026 Visa. All Rights Reserved.
+                                        Visa U.S.A. Consumer Credit Interchange Reimbursement Fees
+                                                  Visa USA Interchange Reimbursement Fees
+
+
+                                                       Visa Infinite
+Small Merchant Fee                     Visa Infinite                     Visa Signature                     Traditional         All Other
+                                                        Spend Not                         Visa Signature
+Program#                             Spend Qualified                        Preferred                        Rewards            Products
+                                                         Qualified
+
+Small Merchant
+                                      1.88% + $0.10    1.43% + $0.10      1.88% + $0.10   1.43% + $0.10    1.43% + $0.10      1.29% + $0.10
+Product 2
+
+Small Merchant
+                                      2.18% + $0.10    1.73% + $0.10     2.18% + $0.10    1.73% + $0.10    1.73% + $0.10      1.58% + $0.10
+Product 1
+Small Merchant
+                                      2.30% + $0.10    1.75% + $0.10     2.30% + $0.10    1.75% + $0.10    1.70% + $0.10      1.55% + $0.10
+Advertising 1 & 2
+Small Merchant
+                                      2.15% + $0.10    1.43% + $0.05     2.15% + $0.10    1.43% + $0.05    1.43% + $0.05      1.43% + $0.05
+Education 1 & 2
+Small Merchant
+                                      2.30% + $0.10    1.43% + $0.05     2.30% + $0.10    1.43% + $0.05    1.43% + $0.05      1.43% + $0.05
+Healthcare1 & 2
+Small Merchant
+                                      2.25% + $0.10    1.43% + $0.05     2.25% + $0.10    1.43% + $0.05    1.43% + $0.05      1.43% + $0.05
+Insurance 1 & 2
+Small Merchant Real
+                                      2.15% + $0.10    1.43% + $0.05     2.15% + $0.10    1.43% + $0.05    1.43% + $0.05      1.43% + $0.05
+Estate 1 & 2
+Small Merchant
+                                      2.20% + $0.05    1.43% + $0.05     2.20% + $0.05    1.43% + $0.05    1.43% + $0.05      1.43% + $0.05
+Recurring 1 & 2
+Small Merchant Services
+                                      2.30% + $0.10    1.85% + $0.10      2.30% + $0.10   1.85% + $0.10     1.70% + $0.10     1.55% + $0.10
+1&2
+Small Merchant                         2.60% (min.      2.60% (min.        2.60% (min.     2.60% (min.       2.10% (min.       2.10% (min.
+Restaurant 1 & 2                          $0.04)           $0.04)             $0.04)          $0.04)            $0.04)            $0.04)
+
+Small Merchant
+                                      2.00% + $0.07    1.65% + $0.07      2.00% + $0.07   1.65% + $0.07     1.50% + $0.07     1.50% + $0.07
+Supermarket 1 & 2
+
+Small Merchant Taxi 1                  2.60% (min.      2.60% (min.        2.60% (min.     2.60% (min.       2.10% (min.       2.10% (min.
+&2                                        $0.04)           $0.04)             $0.04)          $0.04)            $0.04)            $0.04)
+
+Small Merchant Card
+Not Present Incentive
+Type
+Type 1                                   -0.05%           -0.05%             -0.05%           -0.05%           -0.05%            -0.05%
+
+Type 2                                   -0.10%           -0.10%             -0.10%           -0.10%           -0.10%            -0.10%
+
+Type 3                                   -0.15%           -0.15%             -0.15%           -0.15%           -0.15%            -0.15%
+
+# Small merchant transaction that disqualifies for Small Merchant Fee Program will be assessed at next applicable rate.
+Card Not Present Incentives require CPS qualification and are subject to change.
+DCAP transactions qualify for Card Not Present Incentive Type 1, except for Small Merchant Product 1.
+For Small Merchant Product 1, EMV Token transactions qualify for Card Not Present Incentive Type 1, DCAP transactions qualify for
+Card Not Present Incentive Type 2, and DCAP + EMV Token transactions qualify for Card Not Present Incentive Type 3.
+
+
+      Small Merchant Category                                                                              Volume Maximum
+
+      Gross Visa Consumer Credit Sales **                                                                        $280,000
+
+   ** based on 12 months of Visa system activity ending September 30, 2025.
+ Please reference U.S. Interchange Reimbursement Fee Rate Qualification Guide for complete details.
+ 10                                                                    Visa Public                                         24 October 2026
+ © 2026 Visa. All Rights Reserved.
+                                     Visa U.S.A. Consumer Credit Interchange Reimbursement Fees
+                                           Visa USA Interchange Reimbursement Fees
+
+
+Visa Installment Credential Card Not Present Fee Program                  Applicable Interchange Rate
+
+≤$50 or Restricted Installment / BNPL Segments                               1.10% (minimum $0.04)
+
+Recurring Tier 1                                                             1.10% (minimum $0.04)
+
+Recurring Tier 2                                                             1.10% (minimum $0.04)
+
+Recurring Tier 3                                                             1.10% (minimum $0.04)
+
+Recurring                                                                    1.10% (minimum $0.04)
+
+Product 1                                                                          2.50% + $0.10
+
+Advertising 1                                                                      1.85% + $0.10
+
+Insurance 1                                                                        1.53% + $0.05
+
+Education 1 (applies to transactions ≥ $500)                                       1.53% + $0.05
+
+Healthcare 1 (applies to transactions ≥ $500)                                    1.53% + $0.05
+
+Real Estate 1 (applies to transactions ≥ $500)                                   1.53% + $0.05
+
+Services 1 (applies to transactions ≥ $100)                                      1.95% + $0.10
+
+Travel 1                                                                         2.40% + $0.10
+
+Restaurant 1                                                                 2.70% (minimum $0.08)
+
+Taxi 1                                                                       2.70% (minimum $0.08)
+
+Charity 1                                                                        1.35% + $0.05
+
+Government 1                                                                     1.55% + $0.10
+
+Consumer Bill Payment Service (CBPS), Consumer Credit 1                          2.50% + $0.10
+
+CPS / Utility                                                                         $0.75
+
+Non-Qualified Consumer Credit                                                    3.15% + $0.10
+
+Card Not Present Incentive Type
+
+Type 1                                                                               -0.05%
+
+Type 2                                                                               -0.10%
+
+Type 3                                                                               -0.15%
+Card Not Present Incentives require CPS qualification and are subject to change.
+EMV Token transactions qualify for Card Not Present Incentive Type 1, except for Charity 1 and CPS/Utility. Digital Commerce
+Authentication Program (DCAP) transactions qualify for Card Not Present Incentive Type 2, except for Charity 1 and CPS/Utility.
+DCAP + EMV Token transactions qualify for Card Not Present Incentive Type 3, except for Charity 1 and CPS/Utility. Charity 1 DCAP
+transactions qualify for Card Not Present Incentive Type 1.
+
+
+
+
+ 24 October 2026                                            Visa Public                                                     11
+ © 2026 Visa. All Rights Reserved.
+                                     Visa U.S.A. Consumer Credit Interchange Reimbursement Fees
+                                           Visa USA Interchange Reimbursement Fees
+
+
+
+Visa Installment Credential Card Present Fee Program                      Applicable Interchange Rate
+
+≤$50 or Restricted Installment / BNPL Segments                                1.10% (minimum $0.04)
+
+Supermarket Tier 0                                                                1.55% + $0.05
+
+Supermarket Tier 1                                                                1.55% + $0.05
+
+Supermarket Tier 2                                                                1.55% + $0.05
+
+Supermarket Tier 3                                                                1.60% + $0.05
+
+Supermarket All Other                                                             1.65% + $0.07
+
+Retail Tier 1                                                                     2.10% + $0.10
+
+Retail Tier 2                                                                     2.10% + $0.10
+
+Retail Tier 3                                                                     2.10% + $0.10
+
+Product 2                                                                         2.10% + $0.10
+
+Fuel                                                                      1.15% + $0.25 (capped at $1.10)
+
+Advertising 2                                                                     1.75% + $0.10
+
+Insurance 2                                                                       1.43% + $0.05
+
+Education 2 (applies to transactions ≥ $500)                                      1.43% + $0.05
+
+Healthcare 2 (applies to transactions ≥ $500)                                     1.43% + $0.05
+
+Real Estate 2 (applies to transactions ≥ $500)                                    1.43% + $0.05
+
+Services 2 (applies to transactions ≥ $100)                                       1.85% + $0.10
+
+Travel 2                                                                          2.40% + $0.10
+
+Restaurant 2                                                                  2.60% (minimum $0.04)
+
+Taxi 2                                                                        2.60% (minimum $0.04)
+
+Charity 2                                                                         1.35% + $0.05
+
+Government 2                                                                      1.55% + $0.10
+
+CBPS, Consumer Credit 2                                                           2.50% + $0.10
+
+Non-Qualified Consumer Credit                                                     3.15% + $0.10
+
+
+
+
+ 12                                                         Visa Public                                     24 October 2026
+ © 2026 Visa. All Rights Reserved.
+                                     Visa U.S.A. Consumer Credit Interchange Reimbursement Fees
+                                           Visa USA Interchange Reimbursement Fees
+
+
+
+Visa Installment Credential Small Merchant Fee Program#                   Applicable Interchange Rate
+
+Small Merchant Product 2                                                           1.88% + $0.10
+
+Small Merchant Product 1                                                           2.18% + $0.10
+
+Small Merchant Advertising                                                         1.75% + $0.10
+
+Small Merchant Supermarket                                                         1.65% + $0.07
+
+Small Merchant Education 1 and 2                                                   1.43% + $0.05
+
+Small Merchant Healthcare 1 and 2                                                  1.43% + $0.05
+
+Small Merchant Insurance 1 and 2                                                   1.43% + $0.05
+
+Small Merchant Real Estate 1 and 2                                                 1.43% + $0.05
+
+Small Merchant Recurring 1 and 2                                              1.10% (minimum $0.04)
+
+Small Merchant Services 1 and 2                                                  1.85% + $0.10
+
+Small Merchant Restaurant 1 and 2                                            2.60% (minimum $0.04)
+
+Small Merchant Taxi 1 and 2                                                  2.60% (minimum $0.04)
+
+Small Merchant Card Not Present Incentive Type
+
+Type 1                                                                               -0.05%
+
+Type 2                                                                               -0.10%
+
+Type 3                                                                               -0.15%
+# Small merchant transaction that disqualifies for Small Merchant Fee Program will be assessed at next applicable rate.
+Card Not Present Incentives require CPS qualification and are subject to change.
+DCAP transactions qualify for Card Not Present Incentive Type 1, except for Small Merchant Product 1.
+For Small Merchant Product 1, EMV Token transactions qualify for Card Not Present Incentive Type 1, DCAP transactions qualify for
+Card Not Present Incentive Type 2, and DCAP + EMV Token transactions qualify for Card Not Present Incentive Type 3.
+
+
+
+
+ 24 October 2026                                            Visa Public                                                     13
+ © 2026 Visa. All Rights Reserved.
+                                    Visa U.S.A. Consumer Credit Interchange Reimbursement Fees
+                                          Visa USA Interchange Reimbursement Fees
+
+
+
+
+14                                                         Visa Public                           24 October 2026
+© 2026 Visa. All Rights Reserved.
+                   Visa U.S.A. Credit Performance Threshold Criteria For Retail and Supermarket Categories
+                                       Visa USA Interchange Reimbursement Fees
+
+
+
+D          Visa U.S.A. Credit Performance Threshold Criteria For
+           Retail and Supermarket Categories
+  Effective April 18, 2026, based on 12 months of activity ending September 30, 2025
+
+    Retail Performance Thresholds                 Transaction             Volume             Maximum         PCI
+                                                   Minimum               Minimum              Dispute     Compliance
+                                                                                             Financials
+                                                                                               Ratio*
+
+    Threshold I                                  133.4 million          $8.83 billion            0.020%       
+
+    Threshold II                                   86.3 million         $4.73 billion            0.020%       
+
+    Threshold III                                  19.2 million         $1.08 billion            0.020%       
+
+
+    Recurring Telecommunications and              Transaction             Volume             Maximum         PCI
+    Cable Performance Thresholds                   Minimum               Minimum              Dispute     Compliance
+                                                                                             Financials
+                                                                                               Ratio*
+
+    Threshold I                                    54.0 million          $11.40 billion          0.100%       
+
+    Threshold II                                   43.2 million           $8.55 billion          0.100%       
+
+    Threshold III                                  32.4 million           $5.70 billion          0.100%       
+
+
+    Supermarket Performance Tiers                 Transaction             Volume             Maximum         PCI
+                                                   Minimum               Minimum              Dispute     Compliance
+                                                                                             Financials
+                                                                                               Ratio*
+
+    Tier 0                                       525.0 million        $27.60 billion             0.020%       
+
+    Tier I                                       188.0 million        $15.00 billion             0.020%       
+
+    Tier II                                      102.6 million          $5.90 billion            0.020%       
+
+    Tier III                                       23.4 million         $1.35 billion            0.020%       
+* Dispute Financials ratio calculated as a percentage of a merchant’s gross transaction count.
+
+
+
+
+24 October 2026                                           Visa Public                                                  15
+© 2026 Visa. All Rights Reserved.
+                                        Visa U.S.A. Corporate and Purchasing Interchange Fees
+                                           Visa USA Interchange Reimbursement Fees
+
+
+E          Visa U.S.A. Corporate and Purchasing Interchange Fees
+Rates Effective October 24, 2026
+
+                             Fee Program                          Purchasing* & Corporate T&E
+
+     Commercial Product 3                                                  1.75% + $0.10
+
+     Commercial Level II – Fuel                                            2.20% + $0.10
+
+     Commercial Card Present                                               2.50% + $0.10
+
+     Commercial Travel Service                                             2.65% + $0.10
+
+     Commercial Card Not Present                                           2.70% + $0.10
+
+     Consumer Bill Payment Service, Commercial                             2.70% + $0.10
+
+     Non-Qualified                                                         2.95% + $0.10
+
+     Non-Qualified with Data                                               2.95% + $0.10
+
+     Commercial Product Large Ticket                                       1.30% + $35.00
+            * Includes Fleet cards
+
+
+                                    Fee Program                               Purchasing Only
+
+     Government-to-Government (G2G)                                             1.65% + $0.10
+
+     GSA Large Ticket                                                           1.20% + $39.00
+
+
+
+
+16                                                           Visa Public                         24 October 2026
+© 2026 Visa. All Rights Reserved.
+                                    Visa U.S.A. Corporate and Purchasing Interchange Fees
+                                       Visa USA Interchange Reimbursement Fees
+
+
+
+
+      Straight Through Processing (STP)                     Applicable Interchange Rate
+                 Fee Program
+
+    Tier 1 – Less than $7,000                                          2.00% + $0.10
+
+    Tier 2 – $7,000 - $14,999.99                                   1.30% + $35.00
+
+    Tier 3 - $15,000 - $49,999.99                                  1.10% + $35.00
+
+    Tier 4 - $50,000 - $99,999.99                                  0.95% + $35.00
+
+    Tier 5 - $100,000 and greater                                  0.80% + $35.00
+
+
+
+
+24 October 2026                                          Visa Public                        17
+© 2026 Visa. All Rights Reserved.
+                                    Visa U.S.A. Corporate and Purchasing Interchange Fees
+                                       Visa USA Interchange Reimbursement Fees
+
+
+
+
+              Visa Large Purchase Advantage Fee Program                       Applicable Interchange Rate
+
+
+     Card Present: All Ticket Sizes                                         Visa Purchasing card rates apply
+
+     Card Not Present: $10,000 or less                                      Visa Purchasing card rates apply
+
+     Card Not Present: $10,000.01 - $25,000                                         0.70% + $49.50
+
+     Card Not Present: $25,000.01 - $100,000                                        0.60% + $52.50
+
+     Card Not Present: $100,000.01 - $500,000                                       0.50% + $55.50
+
+     Card Not Present: Greater than $500,000                                        0.40% + $58.50
+
+
+
+
+18                                                       Visa Public                                  24 October 2026
+© 2026 Visa. All Rights Reserved.
+  Visa U.S.A. Business, Corporate and Purchasing Prepaid Exempt and Regulated Interchange Reimbursement Fees
+                                       Visa USA Interchange Reimbursement Fees
+
+
+
+F          Visa U.S.A. Business, Corporate and Purchasing Prepaid
+           Exempt and Regulated Interchange Reimbursement Fees
+Rates Effective October 24, 2026
+
+    Fee Program                                               EXEMPT                   EXEMPT                REGULATED
+                                                           Visa Business           Visa Purchasing         Visa Business &
+                                                              Prepaid                  Prepaid            Purchasing Prepaid
+
+
+    Non-Qualified                                          2.95% + $0.10            2.95% + $0.10           0.05% + $0.21*
+
+    Card Present                                           2.15% + $0.10            2.15% + $0.10           0.05% + $0.21*
+
+    Card Not Present                                       2.65% + $0.10            2.65% + $0.10           0.05% + $0.21*
+
+    Consumer Bill Payment Service, Commercial
+                                                           2.65% + $0.10            2.65% + $0.10           0.05% + $0.21*
+    Prepaid
+
+    Visa Purchasing Prepaid Large Ticket                         na                1.45% + $35.00           0.05% + $0.21*
+
+    Visa Business Utility Recurring Bill Payment
+                                                                $0.75                      na               0.05% + $0.21*
+    (Visa Business Prepaid Only)
+
+    Business Utilities (Visa Business Prepaid
+                                                                $1.50                      na               0.05% + $0.21*
+    Only)
+
+
+
+Rates Effective October 24, 2026
+
+    Fee Program                                               EXEMPT                REGULATED
+                                                           Visa Corporate          Visa Corporate
+                                                              Prepaid                 Prepaid
+
+
+    Non-Qualified                                          2.95% + $0.10           0.05% + $0.21*
+
+    Corporate Prepaid                                      2.65% + $0.10           0.05% + $0.21*
+
+    Consumer Bill Payment Service, Commercial              2.65% + $0.10           0.05% + $0.21*
+
+
+
+  Note: Fees in these tables are listed in U.S. dollars; fees are paid to cardholder financial institutions.
+  * Issuers that certify to Visa their compliance with the interim fraud prevention standards will receive an additional US $0.01
+
+
+
+
+24 October 2026                                            Visa Public                                                              19
+© 2026 Visa. All Rights Reserved.
+  Visa U.S.A. Business, Corporate and Purchasing Prepaid Exempt and Regulated Interchange Reimbursement Fees
+                                    Visa USA Interchange Reimbursement Fees
+
+
+
+
+20                                                 Visa Public                                24 October 2026
+© 2026 Visa. All Rights Reserved.
+                              Visa U.S.A. Business (excluding Prepaid) Interchange Reimbursement Fees
+                                          Visa USA Interchange Reimbursement Fees
+
+
+
+G          Visa U.S.A. Business (excluding Prepaid) Interchange
+           Reimbursement Fees
+Rates Effective October 24, 2026
+
+   Business Credit Fee                    Business          Business             Business            Business            Business
+   Program                              Credit Spend      Credit Spend         Credit Spend        Credit Spend        Credit Spend
+                                           Tier I            Tier II              Tier III            Tier IV             Tier V
+
+
+
+   Business Product 3                 2.40% + $0.10     2.55% + $0.10        2.60% + $0.10       2.70% + $0.10       2.75% + $0.10
+
+
+   Business Product 2                 1.90% + $0.10      2.05% + $0.10       2.10% + $0.10       2.20% + $0.10       2.25% + $0.10
+
+
+   Business Product 1                 2.65% + $0.10      2.80% + $0.10       2.85% + $0.10       2.95% + $0.10       3.00% + $0.10
+
+   Consumer Bill Payment
+                                      2.65% + $0.10      2.80% + $0.10       2.85% + $0.10       2.95% + $0.10       3.00% + $0.10
+   Service, Business Credit
+
+   Business Travel                    2.35% + $0.10      2.50% + $0.10       2.55% + $0.10       2.65% + $0.10       2.70% + $0.10
+
+
+   Business Non-Qualified             3.15% + $0.20      3.15% + $0.20       3.15% + $0.20       3.15% + $0.20       3.15% + $0.20
+
+   Business Utility Program                $1.50              $1.50               $1.50               $1.50                 $1.50
+
+
+
+
+    Business Debit Fee Program                                                           EXEMPT                 REGULATED
+                                                                                      Business Debit           Business Debit
+
+
+    Business Debit, Card Present                                                      1.70% + $0.10            0.05% + $0.21*
+
+    Business Debit, Card Not Present                                                  2.45% + $0.10            0.05% + $0.21*
+
+    Consumer Bill Payment Service, Business Debit                                     2.45% + $0.10            0.05% + $0.21*
+
+    Business Debit, Non-Qualified                                                     2.95% + $0.10            0.05% + $0.21*
+
+    Business Utility Program, Recurring Bill Payment                                       $0.75                0.05% +$0.21*
+
+    Business Utility Program, Card Not Present Only                                        $1.50               0.05% + $0.21*
+              Note: Fees in this table are listed in U.S. dollars; fees are paid to cardholder financial institutions.
+              * Issuers that certify to Visa their compliance with the interim fraud prevention standards will receive an
+              additional US $0.01.
+
+
+
+24 October 2026                                               Visa Public                                                           21
+© 2026 Visa. All Rights Reserved.
+                              Visa U.S.A. Business (excluding Prepaid) Interchange Reimbursement Fees
+                                          Visa USA Interchange Reimbursement Fees
+
+
+
+
+22                                                          Visa Public                                 24 October 2026
+© 2026 Visa. All Rights Reserved.
+                                    Visa U.S.A. Other Transactions Interchange Reimbursement Fees
+                                            Visa USA Interchange Reimbursement Fees
+
+
+
+H          Visa U.S.A. Other Transactions Interchange
+           Reimbursement Fees
+Rates Effective October 24, 2026
+
+    Credit Voucher Transaction Type                                                           Credit       Faster
+                                                                                           Voucher Rate Refunds Rate
+    Passenger Transport Service Category—Credit                                               2.33%        2.23%
+
+    Non-Passenger Transport—Consumer Credit                                                   1.76%        1.66%
+
+    Non-Passenger Transport—Corporate and Business Card                                       2.35%        2.25%
+
+    Mail/Phone Order and eCommerce Merchants—Consumer Credit                                  2.05%        1.95%
+
+    Credit Voucher—Debit                                                                      0.00%        0.00%
+
+    Non-Passenger Transport—Non GSA Purchasing $0 - $10,000                                   2.40%        2.30%
+
+    Non-Passenger Transport—Non GSA Purchasing $10,000.01 - $25,000                           2.30%        2.20%
+
+    Non-Passenger Transport—Non GSA Purchasing $25,000.01 - $100,000                          2.20%        2.10%
+
+    Non-Passenger Transport—Non GSA Purchasing $100,000.01 - $500,000                         2.00%        1.90%
+
+    Non-Passenger Transport—Non GSA Purchasing $500,000.01 +                                  1.80%        1.70%
+
+    Non-Passenger Transport—GSA Purchasing $0 - $10,000                                       2.35%        2.25%
+
+    Non-Passenger Transport—GSA Purchasing $10,000.01 - $25,000                               2.15%        2.05%
+
+    Non-Passenger Transport—GSA Purchasing $25,000.01 - $100,000                              2.00%        1.90%
+
+    Non-Passenger Transport—GSA Purchasing $100,000.01 +                                      1.80%        1.70%
+
+    Visa Prepaid Load Network Interchange Reimbursement Fee                                   $0.05          -
+
+    Visa Money Transfer Original Credit – Deferred (fees are paid by institution              $0.015         -
+    initiating transaction to recipient institution)
+
+    Visa Money Transfer Original Credit (fees are paid by institution initiating              $0.10          -
+    transaction to recipient institution)
+
+
+
+
+24 October 2026                                              Visa Public                                               23
+© 2026 Visa. All Rights Reserved.
+                                    Visa U.S.A. Other Transactions Interchange Reimbursement Fees
+                                            Visa USA Interchange Reimbursement Fees
+
+
+                   Cash Disbursement Transactions                                                           Fee Amount
+                   (Interchange payable from Issuer to Acquirer, in U.S. Dollars)
+
+                   ATM Cash Disbursement Reimbursement Fee—Level 1                                              $0.30
+
+                   ATM Cash Disbursement Reimbursement Fee—Level 2                                              $0.35
+
+                   ATM Cash Disbursement Reimbursement Fee—Level 3                                              $0.45
+
+                   ATM Cash Disbursement Reimbursement Fee—Level 4                                              $0.60
+
+                                                                                                          0.35% + $0.55
+                   ATM Plus Alliance Cash Disbursement Reimbursement Fee
+                                                                                                           (max. $3.00)
+
+                   Manual Cash Disbursement Reimbursement Fee - Surcharged                                      $0.60
+
+                                                                                                          0.35% + $0.55
+                   Manual Cash Disbursement Reimbursement Fee – No Surcharge
+                                                                                                           (max. $3.00)
+
+                   Manual Cash Disbursement Reimbursement Fee - Prepaid
+                                                                                                                $2.00
+                   Consumer Government and Payroll
+
+                   Manual Cash Disbursement Reimbursement Fee - Default                                         $2.00
+
+               Note: Fees in this table are listed in U.S. dollars; fees are paid to merchant financial institutions.
+
+
+
+
+24                                                              Visa Public                                             24 October 2026
+© 2026 Visa. All Rights Reserved.
+                                    Visa U.S.A. Other Transactions Interchange Reimbursement Fees
+                                            Visa USA Interchange Reimbursement Fees
+
+
+
+
+                   Other ATM Non-Cash Disbursement Transactions                                          Fee Amount
+
+                   ATM Decline Fee—Level 1                                                                   $0.20
+
+                   ATM Decline Fee—Level 2                                                                   $0.25
+
+                   ATM Decline Fee—Level 3                                                                   $0.25
+
+                   ATM Decline Fee—Level 4                                                                   $0.30
+
+                   ATM Balance Inquiry Fee—Level 1                                                           $0.20
+
+                   ATM Balance Inquiry Fee—Level 2                                                           $0.25
+
+                   ATM Balance Inquiry Fee—Level 3                                                           $0.25
+
+                   ATM Balance Inquiry Fee—Level 4                                                           $0.30
+
+                   ATM Funds Transfer Fee—Level 1                                                            $0.20
+
+                   ATM Funds Transfer Fee—Level 2                                                            $0.25
+
+                   ATM Funds Transfer Fee—Level 3                                                            $0.25
+
+                   ATM Funds Transfer Fee—Level 4                                                            $0.30
+
+                   ATM Mini Statement Fee                                                                    $0.30
+
+                   ATM PIN Block / Change                                                                    $0.60
+
+                                                                                                        $0.85 + 0.35%
+                   ATM Cash-In Deposit Fee
+                                                                                                         (max. $5.00)
+
+                   ATM Shared Deposit Fee                                                                    $2.50
+
+                   Plus Alternative Media Fee (paid by acquirer)                                             $0.10
+
+               Note: Fees in this table are listed in U.S. dollars; fees are paid to merchant financial institutions, except as noted.
+
+
+
+
+24 October 2026                                                 Visa Public                                                              25
+© 2026 Visa. All Rights Reserved.
+                                    Visa U.S.A. Other Transactions Interchange Reimbursement Fees
+                                            Visa USA Interchange Reimbursement Fees
+
+
+
+
+26                                                           Visa Public                            24 October 2026
+© 2026 Visa. All Rights Reserved.
+                               Visa U.S.A. International Transactions† Interchange Reimbursement Fees
+                                           Visa USA Interchange Reimbursement Fees
+
+
+
+I          Visa U.S.A. International Transactions† Interchange
+           Reimbursement Fees
+Rates Effective October 24, 2026
+† Visa cards used at a U.S. merchant but issued outside the U.S.
+
+              Industry Fee Program                   Visa Classic /            Visa              Visa Infinite2       All Visa
+                                                      Visa Gold /          Signature /                              Commercial
+                                                       Electron                Visa                                  Products
+                                                                            Premium1
+
+     Interregional Regulatedǂ Debit               0.05% + $0.21*      0.05% + $0.21*        0.05% + $0.21*        0.05% + $0.21*
+
+     Product Base                                       1.10%                 1.85%                 1.98%              2.00%
+
+     Alternative                                        1.60%                 1.85%                 1.98%              2.00%
+
+     Downgrade                                          1.65%                 1.90%                 2.03%              2.05%
+
+    ǂ Limited to cards subject to U.S. Federal Reserve Board Regulation II.
+    * Issuers that certify their compliance with the interim fraud prevention standards will receive an additional US $0.01.
+    Credit Voucher Type Transactions
+
+              Industry Fee Program                   Visa Classic            Visa            Visa Infinite2          All Visa
+                                                     / Visa Gold /       Signature /                               Commercial
+                                                        Electron             Visa                                   Products
+                                                                          Premium1
+
+     Credit Voucher                                     1.00%^                1.00%^               1.00%^             1.80%^
+    ^ Interchange payable from issuer to acquirer.
+
+    Visa Business-to-Business Virtual Payments
+
+              Industry Fee Program                                    Consumer Products                               Select
+                                                                                                                    Commercial
+                                                                                                                     Products
+
+     Standard                                                                 none                                    2.00%
+
+
+
+    Original Credits (Interchange payable from sending institution to receiving institution, in U.S. Dollars)
+
+     Fee Program                                                                      Fee Amount
+
+     Original Credit                                                                     $0.29
+
+     Visa Money Transfer Fast Funds                                                      $0.60
+
+
+
+
+24 October 2026                                              Visa Public                                                           27
+© 2026 Visa. All Rights Reserved.
+                               Visa U.S.A. International Transactions† Interchange Reimbursement Fees
+                                           Visa USA Interchange Reimbursement Fees
+
+  Cash Disbursement Transactions (Interchange payable from Issuer to Acquirer, in U.S. Dollars)
+
+  Fee Program                                      All Visa and / or Plus           All Visa and / or       Visa Prepaid Travel4
+                                                           Cards,                      Plus Cards,
+                                                    excluding Prepaid              excluding Prepaid
+                                                           Travel                         Travel
+                                                        If DCC occurs                   No DCC
+                                                        (Dynamic Currency
+                                                           Conversion)
+
+
+  Cash Disbursement                                         0.15%                    $0.65 +0.52%                    $1.00
+  (No access fee charged to
+  cardholder)
+
+  Cash Disbursement                                         0.00%                        0.15%                       0.15%
+  (Access fee charged to cardholder)
+
+
+
+
+     Fee Program                                                            All Visa, Plus, and Prepaid Travel
+
+     Cash Disbursement – Manual                                                      $1.75 + 0.33%
+
+     ATM Decline Fee                                                                      $0.30
+
+     ATM Balance Inquiry Fee                                                              $0.30
+
+     ATM Funds Transfer Fee                                                               $0.30
+
+     Mini Statement                                                                       $0.30
+
+     PIN Change / Unblock                                                                 $0.60
+
+  Note: Fees in this table are listed in U.S. dollars; fees are paid to cardholder financial institutions, except as noted.
+  1 Applies to Canada-issued Visa Infinite and all Visa Prepaid Platinum cards. Platinum credit and debit cards issued from
+
+  Canada and the U.S. are not eligible for this rate.
+  2 Does not apply to Canadian-issued Visa Infinite cards.
+  3 Available to qualified transactions.
+
+  4 Prepaid Travel not eligible for DCC; lower “access fee” CDF also applies to Visa Prepaid Travel cash disbursements.
+
+
+
+
+28                                                            Visa Public                                             24 October 2026
+© 2026 Visa. All Rights Reserved.
+

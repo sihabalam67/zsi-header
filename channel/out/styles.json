@@ -385,5 +385,23 @@
   ],
   "voice": "Brian (stock ElevenLabs, v2)",
   "title_shape": "$X then = $Y today"
+ },
+ "ep22_card_money": {
+  "look": "pneumatic-tube money room (new: bottle-green walls, brass pipes with capsules riding the top pipe, a row of lamps lighting on the 0.5 s beat, dark floor band, glass sweep; Big Shoulders + Work Sans)",
+  "family": "Money Machine",
+  "devices": [
+   "Tube Splitter (hook + chapter 1: one $100 dinner, capsules shoot $2.60 / $2.10 / 27c up to the bank vault)",
+   "Money Map HUD (SWIPE / INTEREST / FEES / REWARDS lamps light as each tube is explained)",
+   "Interest Thermometer + drip capsules ($5,300 at 22.36% = $99/mo; 16.45% -> 22.36%, record 23.37%)",
+   "Fee Drawers ($17.0B late / $8.7B annual / $5.6B other = $31.3B)",
+   "Coin Columns + Rewards Pot + Seesaw (midpoint re-hook: $47.5B rewards vs $160B interest = $3.37 per $1; Alex vs Jamie)",
+   "Profit gauges + ROA bars 2001-2024 (3.87% vs 1.38%, 2009 -5.33%, 83% top-10 ring)",
+   "Four Levers (your side of the machine: swipe fees, interest, late fees, annual fee)",
+   "Penny as tube-room operator (green visor + brass badge)"
+  ],
+  "format": "evergreen 'How X actually makes money' business breakdown (search), 12:00+",
+  "voice": "ElevenLabs stock narrator Brian, v2, EL_SPEED 1.0, pause cap 0.45 s",
+  "title_shape": "S1 | S1 ('How X Make Money. $N Billion a Year')",
+  "thumb_live": "A (EVERY SWIPE: card shooting coins into a BANK vault, red arrow, $2.60 tag, blue rays, Penny left shocked)"
  }
 }

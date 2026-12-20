@@ -3043,5 +3043,196 @@
     "gap": 1.1
    }
   ]
+ },
+ "ep22_card_money_A": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 1250,
+    "y": 560,
+    "c1": "#62C4FF",
+    "c2": "#1257C2"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(1060 640) rotate(-10) scale(1.05)' filter='url(#sh)'><rect x='-300' y='-190' width='600' height='380' rx='36' fill='#5BB8FF' stroke='#111' stroke-width='14'/><rect x='-300' y='-110' width='600' height='60' fill='#1D4E89' opacity='.55'/><rect x='-230' y='-20' width='110' height='80' rx='12' fill='#F7D88E' stroke='#7A5410' stroke-width='6'/><line x1='-230' y1='20' x2='-120' y2='20' stroke='#7A5410' stroke-width='5'/><g fill='#fff' opacity='.85'><rect x='-230' y='100' width='80' height='22' rx='6'/><rect x='-130' y='100' width='80' height='22' rx='6'/><rect x='-30' y='100' width='80' height='22' rx='6'/><rect x='70' y='100' width='80' height='22' rx='6'/></g><text x='260' y='-130' text-anchor='end' font-size='44' fill='#111' font-family='Anton, Impact, sans-serif'>YOUR CARD</text></g><g transform='translate(1640 380) scale(0.95)' filter='url(#sh)'><rect x='-170' y='-150' width='340' height='300' rx='24' fill='#4A5558' stroke='#111' stroke-width='14'/><circle r='95' fill='#6B777B' stroke='#D6A44C' stroke-width='14'/><g stroke='#F7D88E' stroke-width='12' stroke-linecap='round'><line x1='-70' y1='0' x2='70' y2='0'/><line x1='0' y1='-70' x2='0' y2='70'/><line x1='-50' y1='-50' x2='50' y2='50'/><line x1='-50' y1='50' x2='50' y2='-50'/></g><circle r='24' fill='#D6A44C' stroke='#111' stroke-width='6'/><rect x='-130' y='160' width='260' height='70' rx='14' fill='#fff' stroke='#111' stroke-width='8'/><text y='212' text-anchor='middle' font-size='56' fill='#111' font-family='Anton, Impact, sans-serif'>BANK</text></g><g transform='translate(1080 420.0) rotate(0)' filter='url(#sh)'><circle r='46' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(1175 349.73281354204124) rotate(12)' filter='url(#sh)'><circle r='46' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(1270 292.93655453856275) rotate(24)' filter='url(#sh)'><circle r='46' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(1365 257.93669074880677) rotate(36)' filter='url(#sh)'><circle r='46' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(1460 244.7331701448545) rotate(48)' filter='url(#sh)'><circle r='46' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(1555 245.0004407846124) rotate(60)' filter='url(#sh)'><circle r='46' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='32' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='17' text-anchor='middle' font-size='48' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g>"
+   },
+   {
+    "type": "arrow",
+    "x1": 1200,
+    "y1": 520,
+    "x2": 1470,
+    "y2": 420,
+    "color": "#FF3B30",
+    "w": 34,
+    "bend": 0.3
+   },
+   {
+    "type": "tag",
+    "x": 1180,
+    "y": 860,
+    "label": "$2.60",
+    "color": "#E5202B",
+    "rot": -6,
+    "s": 0.95
+   },
+   {
+    "type": "penny",
+    "x": 380,
+    "y": 1110,
+    "r": 300,
+    "mood": "shocked",
+    "armL": -150,
+    "armR": -30,
+    "sweat": 1,
+    "lines": true,
+    "look": [
+     0.9,
+     -0.2
+    ]
+   },
+   {
+    "type": "text",
+    "x": 1050,
+    "y": 160,
+    "size": 160,
+    "lines": [
+     [
+      [
+       "EVERY",
+       "w"
+      ],
+      [
+       "SWIPE",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.05
+   }
+  ]
+ },
+ "ep22_card_money_B": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 700,
+    "y": 560,
+    "c1": "#3EE6B8",
+    "c2": "#0B8F6E"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(650 640) scale(1.15)' filter='url(#sh)'><rect x='-200' y='-160' width='400' height='320' rx='18' fill='#5EE0A0' stroke='#111' stroke-width='14'/><rect x='-230' y='-240' width='460' height='100' rx='16' fill='#38C283' stroke='#111' stroke-width='14'/><rect x='-36' y='-240' width='72' height='400' fill='#FF5A4E' stroke='#111' stroke-width='10'/><path d='M0 -240 C-90 -360 -200 -290 -110 -240 Z M0 -240 C90 -360 200 -290 110 -240 Z' fill='#FF5A4E' stroke='#111' stroke-width='10'/><text y='90' text-anchor='middle' font-size='230' fill='#fff' stroke='#111' stroke-width='14' paint-order='stroke' font-family='Anton, Impact, sans-serif'>?</text></g><g transform='translate(260 820) rotate(14) scale(0.55)' filter='url(#sh)'><rect x='-300' y='-190' width='600' height='380' rx='36' fill='#5BB8FF' stroke='#111' stroke-width='14'/><rect x='-300' y='-110' width='600' height='60' fill='#1D4E89' opacity='.55'/><rect x='-230' y='-20' width='110' height='80' rx='12' fill='#F7D88E' stroke='#7A5410' stroke-width='6'/><line x1='-230' y1='20' x2='-120' y2='20' stroke='#7A5410' stroke-width='5'/><g fill='#fff' opacity='.85'><rect x='-230' y='100' width='80' height='22' rx='6'/><rect x='-130' y='100' width='80' height='22' rx='6'/><rect x='-30' y='100' width='80' height='22' rx='6'/><rect x='70' y='100' width='80' height='22' rx='6'/></g><text x='260' y='-130' text-anchor='end' font-size='44' fill='#111' font-family='Anton, Impact, sans-serif'>YOUR CARD</text></g><g transform='translate(1010 820) rotate(10)' filter='url(#sh)'><circle r='52' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='36' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='19' text-anchor='middle' font-size='55' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(120 560) rotate(-14)' filter='url(#sh)'><circle r='44' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='16' text-anchor='middle' font-size='46' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(1080 560) rotate(20)' filter='url(#sh)'><circle r='40' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='28' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='14' text-anchor='middle' font-size='42' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g>"
+   },
+   {
+    "type": "penny",
+    "x": 1450,
+    "y": 1100,
+    "r": 300,
+    "mood": "shocked",
+    "armL": -160,
+    "armR": -40,
+    "sweat": 0,
+    "lines": true,
+    "look": [
+     -0.9,
+     -0.3
+    ]
+   },
+   {
+    "type": "text",
+    "x": 700,
+    "y": 170,
+    "size": 165,
+    "lines": [
+     [
+      [
+       "WHO",
+       "w"
+      ],
+      [
+       "PAYS?",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.05
+   }
+  ]
+ },
+ "ep22_card_money_C": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 1200,
+    "y": 560,
+    "c1": "#FF6E5E",
+    "c2": "#B3121F"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(1180 650) scale(1.0)' filter='url(#sh)'><rect x='-200' y='-160' width='400' height='320' rx='18' fill='#5EE0A0' stroke='#111' stroke-width='14'/><rect x='-230' y='-240' width='460' height='100' rx='16' fill='#38C283' stroke='#111' stroke-width='14'/><rect x='-36' y='-240' width='72' height='400' fill='#FF5A4E' stroke='#111' stroke-width='10'/><path d='M0 -240 C-90 -360 -200 -290 -110 -240 Z M0 -240 C90 -360 200 -290 110 -240 Z' fill='#FF5A4E' stroke='#111' stroke-width='10'/></g><g transform='translate(1180 560) rotate(0)' filter='url(#sh)'><circle r='70' fill='#FFC83D' stroke='#8A5A00' stroke-width='10'/><circle r='49' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='25' text-anchor='middle' font-size='74' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(1420 760) rotate(15)' filter='url(#sh)'><circle r='48' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='34' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='17' text-anchor='middle' font-size='50' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g><g transform='translate(960 780) rotate(-10)' filter='url(#sh)'><circle r='44' fill='#FFC83D' stroke='#8A5A00' stroke-width='6'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='4'/><text y='16' text-anchor='middle' font-size='46' font-weight='900' fill='#8A5A00' font-family='Anton, Impact, sans-serif'>$</text></g>"
+   },
+   {
+    "type": "tag",
+    "x": 1180,
+    "y": 330,
+    "label": "FREE",
+    "color": "#16A673",
+    "rot": -8,
+    "s": 1.0,
+    "strike": true
+   },
+   {
+    "type": "penny",
+    "x": 390,
+    "y": 1110,
+    "r": 300,
+    "mood": "shocked",
+    "armL": -140,
+    "armR": -40,
+    "sweat": 1,
+    "lines": true,
+    "look": [
+     0.9,
+     -0.3
+    ]
+   },
+   {
+    "type": "text",
+    "x": 1180,
+    "y": 150,
+    "size": 150,
+    "lines": [
+     [
+      [
+       "NOT",
+       "w"
+      ],
+      [
+       "FREE",
+       "y"
+      ]
+     ]
+    ],
+    "gap": 1.05
+   }
+  ]
  }
 }

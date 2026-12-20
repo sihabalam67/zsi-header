@@ -55,5 +55,6 @@
  "ep20_car_loan_levels": "Which level is your car parked on: $20K, $30K, $40K, $50K or $60K? \ud83d\udc47",
  "sx30_short_car_loan": "What's your car payment right now? Under $400, $400-$800, or over $800? \ud83d\udc47",
  "ep21_rent_vs_buy": "What do you pay in rent, and how long do you plan to stay? \ud83d\udc47",
- "sx31_short_mortgage": "Could you afford a $2,125 house payment today? Yes, no, or renting for now? \ud83d\udc47"
+ "sx31_short_mortgage": "Could you afford a $2,125 house payment today? Yes, no, or renting for now? \ud83d\udc47",
+ "ep22_card_money": "Do you pay your card in full every month, or carry a balance? \ud83d\udc47"
 }

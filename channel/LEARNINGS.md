@@ -374,3 +374,20 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   scenes looked frozen to pace_report though they moved. Make the hop window >= 0.3 of the cycle; every phase of a scene
   (assumption chips, chart, recap cards) needs the corner rider, not only the main phase.
 - FRED stayed 403 all day; urllib also gets 403 from freddiemac.com while curl works: download PMMS with curl, parse locally.
+
+## Dec 20 (Sun) note (ep22, first "How X actually makes money" business breakdown + first 12-minute video)
+- ep22 "How Credit Cards Make Money. $160 Billion a Year" (long, 4:30 PM ET, https://youtu.be/jV7Ze5Z9sE0, 12:03, 1,914
+  words): the Marcus Explains "How Pawn Shops Actually Make Money" format with our own Tube Splitter (one $100 dinner shot
+  through brass pneumatic tubes to the bank vault) + a Money Map HUD that lights SWIPE / INTEREST / FEES / REWARDS as each
+  is explained. Midpoint re-hook = "Who pays for your rewards?" (coin columns $47.5B vs $160B = $3.37 per $1).
+- Sources that work with plain curl and need no FRED: CFPB "Consumer Credit Card Market" report (Dec 2025 PDF), Fed
+  "Profitability of Credit Card Operations" (ccprofit2025.pdf), Fed G.19 HTML, Visa USA interchange rate sheet PDF. Read
+  PDFs with pdftotext: raw mode for the CFPB/Fed reports (layout mode breaks sentences across columns, so exact-phrase
+  asserts fail), -layout for the Visa rate tables. fetch_ep22.py asserts every quoted phrase so a revised PDF fails loudly.
+- Length: 1,914 words at Brian 1.0 = 12:03 (~159 words per finished minute; ep21 149). For 12:00+ plan ~1,900 words.
+- A bad sfx name ('upgrade') only crashes AFTER all scene segments render (audio mix runs last). Valid kinds: pop, ding,
+  whoosh, down, tick, hit, riser. If it happens, fix and rerun with RESUME=1: finished long_XX.mp4 segments are reused
+  (saved ~45 min). Better: grep the sfx names before the full render.
+- New fonts: Big Shoulders + Work Sans static weights made from the Google Fonts variable TTFs with fontTools instancer
+  (studio/assets/fonts/, OFL).
+- No agent-spawn tool was available in this run, so the script-doctor and thumbnail-expert checklists were applied by hand.
