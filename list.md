@@ -3,6 +3,10 @@
 One line each: name | site | TrustMRR link | 30-day revenue | checked via | channels or "empty" | date | score/25 | paid days
 Newest date on top.
 
+## 2026-12-21 (weekly): no STEAL-READY winners
+Premierdelaclasse.lol | https://premierdelaclasse.lol/ | https://trustmrr.com/startup/premierdelaclasse | $7,808 | checked via Stripe (https://trustmrr.com/startup/premierdelaclasse.md) | empty | 2026-12-21 | 12/25 | paid days 4/30
+Luce | did not open | https://trustmrr.com/startup/luce | $18,696 | checked via Stripe (https://trustmrr.com/startup/luce.md) | empty | 2026-12-21 | 6/25 | paid days 1/30
+
 ## 2026-12-14 (weekly)
 dustyPad | https://dustypad.com/ | https://trustmrr.com/startup/dusty-pad | $4,486 | checked via Stripe (https://trustmrr.com/startup/dusty-pad.md) | Instagram, SEO (TrustMRR) | 2026-12-14 | 23/25 STEAL-READY | paid days 30/30
 CozyMac | https://cozymac.app/ | https://trustmrr.com/startup/cozymac | $8,649 | checked via Stripe (https://trustmrr.com/startup/cozymac.md) | Instagram, TikTok (TrustMRR) | 2026-12-14 | 20/25 STEAL-READY | paid days 30/30

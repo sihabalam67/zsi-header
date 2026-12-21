@@ -2506,3 +2506,355 @@ Re-opened the 6 new in-range .md pages; every 30-day figure matched. Sites: 5 op
 - **dustyPad:** free rivals exist (Elgato Stream Deck Mobile's free tier, Touch Portal, Mobility, PhoneDeck), $5 is a tiny ticket, Pro sales depend on conversion from free, and the founder may ship Windows first.
 - **CozyMac:** a seasonal winter novelty; sales are already falling.
 - **Santa products (Nordpolgruß, santaswhisper):** they earn for ~6 weeks a year, depend on ads, and AI-generated videos for children invite scrutiny.
+
+## 2026-12-21 run (weekly)
+Source: https://trustmrr.com/api/ai/discovery → `fastestGrowingStartups` (25). All 25 .md pages opened (HTTP 200) on 2026-12-21 ~08:50 ET. 13 of 25 are new since 2026-12-14.
+
+### Bemoa Home (`bemoa-home`)
+- TrustMRR: https://trustmrr.com/startup/bemoa-home · md: https://trustmrr.com/startup/bemoa-home.md
+- Site: https://bemoahome.com/ | stealthMode: false
+- Payment provider: Shopify (OAuth connection) | last synced 2026-12-19T07:36:31.812Z
+- Revenue section: 24 hours $0.00 / 7 days $1,333 / 30 days $15,084 / 3 months $15,086 / 12 months $15,086 / All time $15,086
+- Snapshot line: $15,084
+- Daily (last 30): paid days 10/30 · biggest day $4,358.00 on 2026-12-06 = 29% of daily total
+- Monthly timeline: 2026-11 $6,055 · 2026-12 $9,031
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): One-time purchase: €339 to €1,790 per piece. Pay in 3 with Klarna.
+- Channels (TrustMRR): Facebook, Instagram, Meta Ads, Pinterest
+- Founder X followers: 0
+
+### outclass.design (`outclass`)
+- TrustMRR: https://trustmrr.com/startup/outclass · md: https://trustmrr.com/startup/outclass.md
+- Site: https://outclass.design/ | stealthMode: false
+- Payment provider: razorpay (API key) | last synced 2026-12-20T18:19:57.974Z
+- Revenue section: 24 hours $0.10 / 7 days $18.10 / 30 days $45.10 / 3 months $45.11 / 12 months $45.11 / All time $45.11
+- Snapshot line: $45.10
+- Daily (last 30): paid days 7/30 · biggest day $9.00 on 2026-12-02 = 20% of daily total
+- Monthly timeline: 2026-11 $0.01 · 2026-12 $45.10
+- MRR / active subscriptions: $40.60 / 7
+- Pricing (founder text): Free — $0/month Pro — $9/month ($99/year) Team — $20/seat/month (minimum 2 seats).
+- Channels (TrustMRR): empty
+- Founder X followers: 28
+
+### Premierdelaclasse.lol (`premierdelaclasse`)
+- TrustMRR: https://trustmrr.com/startup/premierdelaclasse · md: https://trustmrr.com/startup/premierdelaclasse.md
+- Site: https://premierdelaclasse.lol/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T16:54:40.035Z
+- Revenue section: 24 hours $0.00 / 7 days $7,750 / 30 days $7,808 / 3 months $10,319 / 12 months $15,527 / All time $15,527
+- Snapshot line: $7,808
+- Daily (last 30): paid days 4/30 · biggest day $7,750.00 on 2026-12-14 = 99% of daily total
+- Monthly timeline: 2026-09 $1,355 · 2026-10 $2,181 · 2026-11 $2.20 · 2026-12 $7,807
+- MRR / active subscriptions: $30.93 / 1
+- Pricing (founder text): One-time contribution starting at €1; ranking position is determined by the amount contributed. Current suggested entry is €3.
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### hiFlatmate (`razorpay-business-12`)
+- TrustMRR: https://trustmrr.com/startup/razorpay-business-12 · md: https://trustmrr.com/startup/razorpay-business-12.md
+- Site: https://hiflatmate.com/ | stealthMode: false
+- Payment provider: razorpay (API key) | last synced 2026-12-20T12:24:04.797Z
+- Revenue section: 24 hours $1,661 / 7 days $28,882 / 30 days $44,613 / 3 months $44,626 / 12 months $44,626 / All time $44,626
+- Snapshot line: $44,613
+- Daily (last 30): paid days 17/30 · biggest day $15,930.00 on 2026-12-15 = 36% of daily total
+- Monthly timeline: 2026-11 $16.03 · 2026-12 $44,610
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): Free to search; unlock poster contact from ₹499.
+- Channels (TrustMRR): empty
+- Founder X followers: 20
+
+### ThinkUI (`thinkui`)
+- TrustMRR: https://trustmrr.com/startup/thinkui · md: https://trustmrr.com/startup/thinkui.md
+- Site: https://thinkui.xyz/ | stealthMode: false
+- Payment provider: Polar (API key) | last synced 2026-12-20T18:49:25.972Z
+- Revenue section: 24 hours $7.99 / 7 days $217 / 30 days $727 / 3 months $728 / 12 months $728 / All time $728
+- Snapshot line: $727
+- Daily (last 30): paid days 21/30 · biggest day $164.00 on 2026-12-11 = 23% of daily total
+- Monthly timeline: 2026-11 $48.44 · 2026-12 $679
+- MRR / active subscriptions: $381 / 48
+- Pricing (founder text): Free: 12 calls, no card. Monthly: $7.99/month. Pro: $15.99/month. Lifetime: $152 one-time. Paid plans include a 3-day free trial.
+- Channels (TrustMRR): X / Twitter, X Ads, Threads
+- Founder X followers: 1,535
+
+### Luce (`luce`)
+- TrustMRR: https://trustmrr.com/startup/luce · md: https://trustmrr.com/startup/luce.md
+- Site: https://www.agency.luce.sh/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T15:37:47.713Z
+- Revenue section: 24 hours $0.00 / 7 days $18,696 / 30 days $18,696 / 3 months $18,716 / 12 months $146,759 / All time $146,759
+- Snapshot line: $18,696
+- Daily (last 30): paid days 1/30 · biggest day $18,696.00 on 2026-12-17 = 100% of daily total
+- Monthly timeline: 2026-08 $28,496 · 2026-09 $12,248 · 2026-11 $20.00 · 2026-12 $18,696
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 6,569
+
+### Anonymous startup (`stealth-company-124`)
+- TrustMRR: https://trustmrr.com/startup/stealth-company-124 · md: https://trustmrr.com/startup/stealth-company-124.md
+- Site: none listed | stealthMode: true
+- Payment provider: RevenueCat (API key) | last synced 2026-12-21T00:30:58.314Z
+- Revenue section: 24 hours $0.00 / 7 days $2,020 / 30 days $6,666 / 3 months $6,684 / 12 months $6,684 / All time $6,684
+- Snapshot line: $6,666
+- Daily (last 30): paid days 27/30 · biggest day $1,099.00 on 2026-12-15 = 16% of daily total
+- Monthly timeline: 2026-09 $0.00 · 2026-10 $0.00 · 2026-11 $400 · 2026-12 $6,284
+- MRR / active subscriptions: $1,410 / 255
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### Nordpolgruß (`nordpolgruss`)
+- TrustMRR: https://trustmrr.com/startup/nordpolgruss · md: https://trustmrr.com/startup/nordpolgruss.md
+- Site: https://nordpolgruss.de/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T12:30:00.732Z
+- Revenue section: 24 hours $609 / 7 days $5,364 / 30 days $17,480 / 3 months $18,256 / 12 months $21,896 / All time $21,896
+- Snapshot line: $17,480
+- Daily (last 30): paid days 28/30 · biggest day $1,154.00 on 2026-12-13 = 7% of daily total
+- Monthly timeline: 2026-09 $2,011 · 2026-10 $421 · 2026-11 $1,881 · 2026-12 $15,654
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): 19.90 € video, 4.99 € phone call add-on
+- Channels (TrustMRR): Meta Ads, Facebook, TikTok, Instagram
+- Founder X followers: 0
+
+### Adverse Monitor (`adverse-monitor`)
+- TrustMRR: https://trustmrr.com/startup/adverse-monitor · md: https://trustmrr.com/startup/adverse-monitor.md
+- Site: https://adversemonitor.com/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T16:58:06.939Z
+- Revenue section: 24 hours $0.00 / 7 days $39.00 / 30 days $273 / 3 months $274 / 12 months $4,162 / All time $4,259
+- Snapshot line: $273
+- Daily (last 30): paid days 2/30 · biggest day $234.00 on 2026-11-29 = 86% of daily total
+- Monthly timeline: 2026-02 $3,888 · 2026-11 $235 · 2026-12 $39.00
+- MRR / active subscriptions: $428 / 4
+- Pricing (founder text): Free domain lookup and a 14-day trial with no credit card. Published annual plans: Detection $388, Protection $3,888, and Defend $20,000.
+- Channels (TrustMRR): Blog, SEO
+- Founder X followers: 0
+
+### TopoSki (`toposki`)
+- TrustMRR: https://trustmrr.com/startup/toposki · md: https://trustmrr.com/startup/toposki.md
+- Site: none listed | stealthMode: false
+- Payment provider: RevenueCat (API key) | last synced 2026-12-20T18:41:57.503Z
+- Revenue section: 24 hours $0.00 / 7 days $293 / 30 days $555 / 3 months $557 / 12 months $557 / All time $557
+- Snapshot line: $555
+- Daily (last 30): paid days 17/30 · biggest day $65.64 on 2026-12-12 = 12% of daily total
+- Monthly timeline: 2026-10 $0.00 · 2026-11 $2.18 · 2026-12 $555
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): not shown
+- Channels (TrustMRR): App store optimization, Instagram, Facebook, TikTok, YouTube
+- Founder X followers: 130
+
+### Faceless Vidz (`faceless-vidz`)
+- TrustMRR: https://trustmrr.com/startup/faceless-vidz · md: https://trustmrr.com/startup/faceless-vidz.md
+- Site: https://www.facelessvidz.com/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T16:52:56.821Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $36,934 / 3 months $37,379 / 12 months $44,449 / All time $44,449
+- Snapshot line: $36,934
+- Daily (last 30): paid days 7/30 · biggest day $13,249.00 on 2026-11-27 = 36% of daily total
+- Monthly timeline: 2026-08 $369 · 2026-09 $373 · 2026-10 $228 · 2026-11 $37,042
+- MRR / active subscriptions: $161 / 12
+- Pricing (founder text): $15/mo (Starter) to $99/mo (Studio), 4 tiers, plus one-off credit packs. 3-month plans available.
+- Channels (TrustMRR): SEO, Instagram, TikTok, YouTube, Affiliate
+- Founder X followers: 0
+
+### nordiva.ai (`cleartone-research-lab-inc`)
+- TrustMRR: https://trustmrr.com/startup/cleartone-research-lab-inc · md: https://trustmrr.com/startup/cleartone-research-lab-inc.md
+- Site: https://nordiva.ai/quick | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T16:48:11.222Z
+- Revenue section: 24 hours $166 / 7 days $2,241 / 30 days $5,099 / 3 months $5,124 / 12 months $5,502 / All time $5,512
+- Snapshot line: $5,099
+- Daily (last 30): paid days 29/30 · biggest day $660.00 on 2026-12-17 = 13% of daily total
+- Monthly timeline: 2026-08 $105 · 2026-09 $28.00 · 2026-11 $734 · 2026-12 $4,390
+- MRR / active subscriptions: $55.03 / 4
+- Pricing (founder text): 9$/month or 19.99$/yr
+- Channels (TrustMRR): TikTok, Word of mouth
+- Founder X followers: 707
+
+### Polish Perfect (`polish-perfect`)
+- TrustMRR: https://trustmrr.com/startup/polish-perfect · md: https://trustmrr.com/startup/polish-perfect.md
+- Site: https://polishperfect.co/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T16:53:22.424Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $100 / 3 months $101 / 12 months $101 / All time $101
+- Snapshot line: $100
+- Daily (last 30): paid days 1/30 · biggest day $100.00 on 2026-11-24 = 100% of daily total
+- Monthly timeline: 2026-10 $0.50 · 2026-11 $100
+- MRR / active subscriptions: $16.69 / 3
+- Pricing (founder text): Free to claim & manage
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### HolyShot.ai (`holyshot-ai`)
+- TrustMRR: https://trustmrr.com/startup/holyshot-ai · md: https://trustmrr.com/startup/holyshot-ai.md
+- Site: https://holyshot.ai/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T14:58:43.351Z
+- Revenue section: 24 hours $29.00 / 7 days $58.00 / 30 days $106 / 3 months $107 / 12 months $145 / All time $195
+- Snapshot line: $106
+- Daily (last 30): paid days 3/30 · biggest day $48.00 on 2026-12-13 = 45% of daily total
+- Monthly timeline: 2026-01 $32.00 · 2026-02 $6.00 · 2026-11 $0.60 · 2026-12 $106
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): Small: $6 for 20 credits, Medium: $12 for 50 credits, Large: $20 for 100 credits, XL: $50 for 300 credits
+- Channels (TrustMRR): empty
+- Founder X followers: 511
+
+### Slane (`slane`)
+- TrustMRR: https://trustmrr.com/startup/slane · md: https://trustmrr.com/startup/slane.md
+- Site: https://slane.app/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T18:36:46.291Z
+- Revenue section: 24 hours $79.00 / 7 days $477 / 30 days $1,529 / 3 months $1,539 / 12 months $1,539 / All time $1,539
+- Snapshot line: $1,529
+- Daily (last 30): paid days 19/30 · biggest day $173.00 on 2026-12-12 = 11% of daily total
+- Monthly timeline: 2026-11 $10.00 · 2026-12 $1,529
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): One-time payment, no subscription. Solo $15 for 2 Macs, Lifetime $49 for 5 Macs. Both include all 17 tools (Smart Care, Clean Up, System Data, Uninsta
+- Channels (TrustMRR): SEO, Newsletter, Content marketing, Blog, X / Twitter
+- Founder X followers: 5,433
+
+### Ciny (`ciny`)
+- TrustMRR: https://trustmrr.com/startup/ciny · md: https://trustmrr.com/startup/ciny.md
+- Site: https://ciny.io/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T18:08:58.236Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $120 / 3 months $121 / 12 months $121 / All time $121
+- Snapshot line: $120
+- Daily (last 30): paid days 1/30 · biggest day $120.00 on 2026-11-25 = 100% of daily total
+- Monthly timeline: 2026-11 $121
+- MRR / active subscriptions: $10.00 / 1
+- Pricing (founder text): Free to record and export; Pro from $9.99/month
+- Channels (TrustMRR): SEO, Blog, X / Twitter, Email marketing
+- Founder X followers: 17
+
+### Anonymous startup (`stealth-company-116`)
+- TrustMRR: https://trustmrr.com/startup/stealth-company-116 · md: https://trustmrr.com/startup/stealth-company-116.md
+- Site: none listed | stealthMode: true
+- Payment provider: Stripe (API key) | last synced 2026-12-21T06:19:57.325Z
+- Revenue section: 24 hours $0.00 / 7 days $33.90 / 30 days $510 / 3 months $515 / 12 months $515 / All time $515
+- Snapshot line: $510
+- Daily (last 30): paid days 16/30 · biggest day $144.00 on 2026-11-24 = 28% of daily total
+- Monthly timeline: 2026-11 $399 · 2026-12 $116
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### Prism Wallpapers (`prism-wallpapers`)
+- TrustMRR: https://trustmrr.com/startup/prism-wallpapers · md: https://trustmrr.com/startup/prism-wallpapers.md
+- Site: https://play.google.com/store/apps/details?id=com.hash.prism | stealthMode: false
+- Payment provider: RevenueCat (API key) | last synced 2026-12-20T21:43:06.614Z
+- Revenue section: 24 hours $0.00 / 7 days $29.99 / 30 days $74.30 / 3 months $75.14 / 12 months $105 / All time $105
+- Snapshot line: $74.30
+- Daily (last 30): paid days 3/30 · biggest day $39.99 on 2026-11-30 = 54% of daily total
+- Monthly timeline: 2026-09 $3.99 · 2026-10 $0.84 · 2026-11 $39.99 · 2026-12 $34.31
+- MRR / active subscriptions: $7.65 / 2
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 639
+
+### AGENTPLANNERS (`agentplanners`)
+- TrustMRR: https://trustmrr.com/startup/agentplanners · md: https://trustmrr.com/startup/agentplanners.md
+- Site: https://agentplanners.com/ | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T17:28:31.345Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $86.90 / 3 months $88.90 / 12 months $93.90 / All time $93.90
+- Snapshot line: $86.90
+- Daily (last 30): paid days 3/30 · biggest day $57.90 on 2026-12-09 = 67% of daily total
+- Monthly timeline: 2026-09 $1.00 · 2026-10 $1.00 · 2026-11 $29.00 · 2026-12 $57.90
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): Subscription-based SaaS plans with monthly and annual billing. Custom pricing may be available for agencies and larger teams.
+- Channels (TrustMRR): SEO, Blog, Content marketing, Newsletter, Facebook, LinkedIn, X / Twitter, YouTube
+- Founder X followers: 29
+
+### Qoest (`qoest`)
+- TrustMRR: https://trustmrr.com/startup/qoest · md: https://trustmrr.com/startup/qoest.md
+- Site: https://qoest.lemonsqueezy.com/ | stealthMode: false
+- Payment provider: Lemon Squeezy (API key) | last synced 2026-03-19T21:12:53.542Z | **Primary payment provider API credential: Lemon Squeezy API key expired; expiration time unavailable**
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $771 / 3 months $0.00 / 12 months $1,101 / All time $3,520
+- Snapshot line: $771 **STALE:** last synced 2026-03-19 and the key has expired, so this figure is from March
+- Daily (last 30): paid days 0/30
+- Monthly timeline: 2025-12 $9.00 · 2026-01 $321 · 2026-02 $337 · 2026-03 $434
+- MRR / active subscriptions: $4,274 / 20
+- Pricing (founder text): $1.00 - $1,499.00
+- Channels (TrustMRR): empty
+- Founder X followers: 395
+
+### ThumbnailGPT (`thumbnailgpt`)
+- TrustMRR: https://trustmrr.com/startup/thumbnailgpt · md: https://trustmrr.com/startup/thumbnailgpt.md
+- Site: https://thumbnailgpt.com/ | stealthMode: false
+- Payment provider: Dodo Payments (API key) | last synced 2026-12-20T17:22:27.538Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $28.24 / 3 months $68.40 / 12 months $201 / All time $201
+- Snapshot line: $28.24
+- Daily (last 30): paid days 4/30 · biggest day $10.00 on 2026-11-22 = 35% of daily total
+- Monthly timeline: 2026-09 $40.11 · 2026-10 $30.93 · 2026-11 $10.24 · 2026-12 $18.24
+- MRR / active subscriptions: $18.00 / 2
+- Pricing (founder text): Subscription-based SaaS with monthly and annual paid plans.
+- Channels (TrustMRR): empty
+- Founder X followers: 31
+
+### Anonymous startup (`hidden-business-103`)
+- TrustMRR: https://trustmrr.com/startup/hidden-business-103 · md: https://trustmrr.com/startup/hidden-business-103.md
+- Site: none listed | stealthMode: true
+- Payment provider: Stripe (API key) | last synced 2026-12-21T06:15:58.736Z
+- Revenue section: 24 hours $522 / 7 days $6,643 / 30 days $22,918 / 3 months $23,206 / 12 months $23,206 / All time $23,206
+- Snapshot line: $22,923
+- Daily (last 30): paid days 30/30 · biggest day $1,654.00 on 2026-12-13 = 7% of daily total
+- Monthly timeline: 2026-11 $4,264 · 2026-12 $18,942
+- MRR / active subscriptions: $0.00 / 0
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 0
+
+### Superscribe.io (`superscribe-io`)
+- TrustMRR: https://trustmrr.com/startup/superscribe-io · md: https://trustmrr.com/startup/superscribe-io.md
+- Site: https://superscribe.io/ | stealthMode: false
+- Payment provider: Stripe (API key), App Store (API key) | last synced 2026-12-20T18:49:18.111Z
+- Revenue section: 24 hours $0.00 / 7 days $189 / 30 days $189 / 3 months $192 / 12 months $192 / All time ?
+- Snapshot line: $189
+- Daily (last 30): paid days 2/30 · biggest day $129.00 on 2026-12-16 = 68% of daily total
+- Monthly timeline: 2026-09 $0.00 · 2026-10 $0.00 · 2026-11 $2.41 · 2026-12 $189
+- MRR / active subscriptions: $163 / 3
+- Pricing (founder text): Free apps & Lite dictation; €18/mo Pro; €49/mo + VAT for 300 shared call & meeting min (+€15/100 min); Cloud PBX €39/user/mo + VAT.
+- Channels (TrustMRR): SEO, App store optimization, Content marketing, Blog, Google Ads, X / Twitter, LinkedIn, YouTube, Instagram, Cold DM, Partnerships, Referral program, Word of mouth
+- Founder X followers: 1,446
+
+### Anonymous startup (`confidential-startup-100`)
+- TrustMRR: https://trustmrr.com/startup/confidential-startup-100 · md: https://trustmrr.com/startup/confidential-startup-100.md
+- Site: none listed | stealthMode: true
+- Payment provider: RevenueCat (API key) | last synced 2026-12-20T18:47:35.013Z
+- Revenue section: 24 hours $133 / 7 days $496 / 30 days $1,804 / 3 months $1,829 / 12 months $1,829 / All time $1,829
+- Snapshot line: $1,804
+- Daily (last 30): paid days 20/30 · biggest day $166.00 on 2026-11-29 = 9% of daily total
+- Monthly timeline: 2026-10 $0.00 · 2026-11 $444 · 2026-12 $1,384
+- MRR / active subscriptions: $5.64 / 3
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 2,369
+
+### ATELIER NUAGE (`atelier-nuage`)
+- TrustMRR: https://trustmrr.com/startup/atelier-nuage · md: https://trustmrr.com/startup/atelier-nuage.md
+- Site: https://www.linkedin.com/company/42827803 | stealthMode: false
+- Payment provider: Stripe (API key) | last synced 2026-12-20T20:15:06.377Z
+- Revenue section: 24 hours $0.00 / 7 days $0.00 / 30 days $0.00 / 3 months $38,086 / 12 months $41,698 / All time $1,145,045
+- Snapshot line: $0.00
+- Daily (last 30): paid days 0/30
+- Monthly timeline: 2026-06 $99.63 · 2026-07 $98.74 · 2026-08 $109 · 2026-09 $40,675
+- MRR / active subscriptions: $12,291 / 731
+- Pricing (founder text): not shown
+- Channels (TrustMRR): empty
+- Founder X followers: 750
+
+### Checker notes 2026-12-21 (weekly)
+Re-opened the 2 new in-range .md pages; both figures matched. **Luce's site (agency.luce.sh) did not open.**
+**Already listed, not re-added:**
+- Bemoa Home ($15,084)
+- Nordpolgruß ($17,480, now 28/30 paid days, the Christmas peak)
+- nordiva.ai ($5,099, now 29/30 paid days; its site still did not open last week)
+- Slane ($1,529)
+
+**Killed:**
+- Over the $20k cap: hiFlatmate ($44,613), Faceless Vidz ($36,934).
+- **4 anonymous startups**, including hidden-business-103 ($22,918, 30/30 paid days, over the cap anyway), stealth-company-124 ($6,666, 27/30) and confidential-startup-100 ($1,804, 20/30).
+- Qoest: expired key.
+- Under $1k: outclass, ThinkUI ($727, 21 paid days, 48 subscriptions: one to watch), Adverse Monitor, TopoSki ($555, 17 paid days), Polish Perfect, HolyShot.ai, Ciny, Prism Wallpapers, AGENTPLANNERS, ThumbnailGPT, Superscribe.io, ATELIER NUAGE.
+
+**Scores** (paid days / growth / fit with code+design+content / demand / sell alone):
+- Premierdelaclasse.lol 1/1/5/2/3 = 12. A "buy your rank" leaderboard for French startups (pay from €1, rank = amount paid). **99% of the 30 days is one $7,750 payment on Dec 14**, so likely one customer chasing #1. **Fake-number flag:** its homepage claims "85 813,10 € versés au total", but checked all-time revenue on TrustMRR is **$15,527**. Only the checked number counts.
+- Luce 1/1/1/2/1 = 6. AI SEO, GEO and Reddit **agency** (services, not a product). One $18,696 payment (100%), site did not open, and the founder has 6,569 X followers.
+
+**No STEAL-READY winners this week.** Neither survivor passes the final check: both months are one payment.
+
+**WHY THIS COULD FAIL**
+- **Premierdelaclasse:** one buyer made the month; it's a novelty that needs a bidding war to keep paying; and the site's public totals don't match the payment provider.
+- **Luce:** it's a sales-led agency, which you said you don't do.
