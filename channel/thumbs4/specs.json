@@ -3234,5 +3234,246 @@
     "gap": 1.05
    }
   ]
+ },
+ "ep23_401k_2027_A": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 760,
+    "y": 600,
+    "c1": "#4FE08A",
+    "c2": "#0B8A4C"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g filter='url(#sh)'><rect x='502' y='431' width='437' height='529' rx='60' fill='#EAF7FF' fill-opacity='.55' stroke='#111' stroke-width='14'/><g transform='translate(579 910) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(666 910) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(754 910) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(841 910) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(602 866) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(689 866) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(777 866) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(864 866) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(579 823) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(666 823) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(754 823) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(841 823) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(602 779) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(689 779) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(777 779) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(864 779) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(579 735) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(666 735) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(754 735) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(841 735) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(602 692) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(689 692) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(777 692) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><g transform='translate(864 692) scale(1 .55)'><circle r='46.0' fill='#FFC83D' stroke='#8A5A00' stroke-width='7'/><circle r='31' fill='none' stroke='#FFE9A8' stroke-width='5'/></g><rect x='482' y='381' width='477' height='70' rx='16' fill='#9A6232' stroke='#111' stroke-width='12'/><rect x='542' y='471' width='26' height='409' rx='13' fill='#fff' opacity='.6'/></g>"
+   },
+   {
+    "type": "arrow",
+    "x1": 900,
+    "y1": 560,
+    "x2": 1130,
+    "y2": 300,
+    "color": "#11A866",
+    "w": 52,
+    "bend": -0.15
+   },
+   {
+    "type": "arrow",
+    "x1": 380,
+    "y1": 620,
+    "x2": 170,
+    "y2": 880,
+    "color": "#E5202B",
+    "w": 52,
+    "bend": -0.15
+   },
+   {
+    "type": "penny",
+    "x": 1570,
+    "y": 1120,
+    "r": 275,
+    "mood": "shocked",
+    "armL": -150,
+    "armR": -40,
+    "sweat": 0,
+    "lines": true,
+    "look": [
+     -0.9,
+     -0.3
+    ]
+   },
+   {
+    "type": "text",
+    "x": 860,
+    "y": 200,
+    "size": 165,
+    "lines": [
+     [
+      [
+       "UP",
+       "g"
+      ],
+      [
+       "OR",
+       "w"
+      ],
+      [
+       "DOWN?",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.05
+   }
+  ]
+ },
+ "ep23_401k_2027_B": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 1200,
+    "y": 560,
+    "c1": "#FF6A5A",
+    "c2": "#C21F1A"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "chart",
+    "x": 730,
+    "y": 320,
+    "w": 990,
+    "h": 500,
+    "pts": [
+     [
+      0,
+      0.62
+     ],
+     [
+      0.12,
+      0.7
+     ],
+     [
+      0.22,
+      0.72
+     ],
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.36,
+      0.08
+     ],
+     [
+      0.44,
+      0.35
+     ],
+     [
+      0.55,
+      0.55
+     ],
+     [
+      0.68,
+      0.66
+     ],
+     [
+      0.8,
+      0.78
+     ],
+     [
+      0.9,
+      0.85
+     ],
+     [
+      1,
+      0.97
+     ]
+    ],
+    "color": "#16D27A",
+    "sw": 36
+   },
+   {
+    "type": "penny",
+    "x": 400,
+    "y": 1110,
+    "r": 300,
+    "mood": "happy",
+    "armL": -150,
+    "armR": -30,
+    "sweat": 0,
+    "lines": false,
+    "look": [
+     0.9,
+     -0.3
+    ]
+   },
+   {
+    "type": "text",
+    "x": 1150,
+    "y": 200,
+    "size": 160,
+    "lines": [
+     [
+      [
+       "DROP,",
+       "w"
+      ],
+      [
+       "THEN",
+       "w"
+      ],
+      [
+       "UP",
+       "g"
+      ]
+     ]
+    ],
+    "gap": 1.05
+   }
+  ]
+ },
+ "ep23_401k_2027_C": {
+  "bgcolor": "#000",
+  "els": [
+   {
+    "type": "rays",
+    "x": 820,
+    "y": 560,
+    "c1": "#FFE45C",
+    "c2": "#F2A900"
+   },
+   {
+    "type": "raw",
+    "svg": "<rect width='1920' height='1080' fill='url(#vig)'/>"
+   },
+   {
+    "type": "raw",
+    "svg": "<g transform='translate(820 600)' filter='url(#sh)'><path d='M-240 -240 L240 -240 L380 -380 L-100 -380Z' fill='#5BE39A' stroke='#111' stroke-width='14' stroke-linejoin='round'/><path d='M240 -240 L380 -380 L380 100 L240 240Z' fill='#E5202B' stroke='#111' stroke-width='14' stroke-linejoin='round'/><rect x='-240' y='-240' width='480' height='480' rx='50' fill='#11A866' stroke='#111' stroke-width='14'/><path d='M0 -150 L120 10 L45 10 L45 150 L-45 150 L-45 10 L-120 10Z' fill='#fff'/><path d='M140 -310 L240 -310 L190 -350Z' fill='#fff'/><path d='M310 -170 L310 -60 L280 -60 L310 -20 L340 -60 L310 -60' fill='none'/><path d='M285 -120 L335 -120 L310 -60Z' fill='#fff'/></g>"
+   },
+   {
+    "type": "penny",
+    "x": 1500,
+    "y": 1110,
+    "r": 290,
+    "mood": "happy",
+    "armL": -160,
+    "armR": -30,
+    "sweat": 0,
+    "lines": false,
+    "look": [
+     -0.9,
+     -0.4
+    ]
+   },
+   {
+    "type": "text",
+    "x": 800,
+    "y": 190,
+    "size": 160,
+    "lines": [
+     [
+      [
+       "GOOD",
+       "w"
+      ],
+      [
+       "ODDS?",
+       "r"
+      ]
+     ]
+    ],
+    "gap": 1.05
+   }
+  ]
  }
 }

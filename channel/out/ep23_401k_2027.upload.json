@@ -1,0 +1,36 @@
+{
+ "video": "channel/out/ep23_401k_2027.mp4",
+ "title": "Your 401(k) in 2027? What 98 Years Say",
+ "title_alt": "Stock Market 2027: What 98 Years of Data Say",
+ "description": "What will your 401(k) do in 2027? Nobody knows, so this video doesn't guess. Instead, we drop all 98 calendar years of the S&P 500 (1928-2025) onto one board and read what a normal year really looks like: up in 66 of 98 years, a 10%+ dip inside most of them, and one real account followed straight through 2008.\n\n0:00 Every stock market year since 1928\n0:40 98 years, one board\n1:59 A die with four green sides\n2:46 The average year almost never happens\n3:49 How bad does a bad year get?\n4:53 Do bad years come in bunches?\n5:44 The drop inside every year\n7:20 One real account through 2008\n9:42 Stretch the window\n10:50 So, what about 2027?\n11:46 Recap\n\nThe numbers (S&P 500 price index, calendar year close to close, unless marked):\n- Up in 66 of 98 years (1928-2025), down in 31, and 1947 ended exactly flat (15.30 to 15.30). Since 1950: up in 56 of 76\n- Average year: up 8.1%. Median (middle) year: up 11.6%. Only 6 years ended within 2 points of the average (1959, 1965, 1968, 1993, 2004, 2016). Busiest bucket: up 10-20% (24 years)\n- Up more than 20%: 28 years. Down more than 20%: only 6 (1930, 1931, 1937, 1974, 2002, 2008). Worst: 1931, -47.1%; 2008, -38.5%. Best: 1954, up 45.0%\n- Of the 31 down years: 11 lost less than 10%, 14 lost 10-20%, 6 lost more than 20%\n- After an up year, the next year rose 43 of 65 times; after a down year, 22 of 31 times\n- Down-year streaks: 1929-32 (4 years, the longest), 1939-41, 1973-74, 2000-02\n- The dip inside the year (lowest close vs. the highest close so far that year): median 13.1%; 62 of 98 years had a 10%+ dip, including 31 of the 66 up years. 2025 fell 18.9% (Feb 19 to Apr 8) and still ended up 16.4%\n- 2026: record close Oct 6 (7,818.93); 11.6% below it on Nov 20; up 2.9% for the year through December 10, 2026 (latest close in our data)\n- Every n-year stretch that ended up (price only): 1 year 66 of 98, 5 years 72 of 94, 10 years 77 of 89, 15 years 81 of 84, 20 years 76 of 79. Worst 20 years: 1929-1948, -37.6% before dividends\n- With dividends (S&P 500 Total Return index), 1989-2025: 30 of 37 years up; dividends added about 2.3 points a year on average\n- Maya (a made-up saver, real index): $10,000 on Jan 2, 2008 plus $500 on the first trading day of every month, total return index, no fees, taxes or employer match. Dec 31, 2008: $10,554 worth vs $15,500 put in. Mar 9, 2009: $9,214 vs $17,000. Back above everything put in on Mar 11, 2010. Nov 23, 2026: $559,226 vs $123,000 put in\n- $500 at the start of 2008 grew to about $3,575 by Nov 23, 2026; $500 in March 2009 (about 2x the shares) grew to about $7,171\nOne path and one start date are an example, not a forecast. Past returns don't tell you what 2027 will do.\n\nSources:\n- S&P 500 index (^GSPC) daily closes since 1927, Yahoo Finance: https://finance.yahoo.com/quote/%5EGSPC/history/\n- S&P 500 Total Return index (^SP500TR), Yahoo Finance: https://finance.yahoo.com/quote/%5ESP500TR/history/\n- 2026 closes through December 10, 2026: S&P Dow Jones Indices via FRED, series SP500: https://fred.stlouisfed.org/series/SP500\nEvery number is recomputed from these files in our open script (fetch_ep23.py).\n\nWhich year did you start investing? Find your ball on the board and tell me in the comments.\n\nWatch next: https://youtu.be/jV7Ze5Z9sE0\nFull series: https://www.youtube.com/playlist?list=PLNhbrEuBC-7M\n\nThis video is for education only and is not financial advice.\nOriginal script and animation. Narrated with an AI voice.",
+ "tags": [
+  "stock market 2027",
+  "401k 2027",
+  "stock market history",
+  "stock market outlook 2027",
+  "S&P 500 history",
+  "S&P 500 returns by year",
+  "will the stock market go up in 2027",
+  "how often does the stock market go up",
+  "stock market down years",
+  "401k explained",
+  "index funds",
+  "dollar cost averaging",
+  "coin theory",
+  "money explained"
+ ],
+ "categoryId": 27,
+ "thumbnail": "channel/out/thumbs/ep23_401k_2027_A.jpg",
+ "captions": "channel/out/ep23_401k_2027.en.srt",
+ "privacy": "private",
+ "madeForKids": false,
+ "syntheticMedia": true,
+ "custom_time": true,
+ "language": "en",
+ "thumb_bets": {
+  "A": "channel/out/thumbs/ep23_401k_2027_A.jpg",
+  "B": "channel/out/thumbs/ep23_401k_2027_B.jpg",
+  "C": "channel/out/thumbs/ep23_401k_2027_C.jpg"
+ },
+ "thumb_live": "channel/out/thumbs/ep23_401k_2027_A.jpg"
+}

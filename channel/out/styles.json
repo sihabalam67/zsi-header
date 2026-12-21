@@ -414,5 +414,26 @@
   ],
   "voice": "Brian",
   "title_shape": "$X = $Y"
+ },
+ "ep23_401k_2027": {
+  "look": "museum exhibit hall (new: ivory plaster wall, navy ceiling track with 12 lamp heads stepping on the 0.5 s beat and soft light cones, dado rail, walnut floor, cream exhibit placards with brass pins; first light set since ep16; Fraunces + Manrope)",
+  "family": "Coins as Data",
+  "devices": [
+   "Year Board (museum Galton board: 98 balls = 98 years, full at frame 0, refilled 1928->2025 in chapter 1 with a year counter)",
+   "Tally plaque anchor (66 UP / 31 DOWN / 1 FLAT) + Penny as docent (navy cap, lanyard, pointer)",
+   "Two-in-Three Die (4 green / 2 red faces; after-up 43/65 vs after-down 22/31 gauges)",
+   "Average histogram (mean 8.1 vs median 11.6, 6 near-mean balls)",
+   "Plaque Wall of the six 20%+ losses + 98-dot 1-in-16 field",
+   "Tile Wall 1928-2025 with down-streak brackets",
+   "Daily Path + dip ruler (2025 -18.9% -> +16.4%; 2026 -11.6% -> +2.9%; midpoint re-hook)",
+   "Maya's account line + deposit staircase (2008-2010 zoom, then 2008-2026)",
+   "Share Jars ($500 Jan 2008 vs Mar 2009 = 2x shares)",
+   "Window Slider bars (1/5/10/15/20-year stretches) + dividend bars",
+   "Can / Can't placards (2027)"
+  ],
+  "format": "evergreen year-ahead history explainer (search: stock market 2027), 12:30",
+  "voice": "ElevenLabs stock narrator Brian, v2, EL_SPEED 1.0, pause cap 0.45 s",
+  "title_shape": "Q1 | S1 ('Your 401(k) in 2027? What 98 Years Say')",
+  "thumb_live": "A (choice gap: 'UP OR DOWN?' over a coin jar with a green up arrow and red down arrow, green rays, Penny right shocked)"
  }
 }

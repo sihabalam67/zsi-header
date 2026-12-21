@@ -396,3 +396,31 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - New fonts: Big Shoulders + Work Sans static weights made from the Google Fonts variable TTFs with fontTools instancer
   (studio/assets/fonts/, OFL).
 - No agent-spawn tool was available in this run, so the script-doctor and thumbnail-expert checklists were applied by hand.
+
+## Dec 21 (Mon) note (ep23, first year-ahead "what history says" video, museum exhibit-hall look)
+- ep23 "Your 401(k) in 2027? What 98 Years Say" (long, 4:30 PM ET, https://youtu.be/Ddn8-meTbzI, 12:29, 1,943 words): topic-scout demand
+  "stock market 2027" (70,814 views/day). Calm, no-forecast year-ahead: all 98 calendar years of the S&P 500 (1928-2025)
+  as balls on a museum Galton board (the Year Board, full at frame 0 and refilled ball by ball in chapter 1). 66 up / 31
+  down / 1947 exactly flat (15.30 -> 15.30); median +11.6%, mean +8.1% but only 6 years within 2 pts of it; 6 years
+  below -20%; 31 of 66 up years had a 10%+ dip inside (2025: -18.9% then +16.4%); Maya's real-index 401(k) through 2008
+  ($9,214 vs $17,000 put in at the Mar 9 2009 low, back above Mar 11 2010, $559,226 vs $123,000 by Nov 23 2026).
+  Midpoint re-hook = "what the yearly board hides" (the dip inside the year) handing off to the 2008 account.
+- DATA: Yahoo chart API answered 429 to plain curl (both query1/query2) and FRED is blocked, but fetch_ep17.py had already
+  saved FRED SP500 to Dec 10 2026 (channel/data/ep17_raw/SP500.csv). fetch_ep23.py READS that file and checks it against
+  the Yahoo closes day by day (all 2026 days identical; 6 old days differ by cents = later revisions), so the video says
+  "through December 10, 2026". Check the ep*_raw folders for a newer saved copy before falling back to an older date.
+- GOTCHA: rounding yearly returns to 2 decimals in the numbers JSON turned 2011 (-0.003%) into -0.0, which compares as
+  "not down" and would have drawn it gray. Store returns with 4 decimals and classify from the stored value; assert the
+  up/down/flat counts after loading.
+- Title shape: "Your 401(k) in 2027: What 98 Years Say" is one S2 sentence (43%+ of titles = originality FAIL); the
+  question-mark split "Your 401(k) in 2027? What 98 Years Say" is Q1 | S1 (4%) and passes.
+- ElevenLabs: the account counter rose ~25k characters during this run while ep23's own run was capped at 15.5k (12.2k of
+  spoken text + Whisper retries + one 140-char re-voice); something else was using the account at the same time. Read
+  the usage right before and right after the voice step and attribute only the capped amount to the episode.
+- Hook timing: hook line 2 ran 10.8 s and pushed the promise to 15.2 s; cutting one sentence (re-voice ~140 chars) moved
+  it to 13.1 s. Keep hook line 2 under ~9 s of audio (~25 words).
+- Render speed: 22,455 frames at 1440p on 4 cores took ~71 min wall clock (16:50 -> 18:01 UTC), about 2x the
+  per-frame estimate from timing single frames; the museum lamps + light cones + gradient wall are costly per frame.
+  Start the full render at least 90 min before you need the file.
+- qa.py still flags any long not at 2 PM ET; kits for the 4:30 PM slot set "custom_time": true (ep23_kit.py does).
+- No agent-spawn tool in this session, so the script-doctor and thumbnail-expert checklists were applied by hand.
