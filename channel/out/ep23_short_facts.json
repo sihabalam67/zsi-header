@@ -1,0 +1,141 @@
+{
+ "episode": "ep23_401k_2027",
+ "title": "Your 401(k) in 2027: What 98 Years Say",
+ "note": "All numbers recomputed and asserted in channel/fetch_ep23.py -> channel/data/ep23_numbers.json. Price index = no dividends unless marked total return. History only, no forecast, not advice.",
+ "facts": [
+  {
+   "id": "up_years",
+   "text": "The S&P 500 rose in 66 of 98 calendar years (1928-2025), about 2 in 3. 31 were down and one (1947) ended exactly flat. Since 1950: up in 56 of 76.",
+   "numbers": {
+    "up": 66,
+    "years": 98,
+    "down": 31,
+    "flat_year": 1947,
+    "since1950": {
+     "years": 76,
+     "up": 56
+    }
+   },
+   "source": "S&P 500 price index (^GSPC, Yahoo Finance), calendar-year close to close, 1928-2025; channel/data/GSPC_max.csv"
+  },
+  {
+   "id": "big_years",
+   "text": "Up more than 20% in 28 years; down more than 20% in only 6 (1930, 1931, 1937, 1974, 2002, 2008). Worst 1931 -47.1%, 2008 -38.5%, best 1954 +45.0%.",
+   "numbers": {
+    "over20": 28,
+    "under_minus20_years": [
+     1930,
+     1931,
+     1937,
+     1974,
+     2002,
+     2008
+    ],
+    "worst_1931": -47.07,
+    "y2008": -38.49,
+    "best_1954": 45.02
+   },
+   "source": "S&P 500 price index (^GSPC, Yahoo Finance), calendar-year close to close, 1928-2025; channel/data/GSPC_max.csv"
+  },
+  {
+   "id": "average_rare",
+   "text": "Median year +11.6%, average +8.1%, yet only 6 of 98 years landed within 2 points of the average (1959, 1965, 1968, 1993, 2004, 2016).",
+   "numbers": {
+    "median": 11.59,
+    "mean": 8.1,
+    "near_mean_years": [
+     1959,
+     1965,
+     1968,
+     1993,
+     2004,
+     2016
+    ]
+   },
+   "source": "S&P 500 price index (^GSPC, Yahoo Finance), calendar-year close to close, 1928-2025; channel/data/GSPC_max.csv"
+  },
+  {
+   "id": "dip_inside",
+   "text": "31 of the 66 up years had a drop of 10% or more inside the year. 2025 fell 18.9% from its high at one point and still ended +16.4%. The median year saw a 13.1% dip from its high.",
+   "numbers": {
+    "up_with_dip10": 31,
+    "dip2025": -18.9,
+    "ret2025": 16.39,
+    "dip_median": -13.13
+   },
+   "source": "S&P 500 price index (^GSPC, Yahoo Finance), calendar-year close to close, 1928-2025; channel/data/GSPC_max.csv (daily closes)"
+  },
+  {
+   "id": "longer_windows",
+   "text": "Every 1-year window: 66 of 98 positive. 10-year stretches: 77 of 89. 15-year: 81 of 84. 20-year: 76 of 79 (price only, no dividends).",
+   "numbers": {
+    "1": [
+     66,
+     98
+    ],
+    "5": [
+     72,
+     94
+    ],
+    "10": [
+     77,
+     89
+    ],
+    "15": [
+     81,
+     84
+    ],
+    "20": [
+     76,
+     79
+    ]
+   },
+   "source": "S&P 500 price index (^GSPC, Yahoo Finance), calendar-year close to close, 1928-2025; channel/data/GSPC_max.csv"
+  },
+  {
+   "id": "k401_2008",
+   "text": "Example (made-up saver, real index): $10,000 on Jan 2, 2008 plus $500 every month. At the Mar 9, 2009 low: $9,214 vs $17,000 put in. Back above what was put in by Mar 11, 2010. By Nov 23, 2026: $559,226 vs $123,000 put in. No fees, taxes or employer match.",
+   "numbers": {
+    "worst": [
+     "2009-03-09",
+     9214.14,
+     17000.0
+    ],
+    "back_above": [
+     "2010-03-11",
+     23024.27,
+     23000.0
+    ],
+    "end": [
+     "2026-11-23",
+     559225.65,
+     123000.0
+    ]
+   },
+   "source": "S&P 500 Total Return index (^SP500TR, Yahoo Finance), channel/data/SP500TR_daily.csv; first trading day of each month"
+  },
+  {
+   "id": "crash_buys_more",
+   "text": "$500 put in on the first trading day of March 2009 bought about 2x the shares of $500 put in January 2008: $7,171 vs $3,575 by Nov 23, 2026.",
+   "numbers": {
+    "jan2008_500": 3575.33,
+    "mar2009_500": 7171.33,
+    "shares_ratio": 2.01
+   },
+   "source": "S&P 500 Total Return index (^SP500TR, Yahoo Finance), channel/data/SP500TR_daily.csv"
+  },
+  {
+   "id": "y2026",
+   "text": "2026 so far: the S&P 500 closed 11.6% below its Oct 6 record on Nov 20, yet was up 2.9% for the year through Dec 10, 2026.",
+   "numbers": {
+    "dip2026": -11.62,
+    "ytd_dec10": 2.94,
+    "record": [
+     "2026-10-06",
+     7818.93
+    ]
+   },
+   "source": "S&P 500 via FRED series SP500 (saved Dec 11, 2026, channel/data/ep17_raw/SP500.csv), checked day by day against Yahoo ^GSPC"
+  }
+ ]
+}
