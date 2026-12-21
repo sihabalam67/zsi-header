@@ -1,5 +1,5 @@
 """Short "Stocks Rose in 66 of 98 Years" (Mon Dec 21, 2026). Penny Storybook, night ballpark scoreboard (new look).
-Devices: Scoreboard (UP vs DOWN counters ticking to 66-32), Year Wall (98 year tiles lighting green/red), Fly Balls (+20% years fly
+Devices: Scoreboard (UP vs DOWN counters ticking to 66-31), Year Wall (98 year tiles lighting green/red), Fly Balls (+20% years fly
 over the fence, -20% years drop in the dirt). Narrator: stock ElevenLabs "Brian", v2, Shorts speed. Same data as ep23.
 Source: S&P 500 price index calendar-year closes 1927-2025 (channel/data/GSPC_max.csv, Yahoo ^GSPC). See data.json.
 Usage: python3 voice.py"""
@@ -10,7 +10,8 @@ CH = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, CH)
 import engine as E
 D = json.load(open(os.path.join(HERE, 'data.json')))
-assert (D['n'], D['up'], D['down'], D['median'], D['up20']) == (98, 66, 32, 11.6, 28)
+assert (D['n'], D['up'], D['down'], D['median'], D['up20']) == (98, 66, 31, 11.6, 28)
+assert D['flat'] == [1947] and D['years']['1947'] == 0.0
 assert D['down20'] == [1930, 1931, 1937, 1974, 2002, 2008] and D['longest_down'] == 4
 assert D['worst'] == [1931, -47.1] and D['y2008'] == -38.5
 assert all(D['years'][str(y)] < 0 for y in (1929, 1930, 1931, 1932))

@@ -1,273 +1,483 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "results": [
   {
-   "topic": "car loan interest",
-   "demand": 9008,
-   "top": 35122,
-   "small": 12,
-   "score": 16214,
+   "topic": "stock market 2027",
+   "demand": 70814,
+   "top": 200810,
+   "small": 3,
+   "score": 84977,
    "examples": [
     {
-     "title": "EVERY 0% APR Car Deal RIGHT NOW | MIND-BLOWING SAVINGS!",
-     "channel": "CarEdge",
-     "subs": 730000,
-     "vpd": 35122,
+     "title": "This Is What \"Always\" Happens Before Every Stock Market CRASH\u2026",
+     "channel": "Next Domino",
+     "subs": 3200,
+     "vpd": 200810,
+     "minutes": 9.9
+    },
+    {
+     "title": "2027 START Now! Top Investment for Beginners Master Class",
+     "channel": "DAY TRADER \u0c24\u0c46\u0c32\u0c41\u0c17\u0c41",
+     "subs": 2720000,
+     "vpd": 164442,
+     "minutes": 17.4
+    },
+    {
+     "title": "IT'S BEGUN! Stellantis Sounds the ALARM for 2027 Car Market CRASH!",
+     "channel": "Untamed Motors",
+     "subs": 141000,
+     "vpd": 120374,
+     "minutes": 8.9
+    }
+   ]
+  },
+  {
+   "topic": "social security increase 2027",
+   "demand": 23564,
+   "top": 252553,
+   "small": 6,
+   "score": 32990,
+   "examples": [
+    {
+     "title": "New Social Security Letter on the Way - One Line Could be Worth $2,500 a Year!",
+     "channel": "American Notice",
+     "subs": 31600,
+     "vpd": 252553,
+     "minutes": 9.2
+    },
+    {
+     "title": "Your 2027 Social Security Check After Medicare",
+     "channel": "Erin Talks Money | Erin Moriarity",
+     "subs": 455000,
+     "vpd": 39113,
+     "minutes": 10.7
+    },
+    {
+     "title": "Congress Passes New Social Security Law \u2013 What Every Retiree Need to Know",
+     "channel": "The Economic Ninja",
+     "subs": 608000,
+     "vpd": 37729,
+     "minutes": 9.0
+    }
+   ]
+  },
+  {
+   "topic": "minimum wage increase 2027",
+   "demand": 19856,
+   "top": 89940,
+   "small": 2,
+   "score": 22503,
+   "examples": [
+    {
+     "title": "\u00bfSubir el salario m\u00ednimo es la respuesta?",
+     "channel": "Moris_Dieckonomics",
+     "subs": 79000,
+     "vpd": 89940,
+     "minutes": 16.8
+    },
+    {
+     "title": "Son Dakika12 Milyon Emekliye 2500 TL Seyyanen Zam ",
+     "channel": "\u015eebnem Arda Bo\u011fa",
+     "subs": 274000,
+     "vpd": 39181,
      "minutes": 9.7
     },
     {
-     "title": "The best and WORST ways to pay for a new car",
-     "channel": "More ReDriven",
-     "subs": 8690,
-     "vpd": 26304,
-     "minutes": 14.0
-    },
-    {
-     "title": "The Car Finance Illusion Taking Over Britain",
-     "channel": "Ryan | Personal Finance",
-     "subs": 11400,
-     "vpd": 22276,
-     "minutes": 12.5
+     "title": "Gobierno y gremios acuerdan salario m\u00ednimo 2027 de 1.927.746 pesos con alza del 10,10 % | Canal 1",
+     "channel": "Canal 1",
+     "subs": 868000,
+     "vpd": 35783,
+     "minutes": 9.0
     }
    ]
   },
   {
-   "topic": "car payment",
-   "demand": 4269,
-   "top": 26304,
-   "small": 10,
-   "score": 7115,
+   "topic": "how much money do you need to retire",
+   "demand": 6943,
+   "top": 38563,
+   "small": 11,
+   "score": 12035,
    "examples": [
     {
-     "title": "The best and WORST ways to pay for a new car",
-     "channel": "More ReDriven",
-     "subs": 8690,
-     "vpd": 26304,
-     "minutes": 14.0
+     "title": "How Much Money Should You Have Saved by 40?",
+     "channel": "Money Guy Clips",
+     "subs": 14600,
+     "vpd": 38563,
+     "minutes": 7.3
     },
     {
-     "title": "\"My Car Note Is Over $1,300 a Month...\" Woman Says She's Borrowing From Her 401K To Lower Payments \ud83e\udd14",
-     "channel": "Anton Daniels",
-     "subs": 1580000,
-     "vpd": 15865,
-     "minutes": 10.2
+     "title": "$1.4M Saved at 61. Is It Enough to Retire Now?",
+     "channel": "Lena Armuth, CFP\u00ae",
+     "subs": 14600,
+     "vpd": 29787,
+     "minutes": 12.8
     },
     {
-     "title": "Uber Driver With a 609 Credit Score Wants a Mercedes-AMG!",
-     "channel": "Mike Chipman",
-     "subs": 31300,
-     "vpd": 13513,
-     "minutes": 12.1
+     "title": "If You're 55, This Is Your Plan To Retire by 60 (2027 Update)",
+     "channel": "Investing Simplified - Professor G",
+     "subs": 495000,
+     "vpd": 24118,
+     "minutes": 17.3
     }
    ]
   },
   {
-   "topic": "mortgage payment",
-   "demand": 3216,
-   "top": 18759,
+   "topic": "tax brackets 2027",
+   "demand": 1602,
+   "top": 67277,
+   "small": 12,
+   "score": 2884,
+   "examples": [
+    {
+     "title": "Income Tax Cash Transaction Rules 2027 | Deposit & Withdrawal Limits | Tax Penalties | Madhu",
+     "channel": "Boss Wallah (Tamil)",
+     "subs": 4070000,
+     "vpd": 67277,
+     "minutes": 12.9
+    },
+    {
+     "title": "ACCOUNTANT EXPLAINS Important 2027 UK Tax Changes | Savings tax, MTD, property tax, pensions & BADR",
+     "channel": "Kiran Kaur",
+     "subs": 109000,
+     "vpd": 26079,
+     "minutes": 11.3
+    },
+    {
+     "title": "Biggest TAX Changes in CANADA for 2027 // TFSA, RRSP, CPP & Federal Budget",
+     "channel": "Canadian in a T-Shirt",
+     "subs": 212000,
+     "vpd": 23920,
+     "minutes": 9.9
+    }
+   ]
+  },
+  {
+   "topic": "real estate vs stocks",
+   "demand": 1775,
+   "top": 28076,
+   "small": 9,
+   "score": 2840,
+   "examples": [
+    {
+     "title": "Alerta en la bolsa china: Pek\u00edn activa el plan de emergencia (qu\u00e9 hacer)",
+     "channel": "Hector Chamizo",
+     "subs": 204000,
+     "vpd": 28076,
+     "minutes": 17.4
+    },
+    {
+     "title": "Realty Income Announces They're Reorganizing Their Business",
+     "channel": "Dividend Bull",
+     "subs": 212000,
+     "vpd": 21063,
+     "minutes": 8.5
+    },
+    {
+     "title": "R$20 MIL EM FIIs PODEM PAGAR TUDO ISSO POR M\u00caS? (OLHA ESSE RESULTADO!)",
+     "channel": "Alexandre Carvalho | Xandy Invest",
+     "subs": 19500,
+     "vpd": 4556,
+     "minutes": 14.9
+    }
+   ]
+  },
+  {
+   "topic": "christmas spending 2026",
+   "demand": 1326,
+   "top": 53175,
+   "small": 11,
+   "score": 2298,
+   "examples": [
+    {
+     "title": "Spending $8,529,298 For The BEST CHRISTMAS TREE In Roblox..",
+     "channel": "FoltynPlays",
+     "subs": 6080000,
+     "vpd": 53175,
+     "minutes": 12.8
+    },
+    {
+     "title": "Rod Stewart on Spending Christmas with Elton John",
+     "channel": "AXS TV",
+     "subs": 491000,
+     "vpd": 11346,
+     "minutes": 8.9
+    },
+    {
+     "title": "How Are Brits Still Affording Christmas In 2026?!",
+     "channel": "British Finance with Jack",
+     "subs": 22700,
+     "vpd": 2422,
+     "minutes": 14.4
+    }
+   ]
+  },
+  {
+   "topic": "new year money goals 2027",
+   "demand": 976,
+   "top": 6434,
+   "small": 11,
+   "score": 1692,
+   "examples": [
+    {
+     "title": "Don't Set Goals for 2027. Decide How You Want to FEEL.",
+     "channel": "Veronika Mark",
+     "subs": 183000,
+     "vpd": 6434,
+     "minutes": 18.6
+    },
+    {
+     "title": "10 Money Moves to Make BEFORE 2027! ",
+     "channel": "Kate Kaden",
+     "subs": 70400,
+     "vpd": 5388,
+     "minutes": 16.1
+    },
+    {
+     "title": "How to Actually Achieve Your Goals in 2027 | Life Reset | Planning & Productivity",
+     "channel": "Coffeetabletalks - Home & Life in Tamil",
+     "subs": 92200,
+     "vpd": 3382,
+     "minutes": 9.3
+    }
+   ]
+  },
+  {
+   "topic": "dividend vs growth stocks",
+   "demand": 788,
+   "top": 38618,
    "small": 13,
-   "score": 6003,
+   "score": 1471,
    "examples": [
     {
-     "title": "My Husband Hid Our Money Instead of Paying The Mortgage",
-     "channel": "The Ramsey Show Highlights",
-     "subs": 4600000,
-     "vpd": 18759,
-     "minutes": 8.2
+     "title": "\ud83d\udea8This Dip Won\u2019t Last: 5 Stocks to Buy BEFORE the 2027 Recovery \ud83d\udcc8",
+     "channel": "Investing Simplified - Professor G",
+     "subs": 495000,
+     "vpd": 38618,
+     "minutes": 13.8
     },
     {
-     "title": "Home Loan Borrowers, BIG WARNING!\ud83d\udea8 YOUR HOME LOAN JUST GOT MORE EXPENSIVE!",
-     "channel": "Finance by Smit",
-     "subs": 27300,
-     "vpd": 12443,
-     "minutes": 6.4
+     "title": "My Entire Dividend Income For 2026!",
+     "channel": "GenExDividendInvestor",
+     "subs": 87100,
+     "vpd": 10719,
+     "minutes": 18.4
     },
     {
-     "title": "Canada\u2019s Mortgage Time Bomb Is About to Go Off",
-     "channel": "Canada Creates",
-     "subs": 687,
-     "vpd": 6345,
-     "minutes": 17.1
+     "title": "Battle for the Best Dividend ETF (SCHD vs DGRO vs DIVB vs LVHI)",
+     "channel": "Mike's Financial Edge",
+     "subs": 38400,
+     "vpd": 2867,
+     "minutes": 10.1
     }
    ]
   },
   {
-   "topic": "credit card interest",
-   "demand": 5540,
-   "top": 14606,
-   "small": 1,
-   "score": 5909,
-   "examples": [
-    {
-     "title": "Best loan App 2026 | lone konsa app se le || low cibil score Loan | personal loan app Fast Approval",
-     "channel": "Amar Gyan",
-     "subs": 302000,
-     "vpd": 14606,
-     "minutes": 7.8
-    },
-    {
-     "title": "Expert discusses proposed cap on credit card interest rates",
-     "channel": "NBC 10 WJAR",
-     "subs": 172000,
-     "vpd": 10302,
-     "minutes": 4.3
-    },
-    {
-     "title": "New Personal Loan App | lone konsa app se le low cibil score Loan | personal loan app Fast Approval",
-     "channel": "Amar Gyan",
-     "subs": 302000,
-     "vpd": 9989,
-     "minutes": 8.4
-    }
-   ]
-  },
-  {
-   "topic": "credit card debt",
-   "demand": 3652,
-   "top": 216004,
-   "small": 6,
-   "score": 5113,
+   "topic": "national debt explained",
+   "demand": 469,
+   "top": 92668,
+   "small": 11,
+   "score": 813,
    "examples": [
     {
      "title": "US National Debt Is Out of Control and 2027 Will Be Worse",
      "channel": "ClearValue Tax",
      "subs": 2910000,
-     "vpd": 216004,
+     "vpd": 92668,
      "minutes": 8.4
     },
     {
-     "title": "The 2027 Money Reset: Where to Put Your Money",
-     "channel": "Smart Money Bro",
-     "subs": 774000,
-     "vpd": 112336,
-     "minutes": 16.7
+     "title": "The national debt explained: Why we need it and why we should not fear it",
+     "channel": "Richard J Murphy",
+     "subs": 396000,
+     "vpd": 10291,
+     "minutes": 13.6
     },
     {
-     "title": "\"I Can't Tell My Husband I Spent All Our Money,\" Woman Blames Her Depression After Being Unemployed",
-     "channel": "Anton Daniels",
-     "subs": 1580000,
-     "vpd": 39018,
-     "minutes": 10.4
+     "title": "Why Is China Dumping US Treasury Bonds? | The Trade-Off | IGR",
+     "channel": "India Global Review",
+     "subs": 1040000,
+     "vpd": 9702,
+     "minutes": 5.4
     }
    ]
   },
   {
-   "topic": "high yield savings account",
-   "demand": 3040,
-   "top": 112335,
-   "small": 8,
-   "score": 4661,
-   "examples": [
-    {
-     "title": "The 2027 Money Reset: Where to Put Your Money",
-     "channel": "Smart Money Bro",
-     "subs": 774000,
-     "vpd": 112335,
-     "minutes": 16.7
-    },
-    {
-     "title": "Everyone Is Wrong About the IRS Checking Account Limit (What Happens If You Believe It)",
-     "channel": "Epic Real Estate",
-     "subs": 382000,
-     "vpd": 24754,
-     "minutes": 14.8
-    },
-    {
-     "title": "Central Bank BEGS Customers to Do THIS With Their Money Before the Next Outage",
-     "channel": "Epic Real Estate",
-     "subs": 382000,
-     "vpd": 12878,
-     "minutes": 4.8
-    }
-   ]
-  },
-  {
-   "topic": "compound interest",
-   "demand": 2109,
-   "top": 112335,
-   "small": 7,
-   "score": 3093,
-   "examples": [
-    {
-     "title": "The 2027 Money Reset: Where to Put Your Money",
-     "channel": "Smart Money Bro",
-     "subs": 774000,
-     "vpd": 112335,
-     "minutes": 16.7
-    },
-    {
-     "title": "Pourquoi les int\u00e9r\u00eats compos\u00e9s ne fonctionnent pas si vous investissez trop peu chaque mois",
-     "channel": "L'investissement en bourse pour tous ",
-     "subs": 53200,
-     "vpd": 27868,
-     "minutes": 18.6
-    },
-    {
-     "title": "SIP Investment in Hindi (Step By Step) | sip start kaise kare | sip investment | how to start sip",
-     "channel": "Spreading Gyan",
-     "subs": 5990000,
-     "vpd": 18245,
-     "minutes": 10.7
-    }
-   ]
-  },
-  {
-   "topic": "net worth by age",
-   "demand": 1218,
-   "top": 19385,
-   "small": 9,
-   "score": 1949,
-   "examples": [
-    {
-     "title": "How Much Money Should You Have at Every Age? (25 to 55) | Ft. Fin Saheli | Atiksha Rathi",
-     "channel": "Fin_Saheli (Atiksha Rathi)",
-     "subs": 151000,
-     "vpd": 19385,
-     "minutes": 8.0
-    },
-    {
-     "title": "7 Signs You're Doing Better Than Most Retirees",
-     "channel": "Retirement Value",
-     "subs": 155,
-     "vpd": 17202,
-     "minutes": 11.9
-    },
-    {
-     "title": "Shayna Holt American Model, Biography, Career, Age, Height, Weight, Net Worth, Facts",
-     "channel": "ART NEWS",
-     "subs": 249000,
-     "vpd": 10485,
-     "minutes": 5.1
-    }
-   ]
-  },
-  {
-   "topic": "how much house can I afford",
-   "demand": 51,
-   "top": 1217,
+   "topic": "inflation explained",
+   "demand": 174,
+   "top": 23105,
    "small": 14,
-   "score": 99,
+   "score": 336,
    "examples": [
     {
-     "title": "How Much Home Can You Actually Afford With A $100-150K Salary?",
-     "channel": "Jeb Smith",
-     "subs": 132000,
-     "vpd": 1217,
-     "minutes": 12.1
+     "title": "\u00a1SE PIC\u00d3! MELCONIAN EXPLOT\u00d3: \"NO HAY RESERVAS, NO HAY MONEDA Y LOS D\u00d3LARES SE VAN\"",
+     "channel": "Mirada Politica",
+     "subs": 18300,
+     "vpd": 23105,
+     "minutes": 16.5
     },
     {
-     "title": "How People REALLY Afford $900K Homes in Bozeman (It's Not Their Salary)",
-     "channel": "Living in Bozeman Montana with Chase Heiland",
-     "subs": 481,
-     "vpd": 185,
-     "minutes": 12.4
-    },
-    {
-     "title": "Make $25 an Hour? Here's the House You Can Actually Afford",
-     "channel": "MathNotVibes",
-     "subs": 25,
-     "vpd": 120,
+     "title": "Every Stage of a Housing Crash Explained",
+     "channel": "Somewhat Financial",
+     "subs": 403,
+     "vpd": 14379,
      "minutes": 6.8
+    },
+    {
+     "title": "WuWa 4.1 Leaks - Amethyst & Cairn Early Kits + New HP Inflation Explained | Wuthering Waves",
+     "channel": "Jinhsi Waves",
+     "subs": 6430,
+     "vpd": 2004,
+     "minutes": 8.4
+    }
+   ]
+  },
+  {
+   "topic": "how banks make money",
+   "demand": 161,
+   "top": 44764,
+   "small": 12,
+   "score": 290,
+   "examples": [
+    {
+     "title": "\u26a1ALERT! Canadian Government Says Get CASH OUT OF BANKS to Prepare for CYBER GRID DOWN EVENT",
+     "channel": "Canadian Prepper",
+     "subs": 1360000,
+     "vpd": 44764,
+     "minutes": 15.4
+    },
+    {
+     "title": "\u2060Will HDFC Reach 1000?",
+     "channel": "Goraksh Brahmankar || The Doji",
+     "subs": 42300,
+     "vpd": 9098,
+     "minutes": 19.0
+    },
+    {
+     "title": "5 Stocks to Watch in Banking Sector (2027)",
+     "channel": "PhonePe Invest",
+     "subs": 7770,
+     "vpd": 2309,
+     "minutes": 13.0
+    }
+   ]
+  },
+  {
+   "topic": "credit score explained",
+   "demand": 56,
+   "top": 932,
+   "small": 14,
+   "score": 108,
+   "examples": [
+    {
+     "title": "Ideal CIBIL Score for Personal Loan, Home Loan & Car Loan in India 2026",
+     "channel": "Finbros ",
+     "subs": 412,
+     "vpd": 932,
+     "minutes": 13.9
+    },
+    {
+     "title": "Why America Punishes You for Having NO Debt",
+     "channel": "History Between Friends",
+     "subs": 19,
+     "vpd": 129,
+     "minutes": 8.7
+    },
+    {
+     "title": "Why Banks Want You to Use Credit Cards",
+     "channel": "Andar ka Hisaab",
+     "subs": 23100,
+     "vpd": 103,
+     "minutes": 13.7
+    }
+   ]
+  },
+  {
+   "topic": "how the economy works",
+   "demand": 50,
+   "top": 7229,
+   "small": 13,
+   "score": 93,
+   "examples": [
+    {
+     "title": "VIEWER QUESTION: What can be done to make the economy work for citizens not just stock holders?",
+     "channel": "MS NOW",
+     "subs": 10100000,
+     "vpd": 7229,
+     "minutes": 10.7
+    },
+    {
+     "title": "Who Really Controls WoW Forever's Economy?",
+     "channel": "itsMeem",
+     "subs": 26,
+     "vpd": 1331,
+     "minutes": 13.9
+    },
+    {
+     "title": "How India's $4 Trillion Economy Actually Works",
+     "channel": "Nicky Finance",
+     "subs": 0,
+     "vpd": 430,
+     "minutes": 17.9
+    }
+   ]
+  },
+  {
+   "topic": "401k contribution limit 2027",
+   "demand": 15,
+   "top": 355,
+   "small": 15,
+   "score": 30,
+   "examples": [
+    {
+     "title": "If You Max Your 401(k) Just Once at 25, Here's Exactly What It Becomes",
+     "channel": "Buckstack",
+     "subs": 24,
+     "vpd": 355,
+     "minutes": 16.1
+    },
+    {
+     "title": "These 7 Money Moves Before 2027 ($148,182 Difference) ",
+     "channel": "Silent Wealth Club\n\n",
+     "subs": 10,
+     "vpd": 60,
+     "minutes": 18.5
+    },
+    {
+     "title": "7 Money Changes Hitting Seniors in January 2027 (Check Your Social Security & Tax Rules!)",
+     "channel": "Kaand",
+     "subs": 98,
+     "vpd": 47,
+     "minutes": 18.1
+    }
+   ]
+  },
+  {
+   "topic": "personal finance basics",
+   "demand": 6,
+   "top": 681,
+   "small": 14,
+   "score": 12,
+   "examples": [
+    {
+     "title": "Come calcolo il mio fondo di emergenza: le spese necessarie, voce per voce",
+     "channel": "Leonardo Pinna",
+     "subs": 92300,
+     "vpd": 681,
+     "minutes": 17.6
+    },
+    {
+     "title": "Managing Your Personal Finances\ud83d\udd25| Class 9 SST Part 2 Chapter 5 | Rapid Revision | Gautam Lakhani",
+     "channel": "Adda247 Foundation (Class 9th)",
+     "subs": 544,
+     "vpd": 405,
+     "minutes": 14.4
+    },
+    {
+     "title": "Basic Financial Concepts You NEED to Understand (Before They Cost You)",
+     "channel": "It's Just Finance",
+     "subs": 4,
+     "vpd": 34,
+     "minutes": 10.3
     }
    ]
   }

@@ -83,7 +83,7 @@
   "2008": -38.5,
   "2009": 23.5,
   "2010": 12.8,
-  "2011": -0.0,
+  "2011": -0.0032,
   "2012": 13.4,
   "2013": 29.6,
   "2014": 11.4,
@@ -101,7 +101,7 @@
  },
  "n": 98,
  "up": 66,
- "down": 32,
+ "down": 31,
  "median": 11.6,
  "up20": 28,
  "down20": [
@@ -126,5 +126,8 @@
  "ytd_date": "2026-11-20",
  "sources": {
   "sp500": "S&P 500 index (price, no dividends), daily closes 1927-12-30 to 2026-11-20 via Yahoo Finance ^GSPC, cached in channel/data/GSPC_max.csv; calendar-year change = last close of year vs last close of prior year"
- }
+ },
+ "flat": [
+  1947
+ ]
 }

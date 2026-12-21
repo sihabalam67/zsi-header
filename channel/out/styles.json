@@ -435,5 +435,18 @@
   "voice": "ElevenLabs stock narrator Brian, v2, EL_SPEED 1.0, pause cap 0.45 s",
   "title_shape": "Q1 | S1 ('Your 401(k) in 2027? What 98 Years Say')",
   "thumb_live": "A (choice gap: 'UP OR DOWN?' over a coin jar with a green up arrow and red down arrow, green rays, Penny right shocked)"
+ },
+ "sx33_short_stock_years": {
+  "look": "night ballpark scoreboard (new: stars, light towers, outfield wall, grass and dirt, stands)",
+  "family": "Scoreboard / Data Wall",
+  "devices": [
+   "Scoreboard (UP 66 / DOWN 31 + 1 flat, bulb counters)",
+   "Year Lineup (98 sorted bars, median lit gold)",
+   "Fly Balls (28 over the fence, 6 into the dirt)",
+   "4-in-a-row red tile streak",
+   "2027 ?-? board"
+  ],
+  "voice": "ElevenLabs stock narrator Brian",
+  "title_shape": "X of Y ('Stocks Rose in 66 of 98 Years')"
  }
 }

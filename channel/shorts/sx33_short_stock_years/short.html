@@ -1,7 +1,7 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
 <!-- Short "Stocks Rose in 66 of 98 Years" (Dec 21, 2026). Penny Storybook, night ballpark (new look).
-     Devices: Scoreboard (UP/DOWN counters to 66-32), Year Lineup (98 years sorted as bars, middle year lit), Fly Balls (+20% years over the fence, -20% years in the dirt). -->
+     Devices: Scoreboard (UP/DOWN counters to 66-31), Year Lineup (98 years sorted as bars, middle year lit), Fly Balls (+20% years over the fence, -20% years in the dirt). -->
 <style>
 @font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
 @font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
@@ -54,7 +54,7 @@ function scoreboard(up,down,k,t,head){ if(k<=0) return '';
   g+=`<text x="540" y="490" text-anchor="middle" font-size="58" fill="${BULB}">${head}</text>`;
   g+=`<rect x="170" y="530" width="340" height="330" rx="16" fill="#061026"/><rect x="570" y="530" width="340" height="330" rx="16" fill="#061026"/>`;
   g+=`<text x="340" y="600" text-anchor="middle" font-size="54" fill="${GRN}">UP</text><text x="740" y="600" text-anchor="middle" font-size="54" fill="${RED}">DOWN</text>`;
-  g+=bulbNum(340,820,up,GRN)+bulbNum(740,820,down,RED)+'</g>'; return g; }
+  g+=bulbNum(340,820,up,GRN)+bulbNum(740,820,down,RED)+(typeof up!=='number'?'':`<text x="540" y="905" text-anchor="middle" font-size="38" fill="${BULB}">+ 1 FLAT YEAR (1947)</text>`)+'</g>'; return g; }
 function ball(x,y,r,col){ return `<g filter="url(#sh)"><circle cx="${f(x)}" cy="${f(y)}" r="${r}" fill="${col||CRM}" stroke="${INK}" stroke-width="4"/><path d="M${f(x-r*.55)} ${f(y-r*.8)} Q${f(x-r*.15)} ${f(y)} ${f(x-r*.55)} ${f(y+r*.8)} M${f(x+r*.55)} ${f(y-r*.8)} Q${f(x+r*.15)} ${f(y)} ${f(x+r*.55)} ${f(y+r*.8)}" fill="none" stroke="${RED}" stroke-width="3"/></g>`; }
 const YRS=()=>Object.entries(TL.data.years).map(([y,c])=>[+y,c]);
 function lineup(t,a){ // 98 years sorted low to high as bars around a zero line
@@ -65,8 +65,8 @@ function lineup(t,a){ // 98 years sorted low to high as bars around a zero line
   return g; }
 function frame(t){
   const L=TL.lines.map(l=>l.start), D=TL.data; let g=backdrop(t), top='';
-  if(t<L[1]-.05){ // hook: scoreboard ticks to 66-32
-    const k=Math.min(1,seg(t,.15,3.4)); g+=scoreboard(Math.round(66*k),Math.round(32*k),clamp(pop(t,.1)),t,'S&P 500 · 98 YEARS');
+  if(t<L[1]-.05){ // hook: scoreboard ticks to 66-31
+    const k=Math.min(1,seg(t,.15,3.4)); g+=scoreboard(Math.round(66*k),Math.round(31*k),clamp(pop(t,.1)),t,'S&P 500 · 98 YEARS');
     top=big(540,250,'66 OF 98 YEARS UP',96,GRN,clamp(pop(t,.15)))+label(540,1020,'1928 → 2025',48,INK,GOLD,clamp(pop(t,1.0)));
   } else if(t<L[2]-.05){ // 2 out of 3
     const a=L[1]; for(let i=0;i<3;i++){ const k=clamp(pop(t,a+.15+i*.35)); if(k>0) g+=`<g transform="translate(${240+i*300} 700) scale(${f(k)})">${ball(0,0,110,i<2?'#BFF5D2':'#FFC9C4')}</g>`+label(240+i*300,880,i<2?'UP':'DOWN',50,'#fff',i<2?GRN:RED,k); }
@@ -91,7 +91,7 @@ function frame(t){
     top=big(540,320,'4 IN A ROW',140,RED,clamp(pop(t,a+.1)))+label(540,1000,'THE GREAT DEPRESSION',48,INK,GOLD,clamp(pop(t,a+2.4)));
   } else { // loop: 2027 scoreboard
     const a=L[6]; g+=scoreboard('?','?',1,t,'2027');
-    top=big(540,250,'UP OR DOWN?',120,BULB,clamp(pop(t,a+.1)))+label(540,1020,'HISTORY: 66 UP · 32 DOWN',46,INK,GOLD,clamp(pop(t,a+2.6)));
+    top=big(540,250,'UP OR DOWN?',120,BULB,clamp(pop(t,a+.1)))+label(540,1020,'66 UP · 31 DOWN · 1 FLAT',46,INK,GOLD,clamp(pop(t,a+2.6)));
   }
   g+=top;
   const fr=Math.min(TL.mouth.length-1,Math.round(t*30)), worried=(t>=L[4]&&t<L[6]);
