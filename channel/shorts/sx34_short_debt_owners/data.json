@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-18",
+ "total": 40858694366824.34,
+ "public": 33077443155335.1,
+ "intragov": 7781251211489.24,
+ "tic_month": "2026-10",
+ "china": 558700000000.0,
+ "japan": 1094000000000.0,
+ "uk": 944900000000.0,
+ "foreign": 9326000000000.0,
+ "china_oct2025": 687700000000.0,
+ "total_2025_12_18": 38375371484790.79,
+ "pct_china": 1.37,
+ "pct_foreign": 22.8,
+ "pct_intragov": 19.0,
+ "pct_domestic": 58.1,
+ "growth_year": 2483322882033.5547,
+ "per_second": 78746,
+ "sources": [
+  "U.S. Treasury, Debt to the Penny (fiscaldata.treasury.gov), 2026-12-18 and 2025-12-18",
+  "U.S. Treasury TIC, Major Foreign Holders of Treasury Securities (slt_table5), October 2026"
+ ],
+ "note": "Foreign holdings are TIC estimates (end of Oct 2026, billions); shares are vs total public debt outstanding on 2026-12-18, so they are approximate."
+}

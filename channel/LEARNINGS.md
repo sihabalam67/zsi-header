@@ -429,3 +429,12 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   Start the full render at least 90 min before you need the file.
 - qa.py still flags any long not at 2 PM ET; kits for the 4:30 PM slot set "custom_time": true (ep23_kit.py does).
 - No agent-spawn tool in this session, so the script-doctor and thumbnail-expert checklists were applied by hand.
+
+## Dec 22 (Tue) learn check
+- learn.py: watch hours 74.5 of 4,000. Long videos live 3+ days: ep20 car loan "at Every Level" leads the recent run
+  (28 views, 3.4 min avg view, mostly SUBSCRIBER traffic); ep21 rent vs buy has only 5 views but the best retention
+  on the channel (6.6 min avg view, 65% avg viewed), so the problem is reach (impressions), not the video. Keep the
+  day-7 judgement for ep21's title/thumb (no swap yet). ep18 "Your Bills Went Up 31%" still 0 views after 4 days:
+  waiting on the owner's Studio check for restrictions.
+- The 1-decimal rounding trap hit again (2011 = -0.003% showed as 0.0 in sx33's data): store yearly returns with
+  4 decimals and count up/down/flat from the raw numbers.
