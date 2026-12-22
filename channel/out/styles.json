@@ -448,5 +448,18 @@
   ],
   "voice": "ElevenLabs stock narrator Brian",
   "title_shape": "X of Y ('Stocks Rose in 66 of 98 Years')"
+ },
+ "ep24_debt_owners": {
+  "look": "corner bakery (new: butter-cream wall, mint subway tiles, red/cream scalloped awning, stepping bulb string, oak counter, window-light sweep; Big Shoulders + Manrope; Penny as baker)",
+  "family": "Coins as Data",
+  "devices": [
+   "The Debt Pie (3/4-view pie cut into 19c / 11c / 23c / 47c slices, lifted one by one) + mini-pie HUD",
+   "Interest Register (cash-register meter at $33,881 a second)",
+   "Layer cakes per fiscal year (FY1982-FY2026, x2 tags)",
+   "True-scale night ribbon of $100 bills, Earth to Moon x166"
+  ],
+  "voice": "ElevenLabs stock narrator Brian",
+  "title_shape": "Number + short question ('America Owes $40 Trillion. To Whom?')",
+  "format": "long, ~11.6 min estimated, 1,537 words"
  }
 }

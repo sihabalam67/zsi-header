@@ -1,0 +1,37 @@
+{
+ "video": "channel/out/ep24_debt_owners.mp4",
+ "title": "America Owes $40 Trillion. To Whom?",
+ "title_alt": "Who Owns the $40 Trillion US Debt?",
+ "description": "America owes $40.86 trillion. So who is it actually owed to? Not mostly China. We cut the whole debt like a pie, straight from Treasury's own tables: what the government owes itself, what the Federal Reserve holds, what other countries hold, and the biggest slice of all, held by investors at home. Then what the interest costs, and what it means for your money.\n\n0:00 Who America owes\n0:27 Cutting the $40 trillion pie\n1:44 The slice it owes itself\n3:06 The Fed's slice\n4:01 Other countries (Japan, UK, China)\n5:07 The biggest slice: Americans\n6:24 What the interest costs\n7:41 How it got to $40 trillion\n8:34 How big is $40 trillion, really?\n9:08 Count it, split it\n9:45 Where this leaves your money\n10:54 Recap\n\nThe numbers:\n- Total federal debt: $40.86 trillion on December 18, 2026 (Debt to the Penny). Owed to itself (trust funds, intragovernmental): $7.78 trillion. Held by the public: $33.08 trillion\n- Per $1 of debt: about 19 cents owed to itself, 11 cents held by the Fed ($4.61 trillion, week ended Dec 16, 2026), 23 cents held abroad ($9.33 trillion, October 2026), 47 cents held by investors at home (about $19.14 trillion: the public total minus the Fed and foreign holders; the three dates differ by up to two months)\n- Biggest trust funds holding Treasuries (Nov 30, 2026): Social Security $2,376.7 billion, Military Retirement $2,191.1 billion, Civil Service Retirement $1,184.2 billion. Interest credited to government accounts in FY2026: $291.9 billion\n- Foreign holders, October 2026 (October 2025): Japan $1,094.0 billion ($1,200.0 billion), United Kingdom $944.9 billion ($875.5 billion), China $558.7 billion ($687.7 billion). China holds about 1.4% of all federal debt. Governments and central banks: $3,700.7 billion of the foreign total. TIC counts bonds where they are held in custody, so Belgium, the Cayman Islands and Luxembourg rank high\n- Investors at home, June 30, 2026 (Treasury Bulletin OFS-2, $ billions): mutual funds 5,024.8, banks 2,170.3, state and local governments 1,737.0, insurance companies 609.4, private pensions 590.2, state and local pensions 561.6, savings bonds 147.9, other investors 7,049.5\n- Interest on debt held by the public: FY2026 $1,068.5 billion (about $2.9 billion a day, $122 million an hour, $33,881 a second), FY2021 $389.0 billion\n- Average interest rate on all interest-bearing debt: 1.556% in January 2022, 3.627% in November 2026; Treasury bills 4.101%\n- Debt at fiscal year end: FY1982 first above $1 trillion; FY2000 $5.67 trillion; FY2008 $10.02 trillion; FY2016 $19.57 trillion; FY2026 $40.17 trillion. Biggest one-year jump: FY2020, +$4.23 trillion. Last 12 months: +$2.48 trillion\n- Per person: about $119,367 (342,294,771 people, Census Vintage 2026, July 1, 2026)\n- In $100 bills: about 409 billion notes, roughly 409,000 metric tons (a note weighs about 1 gram), laid end to end about 39.6 million miles, Earth to the Moon about 166 times. Counting $1 a second: $1 trillion takes about 31,700 years\nNobody here predicts rates or tells you what to buy.\n\nSources:\n- Treasury, Debt to the Penny: https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/\n- Treasury, Historical Debt Outstanding: https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/\n- Treasury, Interest Expense on the Debt: https://fiscaldata.treasury.gov/datasets/interest-expense-debt-outstanding/\n- Treasury, Average Interest Rates: https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/\n- Treasury Bulletin, Ownership of Federal Securities (OFS-2): https://fiscaldata.treasury.gov/datasets/treasury-bulletin/\n- Monthly Treasury Statement, Table 6 Schedule D: https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/\n- Treasury TIC, Major Foreign Holders (Table 5): https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt\n- Federal Reserve H.4.1: https://www.federalreserve.gov/releases/h41/\n- Census Bureau, Vintage 2026 population estimates: https://www.census.gov/programs-surveys/popest.html\n- $100 note size: https://www.uscurrency.gov/denominations/100 . Note weight: https://www.bep.gov/currency/faqs . Moon distance: https://science.nasa.gov/moon/facts/\nEvery number is recomputed from these files in our open script (fetch_ep24.py).\n\nBefore this video, which slice did you think was the biggest? Tell me in the comments.\n\nWatch next: https://youtu.be/Ddn8-meTbzI\nFull series: https://www.youtube.com/playlist?list=PLRmYlGM5ke5U\n\nThis video is for education only and is not financial advice.\nOriginal script and animation. Narrated with an AI voice.",
+ "tags": [
+  "national debt",
+  "who owns us debt",
+  "us debt explained",
+  "40 trillion debt",
+  "national debt explained",
+  "who does america owe",
+  "does china own us debt",
+  "treasury bonds explained",
+  "federal reserve",
+  "interest on the national debt",
+  "social security trust fund",
+  "debt to the penny",
+  "coin theory",
+  "money explained"
+ ],
+ "categoryId": 27,
+ "thumbnail": "channel/out/thumbs/ep24_debt_owners_A.jpg",
+ "captions": "channel/out/ep24_debt_owners.en.srt",
+ "privacy": "private",
+ "madeForKids": false,
+ "syntheticMedia": true,
+ "custom_time": true,
+ "language": "en",
+ "thumb_bets": {
+  "A": "channel/out/thumbs/ep24_debt_owners_A.jpg",
+  "B": "channel/out/thumbs/ep24_debt_owners_B.jpg",
+  "C": "channel/out/thumbs/ep24_debt_owners_C.jpg"
+ },
+ "thumb_live": "channel/out/thumbs/ep24_debt_owners_A.jpg",
+ "chapters_estimated": true
+}

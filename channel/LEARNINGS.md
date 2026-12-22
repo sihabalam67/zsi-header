@@ -438,3 +438,28 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   waiting on the owner's Studio check for restrictions.
 - The 1-decimal rounding trap hit again (2011 = -0.003% showed as 0.0 in sx33's data): store yearly returns with
   4 decimals and count up/down/flat from the raw numbers.
+
+## Dec 22 (Tue) note (ep24)
+- ep24 "America Owes $40 Trillion. To Whom?" is built render-ready (data, script, stills, thumbs A/B/C, kit draft,
+  plan) but NOT voiced, rendered or published: the ElevenLabs account read 528,340 / 610,000 (86.6%) at 16:20 UTC and
+  533,264 (87.4%) at 16:45 UTC, above the 80% stop rule, before any ep24 character was spent (the counter rose ~5k
+  while this run spent nothing, so something else is using the account). Quota resets Jan 2 2027 18:51 UTC. To finish:
+  `python3 channel/ep24_debt_owners.py` (cap ELEVENLABS_CHAR_BUDGET=16000; ~10.2k spoken chars), then
+  `python3 channel/tools/ep24_kit.py` (rewrites the estimated chapters from out/ep24_chapters.txt and drops
+  "chapters_estimated"), then publish with channel/plans/ep24.json (change the date first) and qa.py.
+- DATA: Treasury Bulletin PDFs/old URLs are dead or stale; the OFS-2 ownership table is on Fiscal Data
+  (v1/accounting/tb/ofs2_estimated_ownership_treasury_securities, latest full split June 30 2026). Census API needs a
+  key (302 missing_key); use the www2.census.gov NST-EST<vintage>-ALLDATA.csv file. TIC: slt_table5.txt. Fed H.4.1:
+  the "U.S. Treasury securities" row gives week-avg change vs year ago AND the Wednesday level; take the Wednesday level
+  and cross-check it with the maturity table.
+- The pie shares mix dates (Debt to the Penny Dec 18, H.4.1 Dec 16, TIC October); say "about" and state the dates in
+  the description. "Investors at home" = public minus Fed minus foreign, cross-checked with OFS-2 (June) shares.
+- Unverifiable fact = no device: bill thickness had no official page we could reach, so no stack-height/pallet visual;
+  the true-scale device uses only the verified note length (uscurrency.gov), weight (BEP FAQ) and Moon distance (NASA).
+- Money with a scale word needs the spoken override ({$40 trillion|forty trillion dollars}); check_numbers() rejects
+  any un-overridden "$N trillion/billion" in spoken text.
+- Stills critique fixed: hook frame 0 now shows the finished picture (title + all four labels at t=0, bigger pie);
+  ledger rows moved below the HUD; night-sky phase got its own navy background (it was drawn on the cream wall);
+  empty first 8-15 s of three scenes filled (ghost cake stands, turning cherry slice, fanned $100 notes).
+- Thumbs: thumbs4 has no pie element, so ep24_thumbs.py draws the 3/4 pie as raw SVG (generator script, rerunnable).
+  A bigger "$40 TRILLION" in thumb A repeated the title, so A says WHO GETS PAID? instead.

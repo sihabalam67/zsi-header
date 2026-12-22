@@ -1,0 +1,261 @@
+{
+ "fetched": "2026-12-22",
+ "penny": {
+  "date": "2026-12-18",
+  "total": 40858694366824.34,
+  "public": 33077443155335.1,
+  "intragov": 7781251211489.24
+ },
+ "penny_year_ago": {
+  "date": "2025-12-18",
+  "total": 38375371484790.79
+ },
+ "penny_first_in_file": {
+  "date": "2025-05-15",
+  "total": 36216429412019.81
+ },
+ "fy_debt": {
+  "1946": 269422099173.26,
+  "1982": 1142034000000.0,
+  "1990": 3233313451777.25,
+  "2000": 5674178209886.86,
+  "2008": 10024724896912.49,
+  "2016": 19573444713936.79,
+  "2020": 26945391194615.15,
+  "2026": 40171825101340.31
+ },
+ "first_trillion_fy": 1982,
+ "biggest_fy_jump": [
+  2020,
+  4225989441181.367
+ ],
+ "avg_rate": {
+  "latest": [
+   "2026-11-30",
+   3.627
+  ],
+  "low": [
+   "2022-01-31",
+   1.556
+  ],
+  "nov2021": [
+   "2021-11-30",
+   1.577
+  ],
+  "nov2016": [
+   "2016-11-30",
+   2.204
+  ],
+  "bills_latest": [
+   "2026-11-30",
+   4.101
+  ]
+ },
+ "interest": {
+  "2016": {
+   "public": 267725520090.74,
+   "gov_accounts": 164924132810.37997
+  },
+  "2021": {
+   "public": 389035480753.2,
+   "gov_accounts": 173352751928.97
+  },
+  "2022": {
+   "public": 489248346264.2,
+   "gov_accounts": 229497463832.72998
+  },
+  "2023": {
+   "public": 666169786134.67,
+   "gov_accounts": 216428482398.81003
+  },
+  "2024": {
+   "public": 896007033324.9401,
+   "gov_accounts": 237029856824.22
+  },
+  "2025": {
+   "public": 973673123955.84,
+   "gov_accounts": 246352158674.47
+  },
+  "2026": {
+   "public": 1068464267661.58,
+   "gov_accounts": 291932598704.43
+  }
+ },
+ "ofs2": {
+  "end_of_month": "2026-06-30",
+  "billions": {
+   "Total Public Debt": 39462.4,
+   "Federal Reserve And Government Accounts": 12273.1,
+   "Total Privately Held": 27189.3,
+   "Depository Institutions": 2170.3,
+   "U.S. Savings Bonds": 147.9,
+   "Pension Funds - Private": 590.2,
+   "Pension Funds - State And Local Governments": 561.6,
+   "Insurance Companies": 609.4,
+   "Mutual Funds": 5024.8,
+   "State And Local Governments": 1737.0,
+   "Foreign And International": 9298.5,
+   "Other Investors": 7049.5
+  }
+ },
+ "trust_funds_nov2026": {
+  "oasi": 2113252620000.0,
+  "di": 263457173000.0,
+  "military": 2191079599516.2,
+  "civil_service": 1184196026535.0,
+  "grand_total": 7798382881649.57
+ },
+ "tic": {
+  "month": "2026-10",
+  "year_ago": "2025-10",
+  "holders": {
+   "Japan": [
+    1094.0,
+    1200.0
+   ],
+   "United Kingdom": [
+    944.9,
+    875.5
+   ],
+   "China, Mainland": [
+    558.7,
+    687.7
+   ],
+   "Belgium": [
+    503.4,
+    465.5
+   ],
+   "Cayman Islands": [
+    490.4,
+    418.5
+   ],
+   "Luxembourg": [
+    460.7,
+    418.5
+   ],
+   "Canada": [
+    429.9,
+    419.0
+   ],
+   "Ireland": [
+    367.5,
+    339.9
+   ],
+   "France": [
+    363.3,
+    390.2
+   ],
+   "Switzerland": [
+    297.7,
+    302.0
+   ],
+   "Taiwan": [
+    293.4,
+    309.4
+   ],
+   "Singapore": [
+    271.0,
+    272.3
+   ],
+   "Hong Kong": [
+    267.7,
+    252.0
+   ],
+   "Norway": [
+    230.1,
+    193.7
+   ],
+   "India": [
+    222.6,
+    190.4
+   ],
+   "Brazil": [
+    168.9,
+    167.8
+   ],
+   "Korea, South": [
+    143.1,
+    145.0
+   ],
+   "Saudi Arabia": [
+    122.0,
+    134.3
+   ],
+   "Bermuda": [
+    109.3,
+    105.8
+   ],
+   "Israel": [
+    107.6,
+    108.6
+   ],
+   "All Other": [
+    1880.0,
+    1835.2
+   ],
+   "Grand Total": [
+    9326.0,
+    9231.4
+   ],
+   "Of Which: Foreign Official": [
+    3700.7,
+    3866.4
+   ],
+   "Of Which: Foreign Official Treasury Bills": [
+    277.7,
+    386.0
+   ],
+   "Of Which: Foreign Official T-Bonds & Notes": [
+    3423.0,
+    3480.4
+   ]
+  }
+ },
+ "fed": {
+  "week_ended": "Dec 16, 2026",
+  "treasuries_wed": 4606635000000.0,
+  "week_avg_change_vs_year_ago": 408412000000.0
+ },
+ "population": {
+  "vintage": 2026,
+  "date": "2026-07-01",
+  "pop": 342294771
+ },
+ "note": {
+  "length_in": 6.14,
+  "width_in": 2.61,
+  "grams": 1.0
+ },
+ "moon_miles": 238855,
+ "pie": {
+  "intragov": 7781251211489.24,
+  "fed": 4606635000000.0,
+  "foreign": 9326000000000.0,
+  "us_investors": 19144808155335.1,
+  "shares_pct": {
+   "intragov": 19.044297259305747,
+   "fed": 11.274552629220592,
+   "foreign": 22.825007368743396,
+   "us_investors": 46.856142742730256
+  }
+ },
+ "scale": {
+  "notes_100": 408586943668.2434,
+  "ribbon_miles": 39594757.48300212,
+  "moon_trips": 165.76901250969047,
+  "tonnes": 408586.9436682434,
+  "count_years_1_per_sec": 1294733.8950625,
+  "trillion_count_years": 31688.08781402895,
+  "million_in_100s_kg": 10.0
+ },
+ "per_person": {
+  "debt": 119366.9837475383,
+  "interest_public_fy2026": 3121.47411583328,
+  "notes_100": 1193.669837475383
+ },
+ "interest_per": {
+  "day": 2927299363.456383,
+  "hour": 121970806.81068264,
+  "second": 33880.77966963407
+ }
+}

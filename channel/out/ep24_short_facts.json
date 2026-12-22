@@ -1,0 +1,182 @@
+{
+ "episode": "ep24_debt_owners",
+ "prepared": "2026-12-22",
+ "note": "All figures recomputed by channel/fetch_ep24.py from the raw files in channel/data/ep24_raw (plain curl, official sources). Rounded values are what the long video says.",
+ "facts": [
+  {
+   "fact": "Total federal debt",
+   "value": 40858694366824.34,
+   "say": "$40.86 trillion",
+   "as_of": "2026-12-18",
+   "source": "Treasury Debt to the Penny",
+   "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
+  },
+  {
+   "fact": "Owed to itself (intragovernmental holdings)",
+   "value": 7781251211489.24,
+   "say": "$7.78 trillion = 19 cents per $1",
+   "as_of": "2026-12-18",
+   "source": "Treasury Debt to the Penny",
+   "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
+  },
+  {
+   "fact": "Debt held by the public",
+   "value": 33077443155335.1,
+   "say": "$33.08 trillion",
+   "as_of": "2026-12-18",
+   "source": "Treasury Debt to the Penny",
+   "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"
+  },
+  {
+   "fact": "Federal Reserve Treasury holdings (Wednesday level)",
+   "value": 4606635000000.0,
+   "say": "$4.61 trillion = 11 cents per $1",
+   "as_of": "2026-12-16",
+   "source": "Federal Reserve H.4.1",
+   "url": "https://www.federalreserve.gov/releases/h41/current/h41.htm"
+  },
+  {
+   "fact": "All foreign holders",
+   "value": 9326000000000.0,
+   "say": "$9.33 trillion = 23 cents per $1",
+   "as_of": "2026-10",
+   "source": "Treasury TIC Table 5",
+   "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt"
+  },
+  {
+   "fact": "Investors at home (public minus Fed minus foreign; mixed dates)",
+   "value": 19144808155335.1,
+   "say": "about $19.1 trillion = 47 cents per $1",
+   "as_of": "2026-12-18 / 2026-12-16 / 2026-10",
+   "source": "computed"
+  },
+  {
+   "fact": "Japan / UK / China holdings, $B",
+   "value": [
+    1094.0,
+    944.9,
+    558.7
+   ],
+   "year_ago": [
+    1200.0,
+    875.5,
+    687.7
+   ],
+   "say": "Japan $1.09T, UK $945B, China $559B (China $688B a year earlier, -$129B); China = 1.4% of all debt",
+   "as_of": "2026-10 vs 2025-10",
+   "source": "Treasury TIC Table 5",
+   "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt"
+  },
+  {
+   "fact": "Foreign official (governments and central banks), $B",
+   "value": 3700.7,
+   "as_of": "2026-10",
+   "source": "Treasury TIC Table 5"
+  },
+  {
+   "fact": "Domestic ownership split, $B (OFS-2)",
+   "value": {
+    "Total Public Debt": 39462.4,
+    "Federal Reserve And Government Accounts": 12273.1,
+    "Total Privately Held": 27189.3,
+    "Depository Institutions": 2170.3,
+    "U.S. Savings Bonds": 147.9,
+    "Pension Funds - Private": 590.2,
+    "Pension Funds - State And Local Governments": 561.6,
+    "Insurance Companies": 609.4,
+    "Mutual Funds": 5024.8,
+    "State And Local Governments": 1737.0,
+    "Foreign And International": 9298.5,
+    "Other Investors": 7049.5
+   },
+   "as_of": "2026-06-30",
+   "source": "Treasury Bulletin OFS-2 via Fiscal Data",
+   "url": "https://fiscaldata.treasury.gov/datasets/treasury-bulletin/"
+  },
+  {
+   "fact": "Trust funds holding Treasuries, $B",
+   "value": {
+    "Social Security (OASI+DI)": 2376.709793,
+    "Military Retirement": 2191.0795995162,
+    "Civil Service Retirement": 1184.196026535
+   },
+   "as_of": "2026-11-30",
+   "source": "Monthly Treasury Statement Table 6 Schedule D",
+   "url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/"
+  },
+  {
+   "fact": "Interest on debt held by the public, FY2026 (Oct 2025-Sep 2026)",
+   "value": 1068464267661.58,
+   "say": "$1.07 trillion = $2.9B a day, $122M an hour, ~$34,000 a second; FY2021 $389B (2.7x)",
+   "source": "Treasury Interest Expense on the Debt Outstanding",
+   "url": "https://fiscaldata.treasury.gov/datasets/interest-expense-debt-outstanding/"
+  },
+  {
+   "fact": "Average interest rate, all interest-bearing debt",
+   "value": {
+    "low": [
+     "2022-01-31",
+     1.556
+    ],
+    "latest": [
+     "2026-11-30",
+     3.627
+    ],
+    "bills_latest": [
+     "2026-11-30",
+     4.101
+    ]
+   },
+   "say": "1.56% (Jan 2022) -> 3.63% (Nov 2026); bills 4.1%",
+   "source": "Treasury Average Interest Rates",
+   "url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/"
+  },
+  {
+   "fact": "Debt at fiscal year ends",
+   "value": {
+    "1946": 269422099173.26,
+    "1982": 1142034000000.0,
+    "1990": 3233313451777.25,
+    "2000": 5674178209886.86,
+    "2008": 10024724896912.49,
+    "2016": 19573444713936.79,
+    "2020": 26945391194615.15,
+    "2026": 40171825101340.31
+   },
+   "say": "first $1T FY1982; 2008 $10.02T; 2016 $19.57T; 2026 $40.17T; biggest one-year jump FY2020 +$4.23T",
+   "source": "Treasury Historical Debt Outstanding",
+   "url": "https://fiscaldata.treasury.gov/datasets/historical-debt-outstanding/"
+  },
+  {
+   "fact": "Growth in the last 12 months",
+   "value": 2483322882033.5547,
+   "say": "+$2.48 trillion, about $6.8 billion a day (Dec 18 2025 -> Dec 18 2026)",
+   "source": "Treasury Debt to the Penny"
+  },
+  {
+   "fact": "Per person",
+   "value": 119366.9837475383,
+   "say": "about $119,000 per person (342,294,771 people, Census Vintage 2026, July 1 2026)",
+   "source": "Census NST-EST2026-ALLDATA",
+   "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2026/state/totals/NST-EST2026-ALLDATA.csv"
+  },
+  {
+   "fact": "True scale in $100 bills",
+   "value": {
+    "notes": 408586943668.2434,
+    "metric_tons": 408586.9436682434,
+    "ribbon_miles": 39594757.48300212,
+    "moon_one_way_trips": 165.76901250969047,
+    "years_to_count_at_1_per_second": 1294733.8950625,
+    "years_to_count_1_trillion": 31688.08781402895
+   },
+   "say": "409 billion notes, ~409,000 metric tons, a 39.6-million-mile ribbon = Earth to Moon 166 times; $1/sec counting: 1.3 million years ($1T = 31,700 yrs); $1M in hundreds ~10 kg",
+   "source": "uscurrency.gov (6.14 x 2.61 in), BEP FAQ (about 1 gram), NASA Moon facts (238,855 mi)",
+   "urls": [
+    "https://www.uscurrency.gov/denominations/100",
+    "https://www.bep.gov/currency/faqs",
+    "https://science.nasa.gov/moon/facts/"
+   ]
+  }
+ ]
+}
