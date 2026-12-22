@@ -1,35 +1,35 @@
 # US money-education outliers (free YouTube Data API)
 
-Collected: 11742 videos; usable after filters: 2027 (611 Shorts <=3 min, 1416 long). Channels: 8283. Outlier score = views / subscribers.
+Collected: 13140 videos; usable after filters: 2036 (611 Shorts <=3 min, 1425 long). Channels: 9338. Outlier score = views / subscribers.
 
 
 ## STYLE MATCH: faceless animated / data-viz money explainers (our format)
 
-Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 89; reviewed as other: 109; unreviewed candidates: 198.
+Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 104; reviewed as other: 134; unreviewed candidates: 162.
 
 
-### Long: top 30 of 108 from confirmed animated channels
+### Long: top 30 of 123 from confirmed animated channels
 
 | # | Title | Channel | Views | Subs | Outlier | Length | Topic |
 |---|---|---|---|---|---|---|---|
 | 1 | How Binance Lost $6,300,000,000 in One Night | Gloam | 2,603,389 | 8,670 | 300.3x | 14:54 | economy / prices / recession |
 | 2 | Credit Score Explained / Complete Beginner’s Guide | irza Life | 810,637 | 4,500 | 180.1x | 21:46 | credit cards / credit score |
-| 3 | How Economy Actually  Work? | The Wealth Engine | 495,492 | 5,120 | 96.8x | 13:48 | economy / prices / recession |
-| 4 | Who Does America Owe $40 Trillion? (Explained Like You’re 5) | PENNY | 1,162,067 | 14,800 | 78.5x | 14:47 | economy / prices / recession |
+| 3 | How Economy Actually  Work? | The Wealth Engine | 496,001 | 5,110 | 97.1x | 13:48 | economy / prices / recession |
+| 4 | Who Does America Owe $40 Trillion? (Explained Like You’re 5) | PENNY | 1,162,140 | 14,800 | 78.5x | 14:47 | economy / prices / recession |
 | 5 | Your Life at Every Level of a Reverse Mortgage With $0 Payments | Life in Levels | 174,023 | 2,300 | 75.7x | 24:52 | debt / loans |
-| 6 | What Every Level of Wealth ACTUALLY Feels like  | Psycho Bro | 575,729 | 8,470 | 68.0x | 7:39 | rich mindset / habits / net worth |
+| 6 | What Every Level of Wealth ACTUALLY Feels like  | Psycho Bro | 575,932 | 8,470 | 68.0x | 7:39 | rich mindset / habits / net worth |
 | 7 | Every Time He Spent Money, It Returned 10X More… So He Bought Everything / Anime | Haruto Xplainer | 1,070,090 | 19,300 | 55.4x | 58:20 | rich mindset / habits / net worth |
-| 8 | His Bank Account Gains $100M Every Day… So He Buys a $20M PRIVATE JET Like a GAM | Infinite Ability | 212,577 | 4,250 | 50.0x | 93:44 | other money |
+| 8 | His Bank Account Gains $100M Every Day… So He Buys a $20M PRIVATE JET Like a GAM | Infinite Ability | 212,732 | 4,250 | 50.1x | 93:44 | other money |
 | 9 | The 2008 Financial Crisis Explained Like You’re 5 | Fred - Money Historian | 246,708 | 5,030 | 49.0x | 36:04 | economy / prices / recession |
 | 10 | Dividend Stocks vs. Growth Stocks: The Math Most Investors Ignore | Finance Simplified | 208,272 | 4,320 | 48.2x | 20:10 | investing / stocks / index funds |
 | 11 | How Banks Treat You at Every Level of Wealth — $0 to $25M | Dark Ledger | 1,446,373 | 32,200 | 44.9x | 14:10 | rich mindset / habits / net worth |
-| 12 | How the Economy Actually Works (And Why Nobody Understands It) | Billionaire Files | 188,142 | 4,630 | 40.6x | 19:14 | economy / prices / recession |
+| 12 | How the Economy Actually Works (And Why Nobody Understands It) | Billionaire Files | 215,837 | 4,900 | 44.0x | 19:14 | economy / prices / recession |
 | 13 | Stop Guessing! Growth vs Dividend Stocks Explained in 20 Minutes | Finance Simplified | 173,847 | 4,320 | 40.2x | 21:11 | investing / stocks / index funds |
-| 14 | Basic Financial Concepts YOU Should Understand - Simply Explained | No Fluff Finance | 637,833 | 19,300 | 33.0x | 18:11 | economy / prices / recession |
+| 14 | Basic Financial Concepts YOU Should Understand - Simply Explained | No Fluff Finance | 645,824 | 19,400 | 33.3x | 18:11 | economy / prices / recession |
 | 15 | Renting Vs Buying a Home — The Real Math | Mark Invests | 498,131 | 20,100 | 24.8x | 19:18 | housing / rent |
 | 16 | Invest In These 5 Assets To Replace Your Paycheck & Never Work Again | Josh Invests | 1,449,946 | 60,700 | 23.9x | 16:17 | investing / stocks / index funds |
-| 17 | A crazy system gave me $100M on day one! Buying a car came with a mansion—I buil | Manly Drama | 501,528 | 25,300 | 19.8x | 119:28 | rich mindset / habits / net worth |
-| 18 | The Economy of the United States Explained | Who Gets Paid | 32,985 | 1,950 | 16.9x | 23:07 | economy / prices / recession |
+| 17 | A crazy system gave me $100M on day one! Buying a car came with a mansion—I buil | Manly Drama | 520,874 | 25,400 | 20.5x | 119:28 | rich mindset / habits / net worth |
+| 18 | The Economy of the United States Explained | Who Gets Paid | 33,116 | 1,950 | 17.0x | 23:07 | economy / prices / recession |
 | 19 | Wealth Inequality in America (Updated 2026) | politizane | 679,681 | 41,400 | 16.4x | 11:35 | economy / prices / recession |
 | 20 | Real Estate Vs Stocks — The Real Math (Which One Will Make You More Money?) | Wealth Logic  | 1,620,000 | 103,000 | 15.7x | 15:16 | investing / stocks / index funds |
 | 21 | Why "Rich Dad Poor Dad" is WRONG About Taxes in India / Neeraj Arora | Money With Neeraj and Man | 19,729 | 1,320 | 14.9x | 23:21 | rich mindset / habits / net worth |
@@ -43,87 +43,87 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 | 29 | How Big is a Trillion in True Scale | Big Data Factor | 894,890 | 105,000 | 8.5x | 3:48 | economy / prices / recession |
 | 30 | POV: You're a Credit Card Scammer | Life in Levels | 130,316 | 15,900 | 8.2x | 14:30 | credit cards / credit score |
 
-### Shorts: top 30 of 61 from confirmed animated channels
+### Shorts: top 30 of 76 from confirmed animated channels
 
 | # | Title | Channel | Views | Subs | Outlier | Length | Topic |
 |---|---|---|---|---|---|---|---|
 | 1 | Money 💵 vs. Knowledge 📕. What do you think? #animation #shorts #rumi #kpopdemonh | Li Xi Loops | 18,170,829 | 26,500 | 685.7x | 0:28 | other money |
 | 2 | Meet the Credit Wreckers / Credit One Bank | Credit One Bank | 6,666,908 | 15,800 | 422.0x | 1:01 | credit cards / credit score |
-| 3 | Ducky explains Taxes #animation #knowledge #uk | EDuckation | 5,420,904 | 21,500 | 252.1x | 1:08 | taxes |
+| 3 | Ducky explains Taxes #animation #knowledge #uk | EDuckation | 5,421,031 | 21,500 | 252.1x | 1:08 | taxes |
 | 4 | The Corporate World Explained in 15 Seconds💲#Shorts #Stickman #Animation #Relata | StickForge | 264,137 | 1,150 | 229.7x | 0:16 | other money |
 | 5 | River fairy lore that makes more sense if you’ve read Gold and Gossamer (extra i | rileyquinnart | 27,434,758 | 164,000 | 167.3x | 0:19 | crypto / gold |
 | 6 | Roth IRA explained for beginners!#funny #animation #bank | sdhbfdxgmfx | 217,901 | 1,340 | 162.6x | 1:04 | retirement (401k/IRA/Social Security) |
-| 7 | How $100 Became $204,984: The Egg Selling Mindset #entrepreneurship #financialed | The Curious Plot | 2,222,983 | 19,600 | 113.4x | 2:28 | rich mindset / habits / net worth |
-| 8 | Why Is India's Richest God in Debt? Venkateswara's Wedding Loan / Tirupati Legen | Claude the Narrator | 1,044,509 | 9,440 | 110.6x | 1:02 | debt / loans |
+| 7 | How $100 Became $204,984: The Egg Selling Mindset #entrepreneurship #financialed | The Curious Plot | 2,231,347 | 19,700 | 113.3x | 2:28 | rich mindset / habits / net worth |
+| 8 | Why Is India's Richest God in Debt? Venkateswara's Wedding Loan / Tirupati Legen | Claude the Narrator | 1,049,731 | 9,930 | 105.7x | 1:02 | debt / loans |
 | 9 | How Rich Are You in India? / Net Worth Explained 🇮🇳 | Trust Issues  | 115,678 | 1,200 | 96.4x | 0:27 | rich mindset / habits / net worth |
-| 10 | Who Gets Your Social Security After You Die? (6 People!) 💰📄 #shorts #finance | The Wealthy Stick | 590,765 | 6,900 | 85.6x | 1:44 | retirement (401k/IRA/Social Security) |
+| 10 | Who Gets Your Social Security After You Die? (6 People!) 💰📄 #shorts #finance | The Wealthy Stick | 639,982 | 7,580 | 84.4x | 1:44 | retirement (401k/IRA/Social Security) |
 | 11 | When Money Overpowers Humanity! 💔 / Emotional 2D Animated Story / Heart Touching | Heart Touching 2D | 75,155 | 1,150 | 65.4x | 0:21 | other money |
 | 12 | The ugly truth about two week notice #comedy #personalfinance #officelife #job | CoupleStickfigure | 5,150,758 | 84,400 | 61.0x | 2:47 | jobs / salary |
 | 13 | How Drums Were Invented 🥁 #drums #shorts #animation #facts #bitcoin #funny #hist | HistorSplained | 167,437 | 3,040 | 55.1x | 1:05 | crypto / gold |
 | 14 | Mr. CREp talks about seashells (Money Game pt 2 FAN ANIMATION) | Blobert CREp | 912,900 | 19,700 | 46.3x | 1:41 | other money |
 | 15 | In This Town, Spending Money Makes You Shorter 😱 #shorts #animation #animatedsto | Vyrlo  | 52,519 | 1,210 | 43.4x | 1:09 | saving / budgeting / frugal |
-| 16 | When your lunch is one dollar over budget #workplace #manager #work ￼ | Ellery | 339,332 | 11,000 | 30.8x | 1:20 | economy / prices / recession |
-| 17 | How J. Paul Getty Built an Oil Empire with Zero Taxes #trendingshorts #tvshow #m | Mindception - Empowering  | 9,152,338 | 308,000 | 29.7x | 0:57 | taxes |
-| 18 | The secret to wealth: Don’t eat your chicken! 🥚💸 #money #lessons | Plotting Clips | 38,556 | 1,530 | 25.2x | 1:32 | rich mindset / habits / net worth |
-| 19 | JUST BUY A HOUSE??😅 Ft. Gojo x Utahime #viral #jjk #jujutsukaisen #relatable | ArvoAnimatics | 2,028,808 | 86,100 | 23.6x | 0:24 | housing / rent |
-| 20 | Same Income, Still Broke? The ₹500 Psychology Trap 🧠💰 #shorts | Unkahi Truth | 989,722 | 61,600 | 16.1x | 1:52 | investing / stocks / index funds |
-| 21 | What it's like working at the bank #funny #animation #bankerslife #dramatech #co | sdhbfdxgmfx | 20,486 | 1,340 | 15.3x | 1:18 | other money |
-| 22 | Salem pays taxes / @DIEMARCHIVE | DiEM ARCHiVE | 20,606,027 | 1,370,000 | 15.0x | 0:37 | taxes |
-| 23 | How a Bank Vault Actually Works (Built From Scratch) 🏦 | Ifomaly | 175,518 | 11,700 | 15.0x | 2:37 | other money |
-| 24 | Banks Hate The Trick #funny #comedy #animation | sdhbfdxgmfx | 18,557 | 1,340 | 13.8x | 1:05 | other money |
-| 25 | start your OWN POD side hustle with @printify !!! | garbagoob | 7,752,909 | 565,000 | 13.7x | 0:26 | side hustle / make money |
-| 26 | POV: Financial Advisor for Young People: Budgeting #funny #animation #money #sho | Stickflicks Animations | 21,687 | 1,740 | 12.5x | 1:41 | saving / budgeting / frugal |
-| 27 | Crypto is still scarier than a creepy doll.. on Polymarket.com things feel more  | Yeti dyor | 13,829,949 | 1,200,000 | 11.5x | 0:56 | crypto / gold |
-| 28 | Is Gold Experience the worst JoJo stand? #animation #jojobizzare #jojo | lingwost | 296,252 | 29,400 | 10.1x | 1:04 | crypto / gold |
-| 29 | Money Works for Me, Even While I Sleep | Linen & Ink | 35,476 | 3,560 | 10.0x | 0:31 | side hustle / make money |
-| 30 | How a Shovel Becomes a Gold Mine ⛏️ #animation #explanation #engineering #howitw | You Built A... | 107,109 | 12,100 | 8.9x | 1:49 | crypto / gold |
+| 16 | Save Money Daily & Get Rich / Simple Saving Trick Anyone Can Follow #shorts #you | Success Tamilan | 6,241,752 | 169,000 | 36.9x | 0:06 | saving / budgeting / frugal |
+| 17 | When your lunch is one dollar over budget #workplace #manager #work ￼ | Ellery | 339,332 | 11,000 | 30.8x | 1:20 | economy / prices / recession |
+| 18 | How J. Paul Getty Built an Oil Empire with Zero Taxes #trendingshorts #tvshow #m | Mindception - Empowering  | 9,152,338 | 308,000 | 29.7x | 0:57 | taxes |
+| 19 | The secret to wealth: Don’t eat your chicken! 🥚💸 #money #lessons | Plotting Clips | 38,556 | 1,530 | 25.2x | 1:32 | rich mindset / habits / net worth |
+| 20 | JUST BUY A HOUSE??😅 Ft. Gojo x Utahime #viral #jjk #jujutsukaisen #relatable | ArvoAnimatics | 2,028,808 | 86,100 | 23.6x | 0:24 | housing / rent |
+| 21 | 3 Financial Rules Every Young Person Should Know! 💰🚀 / Money Advice #shorts | Success Tamilan | 2,746,755 | 169,000 | 16.3x | 0:06 | other money |
+| 22 | Same Income, Still Broke? The ₹500 Psychology Trap 🧠💰 #shorts | Unkahi Truth | 989,722 | 61,600 | 16.1x | 1:52 | investing / stocks / index funds |
+| 23 | What it's like working at the bank #funny #animation #bankerslife #dramatech #co | sdhbfdxgmfx | 20,486 | 1,340 | 15.3x | 1:18 | other money |
+| 24 | Salem pays taxes / @DIEMARCHIVE | DiEM ARCHiVE | 20,606,027 | 1,370,000 | 15.0x | 0:37 | taxes |
+| 25 | How a Bank Vault Actually Works (Built From Scratch) 🏦 | Ifomaly | 175,518 | 11,700 | 15.0x | 2:37 | other money |
+| 26 | Banks Hate The Trick #funny #comedy #animation | sdhbfdxgmfx | 18,557 | 1,340 | 13.8x | 1:05 | other money |
+| 27 | start your OWN POD side hustle with @printify !!! | garbagoob | 7,790,100 | 566,000 | 13.8x | 0:26 | side hustle / make money |
+| 28 | POV: Financial Advisor for Young People: Budgeting #funny #animation #money #sho | Stickflicks Animations | 21,687 | 1,740 | 12.5x | 1:41 | saving / budgeting / frugal |
+| 29 | Crypto is still scarier than a creepy doll.. on Polymarket.com things feel more  | Yeti dyor | 13,829,949 | 1,200,000 | 11.5x | 0:56 | crypto / gold |
+| 30 | Is Gold Experience the worst JoJo stand? #animation #jojobizzare #jojo | lingwost | 296,252 | 29,400 | 10.1x | 1:04 | crypto / gold |
 
 ### Candidates to review next (best outlier per unreviewed channel; check the thumbnail, then add to style_channels.json)
 
 | Channel id | Channel | Best title | Outlier | Thumbnail |
 |---|---|---|---|---|
-| UCE6B-XlH7wFhxcIX9tvEFpA | ChartOrbit | 💴What If You Invested $10,000 in USA and EUROPE? #linechart #datavisua | 1.5x | https://i.ytimg.com/vi/u7xq8_5kLrM/hqdefault.jpg |
-| UCpXipTyhIY9kprpvVd-lu0A | Erin Talks Money | Erin M | STOP Contributing to Your 401(k)? The Truth No One Is Telling You | 1.5x | https://i.ytimg.com/vi/wBdVTpSXrV8/hqdefault.jpg |
-| UCmyGH1tjNBs2VFtVSAtmNOg | AARP | The Social Security Trust Fund Explained | 1.5x | https://i.ytimg.com/vi/CuHj_gky7JA/hqdefault.jpg |
-| UCl9IwlpNczNQllEfeIrzscQ | Holy Schmidt! | Most Retirees Don't Know This Roth Conversion Window Closes in 2028 | 1.4x | https://i.ytimg.com/vi/4H5aJ03u6cE/hqdefault.jpg |
-| UC6xGqFWil2qps3aZPj5zasA | Quiet Wolf | Money Isn't Real | 1.4x | https://i.ytimg.com/vi/9Yb0mCGUbww/hqdefault.jpg |
-| UCtPlPcTSCIAhiHsvDCfblbg | Business Tactic | 💸 How the Rich Avoid Taxes Using Stocks 💸 | 1.4x | https://i.ytimg.com/vi/u58ZN3y5GGA/hqdefault.jpg |
-| UCCCMbgHXpLs2I7BZ_CgXxrg | Secret State Files | America Had No Student Loans Until 1965 — How Did People Afford Colleg | 1.4x | https://i.ytimg.com/vi/EXK0jahhcqQ/hqdefault.jpg |
-| UCiH1JrHDCQVdvJzDWPNToUw | wendydramatv | She Traded Her Looks For Money! 😱💰 #shorts #animation #storytime | 1.4x | https://i.ytimg.com/vi/xNXAuDaus9k/hqdefault.jpg |
-| UCASM0cgfkJxQ1ICmRilfHLw | Patrick Boyle | Turkey's $20 Billion Fund Collapse Explained | 1.4x | https://i.ytimg.com/vi/LF8kY5BLe_o/hqdefault.jpg |
-| UCFFC6QvJlKtl4ZZdZVGhAgw | Tberry AI | How I Make Faceless BIBLE ANIMATED Stories That ACTUALLY Make Money Us | 1.4x | https://i.ytimg.com/vi/Gouc2zaeioA/hqdefault.jpg |
-| UCL3qeRIeV_4MNkbmVdaEAyQ | AI Maskman | How I Create Faceless Finance Videos with AI (Nick Invests Style) | 1.3x | https://i.ytimg.com/vi/54CZ0XMWA8g/hqdefault.jpg |
-| UCGuGvBKmfQl3pxCzCOyaCtw | YrkOFFplay | Captain Price Then and Now🔥/ CoD Modern Warfare 4 #cod #codmodernwarfa | 1.3x | https://i.ytimg.com/vi/LlftQsgWU7Q/hqdefault.jpg |
-| UCQFT0pu0jM5NiHj8PptXeEg | MonetizeMind by Sam | This Finance Faceless Channel Made $5K/Month in 3 Weeks — Here's the A | 1.3x | https://i.ytimg.com/vi/w-frjkI-cs0/hqdefault.jpg |
-| UC1ir8x1RWkBePcZ7TZCVWlg | Highaims Academy | Class 11 Economics: Demand & Supply 😂 / Funny Way Mein Samjho / 2 Min  | 1.3x | https://i.ytimg.com/vi/vuts70OKMu8/hqdefault.jpg |
-| UCb9mpGh9PQjFXOG_irzrFoA | How Business Worked | Inflation Used To Be MUCH Higher... Why Does It Feel Worse Today? | 1.3x | https://i.ytimg.com/vi/KURHY2l_01I/hqdefault.jpg |
-| UC5u7ILNTWoQOCLcoqXEt2gQ | The Infographics Show - T | The CIA Boss Turning FAKE Operations Into $194 Million For Himself | 1.3x | https://i.ytimg.com/vi/YaU4nNo6qyQ/hqdefault.jpg |
-| UCNIgAFdwYiyqaXG_fp13ufg | Crypto Hype | How Fast Can I Turn $5 Into $1,000 Trading Polymarket Bitcoin Up Or Do | 1.3x | https://i.ytimg.com/vi/HLdfSxHgeps/hqdefault.jpg |
-| UCtO8p41li8kLUuhYsdH-mSA | ZeroByDivide | Hyper Inflation in MapleStory Classic Explained in 7 minutes | 1.3x | https://i.ytimg.com/vi/RWFSplEzOB0/hqdefault.jpg |
-| UCSrZGJOv2HaZMdEKN4EM1_Q | Mario Shorts | things price now vs then 😳 | 1.3x | https://i.ytimg.com/vi/SWkAO7v2y6E/hqdefault.jpg |
-| UCjMrfYagngECea_1GaqodUg | Dalton Litz | I Maxed My Roth IRA for 4 Years. Here's What Happened. | 1.2x | https://i.ytimg.com/vi/0ZZoy_likQA/hqdefault.jpg |
-| UC9RPzS4YVh5xUeHnyAWBxmg | Success Tamilan | LPG Cylinder Price in India: Then vs Now 😲 #shorts | 1.2x | https://i.ytimg.com/vi/B7DMgAF8kVI/hqdefault.jpg |
-| UCrVKUtwPSuZZb4K9s_eFTow | Spencer Invests | The BEST ETFs for my Emergency Fund! (Surprise Results) | 1.2x | https://i.ytimg.com/vi/9L6b-8uFpCQ/hqdefault.jpg |
-| UCN6jLlWVXaBCbfSopYOId1g | Front Page | Is the minimum wage even necessary anymore? | 1.2x | https://i.ytimg.com/vi/ArUjZ-pMIzo/hqdefault.jpg |
-| UCvllaJtVO3hlWTd8IM2cTnw | Comic Book Investments | $100 BUDGET / Buy These Comics Now, Or You'll Regret It | 1.2x | https://i.ytimg.com/vi/nWWzTGXLGo0/hqdefault.jpg |
-| UCiYAKzdOrNQJZdoxP4gZlPg | Leo Ai | How to Make VIRAL AI stickman Finance Videos (FREE AI Course) | 1.2x | https://i.ytimg.com/vi/qQaF_7Z21g4/hqdefault.jpg |
-| UCB5eaPWEwR6wR2MxRx64s0g | Platypus Economics with J | America is Borrowing Like It's In A Recession. And the Bond Market Not | 1.2x | https://i.ytimg.com/vi/uztQCG45H3Y/hqdefault.jpg |
-| UClcUpmDHSk6PdjyfocTsLKA | Technically Money | The UK Credit Card Tier List (Don’t Apply in the Wrong Order) | 1.2x | https://i.ytimg.com/vi/zq90EHHdDGo/hqdefault.jpg |
-| UCjXCoo0SOXZD8BFgb5ABlMg | IFNation | 3 Hours of "What If" Money Stories to Fall Asleep To. | 1.2x | https://i.ytimg.com/vi/A0vY2OOPo-k/hqdefault.jpg |
-| UCyV7b-4-EJTgLHqsxtk6U6w | ITMS - I Told My Story  | Chose Money Over My Best Friend.Biggest Mistake Ever/Best Animated Sto | 1.1x | https://i.ytimg.com/vi/MveYYmwl5SY/hqdefault.jpg |
-| UCcTDCg_mxX5CjdhcWp-wBAA | SceneBreakdown | To save money, this family ate an entire pot of chili peppers. | 1.0x | https://i.ytimg.com/vi/QMnBGXUk0uk/hqdefault.jpg |
-| UC0HCn5tXi9IdibuVkTugpNw | Grant Warrington | Florida Just ENDED Property Taxes! Here’s the Catch | 1.0x | https://i.ytimg.com/vi/gKoXGKK0eHk/hqdefault.jpg |
-| UC-2tmGc9iJ0sQPXTPzXVkKg | Animahoney | AC:@mikemancusi POV: Financial Advisor Explains Budgeting to Gen Z😅 #a | 1.0x | https://i.ytimg.com/vi/KNvtPz3rVYs/hqdefault.jpg |
-| UChv2qOPqpWPkS8oDrAReSZw | Investment Insights | Why Roth IRA is better? | 1.0x | https://i.ytimg.com/vi/CfrChyHSDOY/hqdefault.jpg |
-| UCIs2xtmqxHlIeKGQZt6UEGQ | austincs | The Simple Guide to Economy in CS2 | 0.9x | https://i.ytimg.com/vi/u80g7AtlUDQ/hqdefault.jpg |
-| UCPStlk60L1EOCo7C4AYUKSw | Nurp | Inflation Explained Through One Impossible Tradeoff | 0.9x | https://i.ytimg.com/vi/6VA_2vL9NKI/hqdefault.jpg |
-| UCB7m5ebDde3jqSXOMood4Og | Times Axis | H-1B Wage Hike Finalised: Indians Could Earn More In America. But Who  | 0.9x | https://i.ytimg.com/vi/qEhRdWGSu7w/hqdefault.jpg |
-| UCF9OHrRasw-r4JcnBo4E2cg | GEN | How Car Prices Predict The Next Recession | 0.9x | https://i.ytimg.com/vi/JB1aegJN9OA/hqdefault.jpg |
-| UCh13OyDSm-Kb8ij3yZArtFg | Higgsfield AI | Claude Fable 5 + Higgsfield MCP: My Favorite Business Idea for 2026! | 0.9x | https://i.ytimg.com/vi/B6wbbz8UOvA/hqdefault.jpg |
-| UCvNFEyv4q6QvZ4Of2GKhzSw | Hunxho | Hunxho - Save Yo Summer & Yo Money [Official Visualizer] | 0.9x | https://i.ytimg.com/vi/LrwNgOpp-HE/hqdefault.jpg |
 | UCnxuOd8obvLLtf5_-YKFbiQ | The Ezra Klein Show | Our Tax System Should Make You Furious / The Ezra Klein Show | 0.9x | https://i.ytimg.com/vi/mX5U5DNUfBc/hqdefault.jpg |
+| UCkCGANrihzExmu9QiqZpPlQ | How Money Works | How Is Everything Outpacing Inflation At The Same Time? | 0.9x | https://i.ytimg.com/vi/yU2raZftgmE/hqdefault.jpg |
+| UCxVMI3H_O2PW5O4qpORkZ_Q | FIRE Psy Chat | These are the Best HYSAs of 2026 (Not Sponsored, My Honest Opinion) | 0.8x | https://i.ytimg.com/vi/xulcRd6DmhY/hqdefault.jpg |
+| UCqBkdAuMACt37Ek6p4BemVA | Social Symone ♡ | Wait... Nobody Told You THIS About Roth IRAs?! | 0.8x | https://i.ytimg.com/vi/zr3A-AiSHcU/hqdefault.jpg |
+| UCF4_lP9bLTis35riqZ0_kiw | Money Mastery Hub | I Built a FREE Workflow for Viral Economics Explained Videos Using Cla | 0.8x | https://i.ytimg.com/vi/HeWRwSBGWfI/hqdefault.jpg |
+| UC8bTQzxgvKkXDAaWkeuUlkg | Trevor Noah | How Billionaires Avoid Paying Taxes 😳 | 0.8x | https://i.ytimg.com/vi/2uwkY8FEdac/hqdefault.jpg |
+| UCzJoaECQFRXNzRuL2tHPKFw | 2 Sister Bees  | How To Budget & Plan Your Cash Envelopes-  EXPLAINED / Cash Stuffing 1 | 0.8x | https://i.ytimg.com/vi/0-FkKt3Qtis/hqdefault.jpg |
+| UCr4XXQznhlgfzo4mwOgkF8w | Investing Simplified - Pr | ✅CONFIRMED: 5 Best ETFs for Taxable Brokerage 2026 (Buy & Hold FOREVER | 0.8x | https://i.ytimg.com/vi/9musz2jfelU/hqdefault.jpg |
+| UC5Nsoa89RdPp8TO0EPKv23A | Peter Pru | Investing $1,000 a Month in SCHD For 5 Years (The Real Numbers) | 0.8x | https://i.ytimg.com/vi/oB5I_dNuyKo/hqdefault.jpg |
+| UCHOHed5KySXjbPdLQQPbOhw | Steve Magness | Running Economy Explained / How to Run Faster, Easier | 0.8x | https://i.ytimg.com/vi/DFO-7J_oXv0/hqdefault.jpg |
+| UCjfp8mYz5oHLEwHNaDsLSew | Internet Esquire | Why Minimum Wage is a Scam | 0.8x | https://i.ytimg.com/vi/TBh_qrSARI0/hqdefault.jpg |
+| UCX5nh607M8hSBLiMB9MgbIQ | Toby Mathis Esq | Tax Pla | The Truth About ‘No Tax On Overtime’ (Calculate Your Refund) | 0.8x | https://i.ytimg.com/vi/HJ3irKBS1Gs/hqdefault.jpg |
+| UCB_JDizQoZufv0Zljw1q_Nw | Saidox AI Flow | How I Built a VIRAL Finance Stickman Channel With AI / 100% FREE | 0.7x | https://i.ytimg.com/vi/ahwULpWWiXE/hqdefault.jpg |
+| UCjPOIw8shQjyLPNasWrsIDw | CA Amit Mahajan | Payment of Taxes / Super Revision / CA CMA CS / CA Amit Mahajan | 0.7x | https://i.ytimg.com/vi/gIGMjreKVYY/hqdefault.jpg |
+| UCZWlSUNDvCCS1hBiXV0zKcA | PragerU | Who Caused the 2008 Great Recession? / 5-Minute Videos / PragerU | 0.7x | https://i.ytimg.com/vi/zufto1NKyIY/hqdefault.jpg |
+| UC-YZGy4Uf_X8UjTZvg1tCCQ | Student Loan Planner | New Rules, Forgiveness Updates, and PSLF Lawsuit Watch | 0.7x | https://i.ytimg.com/vi/5Suaw_NcJH0/hqdefault.jpg |
+| UCE-VsPf_vj8E-eXV9vU5GmA | Azul | Why I Stopped Putting Money In My IRA and 401K (and what to do instead | 0.7x | https://i.ytimg.com/vi/2tehMO7L1x8/hqdefault.jpg |
+| UCeBQ24VfikOriqSdKtomh0w | The Iced Coffee Hour Clip | Why You Should ONLY Invest in Index Funds… / The Money Guys | 0.7x | https://i.ytimg.com/vi/fSrIGwcFP7E/hqdefault.jpg |
+| UCXzNNA2ngRpRiWvyA7eGd6w | Nick Invests | The 6 Wealth Levels Where Compounding Gets Insane | 0.7x | https://i.ytimg.com/vi/n5q80b8R8Tc/hqdefault.jpg |
+| UCPDCiU00ugujWP8H2HMbiFA | Markets of the Past | The True Origin of Inflation: What Historians Get Wrong | 0.7x | https://i.ytimg.com/vi/HDVWPEAl90U/hqdefault.jpg |
+| UC_FStSURaDad8-xo6jH1j4Q | Bernard | Why It Sucks to Be a Debt Slave (Under Hammurabi's Code) | 0.6x | https://i.ytimg.com/vi/Z9cuxFJds6g/hqdefault.jpg |
+| UCyP0ueCT01VkfLVchA1vpjQ | Ty Too Far | Most expensive anime budgets 💸 | 0.6x | https://i.ytimg.com/vi/wkcfSzwWed4/hqdefault.jpg |
+| UCTH9zV8Imw09J5bOoTR18_A | Senator Elizabeth Warren | Have Student Loans? Watch This. | 0.6x | https://i.ytimg.com/vi/HkKqIzj2MDs/hqdefault.jpg |
+| UCKOTiVw2u_e5LK40-YBTVlQ | Jacksons AI | How I Make VIRAL FREE Stickman Animations For ANY Niche Using AI | 0.6x | https://i.ytimg.com/vi/L4ijTsL7tJI/hqdefault.jpg |
+| UCwe6hD4v4dvIFv113cNbTQg | Hallocat | $5 Snacks Then Vs Now, Inflation Hits Hard | 0.6x | https://i.ytimg.com/vi/FrUGc8wtOAM/hqdefault.jpg |
+| UC4_aeHO9Et1h3rEpQAtMAPw | Bradley on a Budget | Messed up my student loan forgiveness | 0.6x | https://i.ytimg.com/vi/gjtZjXHk104/hqdefault.jpg |
+| UCUUlw3anBIkbW9W44Y-eURw | Zero1 by Zerodha | Why Investing in US stocks is NOT worth it | 0.6x | https://i.ytimg.com/vi/UdPvNJHDP14/hqdefault.jpg |
+| UCmGSJVG3mCRXVOP4yZrU1Dw | Johnny Harris | China’s Dirty Money Problem, Explained | 0.6x | https://i.ytimg.com/vi/nAFw5i39m9I/hqdefault.jpg |
+| UCCJlVx0vj5HTnslM_QhdZag | All Things Planned | 2026 BUDGET SYSTEM SETUP / Cash Stuffing for Beginners / BUDGET SYSTEM | 0.5x | https://i.ytimg.com/vi/nOKrK9lOUqo/hqdefault.jpg |
+| UCGy7SkBjcIAgTiwkXEtPnYg | Andrei Jikh | Your 401K Is Their Exit Strategy (SpaceX, Anthropic, OpenAI) | 0.5x | https://i.ytimg.com/vi/yhRjvX_t4hc/hqdefault.jpg |
+| UC9SLXh5V1bwFiS82DTRUx8A | Austin Williams | The REAL Reason The Middle Class Lives Paycheck to Paycheck | 0.5x | https://i.ytimg.com/vi/jEdu5t2P2F0/hqdefault.jpg |
+| UCwQiV2DyGb19KdZw2A3cdFA | Roadman Investor | Compound Interest Explained; The 6 Levers That Build Real Wealth / How | 0.5x | https://i.ytimg.com/vi/wLR_pxKog_8/hqdefault.jpg |
+| UC7ZddA__ewP3AtDefjl_tWg | I Will Teach You To Be Ri | If I Started Investing in 2026, This Is What I Would Do (Full Beginner | 0.5x | https://i.ytimg.com/vi/_xpFc_x0OwA/hqdefault.jpg |
+| UCw609cl9lm47TmxpLWqfJ4Q | Flow Ai | How I Make Whiteboard Animation Videos with AI (Full Workflow) | 0.5x | https://i.ytimg.com/vi/aj1-ICRN3Cs/hqdefault.jpg |
+| UCzpl_gT1bVB1iNZl9yQbWuA | Sharran Srivatsaa | Buy, Borrow, Die: The Top 0.01% Strategy to Avoid Taxes | 0.5x | https://i.ytimg.com/vi/9EF3R3JR5Wk/hqdefault.jpg |
+| UCQVsS98ni5ZdHcSEuM-lCNg | Wealthy Capital | The $25 Minimum Wage Bill Explained! 💸 | 0.5x | https://i.ytimg.com/vi/sSB_bcJcy38/hqdefault.jpg |
+| UC12ERWpkjP23CbQejyORdDg | Dr Shamim Shahriar | Inflation Explanation in Bangla | 0.5x | https://i.ytimg.com/vi/I4k2Faztu-E/hqdefault.jpg |
+| UC3L9XPe0_FGfRG-CMGtBvFg | JxmyHighroller | Are NBA Players Today Actually Better Than Players Of The Past? | 0.5x | https://i.ytimg.com/vi/WyYOm44eQyI/hqdefault.jpg |
+| UCEPWaN-XiZqEQAPiwvBa3ng | Tae Kim - Financial Torto | The 5 Best Fidelity Funds for 2026 and Beyond | 0.5x | https://i.ytimg.com/vi/Bwr5tuPz84w/hqdefault.jpg |
+| UCSRRURbKlPf1HwPUhjmufTg | The Free Press | If Mamdani froze the rent, why did NYC rent hit an all-time high? | 0.5x | https://i.ytimg.com/vi/dVSAQj97DPo/hqdefault.jpg |
 
-## ALL: top 50 of 2027 by outlier score
+## ALL: top 50 of 2036 by outlier score
 
 | # | Title | Channel | Views | Subs | Outlier | Length | Topic |
 |---|---|---|---|---|---|---|---|
@@ -150,7 +150,7 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 | 21 | New Gold Trend in Market | Srishti Verma | 6,209,591 | 22,200 | 279.7x | 1:20 | crypto / gold |
 | 22 | Saving money for working people: Saving money challenge. | Money Saving Diary | 7,056,684 | 26,200 | 269.3x | 0:05 | saving / budgeting / frugal |
 | 23 | Your 401(k) Is Down 10%. Here's What History Says Comes Next. | Whyse | 399,263 | 1,580 | 252.7x | 10:07 | retirement (401k/IRA/Social Security) |
-| 24 | Ducky explains Taxes #animation #knowledge #uk | EDuckation | 5,420,904 | 21,500 | 252.1x | 1:08 | taxes |
+| 24 | Ducky explains Taxes #animation #knowledge #uk | EDuckation | 5,421,031 | 21,500 | 252.1x | 1:08 | taxes |
 | 25 | Why Mexico’s Property Taxes Work Better Than America’s — Jesse Ventura | NeN TV | 11,371,757 | 47,300 | 240.4x | 1:00 | economy / prices / recession |
 | 26 | Elon Musk Net Worth Growth (2026) | ReelFacts  | 5,086,109 | 21,200 | 239.9x | 0:39 | rich mindset / habits / net worth |
 | 27 | Car Buying Tip For Young People! 🚗🤑 #moneytips #carbuyingtips #financetips | lsnndisnnlsnsjej | 4,018,421 | 17,200 | 233.6x | 0:34 | other money |
@@ -171,12 +171,12 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 | 42 | Mini Cookie Cups Business Idea 🍪 #shorts #businessideas #sidehustle | Y Business | 9,204,070 | 74,200 | 124.0x | 0:25 | side hustle / make money |
 | 43 | Evolution of Elon Musk net worth 🤯❤️ #evolution #money  #elonmusk #tesla #spacex | ReelFacts  | 2,494,773 | 21,200 | 117.7x | 0:45 | rich mindset / habits / net worth |
 | 44 | High Yield Checking and Savings Account from Nuvision Credit Union | Nuvision Credit Union | 535,163 | 4,680 | 114.4x | 0:16 | credit cards / credit score |
-| 45 | How $100 Became $204,984: The Egg Selling Mindset #entrepreneurship #financialed | The Curious Plot | 2,222,983 | 19,600 | 113.4x | 2:28 | rich mindset / habits / net worth |
+| 45 | How $100 Became $204,984: The Egg Selling Mindset #entrepreneurship #financialed | The Curious Plot | 2,231,347 | 19,700 | 113.3x | 2:28 | rich mindset / habits / net worth |
 | 46 | How To Earn Money Online As A Student in 2026📱(No Degree Needed) #makemoneyonlin | Anjali Bhandari | 617,816 | 5,460 | 113.2x | 0:54 | investing / stocks / index funds |
 | 47 | Buying A House At 18 Years Old! 🏠 #PersonalFinance #finance #creditscore #person | lthbmmmmm | 4,582,110 | 40,800 | 112.3x | 0:35 | housing / rent |
 | 48 | Nelnet - Road to Success: Switching Repayment Plans as the SAVE Plan Ends | Nelnet, Inc | 264,241 | 2,360 | 112.0x | 4:05 | saving / budgeting / frugal |
 | 49 | Saving money for working people #SavingMoneyChallenge #SavingMoney | Money Saving Diary | 2,932,934 | 26,200 | 111.9x | 0:09 | saving / budgeting / frugal |
-| 50 | Why Is India's Richest God in Debt? Venkateswara's Wedding Loan / Tirupati Legen | Claude the Narrator | 1,044,509 | 9,440 | 110.6x | 1:02 | debt / loans |
+| 50 | Why MAJOR RISHABH took an EARLY RETIREMENT? #majorrss #majorrishabhsinghsambyal  | Siddhant Jhamb | 880,043 | 7,990 | 110.1x | 2:05 | retirement (401k/IRA/Social Security) |
 
 **Title features (top 50 vs the rest):**
 
@@ -190,42 +190,42 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 | is a question (?) | 12% | 12% | +0 pts |
 | "Why" | 4% | 5% | -1 pts |
 | list ("N ways/things/tips") | 0% | 3% | -3 pts |
+| "You/Your" | 18% | 21% | -3 pts |
 | first person "I/My" | 12% | 15% | -3 pts |
-| "You/Your" | 18% | 22% | -4 pts |
 | has brackets ( ) or [ ] | 12% | 17% | -5 pts |
 | year in title (2025/2026) | 8% | 14% | -6 pts |
 | negative / warning (never, stop, don't, mistake, wrong) | 2% | 9% | -7 pts |
 | has $ | 6% | 16% | -10 pts |
 | has a number | 34% | 51% | -17 pts |
-| ALL-CAPS word | 4% | 30% | -26 pts |
+| ALL-CAPS word | 6% | 29% | -23 pts |
 
-**Length:** top 50 median 1.0 min (middle half 0.4-1.3 min); rest median 13.9 min.
+**Length:** top 50 median 1.0 min (middle half 0.4-1.4 min); rest median 13.9 min.
 
-**Upload day (US Eastern), median outlier score and count:** Mon 0.70x (n=302), Tue 0.85x (n=275), Wed 0.51x (n=310), Thu 0.72x (n=317), Fri 0.63x (n=309), Sat 1.19x (n=239), Sun 0.89x (n=275)
+**Upload day (US Eastern), median outlier score and count:** Mon 0.69x (n=305), Tue 0.85x (n=277), Wed 0.51x (n=310), Thu 0.71x (n=318), Fri 0.63x (n=311), Sat 1.19x (n=239), Sun 0.90x (n=276)
 
-**Upload hour (ET) of the top 50:** 8:00 x7, 9:00 x6, 5:00 x4, 12:00 x4, 11:00 x3, 16:00 x3
+**Upload hour (ET) of the top 50:** 8:00 x6, 9:00 x6, 5:00 x4, 12:00 x4, 11:00 x3, 16:00 x3
 
 **Topics:**
 
 | Topic | Videos | In top 50 | Median outlier |
 |---|---|---|---|
 | taxes | 34 | 1 | 1.74x |
-| rich mindset / habits / net worth | 169 | 7 | 1.60x |
+| rich mindset / habits / net worth | 169 | 7 | 1.56x |
 | crypto / gold | 30 | 2 | 1.27x |
-| other money | 152 | 3 | 1.20x |
-| retirement (401k/IRA/Social Security) | 200 | 3 | 1.15x |
-| side hustle / make money | 117 | 2 | 1.04x |
+| other money | 154 | 3 | 1.20x |
+| retirement (401k/IRA/Social Security) | 201 | 4 | 1.09x |
+| side hustle / make money | 123 | 2 | 1.04x |
 | jobs / salary | 36 | 2 | 0.91x |
 | housing / rent | 106 | 4 | 0.83x |
 | saving / budgeting / frugal | 361 | 12 | 0.83x |
 | economy / prices / recession | 369 | 5 | 0.56x |
 | investing / stocks / index funds | 220 | 3 | 0.55x |
-| debt / loans | 150 | 2 | 0.49x |
+| debt / loans | 150 | 1 | 0.49x |
 | credit cards / credit score | 83 | 4 | 0.38x |
 
 **Most used tags in the top 50:** personal finance (3), how to make money (2), investing for beginners (2), frugal living (2), money management (2), educkation (2), elon musk (2), elon musk net worth (2), tesla (2), side hustle online (1), how to make money online (1), earn money (1), earn money online (1), how to earn money online (1), best side hustles (1), side hustles (1), ways to make money online (1), easy side hustles (1), savings (1), investing (1), side hustle ideas (1), money making ideas (1), frugal living hacks (1), passive income (1), best ways to make money online (1), side hustles for extra money (1), money (1), making money online (1), wealth (1), bank bonuses (1)
 
-## LONG (>3 min): top 50 of 1416 by outlier score
+## LONG (>3 min): top 50 of 1425 by outlier score
 
 | # | Title | Channel | Views | Subs | Outlier | Length | Topic |
 |---|---|---|---|---|---|---|---|
@@ -237,20 +237,20 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 | 6 | Credit Score Explained / Complete Beginner’s Guide 2026 | irza life 2.0 | 317,349 | 1,740 | 182.4x | 31:40 | credit cards / credit score |
 | 7 | Credit Score Explained / Complete Beginner’s Guide | irza Life | 810,637 | 4,500 | 180.1x | 21:46 | credit cards / credit score |
 | 8 | Nelnet - Road to Success: Switching Repayment Plans as the SAVE Plan Ends | Nelnet, Inc | 264,241 | 2,360 | 112.0x | 4:05 | saving / budgeting / frugal |
-| 9 | How Economy Actually  Work? | The Wealth Engine | 495,492 | 5,120 | 96.8x | 13:48 | economy / prices / recession |
+| 9 | How Economy Actually  Work? | The Wealth Engine | 496,001 | 5,110 | 97.1x | 13:48 | economy / prices / recession |
 | 10 | Why You Should Retire ASAP! The Rule of 55 | Shameem Nazeer, MD - The  | 551,240 | 5,910 | 93.3x | 7:12 | retirement (401k/IRA/Social Security) |
 | 11 | 20 Small Business Ideas You Can Start From Home As a Teenager 🌷 | Favo | 379,170 | 4,100 | 92.5x | 9:13 | housing / rent |
 | 12 | I Own 300 Shares of SCHD - Here's My Dividend Payout | Cade Invests | 166,187 | 1,840 | 90.3x | 10:28 | investing / stocks / index funds |
 | 13 | What I Learned After Keeping $50,000 in a High Yield Savings Account | Ashley Invests | 165,613 | 1,950 | 84.9x | 17:08 | saving / budgeting / frugal |
 | 14 | I Retired Early & Live on Cruise Ships Full-time; What Cruise Life is Really Lik | Libby Rome | 1,854,937 | 21,900 | 84.7x | 10:48 | retirement (401k/IRA/Social Security) |
 | 15 | Napoleon Hill: The Millionaire Morning Routine | Napoleon Mindset | 499,750 | 6,310 | 79.2x | 30:25 | rich mindset / habits / net worth |
-| 16 | Who Does America Owe $40 Trillion? (Explained Like You’re 5) | PENNY | 1,162,067 | 14,800 | 78.5x | 14:47 | economy / prices / recession |
+| 16 | Who Does America Owe $40 Trillion? (Explained Like You’re 5) | PENNY | 1,162,140 | 14,800 | 78.5x | 14:47 | economy / prices / recession |
 | 17 | No More Property Taxes? Florida Amendment 3 PASSED: What It Actually Means for Y | Found Your Florida | 360,847 | 4,730 | 76.3x | 16:49 | taxes |
 | 18 | Your Life at Every Level of a Reverse Mortgage With $0 Payments | Life in Levels | 174,023 | 2,300 | 75.7x | 24:52 | debt / loans |
 | 19 | How Warren Buffett Makes Billions from Dividend Stocks | Insider Monkey Stocks | 184,743 | 2,460 | 75.1x | 8:46 | investing / stocks / index funds |
 | 20 | How to Make Banks Work for You: Use loans to cheat the system - Full Audiobook | Money Playbooks | 786,624 | 11,100 | 70.9x | 26:46 | debt / loans |
 | 21 | 9 Old Money Habits That Quietly Replace the Need to Show Off | Money Mechanics | 229,556 | 3,320 | 69.1x | 9:56 | rich mindset / habits / net worth |
-| 22 | What Every Level of Wealth ACTUALLY Feels like  | Psycho Bro | 575,729 | 8,470 | 68.0x | 7:39 | rich mindset / habits / net worth |
+| 22 | What Every Level of Wealth ACTUALLY Feels like  | Psycho Bro | 575,932 | 8,470 | 68.0x | 7:39 | rich mindset / habits / net worth |
 | 23 | 20 Forgotten Money Habits That Made Ordinary Americans Richer Than Their Neighbo | The Lost Ledger | 177,085 | 2,650 | 66.8x | 35:24 | economy / prices / recession |
 | 24 | In Case You Don’t Believe What Walmart Is Doing… | She Prepares | 4,523,118 | 68,800 | 65.7x | 8:27 | economy / prices / recession |
 | 25 | How I Retired Early at 58: My Honest Story After Quitting the Rat Race | Living Life With Jerry An | 107,933 | 1,650 | 65.4x | 14:47 | retirement (401k/IRA/Social Security) |
@@ -260,7 +260,7 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 | 29 | Every Time He Spent Money, It Returned 10X More… So He Bought Everything / Anime | Haruto Xplainer | 1,070,090 | 19,300 | 55.4x | 58:20 | rich mindset / habits / net worth |
 | 30 | The Complete Investing Guide (Everything You Need to Know for Beginners) | Humphrey's Tips | 209,907 | 3,880 | 54.1x | 161:57 | investing / stocks / index funds |
 | 31 | Every Bond Market In The World JUST BROKE, Your 401k Is NEXT! | MaskedFinance | 82,675 | 1,560 | 53.0x | 24:51 | retirement (401k/IRA/Social Security) |
-| 32 | His Bank Account Gains $100M Every Day… So He Buys a $20M PRIVATE JET Like a GAM | Infinite Ability | 212,577 | 4,250 | 50.0x | 93:44 | other money |
+| 32 | His Bank Account Gains $100M Every Day… So He Buys a $20M PRIVATE JET Like a GAM | Infinite Ability | 212,732 | 4,250 | 50.1x | 93:44 | other money |
 | 33 | The Dark Psychology of Super Rich People | how really? | 1,306,800 | 26,400 | 49.5x | 11:12 | rich mindset / habits / net worth |
 | 34 | The 2008 Financial Crisis Explained Like You’re 5 | Fred - Money Historian | 246,708 | 5,030 | 49.0x | 36:04 | economy / prices / recession |
 | 35 | Retiring With Pension & Social Security - 3 Things You NEED to Know! | David Caviness, CFP® | 534,340 | 11,000 | 48.6x | 7:04 | retirement (401k/IRA/Social Security) |
@@ -272,10 +272,10 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 | 41 | How Banks Treat You at Every Level of Wealth — $0 to $25M | Dark Ledger | 1,446,373 | 32,200 | 44.9x | 14:10 | rich mindset / habits / net worth |
 | 42 | The Japanese Art of Becoming Rich on a Low Salary / A Story About Quiet Wealth | Will & Wisdom | 906,510 | 20,200 | 44.9x | 17:44 | rich mindset / habits / net worth |
 | 43 | Stop Wasting Vegetables! 8 Freezer Tricks That Save You Money / Annie Tips | Annie Tips | 6,125,868 | 138,000 | 44.4x | 13:17 | saving / budgeting / frugal |
-| 44 | Jim Rogers on $50,000 Gold & When I'm Selling | BullionStar | 502,107 | 11,400 | 44.0x | 38:46 | crypto / gold |
-| 45 | What Is The BEST Budget E-Bike of 2026? | Etronnix | 2,417,629 | 57,900 | 41.8x | 9:55 | saving / budgeting / frugal |
-| 46 | Invisible Money: How a Low Salary Quietly Built Real Wealth | Sight of Fortitude | 937,277 | 22,500 | 41.7x | 23:52 | rich mindset / habits / net worth |
-| 47 | How the Economy Actually Works (And Why Nobody Understands It) | Billionaire Files | 188,142 | 4,630 | 40.6x | 19:14 | economy / prices / recession |
+| 44 | How the Economy Actually Works (And Why Nobody Understands It) | Billionaire Files | 215,837 | 4,900 | 44.0x | 19:14 | economy / prices / recession |
+| 45 | Jim Rogers on $50,000 Gold & When I'm Selling | BullionStar | 502,107 | 11,400 | 44.0x | 38:46 | crypto / gold |
+| 46 | What Is The BEST Budget E-Bike of 2026? | Etronnix | 2,417,629 | 57,900 | 41.8x | 9:55 | saving / budgeting / frugal |
+| 47 | Invisible Money: How a Low Salary Quietly Built Real Wealth | Sight of Fortitude | 937,277 | 22,500 | 41.7x | 23:52 | rich mindset / habits / net worth |
 | 48 | Stop Guessing! Growth vs Dividend Stocks Explained in 20 Minutes | Finance Simplified | 173,847 | 4,320 | 40.2x | 21:11 | investing / stocks / index funds |
 | 49 | Starting Over With My Budget / Empty Binders & Rebuilding My Emergency Fund | MAD About Money | 166,552 | 4,170 | 39.9x | 67:47 | saving / budgeting / frugal |
 | 50 | The $50 Rule That Quietly Builds a Year of Savings | William Explains Money | 913,022 | 22,900 | 39.9x | 14:51 | saving / budgeting / frugal |
@@ -295,7 +295,7 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 | #shorts | 0% | 0% | +0 pts |
 | "Why" | 4% | 5% | -1 pts |
 | first person "I/My" | 12% | 17% | -5 pts |
-| "How" / "How to" | 16% | 21% | -5 pts |
+| "How" / "How to" | 16% | 22% | -6 pts |
 | negative / warning (never, stop, don't, mistake, wrong) | 4% | 10% | -6 pts |
 | has brackets ( ) or [ ] | 14% | 22% | -8 pts |
 | year in title (2025/2026) | 8% | 17% | -9 pts |
@@ -303,7 +303,7 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 
 **Length:** top 50 median 14.8 min (middle half 9.9-23.9 min); rest median 18.1 min.
 
-**Upload day (US Eastern), median outlier score and count:** Mon 0.62x (n=217), Tue 0.65x (n=185), Wed 0.45x (n=209), Thu 0.67x (n=220), Fri 0.58x (n=213), Sat 1.07x (n=168), Sun 0.82x (n=204)
+**Upload day (US Eastern), median outlier score and count:** Mon 0.61x (n=220), Tue 0.66x (n=187), Wed 0.45x (n=209), Thu 0.65x (n=221), Fri 0.58x (n=215), Sat 1.07x (n=168), Sun 0.83x (n=205)
 
 **Upload hour (ET) of the top 50:** 10:00 x7, 12:00 x5, 9:00 x5, 15:00 x5, 18:00 x3, 19:00 x3
 
@@ -311,12 +311,12 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 
 | Topic | Videos | In top 50 | Median outlier |
 |---|---|---|---|
-| retirement (401k/IRA/Social Security) | 165 | 9 | 1.49x |
-| side hustle / make money | 104 | 0 | 0.95x |
+| retirement (401k/IRA/Social Security) | 166 | 9 | 1.47x |
+| side hustle / make money | 110 | 0 | 0.94x |
 | taxes | 22 | 1 | 0.94x |
 | rich mindset / habits / net worth | 105 | 9 | 0.90x |
 | housing / rent | 65 | 1 | 0.89x |
-| other money | 91 | 2 | 0.82x |
+| other money | 93 | 2 | 0.82x |
 | investing / stocks / index funds | 148 | 7 | 0.66x |
 | saving / budgeting / frugal | 234 | 8 | 0.59x |
 | crypto / gold | 17 | 1 | 0.57x |
@@ -350,7 +350,7 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 | 17 | How The Rich Buy Cars Cheaper 👇 | Finance With Sharan Clips | 4,440,938 | 14,900 | 298.0x | 0:43 | rich mindset / habits / net worth |
 | 18 | New Gold Trend in Market | Srishti Verma | 6,209,591 | 22,200 | 279.7x | 1:20 | crypto / gold |
 | 19 | Saving money for working people: Saving money challenge. | Money Saving Diary | 7,056,684 | 26,200 | 269.3x | 0:05 | saving / budgeting / frugal |
-| 20 | Ducky explains Taxes #animation #knowledge #uk | EDuckation | 5,420,904 | 21,500 | 252.1x | 1:08 | taxes |
+| 20 | Ducky explains Taxes #animation #knowledge #uk | EDuckation | 5,421,031 | 21,500 | 252.1x | 1:08 | taxes |
 | 21 | Why Mexico’s Property Taxes Work Better Than America’s — Jesse Ventura | NeN TV | 11,371,757 | 47,300 | 240.4x | 1:00 | economy / prices / recession |
 | 22 | Elon Musk Net Worth Growth (2026) | ReelFacts  | 5,086,109 | 21,200 | 239.9x | 0:39 | rich mindset / habits / net worth |
 | 23 | Car Buying Tip For Young People! 🚗🤑 #moneytips #carbuyingtips #financetips | lsnndisnnlsnsjej | 4,018,421 | 17,200 | 233.6x | 0:34 | other money |
@@ -368,19 +368,19 @@ Channels reviewed as animated (style_channels.json, thumbnails checked by eye): 
 | 35 | Mini Cookie Cups Business Idea 🍪 #shorts #businessideas #sidehustle | Y Business | 9,204,070 | 74,200 | 124.0x | 0:25 | side hustle / make money |
 | 36 | Evolution of Elon Musk net worth 🤯❤️ #evolution #money  #elonmusk #tesla #spacex | ReelFacts  | 2,494,773 | 21,200 | 117.7x | 0:45 | rich mindset / habits / net worth |
 | 37 | High Yield Checking and Savings Account from Nuvision Credit Union | Nuvision Credit Union | 535,163 | 4,680 | 114.4x | 0:16 | credit cards / credit score |
-| 38 | How $100 Became $204,984: The Egg Selling Mindset #entrepreneurship #financialed | The Curious Plot | 2,222,983 | 19,600 | 113.4x | 2:28 | rich mindset / habits / net worth |
+| 38 | How $100 Became $204,984: The Egg Selling Mindset #entrepreneurship #financialed | The Curious Plot | 2,231,347 | 19,700 | 113.3x | 2:28 | rich mindset / habits / net worth |
 | 39 | How To Earn Money Online As A Student in 2026📱(No Degree Needed) #makemoneyonlin | Anjali Bhandari | 617,816 | 5,460 | 113.2x | 0:54 | investing / stocks / index funds |
 | 40 | Buying A House At 18 Years Old! 🏠 #PersonalFinance #finance #creditscore #person | lthbmmmmm | 4,582,110 | 40,800 | 112.3x | 0:35 | housing / rent |
 | 41 | Saving money for working people #SavingMoneyChallenge #SavingMoney | Money Saving Diary | 2,932,934 | 26,200 | 111.9x | 0:09 | saving / budgeting / frugal |
-| 42 | Why Is India's Richest God in Debt? Venkateswara's Wedding Loan / Tirupati Legen | Claude the Narrator | 1,044,509 | 9,440 | 110.6x | 1:02 | debt / loans |
-| 43 | Why MAJOR RISHABH took an EARLY RETIREMENT? #majorrss #majorrishabhsinghsambyal  | Siddhant Jhamb | 880,043 | 7,990 | 110.1x | 2:05 | retirement (401k/IRA/Social Security) |
-| 44 | Paid Off House in 22 Months! | Real Estate The Ramsey Wa | 4,647,888 | 42,700 | 108.8x | 2:41 | housing / rent |
-| 45 | I Bought a House for $10,000… and It Was Full of Trash Part 1#houserenovation #c | TwistSpot | 52,543,870 | 483,000 | 108.8x | 2:01 | housing / rent |
+| 42 | Why MAJOR RISHABH took an EARLY RETIREMENT? #majorrss #majorrishabhsinghsambyal  | Siddhant Jhamb | 880,043 | 7,990 | 110.1x | 2:05 | retirement (401k/IRA/Social Security) |
+| 43 | Paid Off House in 22 Months! | Real Estate The Ramsey Wa | 4,647,888 | 42,700 | 108.8x | 2:41 | housing / rent |
+| 44 | I Bought a House for $10,000… and It Was Full of Trash Part 1#houserenovation #c | TwistSpot | 52,543,870 | 483,000 | 108.8x | 2:01 | housing / rent |
+| 45 | Why Is India's Richest God in Debt? Venkateswara's Wedding Loan / Tirupati Legen | Claude the Narrator | 1,049,731 | 9,930 | 105.7x | 1:02 | debt / loans |
 | 46 | He built a couch to save money, but couldn't get it upstairs #motivation #movie  | Beacon Movies | 2,216,748 | 22,700 | 97.7x | 2:20 | saving / budgeting / frugal |
 | 47 | How Rich Are You in India? / Net Worth Explained 🇮🇳 | Trust Issues  | 115,678 | 1,200 | 96.4x | 0:27 | rich mindset / habits / net worth |
 | 48 | The Ingalls Always Pay Their Debts / Little House On The Prairie | Little House On The Prair | 1,242,772 | 13,000 | 95.6x | 2:22 | debt / loans |
 | 49 | 🔴 XAU/USD Real-Time 1 Minute Chart (Educational) - Live GOLD Market Data 24/7 | Daily Trading Tips | 12,499,062 | 145,000 | 86.2x | 0:00 | crypto / gold |
-| 50 | Who Gets Your Social Security After You Die? (6 People!) 💰📄 #shorts #finance | The Wealthy Stick | 590,765 | 6,900 | 85.6x | 1:44 | retirement (401k/IRA/Social Security) |
+| 50 | Who Gets Your Social Security After You Die? (6 People!) 💰📄 #shorts #finance | The Wealthy Stick | 639,982 | 7,580 | 84.4x | 1:44 | retirement (401k/IRA/Social Security) |
 
 **Title features (top 50 vs the rest):**
 
