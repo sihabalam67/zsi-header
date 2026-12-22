@@ -461,5 +461,16 @@
   "voice": "ElevenLabs stock narrator Brian",
   "title_shape": "Number + short question ('America Owes $40 Trillion. To Whom?')",
   "format": "long, ~11.6 min estimated, 1,537 words"
+ },
+ "sx34_short_debt_owners": {
+  "look": "late-night pizzeria (new: brick wall, flickering OPEN LATE neon, checkered tablecloth)",
+  "family": "Coins as Data",
+  "devices": [
+   "Debt Pizza (one $40.9T pie sliced by holder)",
+   "Tiny Slice magnifier (China 1.4%)",
+   "Order Ticket tally"
+  ],
+  "voice": "ElevenLabs stock narrator Brian",
+  "title_shape": "X Holds Just N% of Y"
  }
 }

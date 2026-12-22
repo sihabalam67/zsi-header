@@ -463,3 +463,7 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   empty first 8-15 s of three scenes filled (ghost cake stands, turning cherry slice, fanned $100 notes).
 - Thumbs: thumbs4 has no pie element, so ep24_thumbs.py draws the 3/4 pie as raw SVG (generator script, rerunnable).
   A bigger "$40 TRILLION" in thumb A repeated the title, so A says WHO GETS PAID? instead.
+- Dec 22 ops: ElevenLabs was at 86.6% of 610k by 16:20 UTC (69.4% at Dec 21 ~18:00 UTC) - ~105k characters used in a day
+  by something outside the video pipeline. Per the 80% stop rule ep24 was NOT voiced (script, data, thumbs and kit are
+  ready: see the ep24 note). sx34 Short (~600 chars) was voiced before the usage check - from now on read the
+  account usage BEFORE any voice call, Shorts included.
