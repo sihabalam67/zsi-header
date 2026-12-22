@@ -352,7 +352,7 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 
 ### Animated competitor outliers 2026-12-22 (15 new animated channels confirmed by eye; 104 total)
 - Billionaire Files "How the Economy Actually Works (And Why Nobody Understands It)" 215,837 views / 4,900 subs (44.0x, 19:14). With The Wealth Engine (97x) and Who Gets Paid "The Economy of the United States Explained" (33K / 1,950 subs, 17.0x, 23:07), this makes three small animated channels winning the big "how the economy works" explainer. Copy in spirit: one plain-words whole-system episode (money -> jobs -> prices -> rates) built on our own coin-flow devices, with a title shaped "How X Actually Works".
-- Big Data Factor "How Big is a Trillion in True Scale" 894,890 views (8.5x, 3:48). This confirms yeti dynamics' (Dec 21) scale-simulation format. Copy in spirit: a short (3-5 min) pure-visual scale piece (e.g. the $38T+ national debt as stacked $100 bills next to things people know), with almost no narration and every number sourced.
+- Big Data Factor "How Big is a Trillion in True Scale" 894,890 views (8.5x, 3:48). This confirms yeti dynamics' (Dec 21) scale-simulation format. Copy in spirit: a short (3-5 min) pure-visual scale piece (e.g. the national debt, from Treasury data, as stacked $100 bills next to things people know), with almost no narration and every number sourced.
 - How Business Worked "Inflation Used To Be MUCH Higher... Why Does It Feel Worse Today?" (1.3x): a red line chart with "1980" vs "NOW" arrows on the thumbnail. Copy in spirit: a "then vs now, why does it feel worse" title shape plus a two-point chart thumbnail, for a CPI episode.
 
 ### Animated competitor outliers 2026-12-21 (14 new animated channels confirmed by eye; 89 total)
