@@ -350,6 +350,18 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2026-12-23 (9 new animated channels confirmed by eye; 113 total)
+- How Money Works "How Is Everything Outpacing Inflation At The Same Time?" 1,568,778 views (13:32, Apr 2026; at 0.9x it is
+  normal for that big channel). Thumbnail: a multi-line chart (RAM, PS5, gas, rent, food rising above an "INFLATION" line) and
+  "THE MATH IS NOT MATHING". Copy in spirit for our CPI episode: put one chart of everyday items vs official CPI, each line
+  labeled with a plain word, on the thumbnail; the title asks the viewer's own question ("why does everything...").
+- PragerU "Who Caused the 2008 Great Recession?" 2.53M views at 6:01 (an illustrated city with a falling red arrow). The
+  political framing is not for us, but it proves a 5-6 minute illustrated "Who caused X?" history explainer can reach millions.
+  Note it as a possible shorter long-form length to test (6-8 min) after the "Who does America owe" episode.
+- Nick Invests "The 6 Wealth Levels Where Compounding Gets Insane" 136,302 views (25:09; cartoon character next to cash stacks
+  at $50K/$100K/$250K/$500K/$1M/$2M). This is the "levels" shape again, applied to compounding. Copy in spirit: a "levels"
+  ladder thumbnail with circled milestones for any growth topic.
+
 ### Animated competitor outliers 2026-12-22 (15 new animated channels confirmed by eye; 104 total)
 - Billionaire Files "How the Economy Actually Works (And Why Nobody Understands It)" 215,837 views / 4,900 subs (44.0x, 19:14). With The Wealth Engine (97x) and Who Gets Paid "The Economy of the United States Explained" (33K / 1,950 subs, 17.0x, 23:07), this makes three small animated channels winning the big "how the economy works" explainer. Copy in spirit: one plain-words whole-system episode (money -> jobs -> prices -> rates) built on our own coin-flow devices, with a title shaped "How X Actually Works".
 - Big Data Factor "How Big is a Trillion in True Scale" 894,890 views (8.5x, 3:48). This confirms yeti dynamics' (Dec 21) scale-simulation format. Copy in spirit: a short (3-5 min) pure-visual scale piece (e.g. the national debt, from Treasury data, as stacked $100 bills next to things people know), with almost no narration and every number sourced.
