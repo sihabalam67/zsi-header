@@ -1,0 +1,86 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "US Debt Interest: $2.9 Billion a Day" (Dec 23, 2026). No narration (text + music). Desert sunset, giant coin hourglass (new look).
+     Devices: Coin Hourglass, Two Bars (FY2021 vs FY2026), Live Counter. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B1F5C"/><stop offset=".45" stop-color="#C2456B"/><stop offset=".75" stop-color="#F59A4A"/><stop offset="1" stop-color="#FFD27A"/></linearGradient>
+ <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9A35A"/><stop offset="1" stop-color="#B86A34"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#120818" flood-opacity=".55"/></filter>
+ <clipPath id="topb"><path d="M-170 -330 L170 -330 L18 -20 L-18 -20Z"/></clipPath><clipPath id="botb"><path d="M-18 20 L18 20 L170 330 L-170 330Z"/></clipPath>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#141026', CRM='#FFF8EC', GOLD='#F2C14E', RED='#E5483D', GRN='#2DBE6C', ORG='#FF9A3C', TEAL='#2EC4B6', BLU='#3D7BEA';
+const $=n=>'$'+Math.round(n).toLocaleString('en-US');
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+
+const HX=540, HY=700;
+function backdrop(t){
+  let g=`<rect width="1080" height="1920" fill="url(#sky)"/><circle cx="820" cy="1010" r="150" fill="#FFE7A8" opacity=".9"/>`;
+  g+=`<path d="M0 1030 L180 930 L330 1010 L520 900 L700 1000 L880 920 L1080 1010 V1100 H0Z" fill="#7A3A5E" opacity=".75"/>`;
+  g+=`<path d="M0 1080 Q300 1040 600 1075 T1080 1065 V1920 H0Z" fill="url(#sand)"/>`;
+  for(let i=0;i<9;i++) g+=`<path d="M${i*130-40} ${1200+(i%3)*60} q60 -18 120 0" stroke="#9C5528" stroke-width="5" fill="none" opacity=".45"/>`;
+  // cactus pair
+  for(const [x,s] of [[110,1],[980,.8]]) g+=`<g transform="translate(${x} 1090) scale(${s})" fill="#3E8E5A"><rect x="-22" y="-210" width="44" height="210" rx="22"/><rect x="-75" y="-150" width="30" height="80" rx="15"/><rect x="-75" y="-90" width="70" height="28" rx="14"/><rect x="45" y="-180" width="30" height="90" rx="15"/><rect x="5" y="-110" width="70" height="28" rx="14"/></g>`;
+  return g;
+}
+function coin(x,y,r){ return `<g><circle cx="${f(x)}" cy="${f(y)}" r="${r}" fill="#F2C14E" stroke="#8A5A0A" stroke-width="3"/><text x="${f(x)}" y="${f(y+r*.38)}" text-anchor="middle" font-size="${r*1.1}" fill="#8A5A0A">$</text></g>`; }
+function hourglass(t,k,flow){ if(k<=0) return ''; const cyc=(t%26)/26; // top drains, bottom fills over the whole Short (loops)
+  let g=`<g transform="translate(${HX} ${HY}) scale(${f(k)})" filter="url(#sh)">`;
+  g+=`<rect x="-210" y="-372" width="420" height="40" rx="14" fill="#6B3E22"/><rect x="-210" y="332" width="420" height="40" rx="14" fill="#6B3E22"/>`;
+  g+=`<rect x="-200" y="-335" width="22" height="670" fill="#8B5A33"/><rect x="178" y="-335" width="22" height="670" fill="#8B5A33"/>`;
+  // top pile
+  const topH=300*(1-cyc), botH=300*cyc;
+  g+=`<g clip-path="url(#topb)"><rect x="-200" y="${f(-20-topH)}" width="400" height="${f(topH)}" fill="#F2C14E"/>`;
+  for(let i=0;i<18;i++){ const x=-150+(i*53)%300, y=-30-((i*37)%Math.max(10,topH)); g+=coin(x,y,16); } g+='</g>';
+  g+=`<g clip-path="url(#botb)"><path d="M-200 330 L200 330 L200 ${f(330-botH)} Q0 ${f(330-botH-60)} -200 ${f(330-botH)}Z" fill="#F2C14E"/>`;
+  for(let i=0;i<14;i++){ const x=-140+(i*61)%280, y=320-((i*29)%Math.max(10,botH)); if(botH>15) g+=coin(x,y,16); } g+='</g>';
+  // falling coins stream
+  if(flow) for(let i=0;i<7;i++){ const p=((t*1.6+i/7)%1); g+=coin(Math.sin(i*2.1+t*3)*6, -10+p*(320-botH+10), 13); }
+  g+=`<path d="M-170 -330 L170 -330 L18 -20 L18 20 L170 330 L-170 330 L-18 20 L-18 -20Z" fill="url(#glass)" stroke="#FFF8EC" stroke-width="7" stroke-linejoin="round"/>`;
+  return g+'</g>'; }
+function frame(t){
+  if(!TL) return; const B=TL.beats, D=TL.data; let g=backdrop(t), top='', mid='';
+  const showGlass = t<B[4]-.05 || t>=B[6]-.05;
+  if(showGlass) g+=hourglass(t, clamp(.8+.2*pop(t,.02)), true);
+  if(t<B[1]){ top=big(540,230,'$2.9 BILLION',150,'#FFE38A',clamp(pop(t,.05))); mid=label(540,1150,'EVERY SINGLE DAY',62,INK,'#FFE38A',clamp(pop(t,.7))); }
+  else if(t<B[2]){ top=big(540,230,'IN INTEREST',140,'#fff',clamp(pop(t,B[1]+.05))); mid=label(540,1150,'ON U.S. GOVERNMENT DEBT',54,'#fff','#C2456B',clamp(pop(t,B[1]+.6))); }
+  else if(t<B[3]){ top=big(540,230,'$122 MILLION',140,'#FFE38A',clamp(pop(t,B[2]+.05))); mid=label(540,1150,'EVERY HOUR',66,INK,'#FFE38A',clamp(pop(t,B[2]+.6))); }
+  else if(t<B[4]){ top=big(540,230,'$34,000',170,'#9BF0BE',clamp(pop(t,B[3]+.05))); mid=label(540,1150,'EVERY SECOND',66,INK,'#9BF0BE',clamp(pop(t,B[3]+.6)));
+    const c=D.per_sec*clamp(t-B[3]-.3,0,3); if(t>B[3]+.3) g+=label(540,1250,'+$'+Math.round(c).toLocaleString('en-US'),54,'#fff',INK,1); }
+  else if(t<B[5]){ const a=B[4], k1=clamp(seg(t,a+.2,a+1.0)), k2=clamp(seg(t,a+1.2,a+2.4)); const base=1040, sc=520/1.07e12;
+    g+=`<g filter="url(#sh)"><rect x="200" y="${f(base-D.fy21*sc*k1)}" width="260" height="${f(D.fy21*sc*k1)}" rx="14" fill="#FFE38A" stroke="${INK}" stroke-width="6"/><rect x="620" y="${f(base-D.fy26*sc*k2)}" width="260" height="${f(D.fy26*sc*k2)}" rx="14" fill="#E5483D" stroke="${INK}" stroke-width="6"/></g>`;
+    g+=`<rect x="140" y="${base}" width="800" height="10" fill="${INK}"/>`;
+    if(k1>0) g+=label(330,base+70,'2021',52,'#fff',INK,1)+label(330,f(base-D.fy21*sc*k1-50),'$389B',48,INK,'#FFE38A',k1);
+    if(k2>0) g+=label(750,base+70,'2026',52,'#fff',INK,1)+label(750,f(base-D.fy26*sc*k2-50),'$1.07 TRILLION',44,'#fff','#E5483D',k2);
+    top=big(540,230,'2.7X IN 5 YEARS',120,'#fff',clamp(pop(t,a+2.6))); mid=label(540,1250,'YEARLY INTEREST (FISCAL YEARS)',40,INK,'#FFE38A',clamp(pop(t,a+.4))); }
+  else if(t<B[6]){ const a=B[5], k=clamp(seg(t,a+.3,a+2.6));
+    const x0=170,x1=910,y0=980,y1=520, xe=lerp(x0,x1,k), ye=lerp(y0,y1,k);
+    g+=`<g filter="url(#sh)"><rect x="120" y="440" width="840" height="640" rx="30" fill="#FFF8EC" stroke="${INK}" stroke-width="8"/>`;
+    g+=`<path d="M${x0} ${y0} L${f(xe)} ${f(ye)}" stroke="#E5483D" stroke-width="14" fill="none" stroke-linecap="round"/><circle cx="${f(xe)}" cy="${f(ye)}" r="20" fill="#E5483D"/></g>`;
+    g+=label(300,1040,'2022: 1.6%',44,'#fff',INK,clamp(pop(t,a+.4)))+label(760,1040,'2026: 3.6%',44,'#fff','#E5483D',clamp(pop(t,a+2.7)));
+    top=big(540,230,'RATES ROSE',140,'#FFE38A',clamp(pop(t,a+.05))); mid=label(540,1170,'AVERAGE RATE ON U.S. DEBT',44,INK,'#FFE38A',clamp(pop(t,a+1.2))); }
+  else { const a=B[6], c=D.per_sec*t; top=big(540,230,'SINCE YOU HIT PLAY',100,'#fff',clamp(pop(t,a+.05)));
+    mid=label(540,1150,'+$'+Math.round(c).toLocaleString('en-US')+' IN INTEREST',58,INK,'#9BF0BE',clamp(pop(t,a+.4))); }
+  g+=mid+top;
+  const shocked=(t>=B[3]&&t<B[4])||t>=B[6];
+  g+=`<g filter="url(#sh)">${penny({x:190,y:1650,r:120,t,mood:shocked?'shocked':'happy',mouth:0,blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="22" fill="${CRM}">Source: U.S. Treasury, Interest Expense on the Debt (FY2021, FY2026) &amp; Average Interest Rates</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

@@ -479,3 +479,13 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   by something outside the video pipeline. Per the 80% stop rule ep24 was NOT voiced (script, data, thumbs and kit are
   ready: see the ep24 note). sx34 Short (~600 chars) was voiced before the usage check - from now on read the
   account usage BEFORE any voice call, Shorts included.
+
+## Dec 23 (Wed) note
+- ElevenLabs at 90.8% (553,997 of 610,000) at 16:20 UTC, up ~20k since yesterday with no voicing by this channel. Still no
+  long video (owner asked: allow 95% or wait for the Jan 2 reset). ep24 stays ready to voice.
+- First NO-NARRATION Short (sx35): on-screen text + music only, beats every 2.6-5 s, built from ep24's verified facts.
+  Compare its 3-day views and swipe-away against the narrated Shorts: if it holds up, silent text Shorts are a free fallback
+  whenever the voice budget is tight.
+- Its description still ends with the standard "Narrated with an AI voice." line (owner's fixed ending), although this
+  Short has no voice; fix the ending rule for silent videos if the owner agrees.
+- learn.py: watch hours 75.0. ep21 rent vs buy now 7.0 min avg view (69%) on 20 views; ep23 401(k) 23 views day 2.

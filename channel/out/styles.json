@@ -472,5 +472,17 @@
   ],
   "voice": "ElevenLabs stock narrator Brian",
   "title_shape": "X Holds Just N% of Y"
+ },
+ "sx35_short_debt_interest": {
+  "look": "desert sunset with a giant coin hourglass (new)",
+  "family": "Coins as Data",
+  "devices": [
+   "Coin Hourglass",
+   "Two Bars (FY2021 vs FY2026)",
+   "Rate line 1.6% -> 3.6%",
+   "Live Counter since play"
+  ],
+  "voice": "NONE (text + music only; ElevenLabs above 80%)",
+  "title_shape": "Topic: $N a Day"
  }
 }
