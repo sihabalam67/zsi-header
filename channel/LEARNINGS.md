@@ -500,3 +500,13 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - Its description still ends with the standard "Narrated with an AI voice." line (owner's fixed ending), although this
   Short has no voice; fix the ending rule for silent videos if the owner agrees.
 - learn.py: watch hours 75.0. ep21 rent vs buy now 7.0 min avg view (69%) on 20 views; ep23 401(k) 23 views day 2.
+
+## Dec 24 owner tip: "pick a pod" choice format (owner shared a viral 3D series, 10.4M views on 9 videos)
+- The series: 3D characters in glowing glass pods side by side, "WHICH ONE?" / "ONE OF THESE", the viewer picks before the
+  reveal. The hook is the decision: viewers commit to a choice, then stay to see what it costs them, and argue in comments.
+- Ours, in spirit only (no real or famous people, no politics, no copying their pods or characters): "PICK ONE" money Shorts
+  with 2-3 original Penny-world characters or offers in our own glass pods, a 2-second "pick now" beat, then the reveal
+  with real numbers. Ideas: $1M today vs a penny doubled for 30 days vs $1,000 a day for a year (pure math); which job
+  pays more per hour (BLS OES wages); same $10,000 in 1996 in a savings account vs an S&P 500 index fund vs a mattress
+  (our cached SP500TR + FDIC national rate data; history only, not advice); which grocery item rose most since 2020 (BLS CPI).
+- It works with no narration (big text + a ticking choice timer), so it fits the silent-Short fallback while voice is tight.
