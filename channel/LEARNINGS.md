@@ -350,6 +350,17 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2026-12-24 (9 new animated channels confirmed by eye; 122 total)
+- Mr. Finance "The Economics of Owning a Gym" 326,313 views (22:38, 3.9x). Infographic thumbnail: one storefront in the
+  middle, money-flow labels around it (revenue, rent, equipment, profit). Copy in spirit: an "economics of owning a <everyday
+  business>" episode (laundromat, car wash, food truck) built from official/public cost data, with our own coin-flow diagram
+  around one cartoon storefront. Title shape "The Economics of Owning a X".
+- Extra History "War Time Inflation" 1,953,955 views as an 84-second cartoon Short. A history-money Short told like a
+  story clip can travel far. Copy in spirit: a Short "the year prices doubled" built on BLS CPI history (e.g. 1946-47).
+- Branch Education "How Does Tap to Pay Work? The Hidden Circuit in Your Credit Card" 801,032 views (30:18, 3D cutaway
+  animation). Curiosity about an object in your pocket works. Copy in spirit: "what happens to your $5 when you tap"
+  (the money path card -> network -> bank, fees from our ep22 CFPB data), with a cutaway device.
+
 ### Animated competitor outliers 2026-12-23 (9 new animated channels confirmed by eye; 113 total)
 - How Money Works "How Is Everything Outpacing Inflation At The Same Time?" 1,568,778 views (13:32, Apr 2026; at 0.9x it is
   normal for that big channel). Thumbnail: a multi-line chart (RAM, PS5, gas, rent, food rising above an "INFLATION" line) and
