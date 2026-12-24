@@ -510,3 +510,13 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   pays more per hour (BLS OES wages); same $10,000 in 1996 in a savings account vs an S&P 500 index fund vs a mattress
   (our cached SP500TR + FDIC national rate data; history only, not advice); which grocery item rose most since 2020 (BLS CPI).
 - It works with no narration (big text + a ticking choice timer), so it fits the silent-Short fallback while voice is tight.
+
+## Dec 24 production note
+- First "Pick One" Short (sx36 jobs): 3 pods, a 3-second countdown, then the reveal one pod at a time with the surprise last
+  (tech lost jobs; health care took 47% of all new jobs). No narration. Judge on day 3 against sx35 (silent, 1 view day 1)
+  and sx33 (11): if Pick One beats both, it becomes the default silent Short shape while voice is capped.
+- Dropped two ideas before building: a grocery pick (coffee +124% since 2020) repeats ep13_short_coffee's exact fact, and a
+  coin-cost pick could not be sourced (usmint.gov refuses automated fetches). Always grep our old titles/descriptions for
+  the fact before building a Short.
+- learn.py: ep23 (401k 2027) 26 views by day 3, best long-video start since ep20; ep21/ep22 still under 6. ep21 package
+  judged Dec 26 as planned.

@@ -88,3 +88,18 @@
   continue as reach tests that link the day's long video; the subscriber goal rests on long videos.
 - Thumbnails: no Test & Compare result reported yet (ep17/ep18 A/B/C waiting on the owner in Studio).
 - Next: long videos on genuine news or widely searched everyday money questions; Shorts keep the bill-price shape.
+
+## Week of Dec 17 - Dec 24, 2026 (stats.py 28, pulled Thu Dec 24)
+- 28 days: ~815 views by traffic source (down from ~1,800 last week as November ages out). Shorts feed 468 views / 62 min,
+  related videos 142 views / 493 min (still the watch-time engine, from long videos), subscriber feed 91, search 69.
+  Long-video watch hours all time: 75.4 of 4,000. Subscribers: 2 in 28 days (Nasdaq week 1, banks/cash 1), 13 total.
+- Long videos this week: ep20 car loan 30 views (42% avg viewed, best of the week), ep21 rent vs buy 5 (44%, best minutes
+  per view but no reach), ep22 credit cards 3, ep23 401(k) 2027 26 (day 3). ep24 debt owners is built but not voiced:
+  ElevenLabs is at 90.8% of the month, above our 80% stop line, waiting on the owner (or the Jan 2 reset).
+- Shorts this week: sx30 car loan 10, sx31 mortgage 1, sx32 card rewards 1, sx33 stock years 11, sx34 debt owners 7,
+  sx35 debt interest 1 (first silent text Short, day 1). New "Pick One" choice format starts today (sx36, silent).
+- Rule 7 check: Shorts have now brought 0 subscribers in 5 weeks. They continue (owner's standing order) as reach tests.
+- Thumbnails: no Test & Compare results reported (ep17-ep24 B/C still waiting on the owner in Studio). ep10-ep12 v4 thumbnails:
+  views/day too small to compare (0-2 a day before and after).
+- Channel risk audit re-run today: demonetization risk 30 (was 60), because the newest 10 videos repeat no earlier plot.
+- Next: keep each upload a new plot and look; ep24 goes out as soon as voice is allowed; judge ep21's package on Dec 26.

@@ -1,0 +1,99 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "Pick One: Which Job Grew by 3.2 Million?" (Dec 24, 2026). No narration (text + music). NEW FORMAT "Pick One": game-show stage, three glass pods.
+     Devices: Pick-a-Pod countdown, Pod Meters, Half Bar. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <radialGradient id="stage" cx=".5" cy=".35" r=".8"><stop offset="0" stop-color="#2B2F6B"/><stop offset=".6" stop-color="#151638"/><stop offset="1" stop-color="#07071A"/></radialGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#BFE9FF" stop-opacity=".38"/><stop offset=".35" stop-color="#fff" stop-opacity=".06"/><stop offset=".8" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#BFE9FF" stop-opacity=".34"/></linearGradient>
+ <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".55"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity=".55"/></filter>
+ <clipPath id="podc"><rect x="-125" y="-250" width="250" height="500" rx="40"/></clipPath>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#10112B', CRM='#FFF8EC', GOLD='#FFD25A', RED='#FF4D4D', GRN='#35E08A';
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+const PODS=[{x:200,name:'FACTORIES',key:'factory',skin:'#C98B5E',shirt:'#3D7BEA',prop:'hat'},
+            {x:540,name:'TECH & MEDIA',key:'tech',skin:'#F1C9A0',shirt:'#8E5BD9',prop:'laptop'},
+            {x:880,name:'HEALTH CARE',key:'health',skin:'#7A4E32',shirt:'#2EC4B6',prop:'steth'}];
+const PY=860, PS=1.14;
+function backdrop(t){
+  let g=`<rect width="1080" height="1920" fill="url(#stage)"/>`;
+  for(let i=0;i<14;i++){ const x=40+i*77, on=((Math.floor(t*4)+i)%2)===0; g+=`<circle cx="${x}" cy="120" r="9" fill="${on?GOLD:'#5A4A20'}"/><circle cx="${x}" cy="1300" r="9" fill="${on?'#5A4A20':GOLD}"/>`; }
+  g+=`<path d="M0 1180 L1080 1180 L1080 1920 L0 1920Z" fill="#0B0B22"/><ellipse cx="540" cy="1185" rx="560" ry="40" fill="#1E2050"/>`;
+  return g;
+}
+function person(p,t,mood){ // original flat cartoon worker, standing inside the pod
+  const s=p.skin, bob=Math.sin(t*2.4+p.x)*4; let g=`<g transform="translate(0 ${f(bob)})">`;
+  g+=`<rect x="-34" y="70" width="26" height="150" rx="12" fill="#2A2D55"/><rect x="8" y="70" width="26" height="150" rx="12" fill="#2A2D55"/>`;
+  g+=`<rect x="-62" y="-70" width="124" height="160" rx="40" fill="${p.shirt}"/>`;
+  g+=`<circle cx="0" cy="-120" r="58" fill="${s}"/>`;
+  const eye=mood==='sad'?`<path d="M-26 -126 q8 6 16 0 M10 -126 q8 6 16 0" stroke="${INK}" stroke-width="6" fill="none" stroke-linecap="round"/>`:`<circle cx="-18" cy="-128" r="7" fill="${INK}"/><circle cx="18" cy="-128" r="7" fill="${INK}"/>`;
+  const mouth=mood==='sad'?`<path d="M-18 -88 q18 -14 36 0" stroke="${INK}" stroke-width="6" fill="none" stroke-linecap="round"/>`:mood==='joy'?`<path d="M-24 -100 q24 30 48 0Z" fill="${INK}"/>`:`<path d="M-16 -96 q16 10 32 0" stroke="${INK}" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  g+=eye+mouth;
+  if(p.prop==='hat') g+=`<path d="M-64 -150 q64 -70 128 0Z" fill="${GOLD}" stroke="#9A6B00" stroke-width="5"/><rect x="-74" y="-156" width="148" height="16" rx="8" fill="${GOLD}" stroke="#9A6B00" stroke-width="5"/><rect x="40" y="-30" width="18" height="90" rx="6" fill="#9AA3B5" transform="rotate(25 49 15)"/>`;
+  if(p.prop==='laptop') g+=`<path d="M-60 -170 q60 -50 120 0" stroke="#2A1A10" stroke-width="22" fill="none"/><rect x="-70" y="0" width="140" height="80" rx="8" fill="#C9D3E6" stroke="${INK}" stroke-width="5"/><circle cx="0" cy="40" r="10" fill="#fff"/>`;
+  if(p.prop==='steth') g+=`<path d="M-40 -70 q0 70 40 70 q40 0 40 -70" stroke="#E8ECF5" stroke-width="8" fill="none"/><circle cx="0" cy="4" r="12" fill="#E8ECF5"/><rect x="18" y="-50" width="40" height="40" rx="6" fill="#fff"/><rect x="33" y="-44" width="10" height="28" fill="${RED}"/><rect x="24" y="-35" width="28" height="10" fill="${RED}"/><path d="M-58 -150 q58 -40 116 0 l0 -20 q-58 -30 -116 0Z" fill="#1E9E93"/>`;
+  return g+'</g>';
+}
+function pod(p,t,st){ // st: {fill: -1..1.3, col, dim, light, mood, k}
+  let g=`<g transform="translate(${p.x} ${PY}) scale(${f(st.k*PS)})">`;
+  if(st.light>0) g+=`<path d="M-60 -330 L60 -330 L150 280 L-150 280Z" fill="url(#beam)" opacity="${f(st.light)}"/>`;
+  g+=`<ellipse cx="0" cy="268" rx="150" ry="30" fill="#2C2F6E" stroke="${GOLD}" stroke-width="5"/>`;
+  g+=`<g opacity="${f(1-st.dim*.55)}">`+person(p,t,st.mood)+`</g>`;
+  if(st.fill<0) g+=`<g clip-path="url(#podc)"><rect x="-125" y="-250" width="250" height="500" fill="${RED}" opacity="${f(.3*st.dim)}"/></g><g opacity="${f(st.dim)}" filter="url(#sh)"><path d="M-34 140 h68 v60 h36 l-70 70 l-70 -70 h36Z" fill="${RED}" stroke="#fff" stroke-width="6"/></g>`;
+  if(st.fill>0){ const h=Math.min(Math.abs(st.fill),1)*500; const y=250-h;
+    g+=`<g clip-path="url(#podc)"><rect x="-125" y="${f(y)}" width="250" height="${f(h)}" fill="${st.col}" opacity=".35"/>`;
+    if(st.fill>0) g+=`<path d="M-125 ${f(y)} q31 -14 62 0 t62 0 t62 0 t62 0" stroke="${st.col}" stroke-width="8" fill="none" transform="translate(${f(-(t*80)%124)} 0)"/>`;
+    g+='</g>'; }
+  g+=`<rect x="-125" y="-250" width="250" height="500" rx="40" fill="url(#glass)" stroke="#D8F1FF" stroke-width="7"/>`;
+  if(st.crack>0) g+=`<path d="M-30 -250 l20 50 l-25 35 l30 40 M40 -250 l-10 40 l25 30" stroke="#fff" stroke-width="5" fill="none" opacity="${f(st.crack)}"/>`;
+  g+=`<rect x="-140" y="-290" width="280" height="44" rx="14" fill="#2C2F6E" stroke="${GOLD}" stroke-width="4"/><text y="-258" text-anchor="middle" font-size="${p.name.length>10?28:32}" fill="${CRM}">${p.name}</text>`;
+  return g+'</g>';
+}
+const K=n=>(n<0?'−':'+')+Math.abs(Math.round(n/1000)).toLocaleString('en-US')+',000';
+function frame(t){
+  if(!TL) return; const B=TL.beats, D=TL.data; let g=backdrop(t), top='', mid='';
+  const loop = t>=B[8];
+  const st=PODS.map((p,i)=>({fill:0,col:GRN,dim:0,light:t<B[4]||loop?.6:0,mood:'calm',k:clamp(pop(t,.05+i*.12)),crack:0}));
+  if(!loop){
+    if(t>=B[4]){ const k=seg(t,B[4]+.3,B[4]+1.4); Object.assign(st[0],{fill:-1,col:RED,dim:k,mood:'sad',light:t<B[5]?1:0}); }
+    if(t>=B[5]){ const k=seg(t,B[5]+.3,B[5]+1.4); Object.assign(st[1],{fill:-1,col:RED,dim:k,mood:'sad',light:t<B[6]?1:0}); }
+    if(t>=B[6]){ const k=seg(t,B[6]+.3,B[6]+2.2); Object.assign(st[2],{fill:1.2*k,col:GRN,mood:'joy',light:1,crack:seg(t,B[6]+2.0,B[6]+2.3), k:1+.08*Math.sin(t*6)*seg(t,B[6]+2,B[6]+2.4)}); }
+  }
+  PODS.forEach((p,i)=>g+=pod(p,t,st[i]));
+  if(!loop && t>=B[4]) g+=label(200,1200,K(D.factory),42,'#fff',RED,clamp(pop(t,B[4]+1.3)));
+  if(!loop && t>=B[5]) g+=label(540,1200,K(D.tech),42,'#fff',RED,clamp(pop(t,B[5]+1.3)));
+  if(!loop && t>=B[6]) g+=label(880,1200,'+3.2 MILLION',40,INK,GRN,clamp(pop(t,B[6]+2.2)));
+  if(t<B[1]||loop){ const a=loop?B[8]:0; top=big(540,300,'WHICH JOBS GREW',104,'#fff',clamp(pop(t,a+.05)))+big(540,410,'SINCE 2020?',104,GOLD,clamp(pop(t,a+.35))); }
+  else if(t<B[4]){ const n=3-Math.floor((t-B[1])/1.0); top=big(540,300,'PICK ONE',130,GOLD,clamp(pop(t,B[1]+.05)));
+    mid=`<g filter="url(#sh)"><circle cx="540" cy="1420" r="${f(120*clamp(pop(t,B[1]+(3-n)*1.0)))}" fill="${RED}" stroke="#fff" stroke-width="8"/></g>`+big(540,1475,String(Math.max(n,1)),160,'#fff',clamp(pop(t,B[1]+(3-n)*1.0))); }
+  else if(t<B[5]){ top=big(540,300,'FACTORIES',110,'#fff',clamp(pop(t,B[4]+.05))); mid=label(540,1420,'FEWER JOBS THAN 2020',50,'#fff',RED,clamp(pop(t,B[4]+1.5))); }
+  else if(t<B[6]){ top=big(540,300,'TECH & MEDIA',104,'#fff',clamp(pop(t,B[5]+.05))); mid=label(540,1420,'ALSO DOWN',56,'#fff',RED,clamp(pop(t,B[5]+1.5))); }
+  else if(t<B[7]){ top=big(540,300,'HEALTH CARE',110,GRN,clamp(pop(t,B[6]+.05))); mid=label(540,1420,'NURSES, AIDES, CAREGIVERS',46,INK,GRN,clamp(pop(t,B[6]+1.0))); }
+  else if(t<B[8]){ const a=B[7], k=seg(t,a+.6,a+2.4);
+    top=big(540,300,'ALMOST HALF',120,GOLD,clamp(pop(t,a+.05)))+big(540,405,'OF ALL NEW U.S. JOBS',64,'#fff',clamp(pop(t,a+.3)));
+    const x0=110,w=860; mid=`<g filter="url(#sh)"><rect x="${x0}" y="1360" width="${w}" height="110" rx="24" fill="#2C2F6E" stroke="#fff" stroke-width="6"/><rect x="${x0}" y="1360" width="${f(w*D.share*k)}" height="110" rx="24" fill="${GRN}"/></g>`;
+    mid+=label(x0+w*D.share/2,1528,'HEALTH CARE 47%',38,INK,GRN,clamp(pop(t,a+2.4)))+label(x0+w*(1+D.share)/2,1528,'ALL OTHER JOBS',34,'#fff','#2C2F6E',clamp(pop(t,a+2.6)));
+    mid+=label(540,1290,'6.9 MILLION NEW JOBS SINCE FEB 2020',36,'#fff',INK,clamp(pop(t,a+.5))); }
+  if(loop) mid=label(540,1420,'DID YOU PICK RIGHT?',58,INK,GOLD,clamp(pop(t,B[8]+.8)));
+  g+=mid+top;
+  const shocked=t>=B[5]&&t<B[8];
+  g+=`<g filter="url(#sh)">${penny({x:920,y:(t>=B[7]&&t<B[8])?1770:1700,r:(t>=B[7]&&t<B[8])?78:105,t,mood:shocked?'shocked':'happy',mouth:0,blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="22" fill="${CRM}">Source: U.S. BLS, jobs by industry (seasonally adjusted), Feb 2020 vs Nov 2026</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

@@ -484,5 +484,16 @@
   ],
   "voice": "NONE (text + music only; ElevenLabs above 80%)",
   "title_shape": "Topic: $N a Day"
+ },
+ "sx36_short_pick_jobs": {
+  "look": "game-show stage with three glass pods (new)",
+  "family": "Pick One (new format)",
+  "devices": [
+   "Pick-a-Pod countdown 3-2-1",
+   "Pod Meters (red drain / green overflow)",
+   "Half Bar (47% of all new jobs)"
+  ],
+  "voice": "NONE (text + music only; ElevenLabs above 80%)",
+  "title_shape": "Pick One: Which X? (new)"
  }
 }
