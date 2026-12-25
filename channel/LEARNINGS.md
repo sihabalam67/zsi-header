@@ -350,6 +350,18 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2026-12-25 (10 new animated channels confirmed by eye; 132 total)
+- Cupid_animations "You finally realize how taxes actually work" 527,063 views (73-second stick-figure Short, 161.7x its
+  channel); the same joke from another cartoon channel has 1,088,763. A relatable "you finally realize..." moment told as a
+  tiny cartoon scene wins. Copy in spirit: a 30-60 s Penny scene where an everyday person sees where one paycheck goes
+  (federal tax, FICA 7.65%, state), every number from IRS/SSA rules; our own characters and gag.
+- Microburbs Australia "What if the minimum wage was $100 an hour?" 41,318 views (90 s data-viz Short, 4.5x): a "What if X?"
+  question answered with one real chart (wage histogram). Copy in spirit: "What if minimum wage was $25?" on BLS wage data,
+  one histogram that fills in, no voice needed (fits silent Shorts).
+- Geo Explain "Socialism, Capitalism, Communism and Fascism Explained With 2 Chickens" (25.8x, animated map + character):
+  explaining a big abstract idea through one tiny everyday object. Copy in spirit for us: "How a loan works, explained
+  with one pizza" style object metaphors in Shorts (no politics).
+
 ### Animated competitor outliers 2026-12-24 (9 new animated channels confirmed by eye; 122 total)
 - Mr. Finance "The Economics of Owning a Gym" 326,313 views (22:38, 3.9x). Infographic thumbnail: one storefront in the
   middle, money-flow labels around it (revenue, rent, equipment, profit). Copy in spirit: an "economics of owning a <everyday
