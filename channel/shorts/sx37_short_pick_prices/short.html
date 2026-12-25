@@ -1,0 +1,87 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "Pick One: Which Price Fell 93% Since 2000?" (Dec 25, 2026). No narration (text + music). Pick One format, new look: toy-shop shelf at night, glass display jars.
+     Devices: Pick-a-Pod countdown, Price Arrows, Shrinking $100 bill. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A1F2E"/><stop offset="1" stop-color="#1A0E18"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8653A"/><stop offset="1" stop-color="#6E3B1E"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E6F6FF" stop-opacity=".38"/><stop offset=".35" stop-color="#fff" stop-opacity=".05"/><stop offset=".8" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#E6F6FF" stop-opacity=".34"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity=".55"/></filter>
+ <clipPath id="podc"><rect x="-125" y="-220" width="250" height="440" rx="60"/></clipPath>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#1A0E18', CRM='#FFF8EC', GOLD='#FFD25A', RED='#FF4D4D', GRN='#35E08A';
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+const PODS=[{x:200,name:'TOYS',item:'bear'},{x:540,name:'NEW CARS',item:'car'},{x:880,name:'COMPUTERS',item:'laptop'}];
+const PY=880, PS=1.14;
+function backdrop(t){
+  let g=`<rect width="1080" height="1920" fill="url(#wall)"/>`;
+  // string lights
+  g+=`<path d="M0 150 Q270 220 540 150 T1080 150" stroke="#2A1A22" stroke-width="4" fill="none"/>`;
+  const cols=['#FF6B6B','#FFD25A','#35E08A','#5AB8FF'];
+  for(let i=0;i<13;i++){ const x=i*90+20, y=150+Math.sin((x/1080)*Math.PI*2)*-35+35*Math.sin(Math.PI*x/540)*0; const on=((Math.floor(t*3)+i)%3)!==0; g+=`<circle cx="${x}" cy="${f(165+28*Math.sin(Math.PI*(x%540)/540))}" r="12" fill="${cols[i%4]}" opacity="${on?1:.35}"/>`; }
+  g+=`<rect x="0" y="1160" width="1080" height="44" fill="url(#wood)"/><rect x="0" y="1204" width="1080" height="716" fill="#120A10"/>`;
+  return g;
+}
+function item(p,t,dim){ let g=`<g opacity="${f(1-dim*.4)}">`; const b=Math.sin(t*2+p.x)*5;
+  if(p.item==='bear') g+=`<g transform="translate(0 ${f(30+b)})"><circle cx="-62" cy="-118" r="34" fill="#B5713F"/><circle cx="62" cy="-118" r="34" fill="#B5713F"/><circle cx="-62" cy="-118" r="16" fill="#E7B48A"/><circle cx="62" cy="-118" r="16" fill="#E7B48A"/><ellipse cx="0" cy="40" rx="90" ry="100" fill="#B5713F"/><ellipse cx="0" cy="55" rx="52" ry="60" fill="#E7B48A"/><circle cx="0" cy="-70" r="78" fill="#B5713F"/><ellipse cx="0" cy="-48" rx="34" ry="26" fill="#E7B48A"/><circle cx="-26" cy="-84" r="9" fill="${INK}"/><circle cx="26" cy="-84" r="9" fill="${INK}"/><ellipse cx="0" cy="-58" rx="12" ry="9" fill="${INK}"/><path d="M-40 -6 l40 22 l40 -22 l-12 30 l-28 -8 l-28 8Z" fill="${RED}"/></g>`;
+  if(p.item==='car') g+=`<g transform="translate(0 ${f(40+b)}) scale(1.05)"><path d="M-110 20 L-110 -20 Q-100 -40 -70 -45 L-40 -90 Q-30 -100 0 -100 L40 -100 Q60 -100 75 -80 L95 -45 Q115 -40 115 -15 L115 20Z" fill="#3D7BEA" stroke="${INK}" stroke-width="6"/><path d="M-30 -82 L-55 -48 L0 -48 L0 -88Z M12 -88 L12 -48 L78 -48 L62 -82Z" fill="#CFEAFF"/><circle cx="-62" cy="22" r="28" fill="#222"/><circle cx="-62" cy="22" r="12" fill="#bbb"/><circle cx="66" cy="22" r="28" fill="#222"/><circle cx="66" cy="22" r="12" fill="#bbb"/><rect x="100" y="-25" width="16" height="12" rx="4" fill="${GOLD}"/></g>`;
+  if(p.item==='laptop') g+=`<g transform="translate(0 ${f(30+b)})"><rect x="-100" y="-120" width="200" height="130" rx="12" fill="#2B2F45" stroke="${INK}" stroke-width="6"/><rect x="-86" y="-106" width="172" height="102" rx="6" fill="#5AB8FF"/><path d="M-60 -40 l30 -30 l25 20 l40 -40" stroke="#fff" stroke-width="8" fill="none"/><path d="M-125 14 L125 14 L105 40 L-105 40Z" fill="#9AA3B5" stroke="${INK}" stroke-width="6"/></g>`;
+  return g+'</g>'; }
+function pod(p,t,st){
+  let g=`<g transform="translate(${p.x} ${PY}) scale(${f(st.k*PS)})">`;
+  g+=`<ellipse cx="0" cy="232" rx="140" ry="22" fill="#000" opacity=".45"/>`;
+  g+=item(p,t,st.dim);
+  if(st.dir) g+=`<g clip-path="url(#podc)"><rect x="-125" y="-220" width="250" height="440" fill="${st.dir<0?GRN:RED}" opacity="${f(.25*st.a)}"/></g>`;
+  g+=`<rect x="-125" y="-220" width="250" height="440" rx="60" fill="url(#glass)" stroke="#F3FBFF" stroke-width="7"/><rect x="-110" y="-250" width="220" height="40" rx="12" fill="#C9D3E6" stroke="${INK}" stroke-width="5"/>`;
+  if(st.dir){ const s=st.a; g+= st.dir<0 ? `<g opacity="${f(s)}" filter="url(#sh)" transform="translate(0 ${f(100+40*s)})"><path d="M-34 0 h68 v60 h36 l-70 70 l-70 -70 h36Z" fill="${GRN}" stroke="#fff" stroke-width="6"/></g>` : `<g opacity="${f(s)}" filter="url(#sh)" transform="translate(0 ${f(160-40*s)})"><path d="M-34 70 h68 v-60 h36 l-70 -70 l-70 70 h36Z" fill="${RED}" stroke="#fff" stroke-width="6"/></g>`; }
+  if(st.sparkle) for(let i=0;i<6;i++){ const a=i*1.05+t*2, r=150+10*Math.sin(t*5+i); g+=`<path transform="translate(${f(Math.cos(a)*r)} ${f(Math.sin(a)*r)})" d="M0 -16 L4 -4 L16 0 L4 4 L0 16 L-4 4 L-16 0 L-4 -4Z" fill="${GOLD}"/>`; }
+  g+=`<rect x="-140" y="270" width="280" height="50" rx="14" fill="#3A1F2E" stroke="${GOLD}" stroke-width="4"/><text y="306" text-anchor="middle" font-size="34" fill="${CRM}">${p.name}</text>`;
+  return g+'</g>';
+}
+function frame(t){
+  if(!TL) return; const B=TL.beats, D=TL.data; let g=backdrop(t), top='', mid='';
+  const loop=t>=B[8];
+  const st=PODS.map((p,i)=>({dir:0,a:0,dim:0,sparkle:false,k:clamp(pop(t,.05+i*.12))}));
+  if(!loop){
+    if(t>=B[4]) Object.assign(st[1],{dir:1,a:seg(t,B[4]+.3,B[4]+1.2)});
+    if(t>=B[5]) Object.assign(st[0],{dir:-1,a:seg(t,B[5]+.3,B[5]+1.2)});
+    if(t>=B[6]) Object.assign(st[2],{dir:-1,a:seg(t,B[6]+.3,B[6]+1.2),sparkle:t>B[6]+1.4,k:1+.06*Math.sin(t*6)*seg(t,B[6]+1.4,B[6]+1.8)});
+  }
+  PODS.forEach((p,i)=>g+=pod(p,t,st[i]));
+  const LY=1290;
+  if(!loop && t>=B[4]) g+=label(540,LY,'+'+D.cars+'%',50,'#fff',RED,clamp(pop(t,B[4]+1.2)));
+  if(!loop && t>=B[5]) g+=label(200,LY,'−'+Math.abs(D.toys)+'%',50,INK,GRN,clamp(pop(t,B[5]+1.2)));
+  if(!loop && t>=B[6]) g+=label(880,LY,'−'+Math.abs(D.comp)+'%',56,INK,GOLD,clamp(pop(t,B[6]+1.2)));
+  if(t<B[1]||loop){ const a=loop?B[8]:0; top=big(540,330,'WHICH PRICE FELL',100,'#fff',clamp(pop(t,a+.05)))+big(540,440,'MOST SINCE 2000?',100,GOLD,clamp(pop(t,a+.35))); }
+  else if(t<B[4]){ const n=3-Math.floor((t-B[1])/1.0); top=big(540,330,'PICK ONE',130,GOLD,clamp(pop(t,B[1]+.05)));
+    mid=`<g filter="url(#sh)"><circle cx="540" cy="1470" r="${f(120*clamp(pop(t,B[1]+(3-n)*1.0)))}" fill="${RED}" stroke="#fff" stroke-width="8"/></g>`+big(540,1525,String(Math.max(n,1)),160,'#fff',clamp(pop(t,B[1]+(3-n)*1.0))); }
+  else if(t<B[5]){ top=big(540,330,'NEW CARS',120,'#fff',clamp(pop(t,B[4]+.05))); mid=label(540,1470,'WENT UP, NOT DOWN',54,'#fff',RED,clamp(pop(t,B[4]+1.4))); }
+  else if(t<B[6]){ top=big(540,330,'TOYS',130,GRN,clamp(pop(t,B[5]+.05))); mid=label(540,1470,'CHEAPER THAN 2000',54,INK,GRN,clamp(pop(t,B[5]+1.4))); }
+  else if(t<B[7]){ top=big(540,330,'COMPUTERS',124,GOLD,clamp(pop(t,B[6]+.05))); mid=label(540,1470,'THE BIGGEST DROP',56,INK,GOLD,clamp(pop(t,B[6]+1.4))); }
+  else if(t<B[8]){ const a=B[7], k=seg(t,a+1.0,a+2.4), s=lerp(1,.45,k);
+    top=big(540,330,'$100 OF COMPUTER',96,'#fff',clamp(pop(t,a+.05)))+big(540,440,'IN 2000 = $'+D.comp100+' TODAY',84,GOLD,clamp(pop(t,a+2.5)));
+    mid=`<g transform="translate(540 1480) scale(${f(s*clamp(pop(t,a+.4)))})" filter="url(#sh)"><rect x="-230" y="-100" width="460" height="200" rx="16" fill="#9FD8A8" stroke="#2E6B3A" stroke-width="10"/><circle cx="0" cy="0" r="62" fill="#CDEFD2" stroke="#2E6B3A" stroke-width="6"/><text y="30" text-anchor="middle" font-size="90" fill="#2E6B3A">$</text><text x="-200" y="-55" font-size="44" fill="#2E6B3A">100</text><text x="200" y="80" text-anchor="end" font-size="44" fill="#2E6B3A">100</text></g>`;
+    mid+=label(500,1680,'ALL PRICES TOGETHER: +'+D.all+'%',40,'#fff','#3A1F2E',clamp(pop(t,a+3.0))); }
+  if(loop) mid=label(540,1470,'DID YOU PICK RIGHT?',58,INK,GOLD,clamp(pop(t,B[8]+.8)));
+  g+=mid+top;
+  const shocked=t>=B[4]&&t<B[8], pb=t>=B[7]&&t<B[8];
+  g+=`<g filter="url(#sh)">${penny({x:pb?975:920,y:pb?1785:1720,r:pb?70:100,t,mood:shocked?'shocked':'happy',mouth:0,blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="22" fill="${CRM}">Source: U.S. BLS Consumer Price Index (quality-adjusted), Jan 2000 vs Nov 2026</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

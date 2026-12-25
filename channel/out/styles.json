@@ -495,5 +495,16 @@
   ],
   "voice": "NONE (text + music only; ElevenLabs above 80%)",
   "title_shape": "Pick One: Which X? (new)"
+ },
+ "sx37_short_pick_prices": {
+  "look": "toy-shop shelf at night, string lights, three glass display jars (new)",
+  "family": "Pick One (2nd use)",
+  "devices": [
+   "Pick-a-Pod countdown 3-2-1",
+   "Price Arrows (green down / red up tint)",
+   "Shrinking $100 bill"
+  ],
+  "voice": "NONE (text + music only; ElevenLabs above 80%)",
+  "title_shape": "Pick One: Which X?"
  }
 }

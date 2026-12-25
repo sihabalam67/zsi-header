@@ -532,3 +532,9 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   the fact before building a Short.
 - learn.py: ep23 (401k 2027) 26 views by day 3, best long-video start since ep20; ep21/ep22 still under 6. ep21 package
   judged Dec 26 as planned.
+
+## Dec 25 production note
+- Pick One #2 (sx37 prices since 2000, toy-shop jars). Dropped a tax-bracket "raise" pick before building: sx06 already made the
+  "you pay less than your bracket" point. IRS 2026 brackets now verified from irs.gov (single: 10% to $12,400, 12% to $50,400,
+  22% to $105,700; standard deduction $16,100) for a later video that needs them.
+- ElevenLabs unchanged at 90.8% since Dec 23: the outside use stopped. Still above 80%, so no voiced work.
