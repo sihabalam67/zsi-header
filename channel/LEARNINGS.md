@@ -350,6 +350,14 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2026-12-26 (3 new animated channels confirmed by eye; 135 total; a thin day, most candidates were talking heads and news)
+- TED-Ed "Which is better: Buying or renting a home?" 828,416 views (6:04, flat illustration, Oct 2026). Same question as our
+  ep21 (5 views): the title is a plain everyday question with no number, and the thumbnail is two identical houses tagged
+  FOR SALE / FOR RENT. Evidence for the ep21 day-7 check: try a simpler "Buy or Rent?" style package with two houses.
+- Simply Animated "Money or Time?" 21,307 views as a 17-second stick-figure Short: one balance scale tipping between a
+  clock and a dollar. Copy in spirit: ultra-short (15-20 s) one-metaphor silent Shorts with a choice in the title, close to
+  our Pick One format.
+
 ### Animated competitor outliers 2026-12-25 (10 new animated channels confirmed by eye; 132 total)
 - Cupid_animations "You finally realize how taxes actually work" 527,063 views (73-second stick-figure Short, 161.7x its
   channel); the same joke from another cartoon channel has 1,088,763. A relatable "you finally realize..." moment told as a
