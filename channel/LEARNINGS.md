@@ -546,3 +546,12 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   "you pay less than your bracket" point. IRS 2026 brackets now verified from irs.gov (single: 10% to $12,400, 12% to $50,400,
   22% to $105,700; standard deduction $16,100) for a later video that needs them.
 - ElevenLabs unchanged at 90.8% since Dec 23: the outside use stopped. Still above 80%, so no voiced work.
+
+## Dec 26 production note (ep21 day-7 check)
+- ep21 rent vs buy at day 7: 5 views but 6.2 min average (61% viewed), the best retention per view we have. Reach is the
+  problem, not the video. The live thumbnail (A, two houses + "WHICH WINS?") already matches TED-Ed's 828K "Buying vs
+  Renting" package, so ONE change only: the title, from "Rent or Buy a Home? The $2,360 Rent Line" (jargon) to
+  "Rent or Buy a Home in 2026? The Real Math" (plain question). Thumbnail unchanged so the result reads cleanly. Check
+  impressions/CTR on Jan 2.
+- Short sx38 (saving rate) is deliberately not a Pick One (2 in a row is enough; vary the format). First title tried had
+  the "S2" shape on 43% of titles and failed originality.py; switched to a question.

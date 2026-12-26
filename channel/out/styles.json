@@ -506,5 +506,15 @@
   ],
   "voice": "NONE (text + music only; ElevenLabs above 80%)",
   "title_shape": "Pick One: Which X?"
+ },
+ "sx38_short_saving_rate": {
+  "look": "kitchen table at night with a piggy bank and shopping bag (new)",
+  "family": "Coins as Data",
+  "devices": [
+   "100-Coin Grid (spent fly to bag, saved drop into piggy)",
+   "Saving-Rate Thermometer (1975, 2005, Apr 2020, now)"
+  ],
+  "voice": "NONE (text + music only; ElevenLabs above 80%)",
+  "title_shape": "Out of $N, How Much...? (new)"
  }
 }

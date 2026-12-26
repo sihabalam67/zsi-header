@@ -1,0 +1,73 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "Americans Save Just $4.20 of Every $100" (Dec 26, 2026). No narration. Kitchen table at night + piggy bank (new look).
+     Devices: 100-Coin Grid, Saving-Rate Thermometer. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F3B4D"/><stop offset="1" stop-color="#132634"/></linearGradient>
+ <linearGradient id="table" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C98A52"/><stop offset="1" stop-color="#8A5530"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity=".5"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#0E1C26', CRM='#FFF8EC', GOLD='#FFD25A', RED='#FF5A5A', GRN='#35E08A', PINK='#FF8FB1';
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function backdrop(t){
+  let g=`<rect width="1080" height="1920" fill="url(#wall)"/>`;
+    g+=`<rect x="0" y="1230" width="1080" height="70" fill="url(#table)"/><rect x="0" y="1300" width="1080" height="620" fill="#6E4122"/>`;
+  return g;
+}
+const coin=(x,y,r,sl=1)=>`<g transform="translate(${f(x)} ${f(y)})"><circle r="${r}" fill="${GOLD}" stroke="#9A6B00" stroke-width="4"/><text y="${r*.36}" text-anchor="middle" font-size="${r*1.05}" fill="#9A6B00">$</text></g>`;
+const BAG={x:250,y:1175}, PIG={x:800,y:1165};
+function bag(k){ return `<g transform="translate(${BAG.x} ${BAG.y}) scale(${f(k*.8)})" filter="url(#sh)"><path d="M-110 -60 L110 -60 L130 120 L-130 120Z" fill="#E9E1D2" stroke="${INK}" stroke-width="6"/><path d="M-50 -60 q0 -70 50 -70 q50 0 50 70" stroke="${INK}" stroke-width="10" fill="none"/><text y="60" text-anchor="middle" font-size="44" fill="${RED}">SPENT</text></g>`; }
+function pig(k,t){ return `<g transform="translate(${PIG.x} ${PIG.y}) scale(${f(k*.8)})" filter="url(#sh)"><ellipse cx="0" cy="20" rx="130" ry="100" fill="${PINK}" stroke="${INK}" stroke-width="6"/><circle cx="120" cy="0" r="40" fill="#FFB0C8" stroke="${INK}" stroke-width="6"/><circle cx="110" cy="-5" r="7" fill="${INK}"/><circle cx="132" cy="-5" r="7" fill="${INK}"/><circle cx="70" cy="-30" r="9" fill="${INK}"/><path d="M-40 -82 l30 -30 l20 30Z" fill="${PINK}" stroke="${INK}" stroke-width="6"/><rect x="-40" y="-82" width="70" height="12" rx="6" fill="${INK}"/><rect x="-90" y="100" width="34" height="40" rx="10" fill="${PINK}" stroke="${INK}" stroke-width="6"/><rect x="50" y="100" width="34" height="40" rx="10" fill="${PINK}" stroke="${INK}" stroke-width="6"/><text y="50" text-anchor="middle" font-size="40" fill="${INK}">SAVED</text></g>`; }
+function grid(t,B){ let g=''; const x0=261,y0=500,dx=62; const fly=seg(t,B[1],B[1]+3.0);
+  for(let i=0;i<100;i++){ const c=i%10, r=Math.floor(i/10); let x=x0+c*dx, y=y0+r*dx; const saved=i>=95; // i=95..99 -> 4.2 saved: 4 full + 1 at 20%
+    const appear=clamp(pop(t,.05+i*.006)); if(appear<=0) continue;
+    if(!saved){ const k=eio(clamp(fly*1.35-(i/95)*.35)); x=lerp(x,BAG.x+((i*37)%120-60),k); y=lerp(y,BAG.y-40,k); if(k>=1) continue;
+      g+=`<g opacity="${f(1-k*.3)}">`+coin(x,y,26*appear*(1-k*.4))+'</g>'; }
+    else { const k=eio(seg(t,B[2]+.2,B[2]+1.4)); x=lerp(x,PIG.x-20+(i-95)*12,k); y=lerp(y,PIG.y-95,k); if(k>=1) continue;
+      if(i===99){ g+=`<g opacity=".95"><clipPath id="part"><rect x="${f(x-26)}" y="${f(y-26)}" width="${f(52*.2)}" height="52"/></clipPath><circle cx="${f(x)}" cy="${f(y)}" r="26" fill="none" stroke="${GOLD}" stroke-width="3" stroke-dasharray="6 6"/><g clip-path="url(#part)">${coin(x,y,26)}</g></g>`; }
+      else g+=coin(x,y,26*(1+.12*Math.sin(t*6)*seg(t,B[1]+3,B[1]+3.3)));
+      if(t>B[1]+3.0 && k<=0) g+=`<circle cx="${f(x)}" cy="${f(y)}" r="34" fill="none" stroke="${GRN}" stroke-width="5"/>`; } }
+  return g; }
+function thermo(t,B,D){ const a=B[3]; const k=clamp(pop(t,a+.05)); if(k<=0) return '';
+  const pts=[[B[3],D.y1975,'1975'],[B[4],D.y2005,'2005: LOWEST EVER'],[B[5],D.y2020,'APRIL 2020'],[B[6],D.now,'NOW (NOV 2026)']];
+  let cur=pts[0], prev=0; for(const p of pts) if(t>=p[0]) cur=p; const idx=pts.indexOf(cur); prev=idx>0?pts[idx-1][1]:0;
+  const val=lerp(prev,cur[1],eio(seg(t,cur[0]+.1,cur[0]+.9))); const y0=1080, h=520, yv=y0-h*val/35;
+  let g=`<g filter="url(#sh)" transform="translate(0 0) scale(1)"><rect x="480" y="${y0-h-30}" width="120" height="${h+60}" rx="60" fill="#E8F1F6" stroke="${INK}" stroke-width="8"/><circle cx="540" cy="${y0+60}" r="80" fill="${RED}" stroke="${INK}" stroke-width="8"/><rect x="505" y="${f(yv)}" width="70" height="${f(y0+30-yv)}" rx="35" fill="${RED}"/></g>`;
+  for(const v of [0,10,20,30]){ const y=y0-h*v/35; g+=`<line x1="610" x2="650" y1="${f(y)}" y2="${f(y)}" stroke="${CRM}" stroke-width="5"/><text x="665" y="${f(y+12)}" font-size="34" fill="${CRM}">${v}%</text>`; }
+  g+=label(300,f(yv),val.toFixed(1)+'%',56,INK,GOLD,1);
+  return g; }
+function frame(t){
+  if(!TL) return; const B=TL.beats, D=TL.data; let g=backdrop(t), top='', mid='';
+  const loop=t>=B[7];
+  if(t<B[3]||loop){ g+=bag(clamp(pop(t,B[1]-.3))*(loop?0:1)); g+=pig(clamp(pop(t,.3))); if(!loop) g+=grid(t,B); else g+=grid(t-B[7]+0.01,[0,999,999]); }
+  else g+=thermo(t,B,D);
+  if(t<B[1]){ top=big(540,300,'$4.20',190,GOLD,clamp(pop(t,.05)))+big(540,400,'OF EVERY $100',84,'#fff',clamp(pop(t,.4))); }
+  else if(t<B[2]){ top=big(540,300,'$95.80 GETS SPENT',96,'#fff',clamp(pop(t,B[1]+.05))); }
+  else if(t<B[3]){ top=big(540,300,'$4.20 GETS SAVED',100,GRN,clamp(pop(t,B[2]+.05))); mid=label(540,1390,'THE U.S. SAVING RATE, NOV 2026',44,INK,GOLD,clamp(pop(t,B[2]+1.0))); }
+  else if(!loop){ const names={[B[3]]:'1975',[B[4]]:'2005',[B[5]]:'APRIL 2020',[B[6]]:'TODAY'}; let key=B[3]; for(const b of [B[3],B[4],B[5],B[6]]) if(t>=b) key=b;
+    top=big(540,300,names[key],140,key===B[6]?GOLD:'#fff',clamp(pop(t,key+.05)));
+    const sub={[B[3]]:'$17.30 SAVED OF $100',[B[4]]:'$1.40: LOWEST ON RECORD',[B[5]]:'$31.80: LOCKDOWN HIGH',[B[6]]:'BACK DOWN TO $4.20'}[key];
+    mid=label(540,1390,sub,48,INK,key===B[5]?GRN:GOLD,clamp(pop(t,key+.5))); }
+  if(loop){ top=big(540,300,'HOW MANY COINS',100,'#fff',clamp(pop(t,B[7]+.05)))+big(540,410,'DO YOU KEEP?',100,GOLD,clamp(pop(t,B[7]+.35))); }
+  g+=mid+top;
+  g+=`<g filter="url(#sh)">${penny({x:540,y:1730,r:88,t,mood:(t>=B[1]&&t<B[2])||(t>=B[4]&&t<B[5])?'shocked':'happy',mouth:0,blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="22" fill="${CRM}">Source: U.S. BEA personal saving rate (share of after-tax income), via FRED, 1959-Nov 2026</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>
