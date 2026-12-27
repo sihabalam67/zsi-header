@@ -350,6 +350,17 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2026-12-27 (only 20 candidates today, 3 animated; 138 total)
+- Nick Films "Online Payment Unsuccessful, But Money Debited" 1,598,792 views in 8 days (128 s cartoon Short, 46x, Hindi).
+  An everyday money panic moment (the app says "failed" but the bank took the money) and what happens next. Copy in spirit
+  for the US: "Card declined but the charge shows up?" (pending authorization holds, how long they last), only with rules
+  we can source from the CFPB / card networks; a panicked cartoon face with a phone as the first frame.
+- Data Is Beautiful "Where Does Our Money Go? Data from 1925 to 2026" 17,810 views in 7 days (6:13 bar-chart race of
+  household spending shares). Copy in spirit: a long video or Short on how the US household budget changed (food vs housing
+  vs health care shares), built on BLS Consumer Expenditure / BEA PCE data, as an animated bar race.
+- Odity "Every company's budget logic explained" 36,468 views as a 9-second flat-cartoon joke Short: very short relatable
+  gags travel; supports testing a sub-15-second silent Short.
+
 ### Animated competitor outliers 2026-12-26 (3 new animated channels confirmed by eye; 135 total; a thin day, most candidates were talking heads and news)
 - TED-Ed "Which is better: Buying or renting a home?" 828,416 views (6:04, flat illustration, Oct 2026). Same question as our
   ep21 (5 views): the title is a plain everyday question with no number, and the thumbnail is two identical houses tagged
