@@ -566,3 +566,10 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   impressions/CTR on Jan 2.
 - Short sx38 (saving rate) is deliberately not a Pick One (2 in a row is enough; vary the format). First title tried had
   the "S2" shape on 43% of titles and failed originality.py; switched to a question.
+
+## Dec 27 production note
+- sx39 receipt bar race (idea from Data Is Beautiful's bar race). Rule learned while building: in a "from year A to year B"
+  race, never show in-between numbers or years unless they are real data points. The first cut showed "1993" and dollar
+  values that were only interpolation; now the header reads "1959 -> 2026" during the move and amounts appear only at
+  the two real dates.
+- Title shape "S2" (one plain sentence) is still at 43% of all titles and blocks new titles; question titles pass.

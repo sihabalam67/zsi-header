@@ -516,5 +516,15 @@
   ],
   "voice": "NONE (text + music only; ElevenLabs above 80%)",
   "title_shape": "Out of $N, How Much...? (new)"
+ },
+ "sx39_short_spending_shares": {
+  "look": "giant paper store receipt on green counter (new)",
+  "family": "Data-viz race",
+  "devices": [
+   "Receipt Bar Race (re-sorts 1959 -> 2026)",
+   "Before/After callouts"
+  ],
+  "voice": "NONE (text + music only; ElevenLabs above 80%)",
+  "title_shape": "Where Did $N Go in YEAR? And Now? (new)"
  }
 }

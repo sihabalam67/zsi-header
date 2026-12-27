@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "1959 vs Now: Where $100 of Spending Goes" (Dec 27, 2026). No narration. Giant store receipt (new look).
+     Devices: Receipt Bar Race, Year Counter, Before/After callouts. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2E7D6B"/><stop offset="1" stop-color="#174A40"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity=".45"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#14211D', CRM='#FFF8EC', GOLD='#FFD25A', RED='#FF5A5A', GRN='#35E08A', PAPER='#FBFAF5';
+const COL={'HOUSING':'#5AB8FF','HEALTH CARE':'#FF5A5A','GROCERIES':'#35C46A','EATING OUT':'#FF9A3C','CLOTHES':'#B07BFF','GAS & ENERGY':'#8A97A8'};
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.62+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+const money=v=>'$'+v.toFixed(2);
+function receipt(t,B,D,hl){ const k=eio(seg(t,B[1],B[1]+4.0)); const yr=k<=0?'1959':k>=1?'2026':'1959 → 2026';
+  const rows=D.rows.map(r=>({...r,v:lerp(r.a,r.b,k)}));
+  const ra=[...D.rows].sort((x,y)=>y.a-x.a).map(r=>r.name), rb=[...D.rows].sort((x,y)=>y.b-x.b).map(r=>r.name);
+  const top=560, rh=112, x0=110, w=860, enter=clamp(pop(t,.05));
+  let g=`<g transform="translate(540 0) scale(${f(enter)}) translate(-540 0)" filter="url(#sh)">`;
+  g+=`<path d="M${x0} 470 H${x0+w} V1300 ${Array.from({length:22},(_,i)=>`L${f(x0+w-(i+.5)*w/22)} ${i%2?1300:1325}`).join(' ')} L${x0} 1300Z" fill="${PAPER}"/>`;
+  g+=`<text x="540" y="535" text-anchor="middle" font-size="42" fill="${INK}">$100 OF SPENDING · ${yr}</text><line x1="${x0+30}" x2="${x0+w-30}" y1="560" y2="560" stroke="${INK}" stroke-width="3" stroke-dasharray="10 8"/>`;
+  for(const r of rows){ const ia=ra.indexOf(r.name), ib=rb.indexOf(r.name); const y=top+40+lerp(ia,ib,eio(seg(t,B[1]+1.2,B[1]+4.0)))*rh;
+    const on=hl===r.name, dim=hl&&!on?.35:1; const bw=r.v/20*330;
+    g+=`<g opacity="${dim}">`;
+    if(on) g+=`<rect x="${x0+12}" y="${f(y-6)}" width="${w-24}" height="${rh-12}" rx="16" fill="${GOLD}" opacity=".35"/>`;
+    g+=`<text x="${x0+34}" y="${f(y+60)}" font-size="38" fill="${INK}">${r.name}</text>`;
+    g+=`<rect x="${x0+370}" y="${f(y+22)}" width="${f(bw)}" height="56" rx="12" fill="${COL[r.name]}"/>`;
+    g+=`${(k<=0||k>=1)?`<text x="${f(x0+370+bw+14)}" y="${f(y+64)}" font-size="38" fill="${INK}">${money(r.v)}</text>`:''}</g>`; }
+  g+=`<text x="540" y="1280" text-anchor="middle" font-size="26" fill="#6B7570">6 BIGGEST LINES · REST NOT SHOWN</text>`;
+  return g+'</g>'; }
+function frame(t){
+  if(!TL) return; const B=TL.beats, D=TL.data; const loop=t>=B[6];
+  let g=`<rect width="1080" height="1920" fill="url(#bg)"/><rect y="1360" width="1080" height="560" fill="#0F332C"/>`, top='', mid='';
+  let hl=null;
+  if(!loop){ if(t<B[1]) hl= t>1.2?'GROCERIES':null; else if(t>=B[2]&&t<B[3]) hl='HEALTH CARE'; else if(t>=B[3]&&t<B[4]) hl='GROCERIES'; else if(t>=B[4]&&t<B[5]) hl='CLOTHES'; else if(t>=B[5]) hl='HEALTH CARE'; }
+  g+=receipt(loop?2:t, loop?[0,999]:B, D, loop?null:hl);
+  const r=n=>D.rows.find(x=>x.name===n);
+  if(t<B[1]){ top=big(540,300,'1959',170,GOLD,clamp(pop(t,.05))); mid=label(540,1440,'GROCERIES WERE THE #1 LINE',48,INK,GOLD,clamp(pop(t,1.3))); }
+  else if(t<B[2]){ top=big(540,300,'FAST FORWARD',120,'#fff',clamp(pop(t,B[1]+.05))); }
+  else if(t<B[3]){ const h=r('HEALTH CARE'); top=big(540,300,'HEALTH CARE',130,RED,clamp(pop(t,B[2]+.05))); mid=label(540,1440,money(h.a)+'  →  '+money(h.b),64,'#fff',RED,clamp(pop(t,B[2]+.6))); }
+  else if(t<B[4]){ const h=r('GROCERIES'); top=big(540,300,'GROCERIES',130,GRN,clamp(pop(t,B[3]+.05))); mid=label(540,1440,money(h.a)+'  →  '+money(h.b),64,INK,GRN,clamp(pop(t,B[3]+.6))); }
+  else if(t<B[5]){ const h=r('CLOTHES'); top=big(540,300,'CLOTHES',130,'#D9BFFF',clamp(pop(t,B[4]+.05))); mid=label(540,1440,money(h.a)+'  →  '+money(h.b),64,'#fff','#8A55E0',clamp(pop(t,B[4]+.6))); }
+  else if(!loop){ top=big(540,280,'HEALTH CARE',120,RED,clamp(pop(t,B[5]+.05)))+big(540,385,'NOW RIVALS HOUSING',80,'#fff',clamp(pop(t,B[5]+.3)));
+    mid=label(540,1440,'INCLUDES WHAT INSURANCE & MEDICARE PAY',36,INK,GOLD,clamp(pop(t,B[5]+1.0))); }
+  else { top=big(540,300,"WHAT'S YOUR",120,'#fff',clamp(pop(t,B[6]+.05)))+big(540,410,'BIGGEST LINE?',110,GOLD,clamp(pop(t,B[6]+.35))); }
+  g+=mid+top;
+  g+=`<g filter="url(#sh)">${penny({x:540,y:1725,r:88,t,mood:(t>=B[2]&&t<B[3])?'shocked':'happy',mouth:0,blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="22" fill="${CRM}">Source: U.S. BEA, consumer spending by type (shares of total), 1959 Q1 vs 2026 Q3</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>
