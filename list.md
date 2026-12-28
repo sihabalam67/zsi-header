@@ -3,6 +3,10 @@
 One line each: name | site | TrustMRR link | 30-day revenue | checked via | channels or "empty" | date | score/25 | paid days
 Newest date on top.
 
+## 2026-12-28 (weekly)
+Memory Film | https://www.memoryfilm.app/ | https://trustmrr.com/startup/memory-film | $9,528 | checked via Stripe (https://trustmrr.com/startup/memory-film.md) | Facebook, SEO guide pages (web search) | 2026-12-28 | 19/25 STEAL-READY | paid days 16/30
+Door a Day | did not open (none listed) | https://trustmrr.com/startup/private-enterprise-98 | $1,448 | checked via Stripe (https://trustmrr.com/startup/private-enterprise-98.md) | empty | 2026-12-28 | 14/25 | paid days 6/30
+
 ## 2026-12-21 (weekly): no STEAL-READY winners
 Premierdelaclasse.lol | https://premierdelaclasse.lol/ | https://trustmrr.com/startup/premierdelaclasse | $7,808 | checked via Stripe (https://trustmrr.com/startup/premierdelaclasse.md) | empty | 2026-12-21 | 12/25 | paid days 4/30
 Luce | did not open | https://trustmrr.com/startup/luce | $18,696 | checked via Stripe (https://trustmrr.com/startup/luce.md) | empty | 2026-12-21 | 6/25 | paid days 1/30
