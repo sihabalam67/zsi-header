@@ -350,6 +350,17 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2026-12-28 (13 candidates, all animated; 151 animated channels total)
+- Itera Explains "The tiny rings in money that make some copiers refuse" 824,228 views in 5 days (2:14 3D cartoon, 155x).
+  A hidden design detail on everyday cash. Copy in spirit: "secret features on a $20 bill" (color-shifting ink, security
+  thread, watermark, microprint) sourced ONLY from the U.S. Currency Education Program (uscurrency.gov); close-up bill
+  zooms as the device. Fits a silent Short too.
+- Prybit "Why Can't You Spend $500,000 You Found?" 598,432 views in 4 days (1:57 cartoon, 146x). A "what happens if"
+  money-rules question with a big number. Copy in spirit: found-money / unclaimed-property angle (unclaimed.org, state
+  treasurer data), question title with one number.
+- Willpower Animated "He Took The Money. Watch What He Did With It." 11.9M views in 3 days (38 s stick-figure Short):
+  a choice + consequence with no words needed. Supports our silent Shorts: one decision, show the result.
+
 ### Animated competitor outliers 2026-12-27 (only 20 candidates today, 3 animated; 138 total)
 - Nick Films "Online Payment Unsuccessful, But Money Debited" 1,598,792 views in 8 days (128 s cartoon Short, 46x, Hindi).
   An everyday money panic moment (the app says "failed" but the bank took the money) and what happens next. Copy in spirit
