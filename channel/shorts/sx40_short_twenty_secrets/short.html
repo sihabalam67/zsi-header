@@ -1,0 +1,80 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "Can You Spot the 7 Secrets on a $20?" (Dec 28, 2026). No narration. Cartoon bill (no portrait) on a dark
+     workbench. Device: Security-Feature Reveal (tilt, back-light, UV, magnifier, finger, fabric). -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <radialGradient id="bg" cx=".5" cy=".38" r=".8"><stop offset="0" stop-color="#3A3550"/><stop offset="1" stop-color="#15131F"/></radialGradient>
+ <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF6C8" stop-opacity=".95"/><stop offset="1" stop-color="#FFF6C8" stop-opacity="0"/></radialGradient>
+ <radialGradient id="uv" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9B5CFF" stop-opacity=".75"/><stop offset="1" stop-color="#9B5CFF" stop-opacity="0"/></radialGradient>
+ <linearGradient id="note" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DCEBD3"/><stop offset=".55" stop-color="#F3E2CF"/><stop offset="1" stop-color="#CFE3C6"/></linearGradient>
+ <clipPath id="lens"><circle cx="0" cy="0" r="210"/></clipPath>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity=".5"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#14211D', GOLD='#FFD25A', GRN='#35E08A', CRM='#FFF8EC';
+const mix=(a,b,k)=>{const p=s=>[1,3,5].map(i=>parseInt(s.substr(i,2),16));const A=p(a),B=p(b);return '#'+A.map((v,i)=>Math.round(lerp(v,B[i],k)).toString(16).padStart(2,'0')).join('');};
+function big(x,y,txt,size,col,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${col}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.6+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+// cartoon bill centred at 0,0, 900x390. opts: num (corner colour), light (0..1 back-light), uv (0..1), fibers
+function bill(o){ const W=900,H=390; let g=`<rect x="${-W/2}" y="${-H/2}" width="${W}" height="${H}" rx="22" fill="url(#note)" stroke="#4E6B4A" stroke-width="6"/>`;
+  g+=`<rect x="${-W/2+22}" y="${-H/2+22}" width="${W-44}" height="${H-44}" rx="14" fill="none" stroke="#7C9A74" stroke-width="4" stroke-dasharray="3 6"/>`;
+  g+=`<ellipse cx="-60" cy="0" rx="120" ry="150" fill="#E9DCC6" stroke="#6E8B66" stroke-width="5"/><text x="-60" y="38" text-anchor="middle" font-size="120" fill="#6E8B66" opacity=".55">$</text>`;
+  g+=`<text x="${-W/2+50}" y="${-H/2+95}" font-size="74" fill="#3F5C3B">20</text>`;
+  g+=`<text x="${W/2-50}" y="${H/2-40}" text-anchor="end" font-size="118" fill="${o.num||'#B8733A'}">20</text>`;
+  g+=`<text x="-60" y="${H/2-38}" text-anchor="middle" font-size="30" fill="#3F5C3B">TWENTY DOLLARS</text>`;
+  g+=`<rect x="190" y="-150" width="200" height="190" rx="18" fill="#F6EEDF" opacity=".7"/>`; // blank space
+  if(o.light>0){ g+=`<rect x="${-W/2}" y="${-H/2}" width="${W}" height="${H}" rx="22" fill="#FFF8D8" opacity="${f(o.light*.45)}"/>`;
+    g+=`<rect x="-232" y="${-H/2+6}" width="14" height="${H-12}" fill="#6B6B6B" opacity="${f(o.light*.8)}"/>`;
+    g+=`<ellipse cx="290" cy="-55" rx="62" ry="78" fill="#9A9080" opacity="${f(o.light*.45)}"/>`; }
+  if(o.uv>0) g+=`<rect x="-236" y="${-H/2+6}" width="22" height="${H-12}" rx="6" fill="${GRN}" opacity="${f(o.uv)}" filter="url(#sh)"/>`;
+  return g; }
+function frame(t){
+  if(!TL) return; const B=TL.beats; const loop=t>=B[8];
+  const s=loop?-1:B.findIndex((b,i)=>t>=b&&(i==B.length-1||t<B[i+1]));
+  let g=`<rect width="1080" height="1920" fill="url(#bg)"/><rect y="1380" width="1080" height="540" fill="#0E0C16"/>`;
+  let top='', mid='', over='';
+  const BX=540, BY=880; let rot=0, sk=0, sc=clamp(pop(t,.05)), num='#B8733A', light=0, uv=0;
+  if(s===0){ top=big(540,300,'YOUR $20 HAS',110,'#fff',clamp(pop(t,.1)))+big(540,430,'7 SECRETS',150,GOLD,clamp(pop(t,.5))); }
+  if(s===1){ const k=Math.sin(seg(t,B[1]+.4,B[2]-.4)*Math.PI*2); sk=k*18; num=mix('#B8733A','#2FA35A',clamp(.5+k*.6));
+    top=big(540,300,'1. TILT IT',130,GOLD,clamp(pop(t,B[1]+.05))); mid=label(540,1440,'THE 20 SHIFTS COPPER → GREEN',46,INK,GOLD,clamp(pop(t,B[1]+.8))); }
+  if(s===2){ light=eio(seg(t,B[2]+.2,B[2]+1.2)); over=`<circle cx="${BX}" cy="${BY}" r="620" fill="url(#glow)" opacity="${f(light*.8)}"/>`;
+    top=big(540,300,'2. HOLD TO LIGHT',120,GOLD,clamp(pop(t,B[2]+.05))); mid=label(540,1440,'A HIDDEN THREAD: TINY WORDS + A FLAG',40,INK,GOLD,clamp(pop(t,B[2]+1.0))); }
+  if(s===3){ uv=eio(seg(t,B[3]+.3,B[3]+1.0)); over=`<circle cx="${BX-230}" cy="${BY}" r="420" fill="url(#uv)" opacity="${f(uv)}"/>`;
+    top=big(540,300,'3. UV LIGHT',130,'#C9A8FF',clamp(pop(t,B[3]+.05))); mid=label(540,1440,'THE THREAD GLOWS GREEN',50,INK,GRN,clamp(pop(t,B[3]+.9))); }
+  if(s===4){ light=1; over=`<circle cx="${BX}" cy="${BY}" r="620" fill="url(#glow)" opacity=".8"/><circle cx="${BX+290}" cy="${BY-55}" r="${f(110+20*Math.sin(t*6))}" fill="none" stroke="${GOLD}" stroke-width="10" stroke-dasharray="20 14"/>`;
+    top=big(540,300,'4. HIDDEN FACE',130,GOLD,clamp(pop(t,B[4]+.05))); mid=label(540,1440,'A FAINT PORTRAIT IN THE BLANK SPACE',40,INK,GOLD,clamp(pop(t,B[4]+.9))); }
+  if(s===5){ const k=eio(seg(t,B[5]+.2,B[5]+1.0)); const lx=lerp(BX+600,BX+200,k), ly=BY+120;
+    over=`<g transform="translate(${f(lx)} ${f(ly)})"><g clip-path="url(#lens)"><rect x="-210" y="-210" width="420" height="420" fill="#F3E2CF"/>${[0,1,2,3,4,5].map(i=>`<text x="-200" y="${-130+i*62}" font-size="44" fill="#3F5C3B" letter-spacing="4">USA20 USA20 USA20</text>`).join('')}</g><circle r="210" fill="none" stroke="#2B2B2B" stroke-width="26"/><rect x="150" y="150" width="46" height="190" rx="20" fill="#5A3B22" transform="rotate(-45 150 150)"/></g>`;
+    top=big(540,300,'5. TINY WORDS',130,GOLD,clamp(pop(t,B[5]+.05))); mid=label(540,1440,'"USA20" PRINTED TOO SMALL TO SEE',42,INK,GOLD,clamp(pop(t,B[5]+1.0))); }
+  if(s===6){ const k=seg(t,B[6]+.3,B[7]-.3); const fx=lerp(BX-380,BX+380,k);
+    over=`<g transform="translate(${f(fx)} ${BY+60})" filter="url(#sh)"><rect x="-38" y="0" width="76" height="230" rx="38" fill="#F1C7A0" stroke="${INK}" stroke-width="6"/><ellipse cx="0" cy="28" rx="26" ry="20" fill="#FBE3CC"/></g>${[0,1,2,3,4,5,6].map(i=>`<path d="M${f(BX-380+i*120)} ${BY+40} q10 -16 20 0" stroke="${GOLD}" stroke-width="6" fill="none" opacity="${f(clamp((fx-(BX-380+i*120))/40))}"/>`).join('')}`;
+    top=big(540,300,'6. FEEL IT',130,GOLD,clamp(pop(t,B[6]+.05))); mid=label(540,1440,'THE INK IS RAISED: YOU CAN FEEL IT',42,INK,GOLD,clamp(pop(t,B[6]+.9))); }
+  if(s===7){ const k=eio(seg(t,B[7]+.1,B[7]+.9)); sc=lerp(1,0,k);
+    let fab=''; if(k>0){ fab=`<g opacity="${f(k)}"><circle cx="540" cy="880" r="330" fill="#EFE6D6" stroke="#4E6B4A" stroke-width="8" filter="url(#sh)"/>`;
+      for(let i=0;i<22;i++){ const a=i*2.4, r=60+((i*53)%240); fab+=`<path d="M${f(540+r*Math.cos(a))} ${f(880+r*Math.sin(a))} q18 ${i%2?-14:14} 36 0" stroke="${i%2?'#E0473C':'#3C6FE0'}" stroke-width="6" fill="none"/>`; }
+      fab+=`</g>`; }
+    over=fab+label(540,1300,'¾ COTTON  +  ¼ LINEN',52,'#fff','#4E6B4A',clamp(pop(t,B[7]+1.0)));
+    top=big(540,300,"7. IT'S NOT PAPER",120,GOLD,clamp(pop(t,B[7]+.05))); mid=label(540,1440,'WITH RED + BLUE FIBERS INSIDE',46,INK,GOLD,clamp(pop(t,B[7]+1.6))); }
+  if(loop){ top=big(540,300,'HOW MANY',130,'#fff',clamp(pop(t,B[8]+.05)))+big(540,430,'DID YOU KNOW?',120,GOLD,clamp(pop(t,B[8]+.35))); sc=1; }
+  if(sc>0.01) g+=`<g filter="url(#sh)" transform="translate(${BX} ${BY}) rotate(${f(rot)}) skewY(${f(sk)}) scale(${f(sc)},${f(sc*Math.cos(sk*Math.PI/180))})">${bill({num,light,uv})}</g>`;
+  g+=over+mid+top;
+  g+=`<text x="540" y="1180" text-anchor="middle" font-size="24" fill="#8C88A0">CARTOON BILL · NOT A REAL NOTE DESIGN</text>`;
+  g+=`<g filter="url(#sh)">${penny({x:540,y:1725,r:88,t,mood:(s===4||s===7)?'shocked':'happy',mouth:0,blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="22" fill="${CRM}">Source: U.S. Currency Education Program (uscurrency.gov), current $20 design</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

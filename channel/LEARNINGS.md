@@ -584,3 +584,8 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   values that were only interpolation; now the header reads "1959 -> 2026" during the move and amounts appear only at
   the two real dates.
 - Title shape "S2" (one plain sentence) is still at 43% of all titles and blocks new titles; question titles pass.
+
+## Dec 28 production note
+- sx40 is our first non-statistics Short: a "hidden features" object close-up (from Itera Explains' 824K outlier). Facts
+  only from uscurrency.gov, quoted in raw/source_notes.txt and asserted in build_timeline.py. Drawing rule for money
+  objects: cartoon bill only, no portrait or real design, labelled "cartoon bill, not a real note design" on screen.

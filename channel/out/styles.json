@@ -526,5 +526,14 @@
   ],
   "voice": "NONE (text + music only; ElevenLabs above 80%)",
   "title_shape": "Where Did $N Go in YEAR? And Now? (new)"
+ },
+ "sx40_short_twenty_secrets": {
+  "look": "cartoon bill on dark workbench with lamp/UV/magnifier (new)",
+  "family": "Object close-up reveal",
+  "devices": [
+   "Security-Feature Reveal (tilt, back-light, UV, magnifier, finger, fabric)"
+  ],
+  "voice": "NONE (text + music only; ElevenLabs above 80%)",
+  "title_shape": "Can You Spot the N...? (question)"
  }
 }

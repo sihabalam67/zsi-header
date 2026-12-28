@@ -1,0 +1,13 @@
+Source: U.S. Currency Education Program (Federal Reserve Board), https://www.uscurrency.gov/denominations/20
+Fetched 2026-12-28. Features of the current-design $20 note (series 2004 and later), quoted from the page:
+- "Tilt the note to see the numeral 20 in the lower right corner of the front of the note shift from copper to green."
+- "Hold the note to light to see an embedded thread running vertically to the left of the portrait. The thread is
+   imprinted with the text [..] and a small flag in an alternating pattern and is visible from both sides of the note."
+- "The thread glows green when illuminated by ultraviolet light."
+- "Hold the note to light and look for a faint image of [the portrait] in the blank space to the right of the portrait.
+   The image is visible from both sides of the note."
+- "Look carefully (magnification may be necessary) to see the small printed text USA20 along the border ..."
+- "Move your finger along the note's surface to feel the raised printing ..."
+- "Federal Reserve note paper is one-fourth linen and three-fourths cotton, and contains red and blue security fibers."
+The bracketed thread text was stripped by our text extraction, so the video says only "tiny words and a flag".
+Drawing rule: our bill is a cartoon (no portrait, no real person, no real design), clearly not a reproduction.
