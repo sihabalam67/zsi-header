@@ -350,6 +350,16 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2026-12-29 (8 candidates, 6 animated; 157 animated channels total)
+- GLOBEAT "Countries And Their Money, But In 3D" 1,487,558 views in 4 days (27 s 3D map Short, 605x). Each country rises
+  as a 3D block sized by a money number, with a "where is your country?" ending. Copy in spirit for the US: "States and
+  their ___ in 3D" (median household income, Census ACS; or minimum wage, DOL) as extruded state blocks; 25-30 s, silent,
+  ending question about the viewer's own state. Fits our silent-Short pipeline.
+- Knox Clips "The Difference Between Rich And Poor" 17.0M views (74 s 2D cartoon Short); the same title shape copied by
+  smaller cartoon channels gets 1K-30K. The original wins, copies don't: never reuse a viral title verbatim.
+- Worth Race "Debt Was Nice At First" 26,499 views in 4 days (38 s stick-figure Short): debt feels good then crushes
+  (house lifted, then falls). A visual metaphor of compounding card debt, built on Fed G.19 / card APR data, could work.
+
 ### Animated competitor outliers 2026-12-28 (13 candidates, all animated; 151 animated channels total)
 - Itera Explains "The tiny rings in money that make some copiers refuse" 824,228 views in 5 days (2:14 3D cartoon, 155x).
   A hidden design detail on everyday cash. Copy in spirit: "secret features on a $20 bill" (color-shifting ink, security
