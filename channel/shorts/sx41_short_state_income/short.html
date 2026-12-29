@@ -1,0 +1,67 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "Median household income, every state, in 3D" (Dec 29, 2026). No narration. 3D tile-grid map (new).
+     Devices: Rising Tile Map, Top-3 / Bottom callouts, Gap Bracket. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B2A55"/><stop offset="1" stop-color="#0B1230"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity=".5"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, eob=x=>1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2);
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#0B1230', GOLD='#FFD25A', GRN='#35E08A', RED='#FF7A59', CRM='#FFF8EC';
+const hx=s=>[1,3,5].map(i=>parseInt(s.substr(i,2),16)), rgb=a=>'#'+a.map(v=>Math.round(clamp(v,0,255)).toString(16).padStart(2,'0')).join('');
+const mix=(a,b,k)=>{const A=hx(a),B=hx(b);return rgb(A.map((v,i)=>lerp(v,B[i],k)));}, shade=(c,k)=>rgb(hx(c).map(v=>v*k));
+const col=v=>{const k=clamp((v-57000)/(119000-57000));return k<.5?mix(RED,GOLD,k*2):mix(GOLD,GRN,(k-.5)*2);};
+const money=v=>'$'+v.toLocaleString('en-US');
+function big(x,y,txt,size,c,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${c}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.6+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+const S=88, X0=56, Y0=820, RY=66, TOPH=44;
+const H=v=>(v-45000)/75000*190;
+function tile(st,c,r,h,v,hl,dim){ const x=X0+c*S+4, y=Y0+r*RY, w=S-8; const base=v?col(v):'#3A4A7A'; const a=dim?.35:1;
+  let g=`<g opacity="${a}"><rect x="${x}" y="${f(y-h+TOPH)}" width="${w}" height="${f(Math.max(h,0)+4)}" fill="${shade(base,.62)}"/>`;
+  g+=`<rect x="${x}" y="${f(y-h)}" width="${w}" height="${TOPH}" rx="6" fill="${base}" stroke="${hl?'#fff':shade(base,.8)}" stroke-width="${hl?6:2}"/>`;
+  g+=`<text x="${x+w/2}" y="${f(y-h+33)}" text-anchor="middle" font-size="26" fill="${INK}">${st}</text></g>`; return g; }
+function frame(t){
+  if(!TL) return; const B=TL.beats, D=TL.data; const loop=t>=B[6];
+  const s=loop?-1:B.findIndex((b,i)=>t>=b&&(i==B.length-1||t<B[i+1]));
+  let g=`<rect width="1080" height="1920" fill="url(#bg)"/><rect y="1360" width="1080" height="560" fill="#070B1F"/>`, top='', mid='';
+  const hlset = s===2?['MA']: s===3?['MA','MD','WA']: s===4?['MS']: s===5?['MA','MS']: [];
+  const order=Object.keys(D.grid).sort((a,b)=>D.grid[a][1]-D.grid[b][1]||D.grid[a][0]-D.grid[b][0]);
+  const enter=clamp(pop(t,.05));
+  for(const st of order){ const [c,r]=D.grid[st]; const v=D.inc[st];
+    const k=loop?1:eob(seg(t,B[1]+.25+(c+r)*.12,B[1]+1.25+(c+r)*.12)); const h=Math.max(0,H(v))*clamp(k,0,1.15);
+    const hl=hlset.includes(st), dim=hlset.length>0&&!hl;
+    g+=`<g transform="translate(540 ${Y0}) scale(${f(enter)}) translate(-540 ${-Y0})">${tile(st,c,r,t<B[1]?0:h,t<B[1]?0:v,hl,dim)}</g>`; }
+  const T=st=>{const [c,r]=D.grid[st]; return [X0+c*S+S/2, Y0+r*RY-H(D.inc[st])-22];};
+  if(s===0){ top=big(540,290,'THE TYPICAL U.S. HOUSEHOLD',66,'#fff',clamp(pop(t,.1)))+big(540,430,money(D.us),150,GOLD,clamp(pop(t,.6)));
+    mid=label(540,1440,'MEDIAN INCOME, 2025: THE MIDDLE HOUSEHOLD',38,INK,GOLD,clamp(pop(t,1.4))); }
+  if(s===1){ top=big(540,300,'NOW EVERY STATE',110,'#fff',clamp(pop(t,B[1]+.05)))+big(540,410,'IN 3D',110,GOLD,clamp(pop(t,B[1]+.4)));
+    mid=label(540,1440,'TALLER = HIGHER MEDIAN INCOME',46,INK,GOLD,clamp(pop(t,B[1]+1.2))); }
+  if(s===2){ const [x,y]=T('MA'); top=big(540,300,'#1 MASSACHUSETTS',100,GRN,clamp(pop(t,B[2]+.05)));
+    mid=label(540,1440,money(D.inc.MA),80,INK,GRN,clamp(pop(t,B[2]+.6)))+`<path d="M${x} ${y-10} l-22 -40 h44z" fill="#fff" transform="translate(0 ${f(-8*Math.abs(Math.sin(t*5)))})"/>`; }
+  if(s===3){ top=big(540,300,'TOP 3',130,GRN,clamp(pop(t,B[3]+.05)));
+    mid=label(540,1420,'MA '+money(D.inc.MA)+'  ·  MD '+money(D.inc.MD),40,INK,GRN,clamp(pop(t,B[3]+.5)))+label(540,1500,'WA '+money(D.inc.WA),40,INK,GRN,clamp(pop(t,B[3]+1.0))); }
+  if(s===4){ const [x,y]=T('MS'); top=big(540,300,'LOWEST: MISSISSIPPI',96,RED,clamp(pop(t,B[4]+.05)));
+    mid=label(540,1440,money(D.inc.MS),80,INK,RED,clamp(pop(t,B[4]+.6)))+`<path d="M${x} ${y-10} l-22 -40 h44z" fill="#fff" transform="translate(0 ${f(-8*Math.abs(Math.sin(t*5)))})"/>`; }
+  if(s===5){ top=big(540,290,'THE GAP',130,'#fff',clamp(pop(t,B[5]+.05)))+big(540,420,money(D.gap)+' A YEAR',100,GOLD,clamp(pop(t,B[5]+.5)));
+    mid=label(540,1440,'BETWEEN THE MIDDLE HOUSEHOLD IN MA AND MS',36,INK,GOLD,clamp(pop(t,B[5]+1.1))); }
+  if(loop){ top=big(540,300,'WHERE IS',130,'#fff',clamp(pop(t,B[6]+.05)))+big(540,430,'YOUR STATE?',130,GOLD,clamp(pop(t,B[6]+.35))); }
+  g+=mid+top;
+  g+=`<g filter="url(#sh)">${penny({x:540,y:1725,r:88,t,mood:(s===4||s===5)?'shocked':'happy',mouth:0,blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect y="1858" width="1080" height="62" fill="#000"/><text x="540" y="1898" text-anchor="middle" font-size="22" fill="${CRM}">Source: U.S. Census Bureau, CPS ASEC, median household income by state, 2025</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

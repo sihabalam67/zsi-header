@@ -599,3 +599,10 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - sx40 is our first non-statistics Short: a "hidden features" object close-up (from Itera Explains' 824K outlier). Facts
   only from uscurrency.gov, quoted in raw/source_notes.txt and asserted in build_timeline.py. Drawing rule for money
   objects: cartoon bill only, no portrait or real design, labelled "cartoon bill, not a real note design" on screen.
+
+## Dec 29 production note
+- sx41 3D tile-grid state map (from GLOBEAT's 1.5M "countries in 3D"). Build notes: extruded tiles over ~190 px tall
+  hide the row behind; keep the max extrusion near 3 row-heights. publish_batch rejects "<" and ">" in descriptions
+  (wrote "MEHOINUS<state>A646N" once; spell it out instead).
+- New container check: if text renders in a serif font, the Poppins files are missing from /root/.fonts; copy
+  studio/assets/fonts/*.ttf there (setup.sh does this, but check before rendering).

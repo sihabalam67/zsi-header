@@ -535,5 +535,16 @@
   ],
   "voice": "NONE (text + music only; ElevenLabs above 80%)",
   "title_shape": "Can You Spot the N...? (question)"
+ },
+ "sx41_short_state_income": {
+  "look": "3D tile-grid US map, night-blue (new)",
+  "family": "Data-viz map",
+  "devices": [
+   "Rising Tile Map (extruded by income)",
+   "Top-3 / Bottom callouts",
+   "Gap number"
+  ],
+  "voice": "NONE (text + music only; ElevenLabs above 80%)",
+  "title_shape": "Is Your State Above $N? (question)"
  }
 }
