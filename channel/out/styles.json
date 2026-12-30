@@ -546,5 +546,16 @@
   ],
   "voice": "NONE (text + music only; ElevenLabs above 80%)",
   "title_shape": "Is Your State Above $N? (question)"
+ },
+ "sx42_short_million_years": {
+  "look": "$1,000,000 glass jar over a lifetime ruler, sunrise orange (new)",
+  "family": "Time-to-goal",
+  "devices": [
+   "Lifetime Ruler (markers at 15.5, 66, 370 off the edge)",
+   "Jar Fill",
+   "Year Counter"
+  ],
+  "voice": "NONE (text + music only; ElevenLabs above 80%)",
+  "title_shape": "How Long to Earn $N? N Years (question + answer)"
  }
 }

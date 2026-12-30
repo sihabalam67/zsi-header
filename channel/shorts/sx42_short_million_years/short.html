@@ -1,0 +1,67 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "How Long to Earn $1 Million?" (Dec 30, 2026). No narration. $1,000,000 jar over a lifetime ruler (new).
+     Devices: Lifetime Ruler, Jar Fill, Year Counter. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB25B"/><stop offset="1" stop-color="#E8613C"/></linearGradient>
+ <linearGradient id="cash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6EE39A"/><stop offset="1" stop-color="#1F9D55"/></linearGradient>
+ <clipPath id="jarc"><path d="M350 640 Q340 600 380 590 H700 Q740 600 730 640 L760 1010 Q760 1080 690 1080 H390 Q320 1080 320 1010 Z"/></clipPath>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity=".35"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#2A1408', GOLD='#FFE27A', GRN='#35E08A', RED='#C8102E', CRM='#FFF8EC';
+function big(x,y,txt,size,c,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${c}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.6+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+function jar(fill,num){ let g=`<g filter="url(#sh)"><path d="M350 640 Q340 600 380 590 H700 Q740 600 730 640 L760 1010 Q760 1080 690 1080 H390 Q320 1080 320 1010 Z" fill="#FFFFFF" opacity=".35"/>`;
+  const top=1080-fill*490; g+=`<g clip-path="url(#jarc)"><rect x="300" y="${f(top)}" width="480" height="520" fill="url(#cash)"/>`;
+  for(let i=0;i<14;i++){ const y=top+20+i*38; if(y<1080) g+=`<rect x="${330+(i%2)*30}" y="${f(y)}" width="${400}" height="20" rx="5" fill="#2DBE6C" opacity=".6"/>`; }
+  g+=`</g><path d="M350 640 Q340 600 380 590 H700 Q740 600 730 640 L760 1010 Q760 1080 690 1080 H390 Q320 1080 320 1010 Z" fill="none" stroke="#fff" stroke-width="10"/>`;
+  g+=`<rect x="370" y="550" width="340" height="50" rx="14" fill="#8B5A2B" stroke="#5A3A1A" stroke-width="5"/>`;
+  g+=`<rect x="370" y="760" width="340" height="96" rx="16" fill="${CRM}" stroke="${INK}" stroke-width="5"/><text x="540" y="825" text-anchor="middle" font-size="46" fill="${INK}">$1,000,000</text>`;
+  if(num) g+=`<text x="540" y="990" text-anchor="middle" font-size="96" fill="#fff" stroke="${INK}" stroke-width="12" paint-order="stroke">${num}</text>`;
+  return g+'</g>'; }
+const RX0=90, RX1=990, RY=1250, px=y=>RX0+(RX1-RX0)*y/100;
+function ruler(marks){ let g=`<g filter="url(#sh)"><rect x="${RX0-20}" y="${RY-36}" width="${RX1-RX0+40}" height="72" rx="14" fill="${CRM}" stroke="${INK}" stroke-width="5"/>`;
+  for(let y=0;y<=100;y+=10){ const x=px(y); g+=`<line x1="${x}" x2="${x}" y1="${RY-30}" y2="${RY+(y%50?0:14)}" stroke="${INK}" stroke-width="${y%50?3:5}"/>`; if(y%20==0) g+=`<text x="${x}" y="${RY+30}" text-anchor="middle" font-size="22" fill="${INK}">${y}</text>`; }
+  g+=`<text x="540" y="${RY+72}" text-anchor="middle" font-size="28" fill="#fff">YEARS OF WORK →</text>`;
+  for(const m of marks){ const x=Math.min(px(m.y),RX1+10); g+=`<g transform="translate(${f(x)} ${RY-40})"><path d="M0 0 l-22 -36 h44z" fill="${m.c}" stroke="${INK}" stroke-width="4"/><text y="-50" text-anchor="middle" font-size="34" fill="${m.c}" stroke="${INK}" stroke-width="5" paint-order="stroke">${m.t}</text></g>`; }
+  return g+'</g>'; }
+function frame(t){
+  if(!TL) return; const B=TL.beats, D=TL.data; const loop=t>=B[5];
+  const s=loop?-1:B.findIndex((b,i)=>t>=b&&(i==B.length-1||t<B[i+1]));
+  let g=`<rect width="1080" height="1920" fill="url(#bg)"/><rect y="1360" width="1080" height="560" fill="#7A2E14"/>`, top='', mid='';
+  let fill=0, num='', marks=[];
+  const kMed=eio(seg(t,B[1]+.6,B[1]+3.2)), kMin=eio(seg(t,B[2]+.5,B[2]+3.0)), kSav=eio(seg(t,B[4]+.5,B[4]+3.4));
+  if(t>=B[1]) marks.push({y:lerp(0,D.y_med,kMed),t:t>=B[1]+3.2?'15.5':'',c:GRN});
+  if(t>=B[2]) marks.push({y:lerp(0,D.y_min,kMin),t:t>=B[2]+3.0?'66':'',c:GOLD});
+  if(t>=B[4]) marks.push({y:lerp(0,D.y_save,kSav),t:t>=B[4]+3.4?'370 →':'',c:'#fff'});
+  if(s===0){ top=big(540,290,'HOW LONG TO EARN',96,'#fff',clamp(pop(t,.1)))+big(540,410,'$1 MILLION?',130,GOLD,clamp(pop(t,.5))); }
+  if(s===1){ fill=kMed; num=(lerp(0,D.y_med,kMed)).toFixed(1)+' YRS'; top=big(540,300,'TYPICAL FULL-TIME PAY',80,'#fff',clamp(pop(t,B[1]+.05)));
+    mid=label(540,1440,'$'+D.week.toLocaleString('en-US')+' A WEEK = $'+D.year_med.toLocaleString('en-US')+' A YEAR',44,INK,GRN,clamp(pop(t,B[1]+.4))); }
+  if(s===2){ fill=kMin; num=Math.round(lerp(0,D.y_min,kMin))+' YRS'; top=big(540,300,'FEDERAL MINIMUM WAGE',84,'#fff',clamp(pop(t,B[2]+.05)));
+    mid=label(540,1440,'$7.25 AN HOUR = $'+D.year_min.toLocaleString('en-US')+' A YEAR',46,INK,GOLD,clamp(pop(t,B[2]+.4))); }
+  if(s===3){ fill=1; num='66 YRS'; top=big(540,290,'AND THAT IS',96,'#fff',clamp(pop(t,B[3]+.05)))+big(540,400,'SPENDING $0',120,GOLD,clamp(pop(t,B[3]+.4)));
+    mid=label(540,1440,'NO RENT. NO FOOD. NO TAXES.',50,INK,CRM,clamp(pop(t,B[3]+1.0))); }
+  if(s===4){ fill=kSav*.25; num=Math.round(lerp(0,D.y_save,kSav))+' YRS'; top=big(540,290,'SAVE 4.2% OF',96,'#fff',clamp(pop(t,B[4]+.05)))+big(540,400,'TYPICAL PAY?',110,GOLD,clamp(pop(t,B[4]+.4)));
+    mid=label(540,1440,'4.2% = THE U.S. SAVING RATE, NOV 2026',40,INK,GOLD,clamp(pop(t,B[4]+1.0))); }
+  if(loop){ fill=0; top=big(540,290,'HOW LONG WOULD',100,'#fff',clamp(pop(t,B[5]+.05)))+big(540,410,'IT TAKE YOU?',120,GOLD,clamp(pop(t,B[5]+.35))); marks=[]; }
+  g+=jar(fill,num)+ruler(marks)+mid+top;
+  g+=`<g filter="url(#sh)">${penny({x:540,y:1725,r:88,t,mood:(s===2||s===4)?'shocked':'happy',mouth:0,blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect y="1858" width="1080" height="62" fill="${INK}"/><text x="540" y="1898" text-anchor="middle" font-size="20" fill="${CRM}">Sources: BLS median weekly earnings Q3 2026 · U.S. DOL $7.25 · BEA saving rate Nov 2026. Before taxes.</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

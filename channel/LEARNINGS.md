@@ -616,3 +616,8 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   (wrote "MEHOINUS<state>A646N" once; spell it out instead).
 - New container check: if text renders in a serif font, the Poppins files are missing from /root/.fonts; copy
   studio/assets/fonts/*.ttf there (setup.sh does this, but check before rendering).
+
+## Dec 30 production note
+- Dropped the paycheck-receipt idea (Dec 30 research): sx06 "$64,428 Salary: You Keep $53,948" already did it. Before
+  building, search all upload kits' titles AND descriptions for the topic words (done here; also found card and minimum
+  wage topics taken). Built sx42 "How long to earn $1 million" instead (new Lifetime Ruler device).
