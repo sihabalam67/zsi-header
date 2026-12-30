@@ -350,6 +350,16 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2026-12-30 (only 2 new candidates, both animated; 159 animated channels total)
+- tetomiku "You're Taxing Me AGAIN?!" 360,035 views in 6 days (66 s anime-style cartoon Short, 17x): a receipt that keeps
+  adding tax lines until "YOU KEEP $0". Copy in spirit: a real US paycheck receipt Short (gross pay, then federal income
+  tax, Social Security 6.2%, Medicare 1.45%, state tax) built only on IRS/SSA rates; receipt look like our sx39.
+- Tyler "He Bricked Up One Window to Dodge the Tax on All Ten" 11,631 views (68 s 3D cartoon history): odd historical
+  taxes are a cheap, evergreen hook (window tax). Only with a solid historical source.
+- Reminder (from Dec 13 note): PENNY's "Who Does America Owe $40 Trillion?" (1.16M) is still in the top 5 of our style
+  list. Our built ep24 shares the topic; its title "America Owes $40 Trillion. To Whom?" is close to theirs, so before
+  publishing ep24 recheck the title (different shape, e.g. "Who Lent America $40 Trillion?"... must not echo theirs).
+
 ### Animated competitor outliers 2026-12-29 (8 candidates, 6 animated; 157 animated channels total)
 - GLOBEAT "Countries And Their Money, But In 3D" 1,487,558 views in 4 days (27 s 3D map Short, 605x). Each country rises
   as a 3D block sized by a money number, with a "where is your country?" ending. Copy in spirit for the US: "States and
