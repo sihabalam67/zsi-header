@@ -1,0 +1,9 @@
+Source: IRS newsroom, "IRS reminder: Saver's Match begins in 2027", https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027
+Fetched 2026-12-31. Quotes used:
+- "eligible low- and moderate-income taxpayers ... can save for retirement beginning in 2027 and earn a federal matching contribution"
+- "The Saver's Match will equal up to 50% of the first $2,000 in qualifying contributions to a retirement plan or IRA, for a maximum matching contribution of $1,000 per eligible individual per year."
+- "a matching contribution is deposited into a taxpayer's designated retirement plan or IRA."
+- "Taxpayers who make qualifying contributions ... for tax year 2027 may claim the Saver's Match when they file their 2027 federal tax return in 2028."
+- "The matching percentage phases out based on modified adjusted gross income and filing status."
+- "The Saver's Match does not apply to contributions made for 2026."
+- "There is no minimum contribution amount to qualify"

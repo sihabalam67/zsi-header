@@ -103,3 +103,20 @@
   views/day too small to compare (0-2 a day before and after).
 - Channel risk audit re-run today: demonetization risk 30 (was 60), because the newest 10 videos repeat no earlier plot.
 - Next: keep each upload a new plot and look; ep24 goes out as soon as voice is allowed; judge ep21's package on Dec 26.
+
+## Week of Dec 24 - Dec 31, 2026 (stats.py 28, pulled Thu Dec 31)
+- 28 days (Dec 3-31): ~552 views by traffic source (down from ~815; December holidays and no long video since Dec 23).
+  Shorts feed 294 views / 40 min, related videos 98 / 394 min (still the watch-time engine, from long videos), subscriber
+  feed 74, search 50. 484 watch minutes in total; 1 subscriber in 28 days (Nasdaq week).
+- No long video this week: ElevenLabs stays at 90.8% of the month (stop line 80%); ep24 waits for the owner or the Jan 2
+  reset. ep21 retitle (Dec 26, "Rent or Buy a Home in 2026? The Real Math"): still 5 views / 31 min in the window, so no
+  measurable lift yet; recheck Jan 2.
+- Silent Shorts (text + music, no voice) this week: sx36 Pick One jobs 1, sx37 Pick One prices 4, sx38 saving rate 2,
+  sx39 receipt race 6, sx40 $20 secrets 2, sx41 3D state map 3 (day 1), sx42 $1M ruler 0 (day 1). Compare voiced Shorts in
+  the same window: $1 a second 44, eggs work-time 32, $1,000 rent 30, 100 envelopes 29. The silent Shorts get roughly
+  5-10x fewer views. Decision: from the Jan 2 voice reset, Shorts go back to narration (stock voice), keeping the new
+  looks (receipt race, tile map, ruler, object close-up); silent Shorts only when voice is capped.
+- Rule 7 check: Shorts have brought 0 subscribers in 6 weeks. They continue (owner's standing order) as reach tests.
+- Thumbnails: no Test & Compare results reported (ep17-ep24 B/C still waiting on the owner in Studio). ep10-ep12 v4
+  thumbnails: still 0-2 views a day, nothing to compare.
+- Next: Jan 2 voice reset: publish ep24 with a new title (not echoing PENNY's), then a long video each weekday again.

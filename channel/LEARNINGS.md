@@ -632,3 +632,9 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - Dropped the paycheck-receipt idea (Dec 30 research): sx06 "$64,428 Salary: You Keep $53,948" already did it. Before
   building, search all upload kits' titles AND descriptions for the topic words (done here; also found card and minimum
   wage topics taken). Built sx42 "How long to earn $1 million" instead (new Lifetime Ruler device).
+
+## Dec 31 production note + weekly finding
+- Silent Shorts get ~5-10x fewer views than voiced ones (see WEEKLY_REPORT Dec 31). Rule: when voice is available, Shorts
+  are narrated; silent text Shorts are a fallback only while ElevenLabs is capped.
+- sx43 (IRS Saver's Match, starts 2027) = a timely "new rule" Short from an official IRS page; check the IRS newsroom
+  for dated changes near Jan 1 and tax season.

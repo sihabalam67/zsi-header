@@ -557,5 +557,14 @@
   ],
   "voice": "NONE (text + music only; ElevenLabs above 80%)",
   "title_shape": "How Long to Earn $N? N Years (question + answer)"
+ },
+ "sx43_short_savers_match": {
+  "look": "two coin towers YOU vs MATCH, confetti night (new)",
+  "family": "Rule explainer",
+  "devices": [
+   "Match Meter (50% of first $2,000, cap line at $1,000)"
+  ],
+  "voice": "NONE (text + music only; ElevenLabs above 80%)",
+  "title_shape": "New in YEAR: ...? (question)"
  }
 }
