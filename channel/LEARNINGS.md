@@ -350,6 +350,17 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2026-12-31 (2 new candidates, both animated; 161 animated channels total)
+- The Next Level Explained "How Billionaires Avoid Paying Taxes!" 103,376 views in 3 days (75 s 3D cartoon skit, 82x):
+  two characters, one asks "why don't you sell?", the other borrows against shares instead. Copy in spirit: a two-
+  character dialogue Short explaining a legal money mechanic, with on-screen speech bubbles (works silent); only rules we
+  can source (IRS: loans are not income; capital gains are taxed when you sell).
+- Ray vs Grey "He saved $5, His coworker spent $5. Look what happened" 386,969 views (29 s cartoon Short, from the Dec 28
+  list, still climbing): two side-by-side characters, same small daily choice, years fast-forward. A split-screen
+  "same $5 a day" Short with real numbers (e.g. $5/day = $1,825/yr; growth only with a stated, sourced rate) fits us.
+- Benistash "Got a $14,500 Hospital Bill? Do NOT Touch Your Wallet Yet" 128,347 views (64 s): a scary bill + "wait" hook.
+  Possible US angle with sourced rules (No Surprises Act, CMS; itemized-bill rights) — check facts carefully first.
+
 ### Animated competitor outliers 2026-12-30 (only 2 new candidates, both animated; 159 animated channels total)
 - tetomiku "You're Taxing Me AGAIN?!" 360,035 views in 6 days (66 s anime-style cartoon Short, 17x): a receipt that keeps
   adding tax lines until "YOU KEEP $0". Copy in spirit: a real US paycheck receipt Short (gross pay, then federal income
