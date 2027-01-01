@@ -1,0 +1,60 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Short "5 Money Numbers That Changed Jan 1, 2027" (Jan 1, 2027). No narration. Tear-off wall calendar (new).
+     Device: Calendar Flip + Number Odometer. -->
+<style>
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-900.ttf);font-weight:900}
+@font-face{font-family:P;src:url(file:///root/.fonts/Poppins-700.ttf);font-weight:700}
+html,body{margin:0;background:#000;overflow:hidden} svg{display:block} text{font-family:P;font-weight:900}
+</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F4C5C"/><stop offset="1" stop-color="#082D37"/></linearGradient>
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity=".45"/></filter>
+</defs><g id="root"></g></svg>
+<script src="../../motion/kit.js"></script>
+<script>const f=n=>(+n).toFixed(1);</script>
+<script src="../../motion/penny.js"></script>
+<script>
+let TL=null;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), seg=(t,a,b)=>clamp((t-a)/(b-a)), lerp=(a,b,k)=>a+(b-a)*k;
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const pop=(t,a)=>{const x=t-a;if(x<=0)return 0;return 1-Math.exp(-7*x)*Math.cos(10*x);};
+const INK='#082D37', GOLD='#FFD25A', GRN='#35E08A', RED='#E63946', CRM='#FFF8EC';
+const money=v=>'$'+Math.round(v).toLocaleString('en-US');
+function big(x,y,txt,size,c,k){ if(k<=0) return ''; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><text text-anchor="middle" font-size="${size}" fill="${c}" stroke="${INK}" stroke-width="${size*.13}" stroke-linejoin="round" paint-order="stroke">${txt}</text></g>`; }
+function label(x,y,txt,size,fg,bg,k){ if(k<=0) return ''; const w=txt.length*size*.6+60; return `<g transform="translate(${f(x)} ${f(y)}) scale(${f(k)})" filter="url(#sh)"><rect x="${-w/2}" y="${-size*.85}" width="${w}" height="${size*1.4}" rx="${size*.35}" fill="${bg}"/><text text-anchor="middle" y="${size*.12}" font-size="${size}" fill="${fg}">${txt}</text></g>`; }
+const CX=540, CY=900, W=760, H=700;
+function page(inner){ return `<rect x="${-W/2}" y="${-H/2}" width="${W}" height="${H}" rx="28" fill="${CRM}" stroke="${INK}" stroke-width="8"/><rect x="${-W/2}" y="${-H/2}" width="${W}" height="120" rx="28" fill="${RED}"/><rect x="${-W/2}" y="${-H/2+90}" width="${W}" height="30" fill="${RED}"/>${[-250,-90,90,250].map(x=>`<circle cx="${x}" cy="${-H/2}" r="18" fill="${INK}"/>`).join('')}${inner}`; }
+function janPage(){ return page(`<text y="${-H/2+85}" text-anchor="middle" font-size="64" fill="#fff">JANUARY 2027</text><text y="170" text-anchor="middle" font-size="380" fill="${INK}">1</text>`); }
+function cardPage(c,k,i){ const v=lerp(c.old,c.new,k); const same=c.old===c.new;
+  return page(`<text y="${-H/2+85}" text-anchor="middle" font-size="48" fill="#fff">${i}. ${c.name}</text><text y="-130" text-anchor="middle" font-size="36" fill="#5B6B70">${c.sub}</text>
+   <text y="-20" text-anchor="middle" font-size="60" fill="#8A9A9F" text-decoration="line-through">2026: ${money(c.old)}</text>
+   <text y="150" text-anchor="middle" font-size="150" fill="${same?INK:'#1F9D55'}">${money(v)}</text>
+   <text y="250" text-anchor="middle" font-size="52" fill="${same?'#B8733A':'#1F9D55'}">${same?'NO CHANGE':(k>=1?'+'+money(c.new-c.old):'')}</text>`); }
+function frame(t){
+  if(!TL) return; const B=TL.beats, D=TL.data; const loop=t>=B[7];
+  const s=loop?-1:B.findIndex((b,i)=>t>=b&&(i==B.length-1||t<B[i+1]));
+  let g=`<rect width="1080" height="1920" fill="url(#bg)"/><rect y="1360" width="1080" height="560" fill="#05202A"/>`, top='', mid='';
+  // stack: current page + tearing previous page
+  let cur='', tear='', tk=0;
+  if(s===0||loop){ cur=janPage(); }
+  else if(s>=1&&s<=5){ const i=s-1; cur=cardPage(D.cards[i],eio(seg(t,B[s]+.8,B[s]+2.0)),i+1);
+    tk=seg(t,B[s],B[s]+.7); tear= i===0?janPage():cardPage(D.cards[i-1],1,i); }
+  else if(s===6){ cur=page(`<text y="${-H/2+85}" text-anchor="middle" font-size="56" fill="#fff">THE FINE PRINT</text><text y="-60" text-anchor="middle" font-size="46" fill="${INK}">TAX-YEAR NUMBERS COUNT</text><text y="10" text-anchor="middle" font-size="46" fill="${INK}">FOR MONEY YOU EARN IN 2027</text><text y="120" text-anchor="middle" font-size="46" fill="#B8733A">YOU FILE THAT RETURN IN 2028</text>`);
+    tk=seg(t,B[6],B[6]+.7); tear=cardPage(D.cards[4],1,5); }
+  const enter=clamp(pop(t,.05));
+  g+=`<g transform="translate(${CX} ${CY}) scale(${f(enter)})" filter="url(#sh)">${cur}</g>`;
+  if(tear&&tk<1) g+=`<g transform="translate(${f(CX+tk*700)} ${f(CY-tk*500)}) rotate(${f(tk*38)})" opacity="${f(1-tk*.6)}" filter="url(#sh)">${tear}</g>`;
+  if(s===0){ top=big(540,260,'5 MONEY NUMBERS',110,'#fff',clamp(pop(t,.1)))+big(540,380,'CHANGED TODAY',110,GOLD,clamp(pop(t,.5))); }
+  if(s>=1&&s<=5) top=big(540,300,'NEW FOR 2027',100,GOLD,clamp(pop(t,B[1]+.05)));
+  if(s===3) mid=label(540,1440,'FOR 401(k), 403(b) AND MOST 457 PLANS',38,INK,GOLD,clamp(pop(t,B[3]+1.4)));
+  if(s===2) mid=label(540,1440,'THE 12% RATE NOW STARTS ABOVE $12,800',38,INK,GOLD,clamp(pop(t,B[2]+1.4)));
+  if(loop){ top=big(540,260,'WHICH ONE',120,'#fff',clamp(pop(t,B[7]+.05)))+big(540,380,'HELPS YOU?',120,GOLD,clamp(pop(t,B[7]+.35))); }
+  g+=mid+top;
+  g+=`<g filter="url(#sh)">${penny({x:540,y:1725,r:88,t,mood:'happy',mouth:0,blink:((t+1.5)%3.6)<.12,armL:200,armR:-20})}</g>`;
+  g+=`<rect y="1858" width="1080" height="62" fill="#000"/><text x="540" y="1898" text-anchor="middle" font-size="22" fill="${CRM}">Source: IRS newsroom, 2027 inflation adjustments and 2027 401(k)/IRA limits (irs.gov)</text>`;
+  document.getElementById('root').innerHTML=g;
+}
+window.setup=tl=>{TL=tl;}; window.frame=frame;
+</script></body></html>

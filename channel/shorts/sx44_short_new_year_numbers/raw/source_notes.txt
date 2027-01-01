@@ -1,0 +1,10 @@
+Fetched 2027-01-01 from the IRS newsroom (irs.gov). Quotes:
+A) "IRS releases tax inflation adjustments for tax year 2027" (Rev. Proc. 2026-35):
+ - "For single taxpayers and married individuals filing separately, the standard deduction rises to $16,600 for tax year 2027"
+ - "12% for incomes over $12,800 ($25,600 for married couples filing jointly)" / "The lowest rate is 10% for incomes of single individuals with incomes of $12,800 or less"
+ - "The maximum amount of the child tax credit for 2027 is $2,300, an increase of $100 from 2026."
+B) "401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500":
+ - "the amount individuals can contribute to their 401(k) plans in 2027 has increased to $25,500, up from $24,500 for 2026."
+ - "The limit on annual contributions to an Individual Retirement Account remains $7,500."
+2026 values from our Dec 24 check of the IRS 2026 adjustments (LEARNINGS): single standard deduction $16,100; 10% bracket to $12,400.
+Child tax credit 2026 = $2,300 - $100 = $2,200 (from quote A).

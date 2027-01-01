@@ -646,3 +646,8 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
   are narrated; silent text Shorts are a fallback only while ElevenLabs is capped.
 - sx43 (IRS Saver's Match, starts 2027) = a timely "new rule" Short from an official IRS page; check the IRS newsroom
   for dated changes near Jan 1 and tax season.
+
+## Jan 1, 2027 production note
+- sx44 = the IRS 2027 inflation-adjustment numbers (irs.gov newsroom list pages fetch fine with curl; the current-month
+  list is https://www.irs.gov/newsroom/news-releases-for-current-month). Silent again (ElevenLabs resets Jan 2 18:51 UTC,
+  so tomorrow's 16:12 run is still before the reset: build visuals first, voice after 18:52 UTC).

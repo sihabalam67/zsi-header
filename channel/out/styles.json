@@ -566,5 +566,15 @@
   ],
   "voice": "NONE (text + music only; ElevenLabs above 80%)",
   "title_shape": "New in YEAR: ...? (question)"
+ },
+ "sx44_short_new_year_numbers": {
+  "look": "tear-off wall calendar, teal (new)",
+  "family": "New-rule list",
+  "devices": [
+   "Calendar Flip",
+   "Number Odometer old to new"
+  ],
+  "voice": "NONE (text + music only; ElevenLabs above 80% until Jan 2)",
+  "title_shape": "New YEAR X: Which Helps You? (question)"
  }
 }
