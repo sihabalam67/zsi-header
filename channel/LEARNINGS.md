@@ -350,6 +350,14 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2027-01-01 (4 candidates, 1 animated; 162 animated channels total; a quiet holiday week)
+- Doki Doki Study Club "Taxes Explained in 3 Cups of Tea" 10,669 views in 3 days (60 s anime-style character Short): a
+  weekly payslip card ($400 gross, minus tax, "you get") explained with a 3-cups metaphor. The everyday-object metaphor
+  (cups of tea = tax pieces) is the reusable idea; our sx06 already covered the payslip, so only the metaphor is new.
+- No new big outliers from animated channels since Dec 28; "How Billionaires Avoid Paying Taxes!" (The Next Level
+  Explained) kept climbing to 116,709. Holiday weeks are slow for this niche; expect the Jan 1 rule changes to drive
+  searches (new limits, new year's budget) next week.
+
 ### Animated competitor outliers 2026-12-31 (2 new candidates, both animated; 161 animated channels total)
 - The Next Level Explained "How Billionaires Avoid Paying Taxes!" 103,376 views in 3 days (75 s 3D cartoon skit, 82x):
   two characters, one asks "why don't you sell?", the other borrows against shares instead. Copy in spirit: a two-
