@@ -350,6 +350,15 @@ Action: make "levels / tiers / milestones of wealth" and "X vs Y generation" Sho
 - "X vs Y - The Real Math" confirmed again: Mark Invests "Renting Vs Buying a Home - The Real Math" 498K on 20.1K (24.8x, 19:18) and "Roth IRA vs 401(k) - The Real Math" (flat cartoon, two jars/vaults side by side). Copy: a renting-vs-buying video with real FRED rent/price/mortgage data and our own side-by-side device.
 - "How X Actually Makes Money" business breakdowns: Marcus Explains "How Pawn Shops Actually Make Money" 525K (14.2x, 25:47) and "The Economics of Music Labels" 481K - flat infographic with percentage splits on the thumbnail. Long lengths (18-26 min) dominate these winners; our 8 min is short.
 
+### Animated competitor outliers 2027-01-02 (2 candidates, both animated; 164 animated channels total)
+- Britishist "How your nan giving you money works" = 27.6x its channel's usual views (3D cartoon grandparents, UK
+  "How it works" comedy Short). Copy in spirit: a warm family money moment everyone has lived (a gift, pocket money),
+  explained as a tiny "how it works" flow. US version idea: "How a $20 birthday card from Grandma really works"
+  (gift tax annual exclusion is $20,000 for 2027 per IRS, so no tax form for normal gifts).
+- Tera.Animation "You paid the mortgage for 6 years. They gave the house to your brother" 18,318 views in 1 day
+  (132 s stick-figure story, "Part 1" series). Family-money-fairness drama with a cliffhanger keeps working for story
+  Shorts; a narrated Penny story Short in parts is worth testing once voice is back (no legal advice; general facts only).
+
 ### Animated competitor outliers 2027-01-01 (4 candidates, 1 animated; 162 animated channels total; a quiet holiday week)
 - Doki Doki Study Club "Taxes Explained in 3 Cups of Tea" 10,669 views in 3 days (60 s anime-style character Short): a
   weekly payslip card ($400 gross, minus tax, "you get") explained with a 3-cups metaphor. The everyday-object metaphor
